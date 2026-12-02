@@ -51,14 +51,16 @@ section{padding:72px max(16px,calc((100vw - 1120px)/2))}
 .layers h3{margin-bottom:10px}
 .layers p{margin:0;color:#3A4650;font-size:.95rem}
 
-.ex-body{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:0;border:1px solid var(--line);background:var(--card);margin-top:28px}
+#verne{padding-inline:max(16px,calc((100vw - 1440px)/2))}
+#verne .ex-head{max-width:1120px}
+.ex-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,640px);gap:0;border:1px solid var(--line);background:var(--card);margin-top:28px}
 .ex-map{background:var(--sea);aspect-ratio:16/10;min-height:300px}
-.ex-card{padding:22px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:10px;min-width:0}
+.ex-card{padding:26px 30px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:10px;min-width:0}
 .ex-card h3{font-size:2rem}
 .vc-date{font-size:.8rem;color:var(--muted);margin:0}
-blockquote{margin:0;font-family:var(--f-display);font-style:italic;font-size:1.1rem;line-height:1.4;border-left:2px solid var(--gold);padding-left:12px}
+blockquote{margin:0;font-family:var(--f-display);font-style:italic;font-size:1.22rem;line-height:1.4;border-left:2px solid var(--gold);padding-left:12px}
 blockquote:empty{display:none}
-.vc-fact{margin:0;font-size:.9rem;color:#3A4650}
+.vc-fact{margin:0;font-size:1rem;color:#3A4650}
 figure{margin:0}
 figure img{display:block;width:auto;max-width:100%;height:auto;max-height:340px;margin:0 auto;border:1px solid var(--line);background:var(--paper);filter:sepia(.15);cursor:zoom-in}
 figcaption{font:400 .64rem/1.35 var(--f-mono);color:var(--muted);margin-top:4px;overflow-wrap:anywhere}
@@ -86,6 +88,7 @@ figcaption{font:400 .64rem/1.35 var(--f-mono);color:var(--muted);margin-top:4px;
 .principles li{font:400 1.2rem/1.35 var(--f-display);border-top:1px solid var(--gold);padding-top:14px}
 .foot{padding:28px max(16px,calc((100vw - 1120px)/2));font-size:.78rem;color:var(--muted)}
 
+@media (max-width:1100px){.ex-body{grid-template-columns:minmax(0,1fr) 420px}}
 @media (max-width:860px){
   .layers,.principles ul{grid-template-columns:1fr 1fr}
   .layers li{border-right:0;padding-left:0;border-bottom:1px solid var(--line)}

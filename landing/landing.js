@@ -57,7 +57,7 @@ function gallery(id, list) {
     const a = document.createElement('a');
     a.href = x.page; a.onclick = ev => { ev.preventDefault(); openLb(x); };
     const img = document.createElement('img');
-    img.src = x.thumb; img.alt = x.t[lang === 'ru' ? 'ru' : 'en']; img._x = x;
+    img.loading = 'lazy'; img.decoding = 'async'; img.src = x.thumb; img.alt = x.t[lang === 'ru' ? 'ru' : 'en']; img._x = x;
     a.append(img); box.append(a);
   });
 }
@@ -219,8 +219,21 @@ function baseMap(el, projection, land, borders) {
     verneShow(0);
   }
 
-  // small journeys: detailed borders of Europe
-  const eu = await topo('data/countries-50m.json');
+  // the rest loads only when the reader scrolls near it: each journey is its own chunk
+  const near = (id, fn) => {
+    const el = document.getElementById(id);
+    if (!('IntersectionObserver' in window)) return fn();
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); fn(); } }, { rootMargin: '800px 0px' });
+    io.observe(el);
+  };
+  let dressP = null; const dress = () => dressP || (dressP = topo('data/traveller-dress.json').catch(() => ({})));
+  near('verne', async () => { const g = await dress(); gallery('dress-verne', [...(g.verne || []), ...(PP.people || [])]); });
+  near('journeys', () => loadJourneys(PP, dress));
+})();
+
+async function loadJourneys(PP, dress) {
+  // small journeys: detailed borders of Europe (50m cut to the countries around the routes)
+  const eu = await topo('data/europe-50m.json');
   const euLand = topojson.merge(eu, eu.objects.countries.geometries);
   const euBorders = topojson.mesh(eu, eu.objects.countries, (a, b) => a !== b);
   function journeyMap(id, stops, labels) {
@@ -242,8 +255,8 @@ function baseMap(el, projection, land, borders) {
   // period engravings and postcards (journey-images.json), traveller's dress and kit (traveller-dress.json)
   try { const g = await topo('data/journey-images.json'); gallery('thumbs-1789', g.ch1789); gallery('thumbs-1878', g.cevennes); } catch (e) {}
   gallery('thumbs-1789', PP.ch1789); gallery('thumbs-1878', PP.cevennes);
-  try { const g = await topo('data/traveller-dress.json'); gallery('dress-verne', [...g.verne, ...(PP.people || [])]); gallery('dress-1789', g.ch1789); gallery('dress-1878', g.cevennes); } catch (e) {}
-})();
+  const g = await dress(); gallery('dress-1789', g.ch1789); gallery('dress-1878', g.cevennes);
+}
 
 /* Stevenson, Travels with a Donkey in the Cévennes, 22 Sep – 3 Oct 1878. DRAFT coordinates; research file replaces. */
 var CEVENNES = [
