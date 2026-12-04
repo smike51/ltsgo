@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Гончаров в Маниле</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Golos+Text:wght@400;500;600&display=swap">
+<style>
+:root{--paper:#F4EEE2;--ink:#2B2622;--muted:#6E645A;--line:#D8CDBB;--accent:#A4452C;--sea:#22476E}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);font:15px/1.5 'Golos Text',system-ui,sans-serif}
+#map{position:absolute;inset:0 0 0 420px}
+#map .maplibregl-canvas{filter:sepia(.35) saturate(.8)}
+aside{position:absolute;top:0;bottom:0;left:0;width:420px;overflow:auto;padding:20px 22px 40px;border-right:1px solid var(--line);background:var(--paper)}
+h1{font:700 26px/1.15 'Old Standard TT',serif;margin:4px 0 6px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin:0 0 14px}
+.trip{border-top:1px solid var(--line);padding:12px 0;cursor:pointer}
+.trip h2{font:700 17px/1.25 'Old Standard TT',serif;margin:0 0 2px;display:flex;gap:8px}
+.trip .n{flex:0 0 22px;height:22px;border-radius:50%;background:var(--c);color:#fff;font:600 12px/22px 'Golos Text';text-align:center}
+.trip .meta{font-size:13px;color:var(--muted);margin-left:30px}
+.trip blockquote{display:none;margin:8px 0 0 30px;font:italic 16px/1.45 'Old Standard TT',serif}
+.trip blockquote cite{display:block;font:12px 'Golos Text';color:var(--muted);font-style:normal}
+.trip.on blockquote{display:block}
+.trip.on h2{color:var(--c)}
+button.all{font:inherit;font-size:13px;border:1px solid var(--line);background:none;border-radius:6px;padding:4px 10px;cursor:pointer;color:var(--ink)}
+.maplibregl-popup-content{background:var(--paper);color:var(--ink);font:14px/1.4 'Golos Text';border-radius:8px;max-width:280px}
+.maplibregl-popup-content b{font:700 16px 'Old Standard TT',serif}
+.maplibregl-popup-content a{color:var(--accent)}
+@media (max-width:760px){#map{inset:0 0 45% 0}aside{top:55%;width:100%;border-right:0;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<div id="map" aria-label="Карта Манилы"></div>
+<aside>
+  <div class="eyebrow">LTSGO · «Фрегат „Паллада“»</div>
+  <h1 id="t">—</h1>
+  <p class="note" id="note"></p>
+  <button class="all" id="all" type="button">Показать все поездки</button>
+  <div id="trips"></div>
+</aside>
+<script src="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.js"></script>
+<script>
+const COLORS = ['#A4452C','#22476E','#5B7A3A','#8A5A9E','#C08A1E','#2E8A87','#B0476E','#6B5B4B'];
+const map = new maplibregl.Map({
+  container: 'map', center: [120.982, 14.594], zoom: 13.6, maxZoom: 18,
+  style: {version: 8,
+    glyphs: 'https://protomaps.github.io/basemaps-assets/fonts/{fontstack}/{range}.pbf',
+    sources: {osm: {type: 'raster', tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize: 256,
+      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}},
+    layers: [{id: 'osm', type: 'raster', source: 'osm', paint: {'raster-saturation': -0.6, 'raster-opacity': 0.85}}]}
+});
+map.addControl(new maplibregl.NavigationControl({showCompass: false}), 'top-right');
+
+fetch('data.json').then(r => r.json()).then(D => {
+  document.getElementById('t').textContent = D.title;
+  document.getElementById('note').textContent = D.note;
+  const P = Object.fromEntries(D.places.map(p => [p.key, p]));
+  const box = document.getElementById('trips');
+  D.routes.forEach((r, i) => {
+    r.color = COLORS[i % COLORS.length];
+    const el = document.createElement('div');
+    el.className = 'trip'; el.style.setProperty('--c', r.color); el.dataset.id = r.id;
+    el.innerHTML = `<h2><span class="n">${r.id}</span><span>${r.title}</span></h2>
+      <div class="meta">${r.when} · ${r.how}</div>` +
+      r.quotes.map(q => `<blockquote>«${q.text.replace(/ -- /g, ' — ')}»<cite>${q.para}</cite></blockquote>`).join('');
+    el.onclick = () => show(r.id);
+    box.appendChild(el);
+  });
+  const routes = {type: 'FeatureCollection', features: D.routes.map(r => ({type: 'Feature',
+    properties: {id: r.id, color: r.color},
+    geometry: {type: 'LineString', coordinates: r.path.map(k => [P[k].lon, P[k].lat])}}))};
+  const pts = {type: 'FeatureCollection', features: D.places.map(p => ({type: 'Feature',
+    properties: {key: p.key, name: (p.approx ? '≈ ' : '') + p.name},
+    geometry: {type: 'Point', coordinates: [p.lon, p.lat]}}))};
+
+  map.on('load', () => {
+    map.addSource('routes', {type: 'geojson', data: routes});
+    map.addSource('pts', {type: 'geojson', data: pts});
+    map.addLayer({id: 'route', type: 'line', source: 'routes', layout: {'line-cap': 'round', 'line-join': 'round'},
+      paint: {'line-color': ['get', 'color'], 'line-width': 3, 'line-opacity': 0.8, 'line-dasharray': [2, 1.5]}});
+    map.addLayer({id: 'pt', type: 'circle', source: 'pts',
+      paint: {'circle-radius': 6, 'circle-color': '#F4EEE2', 'circle-stroke-color': '#2B2622', 'circle-stroke-width': 2}});
+    map.addLayer({id: 'pt-label', type: 'symbol', source: 'pts',
+      layout: {'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.1], 'text-anchor': 'top', 'text-max-width': 10},
+      paint: {'text-color': '#2B2622', 'text-halo-color': '#F4EEE2', 'text-halo-width': 1.6}});
+    map.on('click', 'pt', e => {
+      const p = P[e.features[0].properties.key];
+      new maplibregl.Popup({offset: 10}).setLngLat([p.lon, p.lat])
+        .setHTML(`<b>${p.approx ? '≈ ' : ''}${p.name}</b><br>${p.note}${p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Wikidata ${p.q}</a>` : ''}`)
+        .addTo(map);
+    });
+    map.on('mouseenter', 'pt', () => map.getCanvas().style.cursor = 'pointer');
+    map.on('mouseleave', 'pt', () => map.getCanvas().style.cursor = '');
+    showAll();
+  });
+
+  function fit(coords) {
+    const b = coords.reduce((b, c) => b.extend(c), new maplibregl.LngLatBounds(coords[0], coords[0]));
+    map.fitBounds(b, {padding: 60, maxZoom: 16, duration: 700});
+  }
+  function show(id) {
+    document.querySelectorAll('.trip').forEach(e => e.classList.toggle('on', +e.dataset.id === id));
+    map.setPaintProperty('route', 'line-opacity', ['case', ['==', ['get', 'id'], id], 0.95, 0.12]);
+    map.setPaintProperty('route', 'line-width', ['case', ['==', ['get', 'id'], id], 5, 2]);
+    fit(routes.features.find(f => f.properties.id === id).geometry.coordinates);
+  }
+  function showAll() {
+    document.querySelectorAll('.trip').forEach(e => e.classList.remove('on'));
+    map.setPaintProperty('route', 'line-opacity', 0.8);
+    map.setPaintProperty('route', 'line-width', 3);
+    fit(routes.features.flatMap(f => f.geometry.coordinates).filter(c => c[0] > 120.95));
+  }
+  document.getElementById('all').onclick = showAll;
+});
+</script>
+</body>
+</html>

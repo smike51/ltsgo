@@ -4,14 +4,44 @@
     {
       "name": "ltsgo-map",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8217", "--bind", "127.0.0.1", "--directory", "proto/map"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8217",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "proto/map"
+      ],
       "port": 8217
     },
     {
       "name": "ltsgo-landing",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8218", "--bind", "127.0.0.1", "--directory", "landing"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8218",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "landing"
+      ],
       "port": 8218
+    },
+    {
+      "name": "ltsgo-manila",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8219",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "proto/manila"
+      ],
+      "port": 8219
     }
   ]
 }
