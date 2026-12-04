@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Люди «Паллады»</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Golos+Text:wght@400;500;600&display=swap">
+<style>
+:root{--paper:#F4EEE2;--card:#FBF7EF;--ink:#2B2622;--muted:#6E645A;--line:#D8CDBB;--accent:#A4452C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'Golos Text',system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 60px}
+a{color:var(--accent)}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font:700 34px/1.15 'Old Standard TT',serif;margin:6px 0 4px}
+h2{font:700 22px/1.2 'Old Standard TT',serif;margin:30px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.sub{color:var(--muted);margin:0 0 16px}
+.lead{font-size:18px}
+.box{float:right;width:240px;margin:0 0 16px 20px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:14px}
+.box img{width:100%;border-radius:4px;display:block;margin-bottom:6px}
+.box .cr{font-size:11px;color:var(--muted)}
+.box dt{color:var(--muted);font-size:12px;margin-top:8px}
+.box dd{margin:0}
+ul.items{padding-left:20px}
+ul.items li{margin:6px 0}
+sup a{text-decoration:none;font-size:11px}
+blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--accent);background:var(--card);font:italic 17px/1.5 'Old Standard TT',serif}
+blockquote cite{display:block;font:12px 'Golos Text';color:var(--muted);font-style:normal;margin-top:4px}
+.warn{color:#9a6a00;font-size:12px}
+ol.src{font-size:14px;padding-left:22px}
+.disp{background:#fff5df;border:1px solid #e8d3a6;border-radius:6px;padding:8px 12px;margin:8px 0;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;text-decoration:none;color:var(--ink)}
+.card b{font:700 18px 'Old Standard TT',serif;display:block}
+.card span{font-size:13px;color:var(--muted)}
+.status{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:10px;padding:0 8px;color:var(--muted)}
+@media (max-width:640px){.box{float:none;width:100%;margin:0 0 16px}}
+</style>
+</head>
+<body>
+<main id="m"></main>
+<script>
+const $m = document.getElementById('m');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const STATUS = {verified_wiki: 'сверено с Википедией', verified_source: 'сверено с источником', book_only: 'только по книге', unverified: 'не проверено'};
+const img = u => /commons\.wikimedia\.org\/wiki\/File:/.test(u) ? 'https://commons.wikimedia.org/wiki/Special:FilePath/' + u.split('File:')[1] + '?width=480' : u;
+const refs = s => (s || []).map(n => `<sup><a href="#src-${n}">[${n}]</a></sup>`).join('');
+const MON = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+const ymd = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? [+m[3], MON[m[2] - 1], m[1]] : null; };
+const dual = (j, g) => { const a = ymd(j), b = ymd(g);  // 4 (16) декабря 1809 — old style first, new in brackets
+  if (!a || !b) return g || j || '';
+  if (a[2] !== b[2]) return `${a.join(' ')} (${b.join(' ')})`;
+  return a[1] === b[1] ? `${a[0]} (${b[0]}) ${b[1]} ${b[2]}` : `${a[0]} ${a[1]} (${b[0]} ${b[1]}) ${b[2]}`; };
+const date = d => d ? [d.julian && d.julian !== d.gregorian ? dual(d.julian, d.gregorian) : (ymd(d.gregorian) || []).join(' ') || d.gregorian, d.place].filter(Boolean).join(', ') : '';
+const items = (title, arr, f) => arr && arr.length ? `<h2>${title}</h2><ul class="items">${arr.map(f).join('')}</ul>` : '';
+
+async function list() {
+  const L = await fetch('data/index.json').then(r => r.json());
+  document.title = 'Люди «Паллады»';
+  $m.innerHTML = `<div class="eyebrow">LTSGO · «Фрегат „Паллада“»</div><h1>Люди экспедиции</h1>
+    <p class="sub">Свои страницы об участниках: роль в плавании, жизнь, след в истории и литературе. Каждое утверждение — со ссылкой на источник.</p>
+    <div class="grid">${L.map(p => `<a class="card" href="#${p.key}"><b>${esc(p.name)}</b><span>${esc(p.years)}</span><p>${esc(p.lead)}</p></a>`).join('')}</div>`;
+}
+
+async function person(key) {
+  const p = await fetch(`data/${key}.json`).then(r => r.json());
+  document.title = p.name;
+  const pt = p.portrait;
+  $m.innerHTML = `<div class="eyebrow"><a href="#">← Люди экспедиции</a> · «Фрегат „Паллада“»</div>
+  <h1>${esc(p.name)}</h1>
+  <p class="sub">${(p.also || []).map(esc).join(' · ')} <span class="status">${STATUS[p.status] || esc(p.status)}</span></p>
+  <aside class="box">
+    ${pt && pt.url ? `<img src="${esc(img(pt.url))}" alt="${esc(p.name)}"><div class="cr">${esc(pt.author)} · ${esc(pt.license)} · ${/^https?:/.test(pt.source || '') ? '' : esc(pt.source || '') + ' · '}<a href="${esc(/^https?:/.test(pt.source || '') ? pt.source : pt.url)}" target="_blank" rel="noopener">Commons</a></div>` : ''}
+    <dl>${p.born ? `<dt>Родился</dt><dd>${esc(date(p.born))}</dd>` : ''}${p.died ? `<dt>Умер</dt><dd>${esc(date(p.died))}</dd>` : ''}
+    ${p.wiki_best ? `<dt>Википедия</dt><dd><a href="${esc(p.wiki_best)}" target="_blank" rel="noopener">статья</a></dd>` : ''}</dl>
+  </aside>
+  <p class="lead">${esc(p.lead)}</p>
+  ${items('Роль в экспедиции', p.role, x => `<li>${esc(x.text)}${refs(x.src)}${x.book_paras ? ` <span class="warn">${x.book_paras.map(esc).join(', ')}</span>` : ''}</li>`)}
+  ${p.book_quotes && p.book_quotes.length ? `<h2>В книге</h2>` + p.book_quotes.map(q => `<blockquote>«${esc(q.text.replace(/ -- /g, ' — '))}»<cite>${esc(q.para)} · ${esc(q.why || '')}${q.checked === false ? ' · <span class="warn">цитата не найдена в тексте</span>' : ''}</cite></blockquote>`).join('') : ''}
+  ${items('Чем знаменит', p.known_for, x => `<li>${esc(x.text)}${refs(x.src)}</li>`)}
+  ${items('Жизнь', p.life, x => `<li><b>${esc(x.years || '')}</b> ${esc(x.text)}${refs(x.src)}</li>`)}
+  ${items('В истории', p.in_history, x => `<li>${esc(x.text)}${refs(x.src)}</li>`)}
+  ${items('В литературе', p.in_literature, x => `<li>${esc(x.text)}${refs(x.src)}</li>`)}
+  ${p.disputed && p.disputed.length ? `<h2>Расхождения в источниках</h2>` + p.disputed.map(d => `<div class="disp">${esc(d.text)}<br>${(d.versions || []).map(esc).join('<br>')}</div>`).join('') : ''}
+  <h2>Источники</h2><ol class="src">${(p.sources || []).map(s => `<li id="src-${s.n}" value="${s.n}">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)} <span class="warn">${esc(s.lang || '')}</span></li>`).join('')}</ol>`;
+  scrollTo(0, 0);
+}
+
+const route = () => location.hash.length > 1 ? person(location.hash.slice(1)) : list();
+addEventListener('hashchange', route); route();
+</script>
+</body>
+</html>

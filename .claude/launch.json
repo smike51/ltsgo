@@ -42,6 +42,20 @@
         "proto/manila"
       ],
       "port": 8219
+    },
+    {
+      "name": "ltsgo-people",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8220",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "proto/people"
+      ],
+      "port": 8220
     }
   ]
 }

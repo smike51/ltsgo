@@ -88,7 +88,7 @@ fetch('data.json').then(r => r.json()).then(D => {
     map.on('click', 'pt', e => {
       const p = P[e.features[0].properties.key];
       new maplibregl.Popup({offset: 10}).setLngLat([p.lon, p.lat])
-        .setHTML(`<b>${p.approx ? '≈ ' : ''}${p.name}</b><br>${p.note}${p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Wikidata ${p.q}</a>` : ''}`)
+        .setHTML(`<b>${p.approx ? '≈ ' : ''}${p.name}</b><br>${p.note}${p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Википедия</a>` : ''}`)
         .addTo(map);
     });
     map.on('mouseenter', 'pt', () => map.getCanvas().style.cursor = 'pointer');

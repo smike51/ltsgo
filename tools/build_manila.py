@@ -7,7 +7,7 @@ import json, os, re, sys
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 text = re.sub(r'\s+', ' ', open(f'{root}/texts/goncharov-pallada/text.txt', encoding='utf-8').read())
 
-WD = 'https://www.wikidata.org/wiki/'
+WIKI = json.load(open(f'{root}/kb/staging/_shared/wiki_links.json', encoding='utf-8'))  # tools/wiki_links.py
 P = {  # key: (name, lat, lon, Q, now/notes, approx)
     'anchor':   ('Рейд, стоянка «Паллады»', 14.588, 120.935, None, 'Фрегат стоял в Манильском заливе, на берег ходили на катере.', True),
     'mouth':    ('Устье Пассига', 14.5958, 120.9650, None, '«Открылся вход в реку, одетую каменной набережной».', False),
@@ -70,7 +70,7 @@ R = [  # outings in text order
 out = {
     'title': 'Гончаров в Маниле, февраль 1854',
     'note': 'Линии — схема поездок по порядку текста, а не точные дороги. Координаты современные; «≈» — место найдено приблизительно. Уход из Манилы 27 февраля (11 марта) 1854.',
-    'places': [{'key': k, 'name': v[0], 'lat': v[1], 'lon': v[2], 'q': v[3], 'url': (WD + v[3]) if v[3] else None,
+    'places': [{'key': k, 'name': v[0], 'lat': v[1], 'lon': v[2], 'q': v[3], 'url': (WIKI.get(v[3]) or {}).get('best') if v[3] else None,
                 'note': v[4], 'approx': v[5]} for k, v in P.items()],
     'routes': R,
 }

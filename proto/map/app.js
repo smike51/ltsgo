@@ -340,9 +340,8 @@ function renderStop(i) {
   s.quotes.forEach(t => q.append(el('blockquote', {}, t)));
 
   const pp = $('s-people'); pp.replaceChildren();
-  s.people.forEach(x => pp.append(x.wikidata
-    ? el('a', {href: `https://www.wikidata.org/wiki/${x.wikidata}`, target: '_blank', rel: 'noopener'}, x.name)
-    : el('span', {title: 'нет в Wikidata'}, x.name)));
+  s.people.forEach(x => { const u = x.wikidata && st.wiki?.[x.wikidata];
+    pp.append(u ? el('a', {href: u, target: '_blank', rel: 'noopener'}, x.name) : el('span', {}, x.name)); });
 
   // text waypoints on the way to the next stop
   const wy = $('s-way'), next = (st.j.waypoints || []).map((w, k) => ({...w, k})).filter(w => w.after === i);
@@ -517,6 +516,7 @@ map.on('mouseleave', 'stop-dot', () => { map.getCanvas().style.cursor = ''; });
 
 map.once('style.load', async () => {
   st.index = await fetch('data/index.json', {cache: 'no-cache'}).then(r => r.json());
+  st.wiki = await fetch('data/wiki.json').then(r => r.json()).catch(() => ({}));  // Q -> best Wikipedia article (tools/wiki_links.py)
   for (const x of st.index) {
     const b = el('button', {type: 'button', role: 'tab', 'data-k': x.journey}, x.author_ru.split(' ').pop());
     b.onclick = () => openJourney(x.journey);
