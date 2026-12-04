@@ -6,7 +6,7 @@
 <title>LTSGO · карта путешествия (прототип)</title>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="stylesheet" href="style.css?v=18">
 </head>
 <body>
 <div id="map" aria-label="Карта путешествия"></div>
@@ -29,12 +29,19 @@
       <span id="s-tr">—</span>
     </div>
     <div class="letter" id="s-letter"></div>
-    <div id="s-quotes"></div>
-    <div class="people" id="s-people"></div>
-    <div class="way" id="s-way" hidden></div>
-    <div class="media" id="s-media"></div>
-    <div class="now" id="s-now" hidden></div>
-    <p class="note" id="s-note" hidden></p>
+    <div class="cols">
+      <div class="col">
+        <div id="s-quotes"></div>
+        <div class="way" id="s-way" hidden></div>
+        <div class="now" id="s-now" hidden></div>
+        <p class="note" id="s-note" hidden></p>
+      </div>
+      <div class="col">
+        <section id="s-people-box"><span class="eyebrow">Кто здесь</span><div class="people" id="s-people"></div></section>
+        <section id="s-scenes-box" hidden><span class="eyebrow">Карты и сцены стоянки</span><div class="scenes" id="s-scenes"></div></section>
+        <section id="s-media-box"><span class="eyebrow">Изображения</span><div class="media" id="s-media"></div></section>
+      </div>
+    </div>
   </article>
 
   <div class="layers">
@@ -46,6 +53,12 @@
   </div>
   <p class="src">Границы: historical-basemaps (A. Ourednik, GPL-3.0), <span id="b-borders"></span>. Рельеф: Terrarium (AWS Open Data). Суша, реки: Natural Earth (PD). Маршрут, цитаты, люди: kb/staging — предложения, не утверждены.</p>
 </aside>
+
+<section class="stage" id="stage" hidden aria-label="Подробно">
+  <div class="stage-bar"><span class="eyebrow" id="stage-kind"></span>
+    <button class="ghost" id="stage-close" type="button" title="Вернуться к карте (Esc)">✕ К карте</button></div>
+  <div class="stage-body" id="stage-body"></div>
+</section>
 
 <div class="scrub">
   <button id="play" type="button" aria-pressed="false">▶ Ехать</button>
@@ -77,6 +90,6 @@
 </div>
 
 <script src="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.js"></script>
-<script src="app.js?v=16"></script>
+<script src="app.js?v=18"></script>
 </body>
 </html>

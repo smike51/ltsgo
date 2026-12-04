@@ -77,3 +77,10 @@ out = {
 os.makedirs(f'{root}/proto/manila', exist_ok=True)
 json.dump(out, open(f'{root}/proto/manila/data.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 print('ok', len(P), 'places', len(R), 'routes')
+
+# the same page is a "scene" of the Manila stop on the journey map (proto/map opens it in its stage)
+import shutil
+sc = f'{root}/proto/map/scenes/manila'
+os.makedirs(sc, exist_ok=True)
+for f in ('index.html', 'data.json'):
+    shutil.copyfile(f'{root}/proto/manila/{f}', f'{sc}/{f}')

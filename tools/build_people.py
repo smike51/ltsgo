@@ -15,9 +15,13 @@ os.makedirs(out, exist_ok=True)
 index = []
 for f in sorted(glob.glob(f'{root}/crawl/out/profiles/*.json')):
     p = json.load(open(f, encoding='utf-8'))
+    def found(t):
+        parts = [x for x in re.split(r'\s*\[(?:\.\.\.|…)\]\s*|\s*…\s*', norm(t)) if x]
+        return all(x.strip(' .') in text for x in parts)
     for q in p.get('book_quotes') or []:
-        parts = [x for x in re.split(r'\s*\[(?:\.\.\.|…)\]\s*|\s*…\s*', norm(q['text'])) if x]
-        q['checked'] = all(x.strip(' .') in text for x in parts)
+        q['checked'] = found(q['text'])
+    for e in p.get('episodes') or []:
+        if e.get('quote'): e['checked'] = found(e['quote'])
     # reader-facing link: Wikipedia, never Wikidata
     if not p.get('wiki_best') or 'wikidata.org' in (p.get('wiki_best') or ''):
         p['wiki_best'] = (links.get(p.get('wikidata') or '') or {}).get('best')
@@ -26,10 +30,14 @@ for f in sorted(glob.glob(f'{root}/crawl/out/profiles/*.json')):
         if m and (links.get(m.group(1)) or {}).get('best'):
             s['url'] = links[m.group(1)]['best']
     json.dump(p, open(f'{out}/{p["key"]}.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
-    bad = sum(not q['checked'] for q in p.get('book_quotes') or [])
+    bad = sum(not q.get('checked', True) for q in (p.get('book_quotes') or []) + (p.get('episodes') or []))
     index.append({'key': p['key'], 'name': p['name'], 'lead': p.get('lead', ''),
                   'years': '–'.join(x for x in [(p.get('born') or {}).get('gregorian', '')[:4],
                                                 (p.get('died') or {}).get('gregorian', '')[:4]] if x),
                   'portrait': (p.get('portrait') or {}).get('url')})
     print(p['key'], len(p.get('sources') or []), 'sources,', len(p.get('book_quotes') or []), 'quotes', f'({bad} not found)' if bad else '')
-json.dump(index, open(f'{out}/index.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+with open(f'{out}/index.json', 'w', encoding='utf-8', newline='\n') as fh:
+    json.dump(index, fh, ensure_ascii=False, indent=1)
+import shutil
+mp = f'{root}/proto/map/data/people'  # the map screen opens the same pages in its stage
+shutil.copytree(out, mp, dirs_exist_ok=True)  # no rmtree: the dev server may hold the folder

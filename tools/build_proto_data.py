@@ -201,7 +201,8 @@ def main():
             media[r["place_wikidata"]].append({"src": thumb(r.get("page_url"), r.get("file_url")),
                                                "page": r.get("page_url"), "title": r.get("title"),
                                                "author": r.get("author"), "year": r.get("year"),
-                                               "licence": lic, "era": r.get("era")})
+                                               "licence": lic, "era": r.get("era"),
+                                               "kind": r.get("kind"), "institution": r.get("institution"), "note": r.get("notes")})
         stops, skipped, prev_tr, last_key = [], [], "carriage", None
         for s in rd(os.path.join(m, "stops.jsonl")):
             if s.get("journey_key") not in (None, jkey) or s.get("kind") == "mention_only":

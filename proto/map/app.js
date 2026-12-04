@@ -247,7 +247,7 @@ async function openJourney(key, stopIdx = 0) {
 function padding() {
   const narrow = innerWidth < 760, open = !$('story').classList.contains('collapsed');
   return narrow ? {top: 40, bottom: open ? innerHeight * 0.5 : 130, left: 30, right: 30}
-                : {top: 60, bottom: 110, left: open ? 400 : 60, right: $('list').hidden ? 80 : 400};
+                : {top: 60, bottom: 110, left: open ? $('story').offsetWidth + 40 : 60, right: $('list').hidden ? 80 : 400};
 }
 function fitAll() {
   const b = new maplibregl.LngLatBounds();
@@ -340,8 +340,26 @@ function renderStop(i) {
   s.quotes.forEach(t => q.append(el('blockquote', {}, t)));
 
   const pp = $('s-people'); pp.replaceChildren();
-  s.people.forEach(x => { const u = x.wikidata && st.wiki?.[x.wikidata];
-    pp.append(u ? el('a', {href: u, target: '_blank', rel: 'noopener'}, x.name) : el('span', {}, x.name)); });
+  $('s-people-box').hidden = !s.people.length;
+  s.people.forEach(x => {  // a card per person; opens the person page in the stage
+    const pr = st.people?.[x.key], b = el('button', {type: 'button', class: pr ? 'has' : ''});
+    const ph = pr?.portrait ? el('img', {class: 'ph', src: commonsImg(pr.portrait, 120), alt: '', loading: 'lazy'})
+                            : el('span', {class: 'ph'}, (x.name.replace(/\s*\(.*?\)/g, '').trim().split(' ').pop() || '?')[0]);
+    b.append(ph, el('b', {}, pr?.name || x.name),
+             el('small', {}, pr ? [pr.years, 'своя страница'].filter(Boolean).join(' · ') : 'страница ещё не собрана'));
+    b.onclick = () => showPerson(x);
+    pp.append(b);
+  });
+
+  const sc = $('s-scenes'), scenes = st.scenes?.[st.j.journey || st.key]?.[s.key] || [];
+  sc.replaceChildren(); $('s-scenes-box').hidden = !scenes.length;
+  scenes.forEach(x => {
+    const b = el('button', {type: 'button'});
+    b.append(el('b', {}, x.title), el('small', {}, x.sub || ''));
+    b.onclick = () => showScene(x);
+    sc.append(b);
+  });
+  if (st.stageStop != null && st.stageStop !== i) closeStage();
 
   // text waypoints on the way to the next stop
   const wy = $('s-way'), next = (st.j.waypoints || []).map((w, k) => ({...w, k})).filter(w => w.after === i);
@@ -357,12 +375,14 @@ function renderStop(i) {
   }
 
   const md = $('s-media'); md.replaceChildren();
-  s.media.forEach(m => {
-    const fig = el('figure'), a = el('a', {href: m.page || m.src, target: '_blank', rel: 'noopener'});
+  $('s-media-box').hidden = !s.media.length;
+  s.media.forEach((m, k) => {
+    const fig = el('figure'), a = el('button', {type: 'button', title: 'Развернуть на месте карты'});
     const img = el('img', {src: m.src, alt: m.title || s.name, loading: 'lazy'});
     img.onerror = () => fig.remove();
-    a.append(img);
+    a.append(img); a.onclick = () => showImage(i, k);
     const cap = el('figcaption');
+    if (m.title) cap.append(el('i', {}, m.title));
     cap.append(el('b', {}, [m.author, m.year].filter(Boolean).join(', ') || 'автор не указан'), ` · ${m.licence}`);
     fig.append(a, cap); md.append(fig);
   });
@@ -380,6 +400,109 @@ function renderStop(i) {
   }
 
   $('s-note').hidden = !s.note; $('s-note').textContent = s.note ? `Примечание базы: ${s.note}` : '';
+}
+
+/* ---------- stage: person page, engraving, stop map — opens where the map is ---------- */
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const commonsImg = (u, w) => /commons\.wikimedia\.org\/wiki\/File:/.test(u || '')
+  ? 'https://commons.wikimedia.org/wiki/Special:FilePath/' + u.split('File:')[1] + '?width=' + w : u;
+const KIND_RU = {painting: 'картина', photo: 'фотография', lithograph: 'литография', engraving: 'гравюра', map: 'карта',
+  drawing: 'рисунок', print: 'эстамп', watercolor: 'акварель', watercolour: 'акварель'};
+const MON_G = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+const ymd = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? [+m[3], MON_G[m[2] - 1], m[1]] : null; };
+const dual = (j, g) => { const a = ymd(j), b = ymd(g);  // 4 (16) декабря 1809
+  if (!a || !b) return g || j || '';
+  if (a[2] !== b[2]) return `${a.join(' ')} (${b.join(' ')})`;
+  return a[1] === b[1] ? `${a[0]} (${b[0]}) ${b[1]} ${b[2]}` : `${a[0]} ${a[1]} (${b[0]} ${b[1]}) ${b[2]}`; };
+const pdate = d => d ? [d.julian && d.julian !== d.gregorian ? dual(d.julian, d.gregorian) : (ymd(d.gregorian) || []).join(' ') || d.gregorian, d.place].filter(Boolean).join(', ') : '';
+const refs = s => (s || []).map(n => `<sup><a href="#" data-src="${+n}">[${+n}]</a></sup>`).join('');
+const paras = t => esc(t).split(/\n\s*\n|\n/).filter(Boolean).map(x => `<p>${x}</p>`);
+const withRefs = (t, src) => { const p = paras(t); if (p.length) p[p.length - 1] = p[p.length - 1].replace(/<\/p>$/, refs(src) + '</p>'); return p.join(''); };
+const dash = t => String(t || '').replace(/ -- /g, ' — ');
+
+function openStage(kind, node) {
+  stopPlay();
+  $('stage-kind').textContent = kind; $('stage-body').replaceChildren(node); $('stage-body').scrollTop = 0;
+  $('stage').hidden = false; st.stageStop = st.cur;
+  if ($('story').classList.contains('collapsed') && innerWidth >= 760) togglePanel(true);
+}
+function closeStage() {
+  if ($('stage').hidden) return;
+  $('stage').hidden = true; $('stage-body').replaceChildren(); st.stageStop = null;
+}
+$('stage-close').onclick = closeStage;
+$('stage-body').addEventListener('click', e => {
+  const a = e.target.closest('a[data-src]'); if (!a) return;
+  e.preventDefault();
+  const d = $('stage-body').querySelector('details'); if (d) d.open = true;
+  $('stage-body').querySelector(`#src-${a.dataset.src}`)?.scrollIntoView({block: 'center'});
+});
+
+async function showPerson(x) {
+  const box = el('div', {class: 'pg'});
+  const wiki = x.wikidata && st.wiki?.[x.wikidata];
+  if (!st.people?.[x.key]) {  // no own page yet: say so, link to Wikipedia (never Wikidata)
+    box.innerHTML = `<h1>${esc(x.name)}</h1><p class="sub">Участник этой стоянки по тексту книги</p>
+      <p>Своя страница об этом человеке ещё не собрана.</p>
+      ${wiki ? `<p><a href="${esc(wiki)}" target="_blank" rel="noopener">Статья в Википедии</a></p>` : ''}`;
+    return openStage('Участник', box);
+  }
+  box.innerHTML = '<p class="sub">Загрузка…</p>'; openStage('Участник', box);
+  const p = await fetch(`data/people/${x.key}.json`, {cache: 'no-cache'}).then(r => r.json()).catch(() => null);
+  if (!p || $('stage').hidden) return;
+  const pt = p.portrait, ptSrc = pt && (/^https?:/.test(pt.source || '') ? pt.source : pt.url);
+  const sec = (t, html) => html ? `<h3>${t}</h3>${html}` : '';
+  const list = (arr, f) => arr?.length ? `<ul>${arr.map(f).join('')}</ul>` : '';
+  const role = p.role_text?.text ? withRefs(p.role_text.text, p.role_text.src)
+    : list(p.role, r => `<li>${esc(r.text)}${refs(r.src)}</li>`);
+  const eps = (p.episodes || []).map(e => `<div class="ep"><span class="where">${esc([e.stop, e.date].filter(Boolean).join(' · '))}</span>
+      <h4>${esc(e.title)}</h4>${paras(e.text).join('')}
+      ${e.quote ? `<blockquote>«${esc(dash(e.quote))}»<cite>${esc(e.para || '')}${e.checked === false ? ' · <span class="warn">цитата не найдена в тексте</span>' : ''}</cite></blockquote>` : ''}</div>`).join('')
+    || (p.book_quotes || []).map(q => `<div class="ep"><span class="where">${esc(q.why || '')}</span>
+      <blockquote>«${esc(dash(q.text))}»<cite>${esc(q.para || '')}</cite></blockquote></div>`).join('');
+  const bio = (p.bio || []).map(b => `<h4>${esc(b.title)}${b.years ? ` <cite>${esc(b.years)}</cite>` : ''}</h4>${withRefs(b.text, b.src)}`).join('')
+    || list(p.life, r => `<li><b>${esc(r.years || '')}</b> ${esc(r.text)}${refs(r.src)}</li>`);
+  box.innerHTML = `<div class="hero">
+    ${pt?.url ? `<figure><img src="${esc(commonsImg(pt.url, 480))}" alt="${esc(p.name)}">
+      <figcaption>${esc([pt.author, pt.license].filter(Boolean).join(' · '))} · <a href="${esc(ptSrc)}" target="_blank" rel="noopener">источник</a></figcaption></figure>` : '<span></span>'}
+    <div><h1>${esc(p.name)}</h1>
+      <p class="sub">${(p.also || []).map(esc).join(' · ')}</p>
+      <p class="lead">${esc(p.lead)}</p>
+      <dl>${p.born ? `<dt>Родился</dt><dd>${esc(pdate(p.born))}</dd>` : ''}${p.died ? `<dt>Умер</dt><dd>${esc(pdate(p.died))}</dd>` : ''}
+      ${p.wiki_best ? `<dt>Ещё</dt><dd><a href="${esc(p.wiki_best)}" target="_blank" rel="noopener">статья в Википедии</a></dd>` : ''}</dl></div></div>
+    ${sec('В экспедиции', role)}
+    ${sec('Характер', p.character?.text ? withRefs(p.character.text, p.character.src) : '')}
+    ${sec('В романе', eps)}
+    ${sec('Любопытное', list(p.facts, r => `<li>${esc(r.text)}${refs(r.src)}</li>`))}
+    ${sec('Жизнь', bio)}
+    ${sec('След в истории', list(p.in_history, r => `<li>${esc(r.text)}${refs(r.src)}</li>`))}
+    ${sec('В литературе', list(p.in_literature, r => `<li>${esc(r.text)}${refs(r.src)}</li>`))}
+    ${sec('Расхождения в источниках', (p.disputed || []).map(d => `<div class="disp">${esc(d.text)}<br>${(d.versions || []).map(esc).join('<br>')}</div>`).join(''))}
+    <details><summary>Источники (${(p.sources || []).length})</summary><ol class="srcs">${(p.sources || []).map(s =>
+      `<li id="src-${+s.n}" value="${+s.n}">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)} <cite>${esc(s.lang || '')}</cite></li>`).join('')}</ol></details>`;
+}
+
+function showImage(i, k) {
+  const s = st.j.stops[i], m = s.media[k], n = s.media.length;
+  const box = el('div', {class: 'pic'}), im = el('div', {class: 'im'}), cap = el('div', {class: 'cap'});
+  im.append(el('img', {src: m.src, alt: m.title || s.name}));
+  cap.append(el('h4', {}, m.title || s.name));
+  cap.append(el('div', {class: 'meta2'}, [KIND_RU[m.kind] || m.kind, m.author || 'автор не указан', m.year, m.institution, m.licence].filter(Boolean).join(' · ')));
+  const why = m.note && !/^уже в|§/.test(m.note) ? m.note : '';  // internal base notes are not for readers
+  if (why) { const p = el('p'); p.append(el('b', {}, 'Почему здесь: '), why); cap.append(p); }
+  const src = el('p'); src.append(el('a', {href: m.page || m.src, target: '_blank', rel: 'noopener'}, 'Источник изображения'),
+    ` · ${m.era === 'now' ? 'современный вид' : 'изображение эпохи'} · стоянка «${s.name}»`);
+  cap.append(src);
+  if (n > 1) {
+    const nav = el('div', {class: 'nav'}), a = el('button', {type: 'button'}, '← Предыдущее'), b = el('button', {type: 'button'}, 'Следующее →');
+    a.onclick = () => showImage(i, (k + n - 1) % n); b.onclick = () => showImage(i, (k + 1) % n);
+    nav.append(a, el('span', {class: 'meta2'}, `${k + 1} из ${n}`), b); cap.append(nav);
+  }
+  box.append(im, cap); openStage('Изображение', box);
+}
+
+function showScene(x) {
+  openStage('Карта стоянки · ' + x.title, el('iframe', {src: x.src, title: x.title, loading: 'lazy'}));
 }
 
 /* ---------- text waypoints ---------- */
@@ -499,6 +622,7 @@ addEventListener('keydown', e => {
   const k = e.key.toLowerCase();
   if (k === 'l' || k === 'д') { e.preventDefault(); toggleList(); return; }
   if (k === 'f' || k === 'а') { $('fit').click(); return; }
+  if (e.key === 'Escape' && !$('stage').hidden) { closeStage(); return; }
   if (e.key === 'Escape' && !$('list').hidden) { toggleList(false); return; }
   if (e.key === 'ArrowRight') $('next').click();
   else if (e.key === 'ArrowLeft') $('prev').click();
@@ -517,6 +641,8 @@ map.on('mouseleave', 'stop-dot', () => { map.getCanvas().style.cursor = ''; });
 map.once('style.load', async () => {
   st.index = await fetch('data/index.json', {cache: 'no-cache'}).then(r => r.json());
   st.wiki = await fetch('data/wiki.json').then(r => r.json()).catch(() => ({}));  // Q -> best Wikipedia article (tools/wiki_links.py)
+  st.people = Object.fromEntries((await fetch('data/people/index.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => [])).map(p => [p.key, p]));
+  st.scenes = await fetch('data/scenes.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   for (const x of st.index) {
     const b = el('button', {type: 'button', role: 'tab', 'data-k': x.journey}, x.author_ru.split(' ').pop());
     b.onclick = () => openJourney(x.journey);
