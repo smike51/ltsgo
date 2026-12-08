@@ -3,7 +3,7 @@
   "configurations": [
     {
       "name": "ltsgo-map",
-      "runtimeExecutable": "python",
+      "runtimeExecutable": "py",
       "runtimeArgs": [
         "-m",
         "http.server",
@@ -17,7 +17,7 @@
     },
     {
       "name": "ltsgo-landing",
-      "runtimeExecutable": "python",
+      "runtimeExecutable": "py",
       "runtimeArgs": [
         "-m",
         "http.server",
@@ -31,7 +31,7 @@
     },
     {
       "name": "ltsgo-manila",
-      "runtimeExecutable": "python",
+      "runtimeExecutable": "py",
       "runtimeArgs": [
         "-m",
         "http.server",
@@ -45,7 +45,7 @@
     },
     {
       "name": "ltsgo-people",
-      "runtimeExecutable": "python",
+      "runtimeExecutable": "py",
       "runtimeArgs": [
         "-m",
         "http.server",

@@ -351,7 +351,7 @@ function renderStop(i) {
     pp.append(b);
   });
 
-  const sc = $('s-scenes'), scenes = st.scenes?.[st.j.journey || st.key]?.[s.key] || [];
+  const sc = $('s-scenes'), scenes = (st.scenes?.[st.j.journey || st.key]?.[s.key] || []).filter(x => x.passage == null || x.passage === s.passage);
   sc.replaceChildren(); $('s-scenes-box').hidden = !scenes.length;
   scenes.forEach(x => {
     const b = el('button', {type: 'button'});

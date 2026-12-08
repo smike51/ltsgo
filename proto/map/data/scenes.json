@@ -7,6 +7,45 @@
     "sub": "февраль 1854 · карта города, 18 мест, маршруты по тексту",
     "src": "scenes/manila/index.html"
    }
+  ],
+  "nagasaki-port": [
+   {
+    "id": "nagasaki",
+    "title": "Рейд Нагасаки: первая стоянка",
+    "sub": "август — ноябрь 1853 · три рейда, караульные лодки, путь шлюпок к губернатору",
+    "src": "scenes/scene.html?s=nagasaki&g=1",
+    "passage": 10
+   },
+   {
+    "id": "nagasaki",
+    "title": "Рейд Нагасаки: вторая стоянка",
+    "sub": "декабрь 1853 — январь 1854 · полномочные, поездки на переговоры",
+    "src": "scenes/scene.html?s=nagasaki&g=2",
+    "passage": 12
+   },
+   {
+    "id": "nagasaki",
+    "title": "Рейд Нагасаки: третья стоянка",
+    "sub": "апрель 1854 · Пасха на рейде, уход к берегам Сибири",
+    "src": "scenes/scene.html?s=nagasaki&g=3",
+    "passage": 15
+   }
+  ],
+  "naha": [
+   {
+    "id": "naha-shuri",
+    "title": "Напа-Киян: прогулки по острову",
+    "sub": "февраль 1854 · рейд, дорога в столицу, миссионеры",
+    "src": "scenes/scene.html?s=naha-shuri"
+   }
+  ],
+  "shuri-castle": [
+   {
+    "id": "naha-shuri",
+    "title": "Дорога в столицу и замок",
+    "sub": "пешком от пристани до стен дворца",
+    "src": "scenes/scene.html?s=naha-shuri&r=2"
+   }
   ]
  }
 }
