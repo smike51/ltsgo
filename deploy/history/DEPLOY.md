@@ -1,6 +1,7 @@
-# history.ltsgo.ru — выкладка прототипа карты
+# history.ltsgo.ru — выкладка сайта (лендинг + карта)
 
-Что: статичные файлы `proto/map` (≈300 КБ). Где: starpom-app (45.43.166.101), `/opt/ltsgo/history`.
+Что: статичный сайт из `tools/build_site.py`: `/` — лендинг (`landing/`), `/map/` — карта (`proto/map`),
+`/pisma/` и `/pallada/` — адреса книг (та же страница карты, книга берётся по `slug` из `map/data/index.json`). Где: starpom-app (45.43.166.101), `/opt/ltsgo/history`.
 Контейнер `ltsgo-history` (caddy:2-alpine, file-server, без публичного порта, сеть `ai_network`, 64 МБ).
 
 ## 1. DNS (владелец)
@@ -10,9 +11,10 @@
 
 ## 2. Файлы и контейнер (Релиз), из корня репозитория ltsgo
 ```sh
-ssh starpom-app "mkdir -p /opt/ltsgo/history/site.new"
+python -I -X utf8 tools/build_site.py   # собирает deploy/history/site (в git не идёт)
+ssh starpom-app "rm -rf /opt/ltsgo/history/site.new && mkdir -p /opt/ltsgo/history/site.new"
 scp deploy/history/docker-compose.yml starpom-app:/opt/ltsgo/history/
-tar -C proto/map -cf - . | ssh starpom-app "tar -C /opt/ltsgo/history/site.new -xf -"
+tar -C deploy/history/site -cf - . | ssh starpom-app "tar -C /opt/ltsgo/history/site.new -xf -"
 ssh starpom-app "cd /opt/ltsgo/history && rm -rf site.old; [ -d site ] && mv site site.old; mv site.new site && docker compose up -d && docker compose restart"
 ssh starpom-app "docker exec ltsgo-history wget -qO- http://localhost/ | head -c 80"
 ```
@@ -36,10 +38,11 @@ history.ltsgo.ru {
 	reverse_proxy ltsgo-history:80
 }
 ```
-Сайт закрыт паролем (владелец, 18.11.2026: данные не утверждены). Логин, пароль и bcrypt-хеш —
-`_private\ltsgo-history.txt` (в git не класть). `import cf_only` — сайт идёт через Cloudflare.
+С 09.12.2026 сайт открыт: владелец решил снять пароль, Инфра убрала `basic_auth` из блока (старые логин и хеш —
+`_private\ltsgo-history.txt`). `X-Robots-Tag noindex` остаётся. `import cf_only` — сайт идёт через Cloudflare.
 
 Сделано 19.11.2026: блок в Caddyfile («Инфра», бэкап `Caddyfile.pre-history-*`), сертификат LE получен.
 
 ## 4. Проверка
-https://history.ltsgo.ru/#goncharov-1852/20 — карта, остановка «Аньер (Анжер)», блок «Сегодня».
+https://history.ltsgo.ru/ — лендинг, карточки книг ведут на `/pallada/` и `/pisma/`;
+https://history.ltsgo.ru/pallada/#goncharov-1852/20 — карта, остановка «Аньер (Анжер)», блок «Сегодня».

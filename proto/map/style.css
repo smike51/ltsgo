@@ -181,3 +181,6 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-o
   .stage{left:8px;right:8px;top:8px;bottom:136px}
   .pg .hero{grid-template-columns:1fr}.pg .hero figure{max-width:220px}
 }
+
+a.home{text-decoration:none}
+a.home:hover{text-decoration:underline}

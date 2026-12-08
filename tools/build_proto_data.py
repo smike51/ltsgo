@@ -26,9 +26,9 @@ import route_legs as rl  # noqa: E402
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ST = os.path.join(ROOT, "kb", "staging")
 JOURNEYS = {
-    "karamzin-1789": {"book": "karamzin-letters", "short": "karamzin", "title_ru": "Письма русского путешественника",
+    "karamzin-1789": {"book": "karamzin-letters", "short": "karamzin", "slug": "pisma", "title_ru": "Письма русского путешественника",
                       "author_ru": "Николай Карамзин", "years": "1789–1790", "borders": "world_1783"},
-    "goncharov-1852": {"book": "goncharov-pallada", "short": "goncharov", "title_ru": "Фрегат «Паллада»",
+    "goncharov-1852": {"book": "goncharov-pallada", "short": "goncharov", "slug": "pallada", "title_ru": "Фрегат «Паллада»",
                        "author_ru": "Иван Гончаров", "years": "1852–1855", "borders": "world_1815"},
 }
 
@@ -241,7 +241,7 @@ def main():
                 "stops": stops, "waypoints": wps, "skipped": sorted(set(skipped))}
         with open(os.path.join(out_dir, f"{jkey}.json"), "w", encoding="utf-8", newline="\n") as f:
             json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
-        index.append({"journey": jkey, "title_ru": j["title_ru"], "author_ru": j["author_ru"], "years": j["years"]})
+        index.append({"journey": jkey, "slug": j["slug"], "title_ru": j["title_ru"], "author_ru": j["author_ru"], "years": j["years"]})
         print(jkey, "stops", len(stops), "waypoints", len(wps), "with media", sum(1 for s in stops if s["media"]),
               "skipped", len(set(skipped)), "legs", dict(Counter(s.get("leg_how") for s in stops[1:])))
     with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8", newline="\n") as f:

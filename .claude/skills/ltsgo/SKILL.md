@@ -24,7 +24,7 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - `research/` — исследования по Карамзину и Гончарову (места, медиа).
 - `tools/` — скрипты: `split_book.py`, `split_gutenberg.py`, `azlibru_to_text.py`, `extract_waypoints.py`,
   `fill_coords.py`, `fill_wikidata.py`, `route_legs.py`, `build_proto_data.py`, `era_cities.py`, `build_manila.py`,
-  `build_people.py`, `build_scene.py`, `wiki_links.py`, `merge_staging.py`, `map_probe/` (headless-проверка карты).
+  `build_people.py`, `build_scene.py`, `build_site.py`, `wiki_links.py`, `merge_staging.py`, `map_probe/` (headless-проверка карты).
 - Прототипы (статика): `proto/map` (карта пути, :8217), `landing` (лендинг, :8218, EN/RU, «80 дней» + Швейцария 1789 +
   Севенны 1878), `proto/manila` (:8219), `proto/people` (:8220). Запуск — `.claude/launch.json` (python http.server).
 - Сервер: starpom-app (45.43.166.101), `/opt/ltsgo/history`, контейнер `ltsgo-history` (caddy file-server, сеть `ai_network`);
@@ -36,7 +36,8 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 ## Состояние сейчас (на 04.12.2026)
 - **Живо:** history.ltsgo.ru — прототип карты (Карамзин 1789, Гончаров 1852), с 19.11. 09.12.2026 выложен `proto/map` по коммит `4a48b23`
   (экран v19: панель двойной ширины, сцена, профили, сцены Манилы, Нагасаки, Нахи). Владелец 08.12 решил открыть сайт без пароля —
-  `basic_auth` снимает Инфра (просьба отправлена 09.12).
+  Инфра сняла `basic_auth` 09.12 (noindex остался).
+  С 09.12 сайт = лендинг в корне + карта: `/pallada/`, `/pisma/` (адреса книг), `/map/`; собирает `tools/build_site.py`.
 - **Сделано локально, не выложено:** лендинг (черновик под `travel.dobiggle.app`), прототип людей, Манила Гончарова,
   Верн и Стивенсон в `texts/`, проходы агентов по книгам (около 2000 предложений в `crawl/out`), профили трёх участников,
   правило «Википедия, не Wikidata» в карточках.
@@ -47,7 +48,7 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - **Сцены стоянок (08.12, локально):** Манила (старая страница `scenes/manila/`), Нагасаки (три стоянки слоями) и Наха — Сюри.
   Новые сцены — данные `kb/staging/<book>/scenes/<id>.json` -> `python -I -X utf8 tools/build_scene.py` -> `proto/map/scenes/<id>/data.json`
   и записи в `scenes.json`; страница одна на все сцены: `scenes/scene.html?s=<id>&g=<слой>&r=<выход>`. Цитата сверяется с абзацем `§ глава.абзац`.
-- **Лендинг (08.12, локально):** блок «Выберите книгу» со ссылками на карту (`<body data-map>`, сейчас history.ltsgo.ru; локально :8217)
+- **Лендинг:** блок «Выберите книгу» со ссылками `pallada/` и `pisma/` (работают в собранном сайте; локально — `ltsgo-site`, :8221)
   и форма связи (без сервера открывает почтовую программу; адрес сервиса — `data-endpoint` у формы).
 - **В работе / дальше:** фаза 1 (сервис `ltsgo-kb`, экран ревью), свои страницы-профили участников, старые карты поверх,
   мелкие места и пешие линии, маршрут из любого источника (идеи в PROJECT_PLAN).
@@ -61,8 +62,8 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
    Геоданные Natural Earth сами качаются в `kb/staging/_shared/geo/` (gitignore).
 2. Локально: `preview_start` по `.claude/launch.json` (ltsgo-map / ltsgo-landing / ltsgo-manila / ltsgo-people) и смотреть
    страницу в браузере, а не только JSON. Без окна — `tools/map_probe/` (headless Edge, печатает подписи).
-3. Выкладка истории: `deploy/history/DEPLOY.md` — tar -> `site.new` -> swap -> `docker compose up -d` и обязательно
-   `docker compose restart` (контейнер держит старую папку). Проверка: https://history.ltsgo.ru/#goncharov-1852/20,
+3. Выкладка истории: `deploy/history/DEPLOY.md` — `tools/build_site.py` -> tar -> `site.new` -> swap -> `docker compose up -d` и обязательно
+   `docker compose restart` (контейнер держит старую папку). Проверка: https://history.ltsgo.ru/pallada/#goncharov-1852/20,
    остановка «Аньер (Анжер)», блок «Сегодня»; в панели браузера после перезагрузки `map.resize()`, данные грузятся с
    `cache:'no-cache'`, у `app.js` — `?v=N` (поднять при правке).
 4. Выкладка идёт внутри проекта, отдельных QA/Выкладки нет. Решения владельца остаются: ключи и домены (DNS, Cloudflare),
@@ -83,6 +84,8 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - Остановка с одним ключом, посещённая несколько раз (`nagasaki-port` ×3): сцена привязывается полем `passage` (глава), app.js фильтрует.
 - Места сцен, отождествлённые по описанию, — `approx: true` и слово «вероятно» в `note`; ссылку на Википедию ставить только проверенную.
 - На машине Mike команда `python` не работает — запускать `py -3` (так и в `.claude/launch.json`).
+- Адрес книги — `slug` в `JOURNEYS` (`build_proto_data.py`) и `data/index.json`; страница `/<slug>/` грузит карту через `<base href="../map/">`,
+  поэтому `history.replaceState` в app.js пишет полный путь, а не голый `#…`.
 - Карта читает `#journey/N` только при загрузке страницы: для перехода по ссылке нужна перезагрузка.
 - Anjer разрушен Кракатау в 1883 — в «Сегодня» писать это, а не «современный город».
 - Консоль Windows cp1252: JSON с русским печатать в файл, не в stdout; heredoc съедает обратные слэши — писать через Write.

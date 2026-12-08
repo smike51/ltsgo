@@ -284,11 +284,6 @@ var CEVENNES = [
 
 /* ---------- book links and contact form ---------- */
 (() => {
-  // locally the map prototype runs on its own port; on the site the address comes from <body data-map>
-  const local = ['localhost', '127.0.0.1'].includes(location.hostname);
-  const base = local ? 'http://' + location.hostname + ':8217/' : document.body.dataset.map;
-  document.querySelectorAll('a.book').forEach(a => { a.href = base + '#' + a.dataset.journey + '/0'; });
-
   Object.assign(EN, {c_need: 'Please fill in your name, e-mail and message.', c_mail: 'Opening your mail program — send the letter from there.',
     c_ok: 'Thank you, your message has been sent.', c_fail: 'Could not send. Please write to hello@aurav.ae.'});
   const f = document.getElementById('cform'), out = document.getElementById('cstatus');

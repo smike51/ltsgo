@@ -56,6 +56,20 @@
         "proto/people"
       ],
       "port": 8220
+    },
+    {
+      "name": "ltsgo-site",
+      "runtimeExecutable": "py",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8221",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "deploy/history/site"
+      ],
+      "port": 8221
     }
   ]
 }

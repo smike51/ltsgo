@@ -241,7 +241,7 @@ async function openJourney(key, stopIdx = 0) {
   fitAll();
   buildList();
   setT(stopIdx, false);
-  history.replaceState(null, '', `#${key}/${stopIdx}`);
+  history.replaceState(null, '', `${location.pathname}${location.search}#${key}/${stopIdx}`);
 }
 
 function padding() {
@@ -291,7 +291,7 @@ function setT(t, fromPlay) {
     renderStop(i);
     markList(i);
     if ($('l-follow').checked) flyToStop(i, fromPlay);
-    history.replaceState(null, '', `#${st.j.journey}/${i}`);
+    history.replaceState(null, '', `${location.pathname}${location.search}#${st.j.journey}/${i}`);
   }
 }
 
@@ -649,6 +649,8 @@ map.once('style.load', async () => {
     $('books').append(b);
   }
   const [hk, hs] = decodeURIComponent(location.hash.slice(1)).split('/');
-  const key = st.index.some(x => x.journey === hk) ? hk : st.index[0].journey;
+  // the book comes from the link (#journey/stop), else from the address (/<slug>/), else the first one
+  const slug = location.pathname.split('/').filter(Boolean).pop();
+  const key = st.index.some(x => x.journey === hk) ? hk : (st.index.find(x => x.slug === slug) || st.index[0]).journey;
   openJourney(key, +hs || 0);
 });
