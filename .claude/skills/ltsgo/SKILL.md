@@ -24,7 +24,7 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - `research/` — исследования по Карамзину и Гончарову (места, медиа).
 - `tools/` — скрипты: `split_book.py`, `split_gutenberg.py`, `azlibru_to_text.py`, `extract_waypoints.py`,
   `fill_coords.py`, `fill_wikidata.py`, `route_legs.py`, `build_proto_data.py`, `era_cities.py`, `build_manila.py`,
-  `build_people.py`, `wiki_links.py`, `merge_staging.py`, `map_probe/` (headless-проверка карты).
+  `build_people.py`, `build_scene.py`, `wiki_links.py`, `merge_staging.py`, `map_probe/` (headless-проверка карты).
 - Прототипы (статика): `proto/map` (карта пути, :8217), `landing` (лендинг, :8218, EN/RU, «80 дней» + Швейцария 1789 +
   Севенны 1878), `proto/manila` (:8219), `proto/people` (:8220). Запуск — `.claude/launch.json` (python http.server).
 - Сервер: starpom-app (45.43.166.101), `/opt/ltsgo/history`, контейнер `ltsgo-history` (caddy file-server, сеть `ai_network`);
@@ -42,7 +42,12 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - **Экран карты v18 (04.12, локально):** панель стоянки двойной ширины (цитаты | «Кто здесь», «Карты и сцены стоянки», изображения);
   клик по участнику, картинке или сцене открывает «сцену» на месте карты (`#stage`): страница участника из `data/people/<key>.json`
   (профиль v2: `role_text`, `character`, `episodes`, `bio`, `facts` — `crawl/TASK-profile.md`), картинка с подписью и «почему здесь»
-  (`media.note`), карта стоянки в iframe (`proto/map/data/scenes.json` -> `scenes/<id>/`, пока только Манила).
+  (`media.note`), карта стоянки в iframe (`proto/map/data/scenes.json` -> `scenes/<id>/`).
+- **Сцены стоянок (08.12, локально):** Манила (старая страница `scenes/manila/`), Нагасаки (три стоянки слоями) и Наха — Сюри.
+  Новые сцены — данные `kb/staging/<book>/scenes/<id>.json` -> `python -I -X utf8 tools/build_scene.py` -> `proto/map/scenes/<id>/data.json`
+  и записи в `scenes.json`; страница одна на все сцены: `scenes/scene.html?s=<id>&g=<слой>&r=<выход>`. Цитата сверяется с абзацем `§ глава.абзац`.
+- **Лендинг (08.12, локально):** блок «Выберите книгу» со ссылками на карту (`<body data-map>`, сейчас history.ltsgo.ru; локально :8217)
+  и форма связи (без сервера открывает почтовую программу; адрес сервиса — `data-endpoint` у формы).
 - **В работе / дальше:** фаза 1 (сервис `ltsgo-kb`, экран ревью), свои страницы-профили участников, старые карты поверх,
   мелкие места и пешие линии, маршрут из любого источника (идеи в PROJECT_PLAN).
 - **Заморожено/нет:** ИИ-оживление и озвучка (только задел), монетизация, туры.
@@ -74,6 +79,10 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - OSRM: 1 запрос/с, User-Agent `ltsgo-kb/0.1`; отказ, если путь > 2.2× прямой + 25 км; кэш `route/road_legs.json` коммитится.
 - `build_people.py` копирует профили в `proto/map/data/people` без `rmtree` (папку держит dev-сервер). `media.note` в базе часто служебный
   («уже в …§Е») — читателю не показывается; настоящие «почему показываем» ещё надо написать.
+- Остановка с одним ключом, посещённая несколько раз (`nagasaki-port` ×3): сцена привязывается полем `passage` (глава), app.js фильтрует.
+- Места сцен, отождествлённые по описанию, — `approx: true` и слово «вероятно» в `note`; ссылку на Википедию ставить только проверенную.
+- На машине Mike команда `python` не работает — запускать `py -3` (так и в `.claude/launch.json`).
+- Карта читает `#journey/N` только при загрузке страницы: для перехода по ссылке нужна перезагрузка.
 - Anjer разрушен Кракатау в 1883 — в «Сегодня» писать это, а не «современный город».
 - Консоль Windows cp1252: JSON с русским печатать в файл, не в stdout; heredoc съедает обратные слэши — писать через Write.
 - Шрифт карты не знает CJK: названия только латиницей/кириллицей.

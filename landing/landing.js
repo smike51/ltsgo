@@ -30,6 +30,19 @@ const T = {
     dress_1878: 'Пешеход 1870-х: снаряжение и спутники',
     photos_h: 'Фотографии того времени',
     edu: 'Образовательный некоммерческий проект о литературе путешествий, истории и географии.',
+    nav_books: 'Книги', nav_contact: 'Связь',
+    b_eyebrow: 'Уже открыто', b_title: 'Выберите книгу — и в путь',
+    b_lead: 'Два путешествия уже лежат на карте: у каждой остановки — дата, цитаты, люди и картинки. Без регистрации: открывайте и смотрите.',
+    b1_t: 'Фрегат «Паллада»', b1_by: 'Иван Гончаров',
+    b1_p: 'Из Кронштадта вокруг Африки в Японию и домой через Сибирь: 53 остановки, рейд Нагасаки, Манила, Ликейские острова.',
+    b2_t: 'Письма русского путешественника', b2_by: 'Николай Карамзин',
+    b2_p: 'В дорожной карете из Москвы через Германию, Швейцарию и Францию в Лондон, накануне революции: 99 остановок.',
+    b_go: 'Открыть карту →', b_note: 'Данные карты — предложения из базы, редактор их ещё не утвердил.',
+    c_eyebrow: 'Связь', c_title: 'Напишите нам',
+    c_lead: 'Книга, которую вы хотите увидеть на карте, найденная ошибка, идея совместной работы — расскажите.',
+    c_name: 'Ваше имя', c_email: 'Почта для ответа', c_msg: 'Сообщение', c_send: 'Отправить',
+    c_need: 'Заполните имя, почту и сообщение.', c_mail: 'Открываем вашу почтовую программу — отправьте письмо из неё.',
+    c_ok: 'Спасибо, сообщение отправлено.', c_fail: 'Не получилось отправить. Напишите на hello@aurav.ae.',
   },
 };
 const EN = {};
@@ -268,3 +281,34 @@ var CEVENNES = [
   { en: 'Florac', lon: 3.594, lat: 44.324 }, { en: 'Cassagnas', lon: 3.740, lat: 44.258 },
   { en: 'Saint-Germain-de-Calberte', lon: 3.808, lat: 44.218 }, { en: 'Saint-Jean-du-Gard', lon: 3.883, lat: 44.104 },
 ];
+
+/* ---------- book links and contact form ---------- */
+(() => {
+  // locally the map prototype runs on its own port; on the site the address comes from <body data-map>
+  const local = ['localhost', '127.0.0.1'].includes(location.hostname);
+  const base = local ? 'http://' + location.hostname + ':8217/' : document.body.dataset.map;
+  document.querySelectorAll('a.book').forEach(a => { a.href = base + '#' + a.dataset.journey + '/0'; });
+
+  Object.assign(EN, {c_need: 'Please fill in your name, e-mail and message.', c_mail: 'Opening your mail program — send the letter from there.',
+    c_ok: 'Thank you, your message has been sent.', c_fail: 'Could not send. Please write to hello@aurav.ae.'});
+  const f = document.getElementById('cform'), out = document.getElementById('cstatus');
+  const TO = 'hello@aurav.ae', ENDPOINT = f.dataset.endpoint || '';  // set data-endpoint on the form when a mail service exists
+  f.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const d = Object.fromEntries(new FormData(f));
+    if (d.website) return;  // honeypot
+    if (!d.name.trim() || !d.message.trim() || !f.email.checkValidity()) { out.textContent = t('c_need'); return; }
+    if (ENDPOINT) {
+      try {
+        const r = await fetch(ENDPOINT, {method: 'POST', headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({name: d.name, email: d.email, message: d.message, lang})});
+        if (!r.ok) throw 0;
+        out.textContent = t('c_ok'); f.reset();
+      } catch (e) { out.textContent = t('c_fail'); }
+      return;
+    }
+    location.href = 'mailto:' + TO + '?subject=' + encodeURIComponent('Books that Travel — ' + d.name) +
+      '&body=' + encodeURIComponent(d.message + '\n\n' + d.name + '\n' + d.email);
+    out.textContent = t('c_mail');
+  });
+})();

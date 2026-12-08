@@ -7,15 +7,17 @@
 <meta name="description" content="A book laid on the map of time, joined with an encyclopedia and a library: the journey comes alive in time and space.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="landing.css?v=12">
+<link rel="stylesheet" href="landing.css?v=13">
 </head>
-<body>
+<body data-map="https://history.ltsgo.ru/">
 <header class="bar">
   <a class="logo" href="#top">Books&nbsp;<i>that</i>&nbsp;Travel</a>
   <nav>
+    <a href="#books" data-i="nav_books">Books</a>
     <a href="#how" data-i="nav_how">How it works</a>
     <a href="#verne" data-i="nav_example">Example</a>
     <a href="#journeys" data-i="nav_journeys">Journeys</a>
+    <a href="#contact" data-i="nav_contact">Contact</a>
   </nav>
   <button id="lang" class="lang" aria-label="Language">RU</button>
 </header>
@@ -27,6 +29,29 @@
     <p class="lead" data-i="hero_lead">Every travel book is a journey that really happened somewhere, at some time. We lay the text on a map of its own era, join it with an encyclopedia and a library — and the journey comes alive in time and space.</p>
     <div class="hero-map" id="hero-map" aria-hidden="true"></div>
     <p class="hero-cap mono" data-i="hero_cap">Phileas Fogg’s route, 2 October – 21 December 1872</p>
+  </section>
+
+  <section id="books" class="books">
+    <p class="eyebrow" data-i="b_eyebrow">Open now</p>
+    <h2 data-i="b_title">Choose a book and set off</h2>
+    <p class="lead" data-i="b_lead">Two journeys are already on the map: every stop with its date, quotes, people and pictures. No sign-up — just open and look.</p>
+    <div class="bgrid">
+      <a class="book" data-journey="goncharov-1852" href="https://history.ltsgo.ru/#goncharov-1852/0">
+        <span class="eyebrow mono">1852–1855</span>
+        <h3 data-i="b1_t">The Frigate Pallada</h3>
+        <p class="by" data-i="b1_by">Ivan Goncharov</p>
+        <p data-i="b1_p">From Kronstadt round Africa to Japan and home across Siberia: 53 stops, the Nagasaki roadstead, Manila, the Ryukyu Islands.</p>
+        <span class="go" data-i="b_go">Open the map →</span>
+      </a>
+      <a class="book" data-journey="karamzin-1789" href="https://history.ltsgo.ru/#karamzin-1789/0">
+        <span class="eyebrow mono">1789–1790</span>
+        <h3 data-i="b2_t">Letters of a traveller, 1789</h3>
+        <p class="by" data-i="b2_by">A young Russian writer in Europe</p>
+        <p data-i="b2_p">By coach from Moscow through Germany, Switzerland and France to London, on the eve of the Revolution: 99 stops.</p>
+        <span class="go" data-i="b_go">Open the map →</span>
+      </a>
+    </div>
+    <p class="bnote" data-i="b_note">The map itself is in Russian for now.</p>
   </section>
 
   <section id="how" class="how">
@@ -101,6 +126,19 @@
       <li data-i="p4">Old style dates keep their calendar.</li>
     </ul>
   </section>
+
+  <section id="contact" class="contact-sec">
+    <p class="eyebrow" data-i="c_eyebrow">Contact</p>
+    <h2 data-i="c_title">Write to us</h2>
+    <p class="lead" data-i="c_lead">A book you would like to see on the map, a mistake you have found, an idea for working together — tell us.</p>
+    <form id="cform" class="cform" novalidate>
+      <label><span data-i="c_name">Your name</span><input name="name" type="text" autocomplete="name" maxlength="120" required></label>
+      <label><span data-i="c_email">E-mail for the reply</span><input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+      <label class="wide"><span data-i="c_msg">Message</span><textarea name="message" rows="5" maxlength="4000" required></textarea></label>
+      <label class="hp" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+      <div class="wide crow"><button type="submit" data-i="c_send">Send</button><span id="cstatus" role="status" aria-live="polite"></span></div>
+    </form>
+  </section>
 </main>
 
 <footer class="foot">
@@ -115,6 +153,6 @@
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
-<script src="landing.js?v=18"></script>
+<script src="landing.js?v=19"></script>
 </body>
 </html>
