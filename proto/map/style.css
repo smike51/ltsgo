@@ -184,3 +184,16 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-o
 
 a.home{text-decoration:none}
 a.home:hover{text-decoration:underline}
+
+/* people: the quote that brings the person to this stop; the place in the year of the journey */
+.people q{grid-column:1/-1;display:block;quotes:none;font:italic 400 .95rem/1.4 var(--f-display);color:var(--ink);margin-top:6px;border-left:2px solid var(--gold);padding-left:8px}
+.people q b{font-weight:700;font-style:normal}
+.people cite{grid-column:1/-1;font:400 .66rem var(--f-mono);color:var(--muted);font-style:normal;padding-left:10px}
+.city{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);background:var(--paper);padding:10px 12px}
+.city b{font:400 1.1rem/1.25 var(--f-display)}
+.city p{margin:0;font-size:.9rem}
+.city .kv{font-size:.78rem;color:var(--muted)}
+.city details{font-size:.78rem}
+.city summary{cursor:pointer;color:var(--muted)}
+.city ol{margin:6px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.city a{color:var(--route);font-size:.78rem}

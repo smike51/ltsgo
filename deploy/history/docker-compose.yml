@@ -1,13 +1,27 @@
-# history.ltsgo.ru — static map prototype. Lives on starpom-app in /opt/ltsgo/history.
+# history.ltsgo.ru — static site (landing + map) and the contact form receiver. Lives on starpom-app in /opt/ltsgo/history.
 # No public port: the shared Caddy (aurav-caddy-1) proxies to ltsgo-history:80 over ai_network.
 services:
   ltsgo-history:
     image: caddy:2-alpine
     container_name: ltsgo-history
     restart: unless-stopped
-    command: caddy file-server --root /srv --listen :80
+    command: caddy run --config /etc/caddy/Caddyfile --adapter caddyfile
     volumes:
       - ./site:/srv:ro
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    networks: [ai_network]
+    mem_limit: 64m
+  ltsgo-form:
+    image: python:3.12-alpine
+    container_name: ltsgo-form
+    restart: unless-stopped
+    command: python -I /app/server.py
+    env_file:
+      - path: ./form.env   # RESEND_API_KEY, MAIL_FROM, MAIL_TO — only on the server, never in git; without it messages are only stored
+        required: false
+    volumes:
+      - ./form/server.py:/app/server.py:ro
+      - ./form-data:/data
     networks: [ai_network]
     mem_limit: 64m
 networks:

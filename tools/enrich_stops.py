@@ -1,0 +1,146 @@
+# Post-step for proto/map/data/<journey>.json (run after tools/build_proto_data.py, or alone):
+#   1. people at a stop get the sentence of the book where they are mentioned there (quote + "§ chapter.paragraph"),
+#      from kb/staging/<book>/route/mention_anchors.jsonl; a person whose only "mention" is a derived word
+#      (surface «адмиралтейство» for the admiral) is dropped from that stop;
+#   2. stop.city - the card of the place in the year of the journey (crawl/out/city-cards/*.jsonl, agents' proposals,
+#      crawl/TASK-city-card.md); a card is taken only if every fact has a source and a quote;
+#   3. stop.media - research/media-<short>.jsonl plus crawl/out/city-media/*.jsonl (licence, author, source required).
+# Usage: python -I -X utf8 tools/enrich_stops.py
+import glob, json, os, re, urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+JOURNEYS = {"karamzin-1789": ("karamzin-letters", "karamzin"), "goncharov-1852": ("goncharov-pallada", "goncharov")}
+norm = lambda s: " ".join((s or "").split())
+
+
+def rd(path):
+    if not os.path.exists(path):
+        return []
+    return [json.loads(x) for x in open(path, encoding="utf-8") if x.strip()]
+
+
+def thumb(page_url, file_url):
+    m = re.search(r"commons\.wikimedia\.org/wiki/(File(?::|%3A)[^?#]+)", page_url or "")
+    if m:
+        name = urllib.parse.unquote(m.group(1)).split(":", 1)[1]
+        return "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name) + "?width=640"
+    return file_url
+
+
+SPLIT = re.compile(r'(?<=[.!?…])["»)]*\s+(?=[-–—«"(]*\s*[A-ZА-ЯЁ])')
+
+
+def context(body_raw, off_norm, min_len=110, max_len=420):
+    """(quote, paragraph number): the sentence around a normalised offset, widened by neighbours while it is short."""
+    pos = 0
+    for n, p in enumerate(body_raw.split("\n\n"), 1):
+        par = norm(p)
+        if not par:
+            continue
+        if off_norm < pos + len(par) + 1:
+            off = off_norm - pos
+            parts, cuts, last = [], [], 0
+            for m in SPLIT.finditer(par):
+                # "П. А. Тихменев", "т. е.", "г. Посьет": a one- or two-letter word before the dot is not a sentence end
+                if re.search(r"(?:^|[\s(«\"])\w{1,2}[.]$", par[last:m.start()].rstrip('"»)')):
+                    continue
+                cuts.append((last, m.start())); last = m.end()
+            cuts.append((last, len(par)))
+            i = next(k for k, (x, y) in enumerate(cuts) if off < y or k == len(cuts) - 1)
+            lo = hi = i
+            while cuts[hi][1] - cuts[lo][0] < min_len and (lo > 0 or hi < len(cuts) - 1):
+                if lo > 0:
+                    lo -= 1
+                if cuts[hi][1] - cuts[lo][0] < min_len and hi < len(cuts) - 1:
+                    hi += 1
+            x, y = cuts[lo][0], cuts[hi][1]
+            if y - x > max_len:  # a very long sentence: keep a window around the mention, cut at spaces
+                x2 = max(x, off - max_len // 2)
+                x2 = par.find(" ", x2) + 1 if x2 > x else x
+                y2 = min(y, x2 + max_len)
+                y2 = par.rfind(" ", x2, y2) if y2 < y else y
+                return ("… " if x2 > x else "") + par[x2:y2] + (" …" if y2 < y else ""), n
+            return par[x:y], n
+        pos += len(par) + 1
+    return None, None
+
+
+def city_ok(c):
+    f = c.get("facts") or []
+    return bool(c.get("summary_ru")) and f and all(x.get("text_ru") and x.get("source_url") and x.get("quote") for x in f) \
+        and (not c.get("wiki_url") or "wikipedia.org" in c["wiki_url"])
+
+
+def enrich(root=ROOT):
+    cards = {}
+    for path in sorted(glob.glob(os.path.join(root, "crawl", "out", "city-cards", "*.jsonl"))):
+        for c in rd(path):
+            if city_ok(c):
+                cards[(c["book"], c["key"])] = c
+    extra = [r for path in sorted(glob.glob(os.path.join(root, "crawl", "out", "city-media", "*.jsonl"))) for r in rd(path)]
+    for jkey, (book, short) in JOURNEYS.items():
+        path = os.path.join(root, "proto", "map", "data", jkey + ".json")
+        if not os.path.exists(path):
+            continue
+        D = json.load(open(path, encoding="utf-8"))
+        raw = {json.loads(x)["seq"]: json.loads(x)["body"] for x in open(os.path.join(root, "texts", book, "passages.jsonl"), encoding="utf-8")}
+        nb = {k: norm(v) for k, v in raw.items()}
+
+        # 1. people: quote and context
+        links = [L for L in rd(os.path.join(root, "kb", "staging", book, "route", "mention_anchors.jsonl")) if L["anchor"] == "stop"]
+        surf = {}
+        for L in links:
+            surf.setdefault(L["entity_key"], set()).add(L["surface"].lower())
+        derived = lambda k, s: any(s.lower().startswith(b) and len(s) - len(b) > 3 for b in surf[k] if b != s.lower())
+        best = {}
+        for L in sorted(links, key=lambda x: (x["passage_seq"], x["offset"])):
+            if derived(L["entity_key"], L["surface"]):
+                continue
+            k = (L["anchor_index"], L["entity_key"])
+            cap = L["surface"][:1].isupper()
+            if k not in best or (cap and not best[k][0]):
+                best[k] = (cap, L)
+        nq = 0
+        for i, s in enumerate(D["stops"]):
+            keep = []
+            for p in s["people"]:
+                hit = best.get((i, p["key"]))
+                if not hit:
+                    continue  # only derived-word "mentions" here
+                L = hit[1]
+                body = nb.get(L["passage_seq"], "")
+                if body[L["offset"]:L["offset"] + len(L["surface"])] == L["surface"]:
+                    q, n = context(raw[L["passage_seq"]], L["offset"])
+                    if q:
+                        p["quote"], p["para"], p["surface"] = q, f"§ {L['passage_seq']}.{n}", L["surface"]
+                        nq += 1
+                keep.append(p)
+            s["people"] = keep
+
+        # 2. city card of the year, 3. media
+        media = {}
+        for r in rd(os.path.join(root, "research", f"media-{short}.jsonl")) + [x for x in extra if x.get("book") == book]:
+            lic = (r.get("licence") or "").strip()
+            if not lic or lic.lower() == "unknown" or not r.get("place_wikidata") or not r.get("page_url") or not r.get("author"):
+                continue
+            m = {"src": thumb(r.get("page_url"), r.get("file_url")), "page": r.get("page_url"), "title": r.get("title"),
+                 "author": r.get("author"), "year": r.get("year"), "licence": lic, "era": r.get("era"), "kind": r.get("kind"),
+                 "institution": r.get("institution"), "note": r.get("notes")}
+            lst = media.setdefault(r["place_wikidata"], [])
+            if m["page"] not in [x["page"] for x in lst]:
+                lst.append(m)
+        nc = nm = 0
+        for s in D["stops"]:
+            c = cards.get((book, s["key"]))
+            if c:
+                s["city"] = {k: c.get(k) for k in ("year", "kind_then", "state_then", "ruler_then", "population_then", "summary_ru", "wiki_url")}
+                s["city"]["facts"] = [{k: f.get(k) for k in ("text_ru", "source_url", "source_title", "quote")} for f in c["facts"]]
+                nc += 1
+            s["media"] = media.get(s.get("wikidata"), [])[:4]
+            nm += bool(s["media"])
+        json.dump(D, open(path, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
+        print(jkey, "stops", len(D["stops"]), "people quotes", nq, "city cards", nc, "with media", nm)
+
+
+if __name__ == "__main__":
+    enrich()

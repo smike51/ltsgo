@@ -250,3 +250,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    import enrich_stops  # people quotes, city cards of the year, extra period images
+    enrich_stops.enrich()

@@ -1,0 +1,13 @@
+# Inside the ltsgo-history container (not the shared Caddy of Infra): static site + the contact form receiver.
+:80 {
+	root * /srv
+	handle /api/* {
+		request_body {
+			max_size 16KB
+		}
+		reverse_proxy ltsgo-form:8080
+	}
+	handle {
+		file_server
+	}
+}

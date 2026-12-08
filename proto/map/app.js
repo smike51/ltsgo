@@ -347,6 +347,10 @@ function renderStop(i) {
                             : el('span', {class: 'ph'}, (x.name.replace(/\s*\(.*?\)/g, '').trim().split(' ').pop() || '?')[0]);
     b.append(ph, el('b', {}, pr?.name || x.name),
              el('small', {}, pr ? [pr.years, 'своя страница'].filter(Boolean).join(' · ') : 'страница ещё не собрана'));
+    if (x.quote) {  // why this person is here: the sentence of the book that mentions them at this stop
+      const q = el('q', {}); markName(q, dash(x.quote), x.surface);
+      b.append(q, el('cite', {}, x.para || ''));
+    }
     b.onclick = () => showPerson(x);
     pp.append(b);
   });
@@ -387,6 +391,26 @@ function renderStop(i) {
     fig.append(a, cap); md.append(fig);
   });
 
+  const ct = $('s-city'), c = s.city; ct.replaceChildren(); ct.hidden = !c;
+  if (c) {  // the place in the year of the journey (agents' proposals, every fact with a source and a quote)
+    ct.append(el('span', {class: 'eyebrow'}, `Место в ${c.year} году`));
+    const head = [c.kind_then, c.state_then].filter(Boolean).join(' · ');
+    if (head) ct.append(el('b', {}, head));
+    const pop = c.population_then;
+    const dl = [[c.ruler_then, 'Власть'], [pop?.value && `${pop.approx ? 'около ' : ''}${pop.value.toLocaleString('ru-RU')} жителей (${pop.year})`, 'Население']].filter(x => x[0]);
+    if (dl.length) ct.append(el('p', {class: 'kv'}, dl.map(([v, k]) => `${k}: ${v}`).join(' · ')));
+    ct.append(el('p', {}, c.summary_ru));
+    const det = el('details'), ol = el('ol');
+    det.append(el('summary', {}, `Источники (${c.facts.length})`), ol);
+    c.facts.forEach(f => {
+      const li = el('li', {}, f.text_ru + ' ');
+      li.append(el('a', {href: f.source_url, target: '_blank', rel: 'noopener', title: f.quote || ''}, f.source_title || 'источник'));
+      ol.append(li);
+    });
+    ct.append(det);
+    if (c.wiki_url) ct.append(el('a', {href: c.wiki_url, target: '_blank', rel: 'noopener'}, 'Статья в Википедии'));
+  }
+
   const nw = $('s-now'); nw.replaceChildren(); nw.hidden = !s.now?.length;
   if (s.now?.length) {
     nw.append(el('span', {class: 'eyebrow'}, 'Сегодня' + (PRES[s.preservation] ? ' · ' + PRES[s.preservation] : '')));
@@ -400,6 +424,12 @@ function renderStop(i) {
   }
 
   $('s-note').hidden = !s.note; $('s-note').textContent = s.note ? `Примечание базы: ${s.note}` : '';
+}
+
+function markName(node, text, surface) {  // the quote with the name as written in the book in bold
+  const k = surface ? text.indexOf(surface) : -1;
+  if (k < 0) { node.textContent = text; return; }
+  node.append(text.slice(0, k), el('b', {}, surface), text.slice(k + surface.length));
 }
 
 /* ---------- stage: person page, engraving, stop map — opens where the map is ---------- */
@@ -443,6 +473,7 @@ async function showPerson(x) {
   const wiki = x.wikidata && st.wiki?.[x.wikidata];
   if (!st.people?.[x.key]) {  // no own page yet: say so, link to Wikipedia (never Wikidata)
     box.innerHTML = `<h1>${esc(x.name)}</h1><p class="sub">Участник этой стоянки по тексту книги</p>
+      ${x.quote ? `<blockquote>${esc(dash(x.quote))}<cite>${esc(x.para || '')}</cite></blockquote>` : ''}
       <p>Своя страница об этом человеке ещё не собрана.</p>
       ${wiki ? `<p><a href="${esc(wiki)}" target="_blank" rel="noopener">Статья в Википедии</a></p>` : ''}`;
     return openStage('Участник', box);
