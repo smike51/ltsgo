@@ -197,3 +197,4 @@ a.home:hover{text-decoration:underline}
 .city summary{cursor:pointer;color:var(--muted)}
 .city ol{margin:6px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
 .city a{color:var(--route);font-size:.78rem}
+.city[hidden]{display:none}

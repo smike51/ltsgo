@@ -121,13 +121,14 @@ def enrich(root=ROOT):
         media = {}
         for r in rd(os.path.join(root, "research", f"media-{short}.jsonl")) + [x for x in extra if x.get("book") == book]:
             lic = (r.get("licence") or "").strip()
-            if not lic or lic.lower() == "unknown" or not r.get("place_wikidata") or not r.get("page_url") or not r.get("author"):
+            pk = r.get("place_wikidata") or ("name:" + r["place"] if r.get("place") else None)  # a stop without a Wikidata key is matched by its name
+            if not lic or lic.lower() == "unknown" or not pk or not r.get("page_url") or not r.get("author"):
                 continue
             m = {"src": thumb(r.get("page_url"), r.get("file_url")), "page": r.get("page_url"), "title": r.get("title"),
                  "author": r.get("author"), "year": r.get("year"), "licence": lic, "era": r.get("era"), "kind": r.get("kind"),
                  "institution": r.get("institution"), "note": r.get("notes")}
-            lst = media.setdefault(r["place_wikidata"], [])
-            if m["page"] not in [x["page"] for x in lst]:
+            lst = media.setdefault(pk, [])
+            if m["src"] and m["page"] not in [x["page"] for x in lst]:
                 lst.append(m)
         nc = nm = 0
         for s in D["stops"]:
@@ -136,7 +137,7 @@ def enrich(root=ROOT):
                 s["city"] = {k: c.get(k) for k in ("year", "kind_then", "state_then", "ruler_then", "population_then", "summary_ru", "wiki_url")}
                 s["city"]["facts"] = [{k: f.get(k) for k in ("text_ru", "source_url", "source_title", "quote")} for f in c["facts"]]
                 nc += 1
-            s["media"] = media.get(s.get("wikidata"), [])[:4]
+            s["media"] = media.get(s.get("wikidata") or "name:" + s["name"], [])[:4]
             nm += bool(s["media"])
         json.dump(D, open(path, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
         print(jkey, "stops", len(D["stops"]), "people quotes", nq, "city cards", nc, "with media", nm)

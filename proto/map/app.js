@@ -393,7 +393,9 @@ function renderStop(i) {
 
   const ct = $('s-city'), c = s.city; ct.replaceChildren(); ct.hidden = !c;
   if (c) {  // the place in the year of the journey (agents' proposals, every fact with a source and a quote)
-    ct.append(el('span', {class: 'eyebrow'}, `Место в ${c.year} году`));
+    const eh = el('span', {class: 'eyebrow'}, `Место в ${c.year} году `);
+    eh.append(el('span', {class: 'chip c-unk', title: 'Собрано по открытым источникам, редактор ещё не утвердил'}, 'предложение'));
+    ct.append(eh);
     const head = [c.kind_then, c.state_then].filter(Boolean).join(' · ');
     if (head) ct.append(el('b', {}, head));
     const pop = c.population_then;

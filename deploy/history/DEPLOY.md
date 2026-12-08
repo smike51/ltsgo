@@ -39,9 +39,14 @@ history.ltsgo.ru {
 }
 ```
 С 09.12.2026 сайт открыт: владелец решил снять пароль, Инфра убрала `basic_auth` из блока (старые логин и хеш —
-`_private\ltsgo-history.txt`). `X-Robots-Tag noindex` остаётся. `import cf_only` — сайт идёт через Cloudflare.
+`_private\ltsgo-history.txt`). `X-Robots-Tag noindex` снят для history.ltsgo.ru 09.12.2026 (слово владельца). `import cf_only` — сайт идёт через Cloudflare.
 
 Сделано 19.11.2026: блок в Caddyfile («Инфра», бэкап `Caddyfile.pre-history-*`), сертификат LE получен.
+
+## 3а. Форма связи
+`docker-compose.yml`, `Caddyfile` (внутренний, в контейнере `ltsgo-history`) и `form/server.py` кладутся в `/opt/ltsgo/history/`
+(`scp`), затем `docker compose up -d`. Сообщения — `/opt/ltsgo/history/form-data/messages.jsonl`. Почта включается файлом
+`/opt/ltsgo/history/form.env` (только на сервере): `RESEND_API_KEY`, `MAIL_FROM`, `MAIL_TO`. Проверка: `GET /api/health` -> 200.
 
 ## 4. Проверка
 https://history.ltsgo.ru/ — лендинг, карточки книг ведут на `/pallada/` и `/pisma/`;

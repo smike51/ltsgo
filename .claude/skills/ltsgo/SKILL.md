@@ -24,7 +24,7 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - `research/` — исследования по Карамзину и Гончарову (места, медиа).
 - `tools/` — скрипты: `split_book.py`, `split_gutenberg.py`, `azlibru_to_text.py`, `extract_waypoints.py`,
   `fill_coords.py`, `fill_wikidata.py`, `route_legs.py`, `build_proto_data.py`, `era_cities.py`, `build_manila.py`,
-  `build_people.py`, `build_scene.py`, `build_site.py`, `wiki_links.py`, `merge_staging.py`, `map_probe/` (headless-проверка карты).
+  `build_people.py`, `build_scene.py`, `build_site.py`, `enrich_stops.py`, `wiki_links.py`, `merge_staging.py`, `map_probe/` (headless-проверка карты).
 - Прототипы (статика): `proto/map` (карта пути, :8217), `landing` (лендинг, :8218, EN/RU, «80 дней» + Швейцария 1789 +
   Севенны 1878), `proto/manila` (:8219), `proto/people` (:8220). Запуск — `.claude/launch.json` (python http.server).
 - Сервер: starpom-app (45.43.166.101), `/opt/ltsgo/history`, контейнер `ltsgo-history` (caddy file-server, сеть `ai_network`);
@@ -48,6 +48,15 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - **Сцены стоянок (08.12, локально):** Манила (старая страница `scenes/manila/`), Нагасаки (три стоянки слоями) и Наха — Сюри.
   Новые сцены — данные `kb/staging/<book>/scenes/<id>.json` -> `python -I -X utf8 tools/build_scene.py` -> `proto/map/scenes/<id>/data.json`
   и записи в `scenes.json`; страница одна на все сцены: `scenes/scene.html?s=<id>&g=<слой>&r=<выход>`. Цитата сверяется с абзацем `§ глава.абзац`.
+- **Остановка (09.12, на сайте, экран v22):** у каждого человека — предложение книги, где он упомянут, и `§`; блок «Место в … году»
+  (чем было, государство, власть, население, описание, источники) на всех 152 остановках; изображения того времени у 134 из 152.
+  Данные — предложения агентов: `crawl/TASK-city-card.md` -> `crawl/out/city-cards/*.jsonl`, `crawl/out/city-media/*.jsonl`;
+  в карту их вставляет `tools/enrich_stops.py` (запускается и сам по себе, и в конце `build_proto_data.py`).
+  Без картинки эпохи: Мамоново, Лупава, Карлино, Буттельштедт, Форт-л'Эклюз, Треву; Паарл, Веллингтон, о. Рождества, Батан,
+  Седельные о-ва, Джугджур, Нелькан, Мая, Усть-Мая, Амга.
+- **Форма связи (09.12, на сайте):** `POST /api/contact` -> контейнер `ltsgo-form` (`deploy/history/form/server.py`), пишет в
+  `/opt/ltsgo/history/form-data/messages.jsonl`; на почту шлёт через Resend, когда на сервере есть `form.env`
+  (`RESEND_API_KEY`, `MAIL_FROM`, `MAIL_TO`) — ключа пока нет, ждёт решения владельца. Запрет индексации снят 09.12 (Инфра).
 - **Лендинг:** блок «Выберите книгу» со ссылками `pallada/` и `pisma/` (работают в собранном сайте; локально — `ltsgo-site`, :8221)
   и форма связи (без сервера открывает почтовую программу; адрес сервиса — `data-endpoint` у формы).
 - **В работе / дальше:** фаза 1 (сервис `ltsgo-kb`, экран ревью), свои страницы-профили участников, старые карты поверх,
@@ -86,6 +95,12 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - На машине Mike команда `python` не работает — запускать `py -3` (так и в `.claude/launch.json`).
 - Адрес книги — `slug` в `JOURNEYS` (`build_proto_data.py`) и `data/index.json`; страница `/<slug>/` грузит карту через `<base href="../map/">`,
   поэтому `history.replaceState` в app.js пишет полный путь, а не голый `#…`.
+- `build_proto_data.py` на машине Mike не запускается (нет `searoute`); `enrich_stops.py` и `build_site.py` — запускаются.
+- `build_site.py` не делает `rmtree` начисто (папку держит dev-сервер/OneDrive) — устаревшие файлы в `deploy/history/site` убирать руками.
+- В `mention_anchors.jsonl` есть ложные упоминания по производным словам («адмиралтейство» -> Путятин): `enrich_stops.py` их отбрасывает.
+- В карточках городов поле `ruler_then` местами без своей цитаты (отчёты агентов) — блок помечен «предложение»; при ревью сверять.
+- Wikimedia отдаёт 429 на частые запросы даже с паузой 1 с: проверку ссылок делать с паузой 1.5 с и ожиданием 45 с после 429.
+- Не делать `taskkill /IM py.exe`: это убивает dev-серверы и скрипты агентов.
 - Карта читает `#journey/N` только при загрузке страницы: для перехода по ссылке нужна перезагрузка.
 - Anjer разрушен Кракатау в 1883 — в «Сегодня» писать это, а не «современный город».
 - Консоль Windows cp1252: JSON с русским печатать в файл, не в stdout; heredoc съедает обратные слэши — писать через Write.
