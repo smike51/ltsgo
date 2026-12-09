@@ -1,0 +1,23 @@
+{
+ "id": "msb-1855-02-kamiguin",
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "kind": "описание",
+ "title": "Порт Сан-Пио-Квинто на острове Камигуин",
+ "short": "Описание порта Пио-Квинто на Камигуине",
+ "author": "без подписи",
+ "published": "«Морской сборник», 1855, № 2 (т. XIV), с. 39–45",
+ "licence": "PD",
+ "text": "texts/goncharov-pallada/related/msb-1855-02-kamiguin/text.txt",
+ "url_text": "https://www.vostlit.info/Texts/Dokumenty/Suedostasien/XIX/1840-1860/MSb/1855_02.htm",
+ "url_text_label": "«Восточная литература» (vostlit.info), современная орфография",
+ "url_scan": "https://commons.wikimedia.org/w/index.php?title=File:Морской_сборник_1855_№2_том_XIV.pdf",
+ "scan_note": "Скан номера журнала на Викискладе; страница в файле не определена — искать по номеру страницы журнала.",
+ "about": "Описание стоянки, где в марте 1854 года на «Палладе» чинили мачты: остров, бухта, проходы, якорное место, приливы, жители. Автор не назван.",
+ "stops": [
+  {
+   "key": "camiguin-babuyan",
+   "find": "В южной части острова Камигуин находится небольшая бухта"
+  }
+ ]
+}

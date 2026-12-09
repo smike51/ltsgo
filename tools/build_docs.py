@@ -73,4 +73,14 @@ for did, D in srcs.items():
     json.dump(out, open(f'{root}/proto/map/docs/{did}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(did, 'paragraphs', len(D['paras']), 'stops', len(D.get('stops', [])), out.get('book_ref', {}).get('para', ''))
 
+def when(c):                                    # the list goes in the order of printing: year, issue number
+    m = re.search(r'(1[78]\d\d), № (\d+)', c.get('published', ''))
+    return (int(m.group(1)), int(m.group(2))) if m else (9999, 0)
+
+
+for J in index.values():
+    J['docs'].sort(key=when)
+    order = [c['id'] for c in J['docs']]
+    for v in J['stops'].values():
+        v.sort(key=lambda e: order.index(e['id']))
 json.dump(index, open(f'{root}/proto/map/data/docs.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

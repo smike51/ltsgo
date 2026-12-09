@@ -56,6 +56,12 @@ def main():
                 body.append(t)
             elif tag.startswith('h') or re.match(r'^[А-ЯЁ«» .,\-]{12,}$', t):
                 on = True; body.append(t)
+        if not on:                                           # a title in mixed case: the page body starts at once
+            body = []
+            for tag, t in blocks(os.path.join(d, 'raw', name)):
+                if re.match(r'^(Текст воспроизведен по изданию|Текст приводится по изданию)', t):
+                    break
+                body.append(t)
         out.append((name, body))
     if dump:
         open(os.path.join(d, 'dump.txt'), 'w', encoding='utf-8').write('\n'.join(log))

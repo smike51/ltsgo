@@ -1,0 +1,24 @@
+{
+ "id": "msb-1856-08-nagasaki-ukrepleniya",
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "kind": "описание",
+ "title": "О нагасакских укреплениях",
+ "short": "О нагасакских укреплениях",
+ "author": "без подписи",
+ "published": "«Морской сборник», 1856, № 8 (т. XXIII), с. 300–306",
+ "licence": "PD",
+ "text": "texts/goncharov-pallada/related/msb-1856-08-nagasaki-ukrepleniya/text.txt",
+ "url_text": "https://www.vostlit.info/Texts/Dokumenty/Japan/XIX/1840-1860/MSb/1856_08_II.htm",
+ "url_text_label": "«Восточная литература» (vostlit.info), современная орфография",
+ "url_scan": "https://commons.wikimedia.org/w/index.php?title=File:Морской_сборник_1856_№8_том_XXIII.pdf",
+ "scan_note": "Скан номера журнала на Викискладе; страница в файле не определена — искать по номеру страницы журнала.",
+ "about": "Перечень батарей Нагасакского рейда, замеченных эскадрой по приходе, и того, что японцы добавили за время её стоянки: номера батарей, число орудий, высоты. Автор не назван.",
+ "stops": [
+  {
+   "key": "nagasaki-port",
+   "find": "В первые дни прибытия нашей эскадры в Нагасаки",
+   "passage": 10
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "unkovsky-donesenie-1854",
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "kind": "донесение",
+ "title": "Из Нагасаки (донесение командира фрегата «Паллада» флигель-адъютанта Унковского от 20 января / 1 февраля 1854 года)",
+ "short": "Донесение Унковского с Нагасакского рейда",
+ "author": "И. С. Унковский, командир фрегата «Паллада»",
+ "person": "unkovsky",
+ "written": {
+  "place": "Нагасакский рейд",
+  "julian": "1854-01-20",
+  "gregorian": "1854-02-01"
+ },
+ "published": "«Морской сборник», 1854, № 4 (т. XI), с. 265–267",
+ "licence": "PD",
+ "text": "texts/goncharov-pallada/related/unkovsky-donesenie-1854/text.txt",
+ "url_text": "https://www.vostlit.info/Texts/Dokumenty/Japan/XIX/1840-1860/MSb/1854_04.htm",
+ "url_text_label": "«Восточная литература» (vostlit.info), современная орфография",
+ "url_scan": "https://commons.wikimedia.org/w/index.php?title=File:Морской_сборник_1854_№4_том_XI.pdf",
+ "scan_note": "Скан номера журнала на Викискладе; страница в файле не определена — искать по номеру страницы журнала.",
+ "about": "Командир «Паллады» о службе на фрегате: парусные и артиллерийские учения в Нагасаки, стоянка у Седельных островов, стрельба и высадка десанта, возвращение в Нагасаки 22 декабря.",
+ "stops": [
+  {
+   "key": "nagasaki-port",
+   "find": "Во время стоянки на здешнем рейде в октябре и ноябре",
+   "passage": 10
+  },
+  {
+   "key": "saddle-islands",
+   "find": "я с фрегатом остался у острова East Saddle"
+  },
+  {
+   "key": "nagasaki-port",
+   "find": "прибыли 22-го числа в Нагасаки",
+   "passage": 12
+  }
+ ]
+}

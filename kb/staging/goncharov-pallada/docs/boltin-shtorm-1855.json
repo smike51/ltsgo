@@ -1,0 +1,30 @@
+{
+ "id": "boltin-shtorm-1855",
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "kind": "статья",
+ "title": "Шторм в Восточном океане, выдержанный фрегатом «Паллада» 9 июня 1853 г. в широте 22° 20′ N, долготе 126° 43′ O",
+ "short": "Болтин. Шторм, выдержанный «Палладой»",
+ "author": "А. Болтин",
+ "person": "boltin",
+ "written": {
+  "place": "Шилкинский завод",
+  "julian": "1855-03-30",
+  "gregorian": "1855-04-11"
+ },
+ "published": "«Морской сборник», 1855, № 7 (т. XVII), «Смесь», с. 7–10",
+ "licence": "PD",
+ "text": "texts/goncharov-pallada/related/boltin-shtorm-1855/text.txt",
+ "url_text": "https://www.vostlit.info/Texts/Dokumenty/Reisen/XIX/1840-1860/MSb/1855_07.htm",
+ "url_text_label": "«Восточная литература» (vostlit.info), современная орфография",
+ "url_scan": "https://commons.wikimedia.org/w/index.php?title=File:Морской_сборник_1855_№7_том_XVII.pdf&page=551",
+ "scan_note": "Скан номера журнала на Викискладе; статья — страницы 551–554 файла.",
+ "about": "Офицер фрегата по часам описывает тайфун у острова Батан. В заглавии и тексте месяц — июнь; официальное известие из Нагасаки относит тот же шторм к 8–9 июля 1853 года (эскадра вышла из Гонконга 26 июня).",
+ "stops": [
+  {
+   "key": "batan-island",
+   "find": "между которыми синел о-в Батан",
+   "passage": 9
+  }
+ ]
+}
