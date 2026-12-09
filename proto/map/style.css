@@ -198,3 +198,16 @@ a.home:hover{text-decoration:underline}
 .city ol{margin:6px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
 .city a{color:var(--route);font-size:.78rem}
 .city[hidden]{display:none}
+
+/* v23: documents of the expedition (reports of participants) */
+.docs button q{display:block;margin-top:6px;font:italic 400 .9rem/1.4 var(--f-display);quotes:'«' '»'}
+.docs button cite{display:block;font:500 .66rem var(--f-mono);color:var(--muted);font-style:normal;margin-top:2px}
+.docs button .why{display:block;margin-top:4px;color:var(--ink)}
+.alldocs{padding-left:0;text-decoration:underline;text-underline-offset:3px}
+.pg.doc h1{font-size:1.7rem;line-height:1.2}
+.docsrc{border:1px solid var(--line);background:#F3E9D2;padding:8px 14px;margin:14px 0 22px;font-size:.84rem}
+.docsrc p{margin:4px 0}
+.bref{font-size:.9rem;color:var(--muted)}
+.doctext p{margin:0 0 .8em;font:400 1.08rem/1.6 var(--f-display)}
+.doctext p.hit{background:#F3E9D2;box-shadow:-10px 0 0 #F3E9D2,10px 0 0 #F3E9D2;border-left:0}
+.pgm{font:500 .66rem var(--f-mono);color:var(--muted);white-space:nowrap}

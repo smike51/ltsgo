@@ -216,6 +216,7 @@ async function openJourney(key, stopIdx = 0) {
   loadCities(j.year);
   $('b-title').textContent = j.title_ru;
   $('b-by').textContent = `${j.author_ru} · ${j.years}`;
+  $('b-docs').hidden = !(st.docs?.[j.journey || key]?.docs || []).length;
   $('b-borders').textContent = `карта ${j.borders.replace('world_', '')} г.` + (j.borders === 'world_1815' ? ' (ближайшая к 1852)' : '');
   for (const b of $('books').children) b.setAttribute('aria-selected', b.dataset.k === key);
 
@@ -362,6 +363,16 @@ function renderStop(i) {
     b.append(el('b', {}, x.title), el('small', {}, x.sub || ''));
     b.onclick = () => showScene(x);
     sc.append(b);
+  });
+  const dc = $('s-docs'), docs = (st.docs?.[st.j.journey || st.key]?.stops?.[s.key] || []).filter(x => x.passage == null || x.passage === s.passage);
+  dc.replaceChildren(); $('s-docs-box').hidden = !docs.length;
+  docs.forEach(x => {  // a report of a participant that speaks of this place: its sentence, opens the full text
+    const d = docCard(x.id), b = el('button', {type: 'button'});
+    b.append(el('b', {}, d?.short || x.id), el('small', {}, d?.published || ''));
+    if (x.note) b.append(el('small', {class: 'why'}, x.note));
+    if (x.quote) b.append(el('q', {}, x.quote), el('cite', {}, x.quote_from ? `из документа: ${x.quote_from}` : 'из этого документа'));
+    b.onclick = () => showDoc(x.id, x.p);
+    dc.append(b);
   });
   if (st.stageStop != null && st.stageStop !== i) closeStage();
 
@@ -538,6 +549,45 @@ function showScene(x) {
   openStage('Карта стоянки · ' + x.title, el('iframe', {src: x.src, title: x.title, loading: 'lazy'}));
 }
 
+/* ---------- documents of the expedition: reports and letters of participants, full text + link to the original ---------- */
+const docCard = id => (st.docs?.[st.j?.journey || st.key]?.docs || []).find(d => d.id === id);
+function showDocList() {
+  const box = el('div', {class: 'pg doc'});
+  box.append(el('h1', {}, 'Документы экспедиции'),
+    el('p', {class: 'sub'}, 'Рапорты и отчёты участников плавания: полный текст, где напечатан и ссылка на оригинал.'));
+  const list = el('div', {class: 'scenes docs'});
+  (st.docs?.[st.j.journey || st.key]?.docs || []).forEach(d => {
+    const b = el('button', {type: 'button'});
+    b.append(el('b', {}, d.short), el('small', {}, [d.author, d.published].filter(Boolean).join(' · ')));
+    b.onclick = () => showDoc(d.id);
+    list.append(b);
+  });
+  box.append(list); openStage('Документы', box); st.stageStop = null;
+}
+async function showDoc(id, p) {
+  const keep = p == null && st.stageStop == null, box = el('div', {class: 'pg doc'});
+  box.innerHTML = '<p class="sub">Загрузка…</p>'; openStage('Документ', box); if (keep) st.stageStop = null;
+  const d = await fetch(`docs/${id}.json`, {cache: 'no-cache'}).then(r => r.json()).catch(() => null);
+  if (!d || !box.isConnected) return;
+  const link = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+  const src = [`<b>Напечатано:</b> ${esc(d.published)}`,
+    d.url_scan ? `<b>Оригинал:</b> ${link(d.url_scan, 'скан журнала')}. ${esc(d.scan_note || '')}` : `<b>Оригинал:</b> ${esc(d.scan_note || 'скан не найден')}`,
+    d.url_text ? `<b>Текст по публикации:</b> ${link(d.url_text, d.url_text_label || d.url_text)}` : '',
+    d.licence === 'PD' ? 'Текст — общественное достояние. В квадратных скобках — страницы журнала.' : ''].filter(Boolean);
+  box.innerHTML = `<h1>${esc(d.title)}</h1>
+    <p class="sub">${esc([d.author, d.written ? pdate(d.written) : ''].filter(Boolean).join(' · '))}</p>
+    ${d.about ? `<p class="lead">${esc(d.about)}</p>` : ''}
+    ${d.book_ref ? `<p class="bref">${esc(d.book_ref.note)} <span class="mono">${esc(d.book_ref.para)}</span></p>` : ''}
+    <div class="docsrc">${src.map(x => `<p>${x}</p>`).join('')}</div>
+    <div class="doctext">${d.paras.map((t, i) => `<p id="dp-${i}"${i === p ? ' class="hit"' : ''}>${esc(t).replace(/\[(\d+)\]/g, '<span class="pgm">[с. $1]</span>')}</p>`).join('')}</div>`;
+  if (d.person && st.people?.[d.person]) {
+    const a = el('button', {type: 'button', class: 'ghost'}, `Страница автора: ${st.people[d.person].name} →`);
+    a.onclick = () => showPerson({key: d.person, name: st.people[d.person].name}); box.querySelector('.sub').after(a);
+  }
+  if (p != null) box.querySelector(`#dp-${p}`)?.scrollIntoView({block: 'center'});
+}
+$('b-docs').onclick = showDocList;
+
 /* ---------- text waypoints ---------- */
 const ll = (v, pos, neg) => `${Math.abs(v).toFixed(1).replace('.0', '')}° ${v >= 0 ? pos : neg}`;
 function wpHead(w) {
@@ -676,6 +726,7 @@ map.once('style.load', async () => {
   st.wiki = await fetch('data/wiki.json').then(r => r.json()).catch(() => ({}));  // Q -> best Wikipedia article (tools/wiki_links.py)
   st.people = Object.fromEntries((await fetch('data/people/index.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => [])).map(p => [p.key, p]));
   st.scenes = await fetch('data/scenes.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
+  st.docs = await fetch('data/docs.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   for (const x of st.index) {
     const b = el('button', {type: 'button', role: 'tab', 'data-k': x.journey}, x.author_ru.split(' ').pop());
     b.onclick = () => openJourney(x.journey);

@@ -6,7 +6,7 @@
 <title>LTSGO · карта путешествия (прототип)</title>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=22">
+<link rel="stylesheet" href="style.css?v=23">
 </head>
 <body>
 <div id="map" aria-label="Карта путешествия"></div>
@@ -18,6 +18,7 @@
     <div class="books" id="books" role="tablist" aria-label="Книга"></div>
     <h1 id="b-title">—</h1>
     <div class="by" id="b-by">—</div>
+    <button class="ghost alldocs" id="b-docs" type="button" hidden>Документы экспедиции</button>
   </div>
 
   <article class="stop" aria-live="polite">
@@ -40,6 +41,7 @@
       <div class="col">
         <section id="s-people-box"><span class="eyebrow">Кто здесь</span><div class="people" id="s-people"></div></section>
         <section id="s-scenes-box" hidden><span class="eyebrow">Карты и сцены стоянки</span><div class="scenes" id="s-scenes"></div></section>
+        <section id="s-docs-box" hidden><span class="eyebrow">Документы экспедиции</span><div class="scenes docs" id="s-docs"></div></section>
         <section id="s-media-box"><span class="eyebrow">Изображения</span><div class="media" id="s-media"></div></section>
       </div>
     </div>
@@ -91,6 +93,6 @@
 </div>
 
 <script src="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.js"></script>
-<script src="app.js?v=22"></script>
+<script src="app.js?v=23"></script>
 </body>
 </html>
