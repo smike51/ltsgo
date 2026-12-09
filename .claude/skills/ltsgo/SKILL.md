@@ -24,7 +24,7 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - `research/` — исследования по Карамзину и Гончарову (места, медиа).
 - `tools/` — скрипты: `split_book.py`, `split_gutenberg.py`, `azlibru_to_text.py`, `extract_waypoints.py`,
   `fill_coords.py`, `fill_wikidata.py`, `route_legs.py`, `build_proto_data.py`, `era_cities.py`, `build_manila.py`,
-  `build_people.py`, `build_scene.py`, `build_site.py`, `enrich_stops.py`, `wiki_links.py`, `merge_staging.py`, `map_probe/` (headless-проверка карты).
+  `build_people.py`, `build_scene.py`, `build_docs.py`, `vostlit_to_text.py`, `build_site.py`, `enrich_stops.py`, `wiki_links.py`, `merge_staging.py`, `map_probe/` (headless-проверка карты).
 - Прототипы (статика): `proto/map` (карта пути, :8217), `landing` (лендинг, :8218, EN/RU, «80 дней» + Швейцария 1789 +
   Севенны 1878), `proto/manila` (:8219), `proto/people` (:8220). Запуск — `.claude/launch.json` (python http.server).
 - Сервер: starpom-app (45.43.166.101), `/opt/ltsgo/history`, контейнеры `ltsgo-history` (caddy: файлы + `/api/*` -> форма) и
@@ -36,8 +36,8 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - Worktrees в `.claude\worktrees` (facts-harvest, landing-research, period-images) — рабочие копии агентов, не трогать.
 
 ## Состояние сейчас (на 09.12.2026)
-- **Живо:** https://history.ltsgo.ru — сайт по коммит `708cf2d` (запушен): лендинг в корне, книги `/pallada/` и `/pisma/`, карта `/map/`
-  (экран v22; `landing.css?v=13`, `landing.js?v=21`). Собирает `tools/build_site.py`. Пароль снят 09.12 по решению владельца (Инфра),
+- **Живо:** https://history.ltsgo.ru — сайт по коммит `dfd39c2`: лендинг в корне, книги `/pallada/` и `/pisma/`, карта `/map/`
+  (экран v23; `landing.css?v=13`, `landing.js?v=21`). Собирает `tools/build_site.py`. Пароль снят 09.12 по решению владельца (Инфра),
   запрет индексации снят 09.12. Тем же блоком Caddy пароль снялся и с history.aurav.ae — владельцу сказано, решения вернуть нет.
   Старые ссылки `history.ltsgo.ru/#книга/N` ведут на лендинг; рабочий вид — `/pallada/#goncharov-1852/N`.
 - **Ждёт владельца:** ключ Resend для писем формы на hello@aurav.ae (взять из ai-stack или отдельный, только на отправку) —
@@ -61,6 +61,13 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   Не проверено человеком: карточки помечены «предложение»; население часто не на год поездки; картинки отобраны по метаданным,
   глазами не смотрели (есть карты вместо видов и виды на 40–60 лет позже); цитата человека иногда — строка оглавления главы.
   Проверка ссылок 09.12: 251 из 260 миниатюр открылись, 7 — 429, 1 — 403 (старая запись artic.edu, Портсмут).
+- **Документы экспедиции (09.12, на сайте, экран v23):** рапорты и отчёты участников полным текстом — блок «Документы экспедиции»
+  у остановки (с предложением документа об этом месте) и общий список под заголовком книги; в документе — где напечатан, ссылка на скан
+  оригинала и на источник текста. Данные: `kb/staging/<book>/docs/<id>.json` (+ текст `texts/<book>/related/<id>/text.txt`, только PD)
+  -> `py -3 -I -X utf8 tools/build_docs.py` -> `proto/map/docs/<id>.json`, `proto/map/data/docs.json`. Привязка к остановке — фразой
+  `find`, которая обязана стоять в тексте документа. Страницы vostlit в текст — `tools/vostlit_to_text.py <папка>`.
+  Есть: рапорт Путятина о гибели «Дианы» (МСб 1855 № 7, скан на Commons) и его отчёт 1852–1855 (МСб 1856 № 10, скан не найден).
+  «Морской вестник» — ошибка памяти: журнал — «Морской сборник». Находки по другим участникам — `crawl/out/pallada-reports.jsonl`.
 - **Форма связи (09.12, на сайте):** `POST /api/contact` -> контейнер `ltsgo-form` (`deploy/history/form/server.py`), пишет в
   `/opt/ltsgo/history/form-data/messages.jsonl`; на почту шлёт через Resend, когда на сервере есть `form.env`
   (`RESEND_API_KEY`, `MAIL_FROM`, `MAIL_TO`) — ключа пока нет, ждёт решения владельца. Ключ Resend из `/opt/ai-stack/.env` — чужого
