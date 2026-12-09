@@ -36,7 +36,7 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - Worktrees в `.claude\worktrees` (facts-harvest, landing-research, period-images) — рабочие копии агентов, не трогать.
 
 ## Состояние сейчас (на 09.12.2026)
-- **Живо:** https://history.ltsgo.ru — сайт по коммит `dfd39c2`: лендинг в корне, книги `/pallada/` и `/pisma/`, карта `/map/`
+- **Живо:** https://history.ltsgo.ru — сайт по коммит `a1697c6`: лендинг в корне, книги `/pallada/` и `/pisma/`, карта `/map/`
   (экран v23; `landing.css?v=13`, `landing.js?v=21`). Собирает `tools/build_site.py`. Пароль снят 09.12 по решению владельца (Инфра),
   запрет индексации снят 09.12. Тем же блоком Caddy пароль снялся и с history.aurav.ae — владельцу сказано, решения вернуть нет.
   Старые ссылки `history.ltsgo.ru/#книга/N` ведут на лендинг; рабочий вид — `/pallada/#goncharov-1852/N`.
@@ -66,7 +66,10 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   оригинала и на источник текста. Данные: `kb/staging/<book>/docs/<id>.json` (+ текст `texts/<book>/related/<id>/text.txt`, только PD)
   -> `py -3 -I -X utf8 tools/build_docs.py` -> `proto/map/docs/<id>.json`, `proto/map/data/docs.json`. Привязка к остановке — фразой
   `find`, которая обязана стоять в тексте документа. Страницы vostlit в текст — `tools/vostlit_to_text.py <папка>`.
-  Есть: рапорт Путятина о гибели «Дианы» (МСб 1855 № 7, скан на Commons) и его отчёт 1852–1855 (МСб 1856 № 10, скан не найден).
+  Есть 15 документов: рапорт Путятина о гибели «Дианы» (МСб 1855 № 7, скан на Commons), его отчёт 1852–1855 (МСб 1856 № 10, скан не найден)
+  и 13 публикаций МСб 1853–1856 (донесения Путятина, Унковского, Фуругельма, письмо Посьета, Болтин о шторме, Пещуров о Корее,
+  известия без подписи); у 12 из них ссылка на скан — на файл номера, страница в файле не определена. Списки идут в порядке печати.
+  Не добавлено (только сканы, текста нет): сводный «Отчёт о плавании…» МСб 1856 № 1, «Замечания о шторме» 1856 № 2, «Описание Нагасакского порта».
   «Морской вестник» — ошибка памяти: журнал — «Морской сборник». Находки по другим участникам — `crawl/out/pallada-reports.jsonl`.
 - **Форма связи (09.12, на сайте):** `POST /api/contact` -> контейнер `ltsgo-form` (`deploy/history/form/server.py`), пишет в
   `/opt/ltsgo/history/form-data/messages.jsonl`; на почту шлёт через Resend, когда на сервере есть `form.env`
@@ -107,6 +110,8 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   («уже в …§Е») — читателю не показывается; настоящие «почему показываем» ещё надо написать.
 - Остановка с одним ключом, посещённая несколько раз (`nagasaki-port` ×3): сцена привязывается полем `passage` (глава), app.js фильтрует.
 - Места сцен, отождествлённые по описанию, — `approx: true` и слово «вероятно» в `note`; ссылку на Википедию ставить только проверенную.
+- `vostlit_to_text.py` запускать только на одну папку документа: циклом по `related/*` он затирает `text.txt` чужих папок
+  (чинится `git checkout`). Хвост страницы vostlit бывает чужой заметкой — убран руками, записано в `SOURCE.md` документа.
 - На машине Mike команда `python` не работает — запускать `py -3` (так и в `.claude/launch.json`).
 - Адрес книги — `slug` в `JOURNEYS` (`build_proto_data.py`) и `data/index.json`; страница `/<slug>/` грузит карту через `<base href="../map/">`,
   поэтому `history.replaceState` в app.js пишет полный путь, а не голый `#…`.
