@@ -818,7 +818,7 @@ function showAbout() {  // title page of the book: the book, the journey, the au
   openStage('О книге', box); st.stageStop = null;
 }
 const talksOf = key => (st.about?.talks || []).map((t, k) => [t, k]).filter(([t]) => t.person_key && (t.person_key === key || st.people?.[t.person_key]?.key === key));
-const talkBody = t => `${(t.exchange || []).map(e => `<div class="line ${e.who === (st.about?.traveller || 'Карамзин') ? 'me' : 'them'}"><span class="who">${esc(e.who)}</span>
+const talkBody = t => `${(t.exchange || []).map(e => `<div class="line ${e.who === (st.about?.traveller || 'Карамзин') ? 'self' : 'them'}"><span class="who">${esc(e.who)}</span>
       <blockquote>«${esc(dash(e.quote))}»<cite>${esc(e.para || '')}</cite></blockquote>${e.gist ? `<p class="gist">${esc(e.gist)}</p>` : ''}</div>`).join('')}
     ${t.today ? `<h3>Что это значит сегодня</h3><p class="sub">Наше прочтение, не факт из книги.</p>${paras(t.today).join('')}` : ''}`;
 function showTalk(k, back) {  // one conversation: who, why he came, the exchange word for word, what it means today
