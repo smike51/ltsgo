@@ -1,0 +1,709 @@
+[
+ {
+  "id": "reef",
+  "title": "Брать рифы",
+  "wiki": [
+   "Взятие рифов"
+  ],
+  "stems": [
+   "риф\\w* (взя|брал|брат)",
+   "(взя|брал|брат)\\w* \\w*\\s?риф",
+   "зарифл"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "reefing topsail sailors yard engraving",
+   "reef points sail diagram"
+  ]
+ },
+ {
+  "id": "calm",
+  "title": "Штиль",
+  "wiki": [
+   "Штиль"
+  ],
+  "stems": [
+   "штил[ьяеюи]"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "rolling",
+  "title": "Качка",
+  "wiki": [
+   "Качка (морская)",
+   "Качка"
+  ],
+  "stems": [
+   "(^|[^а-яё])качк",
+   "качало"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "ship rolling pitching diagram"
+  ]
+ },
+ {
+  "id": "tradewind",
+  "title": "Пассат",
+  "wiki": [
+   "Пассат"
+  ],
+  "stems": [
+   "пассат"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "trade winds map 19th century"
+  ]
+ },
+ {
+  "id": "tack",
+  "title": "Лавировать, поворот оверштаг",
+  "wiki": [
+   "Оверштаг"
+  ],
+  "stems": [
+   "оверштаг",
+   "лавиров"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "tacking sailing ship diagram"
+  ]
+ },
+ {
+  "id": "aground",
+  "title": "Мель",
+  "wiki": [
+   "Мель"
+  ],
+  "stems": [
+   "(^|[^а-яё])мел[ьи]([^а-яё]|$)",
+   "отмел"
+  ],
+  "journeys": [
+   "goncharov-1852",
+   "karamzin-1789"
+  ],
+  "commons": []
+ },
+ {
+  "id": "roads",
+  "title": "Рейд",
+  "wiki": [
+   "Рейд (морской термин)",
+   "Рейд (место стоянки)",
+   "Рейд (акватория)"
+  ],
+  "stems": [
+   "(^|[^а-яё])рейд(е|а|у|ом)?([^а-яё]|$)"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "pilot",
+  "title": "Лоцман",
+  "wiki": [
+   "Лоцман"
+  ],
+  "stems": [
+   "лоцман"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "watch",
+  "title": "Вахта",
+  "wiki": [
+   "Вахта"
+  ],
+  "stems": [
+   "(^|[^а-яё])вахт",
+   "вахтенн"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "sailors on watch deck 19th century"
+  ]
+ },
+ {
+  "id": "knot",
+  "title": "Узел (скорость)",
+  "wiki": [
+   "Узел (единица измерения)"
+  ],
+  "stems": [
+   "узлов",
+   "(\\d+|два|три|четыре|пять|шесть|семь|восемь|девять|десять|одиннадцать|двенадцать) узл"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "chip log ship speed knots"
+  ]
+ },
+ {
+  "id": "lead",
+  "title": "Лот",
+  "wiki": [
+   "Лот (прибор)",
+   "Лот (навигация)"
+  ],
+  "stems": [
+   "(^|[^а-яё])лот(ом|а|у)?([^а-яё]|$)",
+   "бросал\\w* лот"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "sounding lead line sailor heaving the lead"
+  ]
+ },
+ {
+  "id": "stenga",
+  "title": "Стеньга",
+  "wiki": [
+   "Стеньга"
+  ],
+  "stems": [
+   "стеньг"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "topmast diagram sailing ship mast"
+  ]
+ },
+ {
+  "id": "yard",
+  "title": "Рей (рея)",
+  "wiki": [
+   "Рей (морской термин)"
+  ],
+  "stems": [
+   "(^|[^а-яё])ре(и|ям|ях|ей|ю)([^а-яё]|$)",
+   "на рее"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "shrouds",
+  "title": "Ванты",
+  "wiki": [
+   "Ванты"
+  ],
+  "stems": [
+   "вант"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "shrouds ratlines sailing ship"
+  ]
+ },
+ {
+  "id": "topsail",
+  "title": "Марсель и брамсель",
+  "wiki": [
+   "Марсель (парус)",
+   "Марсель (морской термин)"
+  ],
+  "stems": [
+   "марсел",
+   "брамсел"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "sails of a full rigged ship diagram names"
+  ]
+ },
+ {
+  "id": "cutter",
+  "title": "Катер",
+  "wiki": [
+   "Катер"
+  ],
+  "stems": [
+   "(^|[^а-яё])катер(а|у|ом|е|ах|ами|ов)?([^а-яё]|$)"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "ship's cutter rowing boat 19th century"
+  ]
+ },
+ {
+  "id": "whaleboat",
+  "title": "Вельбот",
+  "wiki": [
+   "Вельбот"
+  ],
+  "stems": [
+   "вельбот"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "whaleboat 19th century"
+  ]
+ },
+ {
+  "id": "gig",
+  "title": "Гичка",
+  "wiki": [
+   "Гичка"
+  ],
+  "stems": [
+   "гичк"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "captain's gig boat 19th century"
+  ]
+ },
+ {
+  "id": "schooner",
+  "title": "Шхуна",
+  "wiki": [
+   "Шхуна"
+  ],
+  "stems": [
+   "шкун",
+   "шхун"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "corvette",
+  "title": "Корвет",
+  "wiki": [
+   "Корвет"
+  ],
+  "stems": [
+   "корвет"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "forecastle",
+  "title": "Бак",
+  "wiki": [
+   "Бак (морской термин)",
+   "Бак (судно)"
+  ],
+  "stems": [
+   "(^|[^а-яё])на бак[еу]?([^а-яё]|$)"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "poop",
+  "title": "Ют",
+  "wiki": [
+   "Ют"
+  ],
+  "stems": [
+   "(^|[^а-яё])(на )?ют[еу]?([^а-яё]|$)"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "quarterdeck",
+  "title": "Шканцы",
+  "wiki": [
+   "Шканцы"
+  ],
+  "stems": [
+   "шканц"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "quarterdeck HMS Victory"
+  ]
+ },
+ {
+  "id": "wardroom",
+  "title": "Кают-компания",
+  "wiki": [
+   "Кают-компания"
+  ],
+  "stems": [
+   "кают-компани"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "junk",
+  "title": "Джонка",
+  "wiki": [
+   "Джонка"
+  ],
+  "stems": [
+   "джонк"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "rhumb",
+  "title": "Румб",
+  "wiki": [
+   "Румб"
+  ],
+  "stems": [
+   "румб"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "compass rose 32 points"
+  ]
+ },
+ {
+  "id": "cable",
+  "title": "Кабельтов",
+  "wiki": [
+   "Кабельтов"
+  ],
+  "stems": [
+   "кабельтов"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "typhoon",
+  "title": "Тайфун",
+  "wiki": [
+   "Тайфун"
+  ],
+  "stems": [
+   "тайфун",
+   "тифон"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "squall",
+  "title": "Шквал",
+  "wiki": [
+   "Шквал"
+  ],
+  "stems": [
+   "шквал"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "capstan",
+  "title": "Шпиль",
+  "wiki": [
+   "Шпиль (механизм)",
+   "Кабестан"
+  ],
+  "stems": [
+   "(^|[^а-яё])шпил(ь|я|ю|ем|е)([^а-яё]|$)"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "capstan sailors weighing anchor engraving"
+  ]
+ },
+ {
+  "id": "mile",
+  "title": "Миля",
+  "wiki": [
+   "Миля"
+  ],
+  "stems": [
+   "(^|[^а-яё])мил(ь|я|и|ю|ях|ям|ей)([^а-яё]|$)"
+  ],
+  "journeys": [
+   "goncharov-1852",
+   "karamzin-1789"
+  ],
+  "commons": []
+ },
+ {
+  "id": "verst",
+  "title": "Верста",
+  "wiki": [
+   "Верста"
+  ],
+  "stems": [
+   "(^|[^а-яё])в[её]рст"
+  ],
+  "journeys": [
+   "goncharov-1852",
+   "karamzin-1789"
+  ],
+  "commons": [
+   "верстовой столб"
+  ]
+ },
+ {
+  "id": "podorozhnaya",
+  "title": "Подорожная",
+  "wiki": [
+   "Подорожная"
+  ],
+  "stems": [
+   "подорожн"
+  ],
+  "journeys": [
+   "goncharov-1852",
+   "karamzin-1789"
+  ],
+  "commons": [
+   "подорожная документ XIX век"
+  ]
+ },
+ {
+  "id": "yamshchik",
+  "title": "Ямщик",
+  "wiki": [
+   "Ямщик"
+  ],
+  "stems": [
+   "ямщик"
+  ],
+  "journeys": [
+   "goncharov-1852",
+   "karamzin-1789"
+  ],
+  "commons": []
+ },
+ {
+  "id": "station",
+  "title": "Почтовая станция",
+  "wiki": [
+   "Почтовая станция"
+  ],
+  "stems": [
+   "почтов\\w* (станц|двор)",
+   "смотрител\\w* станц",
+   "станционн"
+  ],
+  "journeys": [
+   "goncharov-1852",
+   "karamzin-1789"
+  ],
+  "commons": []
+ },
+ {
+  "id": "diligence",
+  "title": "Дилижанс",
+  "wiki": [
+   "Дилижанс"
+  ],
+  "stems": [
+   "дилижанс"
+  ],
+  "journeys": [
+   "goncharov-1852",
+   "karamzin-1789"
+  ],
+  "commons": []
+ },
+ {
+  "id": "kibitka",
+  "title": "Кибитка",
+  "wiki": [
+   "Кибитка"
+  ],
+  "stems": [
+   "кибитк"
+  ],
+  "journeys": [
+   "goncharov-1852",
+   "karamzin-1789"
+  ],
+  "commons": []
+ },
+ {
+  "id": "tarantas",
+  "title": "Тарантас",
+  "wiki": [
+   "Тарантас"
+  ],
+  "stems": [
+   "тарантас"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "тарантас"
+  ]
+ },
+ {
+  "id": "packet",
+  "title": "Пакетбот",
+  "wiki": [
+   "Пакетбот"
+  ],
+  "stems": [
+   "пакетбот"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ],
+  "commons": []
+ },
+ {
+  "id": "thaler",
+  "title": "Талер",
+  "wiki": [
+   "Талер"
+  ],
+  "stems": [
+   "талер"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ],
+  "commons": [
+   "Reichsthaler 1780 coin",
+   "Konventionstaler 1790"
+  ]
+ },
+ {
+  "id": "louis",
+  "title": "Луидор",
+  "wiki": [
+   "Луидор"
+  ],
+  "stems": [
+   "луидор"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ],
+  "commons": [
+   "louis d'or Louis XVI 1786"
+  ]
+ },
+ {
+  "id": "guinea",
+  "title": "Гинея",
+  "wiki": [
+   "Гинея"
+  ],
+  "stems": [
+   "(^|[^а-яё])гине(й|и|ю|я|ями|ях)([^а-яё]|$)"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ],
+  "commons": [
+   "guinea coin George III 1789"
+  ]
+ },
+ {
+  "id": "narty",
+  "title": "Нарты",
+  "wiki": [
+   "Нарты"
+  ],
+  "stems": [
+   "(^|[^а-яё])нарт"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "yurt",
+  "title": "Юрта",
+  "wiki": [
+   "Юрта"
+  ],
+  "stems": [
+   "(^|[^а-яё])юрт"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": []
+ },
+ {
+  "id": "torosy",
+  "title": "Торосы",
+  "wiki": [
+   "Торосы"
+  ],
+  "stems": [
+   "(^|[^а-яё])торос"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ],
+  "commons": [
+   "pressure ridge sea ice"
+  ]
+ }
+]

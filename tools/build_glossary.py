@@ -5,6 +5,16 @@
 import json, os, re, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def who(a):
+    """Commons and museum author fields carry biographies ('Hovhannes Aivazovsky (1817 - 1900) – painter ...'): keep the name."""
+    a = re.sub(r"^(\{\{|\[|Creator |Print made by: |Photo by )+|\}\}$|\]", "", (a or "").strip())
+    a = re.split(r"\s+Printed by|, \d{4}|\. Painting|: \* ", a)[0]
+    a = re.split(r"\s*\(|\s+–\s+|\s+-\s+painter|;\s*", a or "")[0].strip()
+    return (a[:60] or "автор неизвестен")
+
+
 src = f"{ROOT}/crawl/out/glossary.jsonl"
 out, dropped, noimg = [], 0, 0
 for line in (open(src, encoding="utf-8") if os.path.exists(src) else []):
@@ -22,6 +32,10 @@ for line in (open(src, encoding="utf-8") if os.path.exists(src) else []):
         dropped += 1; continue
     t = {k: r.get(k) for k in ("id", "title", "text_ru", "source_url", "source_title", "quote")}
     t["stems"] = stems
+    if r.get("journeys"):
+        t["journeys"] = r["journeys"]
+    if r.get("book_example"):
+        t["book_example"] = r["book_example"]
     o = r.get("origin") or {}
     if o.get("word") and o.get("lang") and o.get("source_url") and "wikidata.org" not in o["source_url"]:
         t["origin"] = {k: o.get(k) for k in ("lang", "word", "meaning", "source_url", "source_title", "quote")}
@@ -34,7 +48,7 @@ for line in (open(src, encoding="utf-8") if os.path.exists(src) else []):
     if m and im.get("license") and im.get("author"):
         name = urllib.parse.unquote(m.group(1)).split(":", 1)[1]
         t["image"] = {"src": "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name) + "?width=640",
-                      "page": im["page"], "title": im.get("title"), "author": im["author"], "year": im.get("year"), "licence": im["license"]}
+                      "page": im["page"], "title": im.get("title"), "author": who(im["author"]), "year": im.get("year"), "licence": im["license"]}
     else:
         noimg += 1
     out.append(t)
@@ -45,13 +59,13 @@ def pic(im):
     m = re.search(r"commons\.wikimedia\.org/wiki/(File(?::|%3A)[^?#]+)", im.get("page") or "")
     if not m and im.get("src") and OPEN.match(im.get("page") or "") and OPEN.match(im["src"]) and im.get("license") and im.get("author"):
         # open-access museum (CC0): the file is served by the museum itself
-        return {"src": im["src"], "page": im["page"], "title": im.get("title"), "author": im["author"], "year": im.get("year"),
+        return {"src": im["src"], "page": im["page"], "title": im.get("title"), "author": who(im["author"]), "year": im.get("year"),
                 "licence": im["license"], "source": im.get("source")}
     if not (m and im.get("license") and im.get("author")):
         return None
     name = urllib.parse.unquote(m.group(1)).split(":", 1)[1]
     return {"src": "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name) + "?width=640",
-            "page": im["page"], "title": im.get("title"), "author": im["author"], "year": im.get("year"), "licence": im["license"]}
+            "page": im["page"], "title": im.get("title"), "author": who(im["author"]), "year": im.get("year"), "licence": im["license"]}
 # scene themes (crawl/out/scene-images.jsonl): no definition, several period pictures for the events of the way
 sc = f"{ROOT}/crawl/out/scene-images.jsonl"
 ns = ni = 0

@@ -1,5 +1,5 @@
 """Candidates for pictures from open-access museum collections with free APIs and no key, all CC0:
-Art Institute of Chicago, Cleveland Museum of Art, The Met.
+Art Institute of Chicago, Cleveland Museum of Art, The Met; and Europeana (key EUROPEANA_API_KEY in the environment).
 
   py -3 -I -X utf8 tools/museum_find.py <queries.json> <out.jsonl> [per_query]
 
@@ -7,7 +7,7 @@ queries.json: {"<theme id>": ["english search words", ...], ...}
 out.jsonl:    one line per candidate {"theme", "query", "source", "page", "file_url", "title", "author", "date", "license"}
 Only public-domain / CC0 objects with an image are kept. The list is a proposal: the next step picks from it.
 """
-import json, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.parse, urllib.request
 
 UA = {"User-Agent": "text-archive/0.1", "AIC-User-Agent": "text-archive/0.1"}
 
@@ -61,6 +61,27 @@ def met(q, n):
                 return
 
 
+def europeana(q, n):
+    key = os.environ.get("EUROPEANA_API_KEY")  # from «Ключи» (ai-stack .env), passed in the environment, never written down
+    if not key:
+        return
+    d = get("https://api.europeana.eu/record/v2/search.json?" + urllib.parse.urlencode(
+        {"wskey": key, "query": q, "reusability": "open", "media": "true", "qf": "TYPE:IMAGE", "rows": n * 2, "profile": "rich"}))
+    k = 0
+    for a in d.get("items") or []:
+        rights = (a.get("rights") or [""])[0]
+        img = (a.get("edmIsShownBy") or [None])[0]
+        if not img or not re.search(r"publicdomain|/by/|/by-sa/|/zero/", rights):
+            continue
+        lic = "Public domain" if "publicdomain" in rights or "/zero/" in rights else ("CC BY-SA" if "by-sa" in rights else "CC BY")
+        yield {"source": "Europeana · " + ((a.get("dataProvider") or [""])[0]), "page": a.get("guid"), "file_url": img,
+               "title": (a.get("title") or [""])[0], "author": (a.get("dcCreator") or ["автор неизвестен"])[0],
+               "date": str((a.get("year") or [""])[0]), "license": lic, "rights_url": rights}
+        k += 1
+        if k >= n:
+            return
+
+
 def main():
     qs = json.load(open(sys.argv[1], encoding="utf-8"))
     per = int(sys.argv[3]) if len(sys.argv) > 3 else 4
@@ -73,7 +94,8 @@ def main():
     out = open(sys.argv[2], "a", encoding="utf-8", newline="\n")
     for theme, queries in qs.items():
         for q in queries:
-            for name, fn in (("aic", aic), ("cma", cma), ("met", met)):
+            srcs = [x for x in os.environ.get("MUSEUMS", "aic,cma,met,europeana").split(",")]
+            for name, fn in [(k, v) for k, v in (("aic", aic), ("cma", cma), ("met", met), ("europeana", europeana)) if k in srcs]:
                 if (theme, q, name) in seen:
                     continue
                 got = 0

@@ -1,0 +1,12 @@
+{
+ "kibitka": ["kibitka", "кибитка", "Russian sledge travel", "tarantass", "тарантас"],
+ "post-coach": ["Postkutsche", "diligence", "stagecoach", "mail coach", "Reisewagen"],
+ "inn": ["Wirtshaus Reisende", "auberge", "herberg", "coaching inn", "трактир"],
+ "post-station": ["Poststation", "relais de poste", "Pferdewechsel", "почтовая станция"],
+ "russian-road": ["ямщик", "тройка", "Russian post road", "verst post"],
+ "siberia": ["Yakutsk", "Якутск", "Lena river", "Ayan", "Аян", "Yakut yurt", "Siberia travel 19th century"],
+ "rac": ["Russian-American Company", "Российско-американская компания", "Sitka 1860", "Novo-Arkhangelsk"],
+ "ships": ["fregat Pallada", "Russian frigate 1850", "schooner 1850", "corvette 1850", "Russian navy 1853"],
+ "cabin": ["ship cabin interior 19th century", "kajuit schip"],
+ "sea": ["storm zee schip", "schip in storm", "becalmed ship", "whaling ship", "walvisvangst", "junk China 1850", "Nagasaki 1853"]
+}

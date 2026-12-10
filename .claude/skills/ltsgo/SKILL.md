@@ -107,9 +107,16 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   ключа) -> кандидаты `crawl/out/commons/*.jsonl` -> отбор по описанию в `tools/pick_scene_images.py` (номер кандидата + подпись) ->
   `crawl/out/scene-images.jsonl` -> `tools/build_glossary.py` -> `proto/map/data/glossary.json`. Тема может быть ограничена книгой (`journeys`).
   Картинка в событии стоит в тексте с обтеканием, клик — крупно. Однотипные отрывки перехода сводятся в одно событие.
-  Словаря понятий пока нет (агенты зависли); фото мест: принят `crawl/out/city-media/photos-pallada.jsonl` (13 снимков островов).
-- **Ключи музеев:** на «Ключах» (ops) ключей Europeana / Rijksmuseum / Smithsonian нет; есть Pexels и Unsplash — проекта ai-stack, без слова
-  владельца не брать.
+  Фото мест: принят `crawl/out/city-media/photos-pallada.jsonl` (13 снимков островов).
+- **Словарь понятий (10.12, на сайте):** 44 понятия (рифы, штиль, оверштаг, лоцман, шканцы, вёрсты, подорожная, кибитка, луидор, нарты...).
+  Список с основами слов и книгами — `crawl/glossary-terms.json`; `tools/glossary_fetch.py` берёт вводку статьи Википедии, её картинку
+  с Викисклада и предложения книг -> `crawl/out/glossary-raw.jsonl`; объяснения написаны в `tools/glossary_compose.py` (предложение редактору)
+  -> `crawl/out/glossary.jsonl` (цитата — первое предложение статьи дословно; «откуда слово» — только если статья его называет) ->
+  `tools/build_glossary.py`. Список морских слов из послесловия к «Палладе» ещё не привязан.
+- **Europeana:** ключ `EUROPEANA_API_KEY` есть на «Ключах» (ai-stack, заведён 10.12); `museum_find.py` берёт его из окружения
+  (`MUSEUMS=europeana`), найдено 128 кандидатов (`crawl/out/commons/europeana.jsonl`), ещё не отобраны. В `/opt/onpoint/site/.env` есть
+  `HARWARD_ART_API` (Harvard Art Museums) — не подключён: у Гарварда картинки не CC0, лицензию смотреть по объекту.
+- **Ключи картинок:** Europeana — на «Ключах» (см. выше); Pexels и Unsplash — проекта ai-stack, без слова владельца не брать.
 
 ## Как проверить и выложить
 Рецепт построения карты по книге — global skill `book-route-map` (источники -> точки -> участки суши/моря/реки -> люди -> города эпохи);
