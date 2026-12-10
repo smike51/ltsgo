@@ -327,8 +327,13 @@ function setT(t, fromPlay) {
 }
 
 function zoomFor(i) {
-  const s = st.segs, d = Math.max(s[i - 1]?.km || 0, s[i]?.km || 0) || 100;
-  return Math.max(2.2, Math.min(8.5, 9.5 - Math.log2(Math.max(d, 10) / 12)));
+  // close to the place: scaled by the shorter neighbouring leg, never farther than a region
+  const s = st.segs, d = Math.min(s[i - 1]?.km || 1e9, s[i]?.km || 1e9);
+  return Math.max(5.6, Math.min(9, 11 - Math.log2(Math.max(d < 1e9 ? d : 100, 10) / 12)));
+}
+function zoomLeg(i) {  // on the way: pull back only on long legs, and not far
+  const km = st.segs[i]?.km || 0;
+  return Math.max(4.2, 9.3 - Math.log2(Math.max(km, 20) / 45));
 }
 function flyToStop(i) {
   const s = st.j.stops[i];
@@ -345,7 +350,7 @@ function along(seg, f) {  // the point at the share f of the leg's length, and w
 function followCam(snap) {  // while playing the camera glides after the traveller instead of jumping from stop to stop
   if (!$('l-follow').checked || !st.me) return;
   const n = st.j.stops.length - 1, i = Math.min(Math.floor(st.t + 1e-6), n), f = st.t - i, s = f * f * (3 - 2 * f);
-  const zt = zoomFor(i) + (zoomFor(Math.min(i + 1, n)) - zoomFor(i)) * s, c = map.getCenter(), a = snap || reduceMotion ? 1 : 0.07;
+  const z0 = zoomFor(i) + (zoomFor(Math.min(i + 1, n)) - zoomFor(i)) * s, zt = z0 - Math.max(0, z0 - zoomLeg(i)) * Math.sin(Math.PI * f), c = map.getCenter(), a = snap || reduceMotion ? 1 : 0.07;
   const dx = ((st.me[0] - c.lng + 540) % 360) - 180;
   map.jumpTo({center: [c.lng + dx * a, c.lat + (st.me[1] - c.lat) * a], zoom: map.getZoom() + (zt - map.getZoom()) * a * 0.6, padding: padding()});
 }
