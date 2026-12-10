@@ -3,6 +3,8 @@
 #   the previous stop and this one, picked by words of the road or the sea (storm, calm, wind, fog, horses, versts).
 #   Every excerpt is a verbatim run of whole sentences with its "§ chapter.paragraph"; nothing is written by a model.
 #   The place of a stop in the text is found by its own quotes, so a stop without a found quote gives no excerpts.
+#   Agents' proposals in crawl/out/legs/<journey>.jsonl come on top: "add" (para + verbatim text, checked against the
+#   paragraph, else thrown out) and "drop" (a program pick that is not about the way). A leg with proposals shows only them.
 # Usage: python -I -X utf8 tools/enrich_legs.py
 import json, os, re
 
@@ -56,10 +58,31 @@ def enrich():
             hit = [n for n, par in enumerate(P[seq][1], 1) if par and any(q and q in par for q in qs)]
             return (seq, min(hit), max(hit)) if hit else None
 
+        prop, bad = {}, 0
+        pf = f"{ROOT}/crawl/out/legs/{jkey}.jsonl"
+        for line in (open(pf, encoding="utf-8") if os.path.exists(pf) else []):
+            if not line.strip(): continue
+            r = json.loads(line); i = r.get("to_index")
+            m = re.match(r"§ (\d+)\.(\d+)$", r.get("para") or "")
+            if not (isinstance(i, int) and 0 < i < len(D["stops"]) and D["stops"][i]["key"] == r.get("to_key") and m):
+                bad += 1; continue
+            seq, n = int(m.group(1)), int(m.group(2))
+            if r.get("action") == "add":
+                t = norm(r.get("text"))
+                if seq in P and 0 < n <= len(P[seq][1]) and t and t in P[seq][1][n - 1] and len(t) <= MAX_LEN + 80:
+                    prop.setdefault(i, {"add": [], "drop": set()})["add"].append((seq, n, t, r.get("why")))
+                else: bad += 1
+            elif r.get("action") == "drop":
+                prop.setdefault(i, {"add": [], "drop": set()})["drop"].add(r["para"])
         A = [anchor(s) for s in D["stops"]]
         n_legs = n_ex = 0
+        if bad: print(jkey, "proposals thrown out (key, paragraph or text does not match):", bad)
         for i, s in enumerate(D["stops"]):
             s.pop("on_way", None)
+            pr = prop.get(i)
+            if pr and pr["add"]:
+                s["on_way"] = [{"text": t, "para": f"§ {q}.{n}", "heading": P[q][0], "why": w, "by": "agent"} for q, n, t, w in sorted(pr["add"])]
+                n_legs += 1; n_ex += len(s["on_way"]); continue
             if i == 0 or not A[i - 1] or not A[i]:
                 continue
             (s0, _, hi), (s1, lo, _) = A[i - 1], A[i]
@@ -80,8 +103,10 @@ def enrich():
             pick = sorted(k for _, k in best)
             if not pick:
                 continue
-            s["on_way"] = [{"text": excerpt(cand[k][2]), "para": f"§ {cand[k][0]}.{cand[k][1]}", "heading": P[cand[k][0]][0]} for k in pick]
-            n_legs += 1; n_ex += len(pick)
+            ow = [{"text": excerpt(cand[k][2]), "para": f"§ {cand[k][0]}.{cand[k][1]}", "heading": P[cand[k][0]][0]} for k in pick]
+            ow = [e for e in ow if not (pr and e["para"] in pr["drop"])]
+            if ow:
+                s["on_way"] = ow; n_legs += 1; n_ex += len(ow)
         json.dump(D, open(path, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
         print(jkey, "stops with a place in the text", sum(bool(a) for a in A), "of", len(A), "| legs with excerpts", n_legs, "| excerpts", n_ex)
 

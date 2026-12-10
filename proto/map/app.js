@@ -417,8 +417,8 @@ function renderStop(i) {
   $('s-letter').textContent = s.heading ? `Глава: ${s.heading}` : '';
 
   const hero = $('s-hero'), hk = s.media.findIndex(m => m.era !== 'now'), hm = s.media[hk < 0 ? 0 : hk];
-  hero.replaceChildren(); hero.hidden = !hm;
-  if (hm) {  // the place as it looked then, right under the name
+  hero.replaceChildren(); hero.hidden = true;  // pictures in the panel are small tiles only; they open large over the map
+  if (false) {  // the place as it looked then, right under the name
     const b = el('button', {type: 'button', title: 'Развернуть на месте карты'}), img = el('img', {src: hm.src, alt: hm.title || s.name});
     img.onerror = () => { hero.hidden = true; };
     b.append(img); b.onclick = () => showImage(i, Math.max(hk, 0));
@@ -483,7 +483,7 @@ function renderStop(i) {
     const fig = el('figure'), a = el('button', {type: 'button', title: 'Развернуть на месте карты'});
     const img = el('img', {src: m.src, alt: m.title || s.name, loading: 'lazy'});
     img.onerror = () => fig.remove();
-    a.append(img); a.onclick = () => showImage(i, k);
+    a.append(img); fig.onclick = () => showImage(i, k);
     const cap = el('figcaption');
     if (m.title) cap.append(el('i', {}, m.title));
     cap.append(el('b', {}, [m.author, m.year].filter(Boolean).join(', ') || 'автор не указан'), ` · ${m.licence}`);

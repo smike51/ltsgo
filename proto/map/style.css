@@ -248,3 +248,12 @@ a.home{color:var(--ink);font-weight:600}
 .legnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
 .legnav button{font:500 .8rem var(--f-body);padding:6px 10px;border:1px solid var(--line);background:var(--paper);cursor:pointer}
 .legnav button:hover{border-color:var(--gold)}
+
+/* v29: pictures in the panel are tiles the size of a participant card */
+.media{grid-template-columns:1fr;gap:6px}
+.media figure{flex-direction:row;align-items:center;gap:10px;border:1px solid var(--line);padding:6px 8px;cursor:zoom-in}
+.media figure:hover{border-color:var(--ink)}
+.media button{flex:none}
+.media img{width:56px;height:48px;aspect-ratio:auto;padding:2px}
+.media figcaption{font-size:.68rem}
+.media figcaption i{font:500 .85rem/1.25 var(--f-body)}
