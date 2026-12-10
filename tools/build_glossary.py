@@ -38,6 +38,34 @@ for line in (open(src, encoding="utf-8") if os.path.exists(src) else []):
     else:
         noimg += 1
     out.append(t)
+def pic(im):
+    m = re.search(r"commons\.wikimedia\.org/wiki/(File(?::|%3A)[^?#]+)", im.get("page") or "")
+    if not (m and im.get("license") and im.get("author")):
+        return None
+    name = urllib.parse.unquote(m.group(1)).split(":", 1)[1]
+    return {"src": "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name) + "?width=640",
+            "page": im["page"], "title": im.get("title"), "author": im["author"], "year": im.get("year"), "licence": im["license"]}
+# scene themes (crawl/out/scene-images.jsonl): no definition, several period pictures for the events of the way
+sc = f"{ROOT}/crawl/out/scene-images.jsonl"
+ns = ni = 0
+for line in (open(sc, encoding="utf-8") if os.path.exists(sc) else []):
+    if not line.strip():
+        continue
+    r = json.loads(line)
+    stems = []
+    for s in r.get("stems") or []:
+        try:
+            re.compile(s); stems.append(s)
+        except re.error:
+            pass
+    ims, seen = [], set()
+    for im in r.get("images") or []:
+        p = pic(im)
+        if p and p["page"] not in seen:
+            seen.add(p["page"]); ims.append(p)
+    if r.get("id") and stems and ims:
+        out.append({"id": "scene:" + r["id"], "title": r.get("title"), "stems": stems, "scene": True, "images": ims}); ns += 1; ni += len(ims)
+print("scene themes", ns, "| pictures", ni)
 os.makedirs(f"{ROOT}/proto/map/data", exist_ok=True)
 json.dump(out, open(f"{ROOT}/proto/map/data/glossary.json", "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
 print("terms", len(out), "| without picture", noimg, "| thrown out", dropped)

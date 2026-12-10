@@ -399,7 +399,7 @@ function renderLeg(k) {  // k = index of the stop the leg arrives at; null = bac
   const ex = b.on_way || [];
   if (ex.length) {
     box.append(el('span', {class: 'eyebrow'}, 'Что было в пути — по книге'));
-    ex.forEach(e => { const q = el('blockquote', {}, dash(e.text)); const ev = legEvents(k).find(x => x.para === e.para && x.text === e.text); if (ev) { q.style.cursor = 'pointer'; q.title = 'Что произошло'; q.onclick = () => showEventPage(ev); if (ev.title !== 'В пути') q.prepend(el('b', {class: 'evt'}, ev.title)); } q.append(el('cite', {}, [e.para, e.heading].filter(Boolean).join(' · '))); box.append(q); });
+    ex.forEach(e => { const q = el('blockquote', {}, dash(e.text)); const ev = legEvents(k).find(x => (x.parts || [x]).some(y => y.para === e.para && y.text === e.text)); if (ev) { q.style.cursor = 'pointer'; q.title = 'Что произошло'; q.onclick = () => showEventPage(ev); const t = e.why ? e.why[0].toUpperCase() + e.why.slice(1) : ev.title; if (t !== 'В пути') q.prepend(el('b', {class: 'evt'}, t)); } q.append(el('cite', {}, [e.para, e.heading].filter(Boolean).join(' · '))); box.append(q); });
     box.append(el('p', {class: 'note'}, 'Отрывки подобраны программой из текста книги между двумя стоянками, дословно; редактор их ещё не смотрел.'));
   } else box.append(el('p', {class: 'note'}, 'В книге этот переход отдельно не описан или отрывки ещё не подобраны.'));
   const wps = (st.j.waypoints || []).map((w, n) => ({...w, k: n})).filter(w => w.after === k - 1);
@@ -807,23 +807,39 @@ function legEvents(k) {  // k = index of the stop the leg arrives at
     seg.coords.forEach((c, m) => { const d = (c[0] - w.lon) ** 2 + (c[1] - w.lat) ** 2; if (d < bd) { bd = d; best = m; } });
     out.push({f: seg.cum[best] / (seg.km || 1), title: wpHead(w), text: w.quote, para: `глава ${w.passage}`, wp: n});
   });
-  const ow = b.on_way || [];
-  ow.forEach((e, n) => out.push({f: (n + 1) / (ow.length + 1), approx: true, title: e.why, text: e.text, para: e.para, heading: e.heading}));
+  // passages of one kind on the same leg (two about the same hurricane) make one event with several passages
+  const kind = e => { const m = /^([^:—]{3,40})[:—]/.exec(e.why || ''); if (m) return m[1].trim().toLowerCase();
+    const t = (st.gloss || []).find(g => g.scene && g.re.test(`${e.why || ''} ${e.text}`)); return t ? t.id : null; };
+  const groups = [];
+  (b.on_way || []).forEach(e => {
+    const kd = kind(e), g = kd && groups.find(x => x.kd === kd), part = {title: e.why, text: e.text, para: e.para, heading: e.heading};
+    if (g) g.parts.push(part); else groups.push({kd, parts: [part]});
+  });
+  groups.forEach((g, n) => {
+    const p0 = g.parts[0], many = g.parts.length > 1, m = many && /^([^:—]{3,40})[:—]/.exec(p0.title || '');
+    out.push({f: (n + 1) / (groups.length + 1), approx: true, title: m ? m[1].trim() : p0.title, text: p0.text, para: p0.para, heading: p0.heading,
+              parts: g.parts, all: g.parts.map(x => `${x.title || ''} ${x.text}`).join(' ')});
+  });
   out.sort((x, y) => x.f - y.f);
   out.forEach((e, n) => {
     e.f = Math.max(0.06, Math.min(0.94, e.f)); if (n && e.f < out[n - 1].f + 0.04) e.f = Math.min(0.96, out[n - 1].f + 0.04);
-    e.terms = (st.gloss || []).filter(t => t.re.test(e.text));
+    const hit = (st.gloss || []).filter(t => t.re.test(e.all || `${e.title || ''} ${e.text}`));
+    e.terms = hit.filter(t => !t.scene);
     e.title = e.title ? e.title[0].toUpperCase() + e.title.slice(1) : e.terms[0]?.title || 'В пути';
     e.k = k; e.n = n;
+    // pictures of the scene first, then of the terms; neighbouring events start from different pictures
+    const seen = new Set(), sc = hit.filter(t => t.scene).flatMap(t => t.images), rot = sc.length ? (k * 7 + n) % sc.length : 0;
+    e.imgs = [...sc.slice(rot), ...sc.slice(0, rot), ...e.terms.flatMap(t => t.images)].filter(m => !seen.has(m.page) && seen.add(m.page));
   });
   return st.ev[k] = out;
 }
 let evPopup = null;
 function showEvent(e, paused) {
-  const evs = legEvents(e.k), d = el('div', {class: 'wp-pop ev'}), im = e.terms.find(t => t.image)?.image;
+  const evs = legEvents(e.k), d = el('div', {class: 'wp-pop ev'}), im = e.imgs[0];
   d.append(el('b', {}, `Событие в пути · ${e.n + 1} из ${evs.length}`));
   if (im) { const g = el('img', {src: im.src, alt: im.title || ''}); g.onerror = () => g.remove(); d.append(g); }
   d.append(el('strong', {}, e.title), el('q', {}, e.text.length > 190 ? e.text.slice(0, e.text.lastIndexOf(' ', 180)) + '…' : e.text));
+  if (e.parts?.length > 1) d.append(el('small', {}, `Отрывков книги об этом: ${e.parts.length}`));
   if (e.terms.length) d.append(el('small', {}, 'Что это: ' + e.terms.map(t => t.title.toLowerCase()).join(', ')));
   const nav = el('div', {class: 'nav'}), more = el('button', {type: 'button'}, 'Что произошло'), go = el('button', {type: 'button'}, 'Дальше →');
   more.onclick = () => showEventPage(e); go.onclick = () => { closeStage(); startPlay(); };
@@ -833,23 +849,51 @@ function showEvent(e, paused) {
   evPopup = new maplibregl.Popup({closeButton: true, closeOnClick: false, maxWidth: '280px', offset: 26, className: 'ev-pop'}).setLngLat(st.me).setDOMContent(d).addTo(map);
   if (paused) { $('play').textContent = '▶ Дальше'; }
 }
+function inlinePic(list, k, back, cls) {  // a small picture set into the text; the text flows around it, a click enlarges
+  const m = list[k], f = el('figure', {class: 'inpic ' + (cls || '')}), b = el('button', {type: 'button', title: 'Увеличить'});
+  const g = el('img', {src: m.src, alt: m.title || '', loading: 'lazy'}); g.onerror = () => f.remove();
+  b.append(g); b.onclick = () => showPics(list, k, back);
+  f.append(b, el('figcaption', {}, [m.title, m.author, m.year].filter(Boolean).join(' · ')));
+  return f;
+}
+function showPics(list, k, back) {
+  const m = list[k], n = list.length, box = el('div', {class: 'pic'}), im = el('div', {class: 'im'}), cap = el('div', {class: 'cap'});
+  im.append(el('img', {src: m.src.replace('width=640', 'width=1280'), alt: m.title || ''}));
+  cap.append(el('h4', {}, m.title || ''), el('div', {class: 'meta2'}, [m.author || 'автор не указан', m.year, m.licence].filter(Boolean).join(' · ')));
+  const src = el('p'); src.append(el('a', {href: m.page, target: '_blank', rel: 'noopener'}, 'Источник изображения')); cap.append(src);
+  const nav = el('div', {class: 'nav'}), bk = el('button', {type: 'button'}, '← К событию'); bk.onclick = back; nav.append(bk);
+  if (n > 1) {
+    const a = el('button', {type: 'button'}, '← Предыдущее'), b = el('button', {type: 'button'}, 'Следующее →');
+    a.onclick = () => showPics(list, (k + n - 1) % n, back); b.onclick = () => showPics(list, (k + 1) % n, back);
+    nav.append(a, el('span', {class: 'meta2'}, `${k + 1} из ${n}`), b);
+  }
+  cap.append(nav); box.append(im, cap);
+  const until = st.until; openStage('Изображение', box); st.until = until;
+}
 function showEventPage(e) {
-  const a = st.j.stops[e.k - 1], b = st.j.stops[e.k], box = el('div', {class: 'pg evpg'}), until = st.until;
+  const a = st.j.stops[e.k - 1], b = st.j.stops[e.k], box = el('div', {class: 'pg evpg'}), until = st.until, back = () => showEventPage(e);
   box.append(el('h1', {}, e.title), el('p', {class: 'sub'}, `В пути: ${a.name_then || a.name} → ${b.name_then || b.name}` + (e.approx ? ' · место на линии условное' : '')));
-  const q = el('blockquote', {}, `«${dash(e.text)}»`); q.append(el('cite', {}, [e.para, e.heading].filter(Boolean).join(' · '))); box.append(q);
-  e.terms.forEach(t => {
-    box.append(el('h3', {}, t.title));
-    if (t.image) {
-      const f = el('figure', {class: 'evfig'}), g = el('img', {src: t.image.src, alt: t.image.title || t.title}); g.onerror = () => f.remove();
-      const c = el('figcaption', {}, [t.image.title, t.image.author, t.image.year, t.image.licence].filter(Boolean).join(' · ') + ' · ');
-      c.append(el('a', {href: t.image.page, target: '_blank', rel: 'noopener'}, 'источник')); f.append(g, c); box.append(f);
-    }
-    paras(t.text_ru).forEach(h => box.insertAdjacentHTML('beforeend', h));
-    if (t.origin) { const o = el('p'); o.append(el('b', {}, 'Откуда слово: '), `${t.origin.lang} ${t.origin.word}${t.origin.meaning ? ` — ${t.origin.meaning}` : ''} · `, el('a', {href: t.origin.source_url, target: '_blank', rel: 'noopener'}, t.origin.source_title || 'источник')); box.append(o); }
-    if (t.book_glossary) { const g = el('p'); g.append(el('b', {}, 'В списке морских слов при книге: '), `«${t.book_glossary.quote}» `, el('cite', {}, [t.book_glossary.by, t.book_glossary.edition].filter(Boolean).join(', '))); box.append(g); }
-    const s = el('p', {class: 'sub'}); s.append('Источник: ', el('a', {href: t.source_url, target: '_blank', rel: 'noopener'}, t.source_title || 'ссылка'), ` — «${t.quote}»`); box.append(s);
+  const parts = e.parts || [e]; let used = 0;
+  parts.forEach((x, n) => {  // each passage gets its own picture set into the text while there are pictures
+    if (parts.length > 1 && x.title) box.append(el('h4', {class: 'evh'}, x.title[0].toUpperCase() + x.title.slice(1)));
+    const q = el('blockquote');
+    if (n < e.imgs.length) { q.append(inlinePic(e.imgs, n, back, n % 2 ? 'left' : '')); used = n + 1; }
+    q.append(`«${dash(x.text)}»`, el('cite', {}, [x.para, x.heading].filter(Boolean).join(' · '))); box.append(q);
   });
-  if (e.terms.length) box.append(el('p', {class: 'sub'}, 'Объяснения собраны по открытым источникам, редактор ещё не утвердил.'));
+  if (e.imgs.length > used) {
+    const row = el('div', {class: 'inrow'}); e.imgs.slice(used, used + 6).forEach((_, n) => row.append(inlinePic(e.imgs, used + n, back, 'sm'))); box.append(row);
+  }
+  e.terms.forEach(t => {
+    const sec = el('div', {class: 'term'}); sec.append(el('h3', {}, t.title));
+    const k = e.imgs.findIndex(m => m.page === t.images[0]?.page);
+    if (k > 0) sec.append(inlinePic(e.imgs, k, back));
+    paras(t.text_ru).forEach(h => sec.insertAdjacentHTML('beforeend', h));
+    if (t.origin) { const o = el('p'); o.append(el('b', {}, 'Откуда слово: '), `${t.origin.lang} ${t.origin.word}${t.origin.meaning ? ` — ${t.origin.meaning}` : ''} · `, el('a', {href: t.origin.source_url, target: '_blank', rel: 'noopener'}, t.origin.source_title || 'источник')); sec.append(o); }
+    if (t.book_glossary) { const g = el('p'); g.append(el('b', {}, 'В списке морских слов при книге: '), `«${t.book_glossary.quote}» `, el('cite', {}, [t.book_glossary.by, t.book_glossary.edition].filter(Boolean).join(', '))); sec.append(g); }
+    const s = el('p', {class: 'sub'}); s.append('Источник: ', el('a', {href: t.source_url, target: '_blank', rel: 'noopener'}, t.source_title || 'ссылка'), ` — «${t.quote}»`); sec.append(s);
+    box.append(sec);
+  });
+  if (e.terms.length || e.imgs.length) box.append(el('p', {class: 'sub clr'}, 'Картинки и объяснения подобраны по открытым источникам к теме события; это не изображения самого плавания. Редактор ещё не утвердил.'));
   if (e.wp != null) { const w = el('button', {type: 'button', class: 'where'}, 'Показать точку на карте'); w.onclick = () => showWp(e.wp, true); box.append(w); }
   const go = el('button', {type: 'button', class: 'where'}, 'Дальше по маршруту →'); go.onclick = () => { closeStage(); startPlay(); }; box.append(go);
   openStage('Событие в пути', box); st.until = until;
@@ -978,7 +1022,7 @@ map.on('dragstart', e => { if (st.playing && e.originalEvent) $('l-follow').chec
 
 map.once('style.load', async () => {
   st.index = await fetch('data/index.json', {cache: 'no-cache'}).then(r => r.json());
-  st.gloss = (await fetch('data/glossary.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => [])).map(t => ({...t, re: new RegExp(t.stems.join('|'), 'i')}));
+  st.gloss = (await fetch('data/glossary.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => [])).map(t => ({...t, re: new RegExp(t.stems.join('|'), 'i'), images: t.images || (t.image ? [t.image] : [])}));
   st.wiki = await fetch('data/wiki.json').then(r => r.json()).catch(() => ({}));  // Q -> best Wikipedia article (tools/wiki_links.py)
   st.people = {};  // own pages of participants; a second key of the same person points to the same page
   for (const p of await fetch('data/people/index.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => []))
