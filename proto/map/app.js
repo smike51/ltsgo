@@ -340,6 +340,7 @@ function setT(t, fromPlay) {
     markList(i);
     if ($('l-follow').checked && !fromPlay) flyToStop(i);
     history.replaceState(null, '', `${location.pathname}${location.search}#${st.j.journey}/${i}`);
+    try { localStorage.setItem('ltsgo:stop:' + st.j.journey, i); } catch (e) {}  // where the reader stopped
   }
 }
 
@@ -1229,5 +1230,8 @@ map.once('style.load', async () => {
   // the book comes from the link (#journey/stop), else from the address (/<slug>/), else the first one
   const slug = location.pathname.split('/').filter(Boolean).pop();
   const key = st.index.some(x => x.journey === hk) ? hk : (st.index.find(x => x.slug === slug) || st.index[0]).journey;
-  openJourney(key, +hs || 0, hs == null || hs === '');  // a book chosen without a stop opens on its title page
+  // a book chosen without a stop: back where the reader stopped last time, else its title page
+  let saved = null; try { saved = localStorage.getItem('ltsgo:stop:' + key); } catch (e) {}
+  if ((hs == null || hs === '') && +saved > 0) openJourney(key, +saved);
+  else openJourney(key, +hs || 0, hs == null || hs === '');
 });
