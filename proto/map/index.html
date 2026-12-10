@@ -6,7 +6,7 @@
 <title>LTSGO · карта путешествия (прототип)</title>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=26">
+<link rel="stylesheet" href="style.css?v=28">
 </head>
 <body>
 <div id="map" aria-label="Карта путешествия"></div>
@@ -20,7 +20,8 @@
     <button class="ghost alldocs" id="b-docs" type="button" hidden>Документы экспедиции</button>
   </div>
 
-  <article class="stop" aria-live="polite">
+  <article class="stop onway" id="leg" hidden></article>
+  <article class="stop" id="stop" aria-live="polite">
     <span class="eyebrow" id="s-n">Остановка</span>
     <h2 id="s-name">—</h2>
     <div class="dates mono"><span id="s-jul">—</span><span id="s-greg"></span></div>
@@ -93,6 +94,6 @@
 </div>
 
 <script src="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.js"></script>
-<script src="app.js?v=27"></script>
+<script src="app.js?v=28"></script>
 </body>
 </html>

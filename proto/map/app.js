@@ -306,6 +306,8 @@ function setT(t, fromPlay) {
     ? {type: 'Feature', properties: {}, geometry: {type: 'LineString', coordinates: partial}}
     : {type: 'FeatureCollection', features: []});
   setMe(me, (st.segs[i] || st.segs[i - 1])?.tr, west);
+  const way = f > 0.02 && i < n ? i + 1 : null;  // between stops the panel tells what the book says about the way
+  if (way !== st.way) renderLeg(way);
   if (fromPlay) followCam(false);
 
   if (i !== st.cur) {
@@ -361,6 +363,34 @@ function el(tag, attrs = {}, text) {
   for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
   if (text != null) e.textContent = text;
   return e;
+}
+function legKm(km) { return km > 300 ? Math.round(km / 10) * 10 : Math.round(km); }
+function renderLeg(k) {  // k = index of the stop the leg arrives at; null = back to the stop
+  st.way = k;
+  const box = $('leg'); box.hidden = k == null; $('stop').hidden = k != null;
+  if (k == null) return;
+  const a = st.j.stops[k - 1], b = st.j.stops[k], seg = st.segs[k - 1], pa = parseDate(a.arrived), pb = parseDate(b.arrived);
+  box.replaceChildren(el('span', {class: 'eyebrow'}, `В пути · переход ${k} из ${st.j.stops.length - 1}`),
+    el('h2', {}, `${a.name_then || a.name} → ${b.name_then || b.name}`));
+  const dates = [pa && `из: ${fmt(pa)}`, pb && `прибытие: ${fmt(pb)}`].filter(Boolean).join(' · ');
+  if (dates) box.append(el('div', {class: 'dates mono'}, dates + (pa?.d || pb?.d ? ' (ст. ст.)' : '')));
+  box.append(el('div', {class: 'meta'}, [TR_RU[b.transport] || b.transport, `около ${legKm(seg.km)} км`, HOW[b.leg_how]].filter(Boolean).join(' · ')));
+  const ex = b.on_way || [];
+  if (ex.length) {
+    box.append(el('span', {class: 'eyebrow'}, 'Что было в пути — по книге'));
+    ex.forEach(e => { const q = el('blockquote', {}, dash(e.text)); q.append(el('cite', {}, [e.para, e.heading].filter(Boolean).join(' · '))); box.append(q); });
+    box.append(el('p', {class: 'note'}, 'Отрывки подобраны программой из текста книги между двумя стоянками, дословно; редактор их ещё не смотрел.'));
+  } else box.append(el('p', {class: 'note'}, 'В книге этот переход отдельно не описан или отрывки ещё не подобраны.'));
+  const wps = (st.j.waypoints || []).map((w, n) => ({...w, k: n})).filter(w => w.after === k - 1);
+  if (wps.length) {
+    const wy = el('div', {class: 'way'}); wy.append(el('span', {class: 'eyebrow'}, `Точки пути по тексту (${wps.length})`));
+    wps.forEach(w => { const x = el('button', {type: 'button'}); x.append(el('b', {}, wpHead(w)), el('q', {}, w.quote)); x.onclick = () => showWp(w.k, true); wy.append(x); });
+    box.append(wy);
+  }
+  const nav = el('div', {class: 'legnav'}), go = (t, f) => { const x = el('button', {type: 'button'}, t); x.onclick = f; nav.append(x); };
+  go(`← ${a.name}`, () => { stopPlay(); renderLeg(null); setT(k - 1, false); });
+  go(`${b.name} →`, () => { stopPlay(); renderLeg(null); setT(k, false); });
+  box.append(nav); box.scrollIntoView?.({block: 'nearest'});
 }
 function renderStop(i) {
   const s = st.j.stops[i], n = st.j.stops.length;
@@ -733,7 +763,9 @@ function showLeg(i, at) {  // i = index of the stop the leg arrives at
   go(`${b.name} →`, () => { stopPlay(); setT(i, false); });
   d.append(nav);
   legPopup?.remove();
+  if (!st.playing) renderLeg(i);  // the panel tells the leg while its card is open
   legPopup = new maplibregl.Popup({closeButton: true, maxWidth: '300px', offset: 10}).setLngLat(at).setDOMContent(d).addTo(map);
+  legPopup.on('close', () => { if (!st.playing && st.way != null && Number.isInteger(st.t)) renderLeg(null); });
 }
 map.on('click', 'route-hit', e => {
   if (map.queryRenderedFeatures(e.point, {layers: ['stop-dot', 'wp-dot']}).length) return;
@@ -748,7 +780,7 @@ function tick(ts) {
   const dt = Math.min(0.1, (ts - (st.last || ts)) / 1000) * st.speed; st.last = ts;
   const i = Math.floor(st.t), seg = st.segs[i], f = st.t - i;
   // ~2.5 s per short hop, up to ~9 s for an ocean crossing; the traveller starts and arrives gently
-  const dur = seg ? 2.4 + Math.min(6.5, 2.6 * Math.log10(1 + seg.km / 40)) : 1;
+  const dur = seg ? 2.4 + Math.min(6.5, 2.6 * Math.log10(1 + seg.km / 40)) + (st.j.stops[i + 1]?.on_way?.length ? 5 : 0) : 1;  // time to glance at the text of the way
   if (st.hold > 0) { st.hold -= dt; followCam(false); requestAnimationFrame(tick); return; } // linger at a stop
   let t = st.t + dt / dur * (0.3 + 1.4 * Math.sin(Math.PI * f));
   if (Math.floor(t) > i) { t = i + 1; st.hold = 1.5; }

@@ -239,3 +239,12 @@ a.home{color:var(--ink);font-weight:600}
 .pg button.where{all:unset;cursor:pointer;font:500 .68rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--route)}
 .pg button.where:hover{text-decoration:underline}
 .pg .men blockquote{font-size:1rem}
+
+/* v28: the panel between stops */
+.onway[hidden]{display:none}
+.onway{display:flex;flex-direction:column;gap:10px}
+.onway blockquote{font-size:1rem;border-left-color:#1F6577}
+.onway blockquote cite{display:block;font:400 .66rem/1.4 var(--f-mono);font-style:normal;color:var(--muted);margin-top:4px}
+.legnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.legnav button{font:500 .8rem var(--f-body);padding:6px 10px;border:1px solid var(--line);background:var(--paper);cursor:pointer}
+.legnav button:hover{border-color:var(--gold)}
