@@ -353,3 +353,22 @@ a.home{color:var(--ink);font-weight:600}
 .arrive .bar{position:sticky;bottom:0;display:block;height:3px;background:var(--gold);transform-origin:left;animation:arrbar linear forwards;margin:0 -16px}
 @keyframes arrbar{from{transform:scaleX(1)}to{transform:scaleX(0)}}
 @media (prefers-reduced-motion:reduce){.arrive .bar{animation:none}}
+/* old printed map in the stage: scrollable, zoomable sheet with the stop and the road on top */
+.pg.oldmap{max-width:none}
+.oldmap .om-wrap{position:relative;margin:10px 0 14px}
+.oldmap .om{height:min(68vh,640px);overflow:auto;border:1px solid var(--line,#d8cfbd);border-radius:6px;background:#efe6d2;cursor:grab;overscroll-behavior:contain}
+.oldmap .om.drag{cursor:grabbing}
+.oldmap .om-in{position:relative}
+.oldmap .om-in img{display:block;width:100%;height:100%;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.oldmap .om-in svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.oldmap svg .road{fill:none;stroke:#b3261e;stroke-width:3;stroke-dasharray:7 6;opacity:.75;vector-effect:non-scaling-stroke}
+.oldmap svg .done{fill:none;stroke:#b3261e;stroke-width:4;opacity:.95;vector-effect:non-scaling-stroke}
+.oldmap svg .stp{fill:#fff;stroke:#b3261e;stroke-width:2;vector-effect:non-scaling-stroke}
+.oldmap svg .cur{fill:#b3261e;stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke}
+.oldmap svg .ring{fill:none;stroke:#b3261e;stroke-width:3;vector-effect:non-scaling-stroke}
+.oldmap svg .lbl{font:600 46px Georgia,serif;fill:#7a1712;stroke:#fffaf0;stroke-width:10px;paint-order:stroke}
+.oldmap .om-z{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:4px}
+.oldmap .om-z button{width:34px;height:34px;font-size:20px;line-height:1;border:1px solid #bbb;border-radius:4px;background:#fffaf0;cursor:pointer}
+.oldmap .route{font-size:.9rem;line-height:1.8}
+.oldmap .route a{text-decoration:none;border-bottom:1px dotted #b3261e}
+.oldmap .route a.on{font-weight:700;border-bottom-style:solid}

@@ -163,6 +163,13 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - **PastVu (10.12, на сайте):** `tools/pastvu_find.py` (API без ключа, 730 кандидатов) -> отбор руками в `tools/pastvu_pick.py` (список PICK)
   -> копии `proto/map/img/pastvu/<cid>.jpg|webp` (часть файлов PastVu отдаёт как webp) и `crawl/out/city-media/pastvu.jsonl`, подпись
   «из открытых источников (pastvu.com)». Взято 62 снимка 1839–1900-х на 56 стоянок. Лимит медиа на стоянку в `enrich_stops.py` — 6.
+- **Старые карты (10.12, на сайте, app.js v49):** лист со стоянкой (красный круг) и дорогой книги поверх, масштаб и перетаскивание;
+  кнопка в «Карты и сцены стоянки» на всех стоянках от `from_stop` до `to_stop`, у `intro_stop` — ещё и в карточке прибытия.
+  Данные `kb/staging/<book>/oldmaps/<id>.json` (точки привязки `gcp` — кружки городов в пикселях оригинала) -> `py -3 -I -X utf8
+  tools/build_oldmaps.py` (полином 2-й степени + поправки по точкам) -> `proto/map/data/oldmaps.json`; веб-копия листа
+  `proto/map/img/oldmaps/` (4200 px, сжатие — PowerShell System.Drawing, PIL на машине Mike нет), оригинал `kb/staging/_shared/oldmaps/`.
+  Есть одна: «Карта земель Забайкальского казачьего войска…» 1858 (Аянский тракт Аян — Якутск — Иркутск), с drevlit.ru/mapsold.html.
+  Там же ещё листы для обеих книг (Азиатская Россия 1838/1859/1868, Европа и Россия XVIII в., Япония 1727) — не взяты.
 - **Лендинг (10.12, на сайте):** основной язык русский (текст в разметке, `<html lang="ru">`), английский — перевод `T.en` в `landing.js`,
   кнопка EN; на английском Карамзин не назван.
   Страница Гончарова — профиль `goncharov` (портрет — его кадр из группового снимка Левицкого 1856, PD, копия `data/people/img/goncharov.jpg`).

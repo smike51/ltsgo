@@ -482,7 +482,14 @@ function renderStop(i) {
   });
 
   const sc = $('s-scenes'), scenes = (st.scenes?.[st.j.journey || st.key]?.[s.key] || []).filter(x => x.passage == null || x.passage === s.passage);
-  sc.replaceChildren(); $('s-scenes-box').hidden = !scenes.length;
+  const oms = oldMapsAt(i);
+  sc.replaceChildren(); $('s-scenes-box').hidden = !scenes.length && !oms.length;
+  oms.forEach(m => {  // an old printed map of these parts: the stop and the road drawn on the sheet
+    const b = el('button', {type: 'button'});
+    b.append(el('b', {}, `${m.short}`), el('small', {}, `где здесь ${s.name_then || s.name} — на листе ${m.year} года`));
+    b.onclick = () => showOldMap(m, i);
+    sc.append(b);
+  });
   const tb = $('s-talks'), talks = (st.about?.talks || []).map((t, k) => [t, k]).filter(([t]) => t.stop_i === i);
   tb.replaceChildren(); $('s-talks-box').hidden = !talks.length;
   talks.forEach(([t, k]) => {  // a conversation held here: its title, the best line, opens the whole talk
@@ -772,6 +779,86 @@ function showImage(i, k) {
     nav.append(a, el('span', {class: 'meta2'}, `${k + 1} из ${n}`), b); cap.append(nav);
   }
   box.append(im, cap); openStage('Изображение', box);
+}
+
+/* ---------- old printed maps: a scanned sheet tied to coordinates, the stop and the road drawn on it ---------- */
+const stopIdx = key => st.j.stops.findIndex(s => s.key === key);
+function oldMapsAt(i) {
+  return (st.oldmaps?.[st.j?.journey || st.key] || []).filter(m => { const a = stopIdx(m.from_stop), b = stopIdx(m.to_stop); return a >= 0 && i >= a && i <= (b < 0 ? 1e9 : b); });
+}
+function omXY(m, lon, lat) {  // lon/lat -> pixel of the web copy: polynomial plus the residuals of the control towns
+  const f = m.fit, u = lon - f.c[0], v = lat - f.c[1], t = [1, u, v, u * u, u * v, v * v];
+  let x = t.reduce((a, q, k) => a + q * f.x[k], 0), y = t.reduce((a, q, k) => a + q * f.y[k], 0), sw = 0, sx = 0, sy = 0;
+  for (const [lo, la, dx, dy] of f.r) {
+    const d2 = ((lon - lo) * Math.cos(lat * Math.PI / 180)) ** 2 + (lat - la) ** 2;
+    if (d2 < 1e-8) return [x + dx, y + dy];
+    const w = 1 / (d2 * d2); sw += w; sx += w * dx; sy += w * dy;
+  }
+  return [x + sx / sw, y + sy / sw];
+}
+function showOldMap(m, i) {
+  const s = st.j.stops[i], a = stopIdx(m.from_stop), b = Math.max(stopIdx(m.to_stop), a);
+  const box = el('div', {class: 'pg oldmap'});
+  box.append(el('h1', {}, m.short),
+    el('p', {class: 'sub'}, `${s.name_then || s.name} — красный круг; дорога путешественника — красная линия. Колёсико или + − — масштаб, карту можно тянуть.`));
+  const view = el('div', {class: 'om'}), inner = el('div', {class: 'om-in'}), img = el('img', {src: m.img, alt: m.title});
+  const NS = 'http://www.w3.org/2000/svg', svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', `0 0 ${m.w} ${m.h}`);
+  const mk = (tag, at) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); svg.append(e); return e; };
+  const line = (from, to, cls) => {
+    const pts = [];
+    for (let k = from + 1; k <= to; k++) (st.segs[k - 1]?.coords || []).forEach(c => pts.push(omXY(m, c[0], c[1]).map(v => v.toFixed(1)).join(',')));
+    if (pts.length) mk('polyline', {points: pts.join(' '), class: cls});
+  };
+  line(a, b, 'road'); line(a, i, 'done');
+  for (let k = a; k <= b; k++) {
+    const t = st.j.stops[k]; if (t.kind !== 'stay' && k !== i) continue;
+    const [x, y] = omXY(m, t.lon, t.lat);
+    if (k === i) { mk('circle', {cx: x, cy: y, r: 34, class: 'ring'}); mk('circle', {cx: x, cy: y, r: 12, class: 'cur'}); }
+    else mk('circle', {cx: x, cy: y, r: 9, class: 'stp'});
+  }
+  const [px, py] = omXY(m, s.lon, s.lat);
+  const lb = mk('text', {x: px + 44, y: py - 30, class: 'lbl'}); lb.textContent = s.name_then || s.name;
+  inner.append(img, svg); view.append(inner);
+  const zb = el('div', {class: 'om-z'}), zin = el('button', {type: 'button', title: 'Крупнее'}, '+'), zout = el('button', {type: 'button', title: 'Мельче'}, '−');
+  zb.append(zin, zout);
+  const wrap = el('div', {class: 'om-wrap'}); wrap.append(view, zb);
+  let z = 0;  // width of the sheet on screen, px
+  const setZ = (nz, cx, cy) => {  // keep the point (cx, cy) of the view in place
+    const vw = view.clientWidth, vh = view.clientHeight;
+    nz = Math.max(vw, Math.min(m.w * 1.6, nz));
+    cx ??= vw / 2; cy ??= vh / 2;
+    const fx = (view.scrollLeft + cx) / (z || nz), fy = (view.scrollTop + cy) / (z || nz);
+    z = nz; inner.style.width = z + 'px'; inner.style.height = (z * m.h / m.w) + 'px';
+    view.scrollLeft = fx * z - cx; view.scrollTop = fy * z - cy;
+  };
+  zin.onclick = () => setZ(z * 1.5); zout.onclick = () => setZ(z / 1.5);
+  view.addEventListener('wheel', e => { e.preventDefault(); const r = view.getBoundingClientRect(); setZ(z * (e.deltaY < 0 ? 1.25 : 0.8), e.clientX - r.left, e.clientY - r.top); }, {passive: false});
+  let drag = null;
+  view.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; drag = [e.clientX, e.clientY, view.scrollLeft, view.scrollTop]; view.setPointerCapture(e.pointerId); view.classList.add('drag'); });
+  view.addEventListener('pointermove', e => { if (!drag) return; view.scrollLeft = drag[2] - (e.clientX - drag[0]); view.scrollTop = drag[3] - (e.clientY - drag[1]); });
+  view.addEventListener('pointerup', () => { drag = null; view.classList.remove('drag'); });
+  box.append(wrap);
+  if (m.note) box.append(el('p', {}, m.note));
+  const list = el('p', {class: 'route'});
+  for (let k = a; k <= b; k++) {
+    const t = st.j.stops[k]; if (t.kind !== 'stay') continue;
+    const x = el('a', {href: '#'}, t.name_then || t.name); if (k === i) x.className = 'on';
+    x.onclick = e => { e.preventDefault(); showOldMap(m, k); };
+    if (list.childNodes.length) list.append(' → ');
+    list.append(x);
+  }
+  box.append(list);
+  const cap = el('p', {class: 'sub'});
+  cap.append(`${m.title}. ${m.year}. ${m.author}. ${m.license}. Источник: `, el('a', {href: m.page_url || m.source_url, target: '_blank', rel: 'noopener'}, m.source), '.');
+  box.append(cap);
+  openStage(`Старая карта · ${m.year}`, box);
+  st.stageStop = i;
+  requestAnimationFrame(() => {  // open at 3.5x of the view, centred on the stop
+    const vw = view.clientWidth, vh = view.clientHeight;
+    z = Math.min(m.w * 1.6, vw * 3.5); inner.style.width = z + 'px'; inner.style.height = (z * m.h / m.w) + 'px';
+    view.scrollLeft = px / m.w * z - vw / 2; view.scrollTop = py / m.w * z - vh / 2;
+  });
 }
 
 function showScene(x) {
@@ -1085,6 +1172,8 @@ function showArrive(j, e) {  // a card over the map, as tall as its text, unfold
     if (c?.summary_ru) { box.append(el('p', {}, c.summary_ru)); text += c.summary_ru.length; }
     if (s.quotes?.[0]) { box.append(el('q', {}, cut(s.quotes[0], 260))); text += 200; }
     (st.about?.talks || []).forEach((t, k) => { if (t.stop_i !== j) return; const b = el('button', {type: 'button', class: 'talk'}, `${t.title} →`); b.onclick = () => { closeArrive(); showTalk(k, () => showPlace(j)); }; box.append(b); });
+    oldMapsAt(j).filter(m => m.intro_stop === s.key).forEach(m => {  // before a long land road: the old map of it
+      const b = el('button', {type: 'button', class: 'talk'}, `Дальше по суше: ${m.short} →`); b.onclick = () => { closeArrive(); showOldMap(m, j); }; box.append(b); });
     const nav = el('div', {class: 'nav'}), more = el('button', {type: 'button'}, 'Всё о месте'), go = el('button', {type: 'button', class: 'go'}, 'Дальше ▶');
     more.onclick = () => { closeArrive(); showPlace(j); }; go.onclick = () => startPlay();
     nav.append(more, go); box.append(nav);
@@ -1225,6 +1314,7 @@ map.once('style.load', async () => {
   for (const p of await fetch('data/people/index.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => []))
     for (const k of [p.key, ...(p.alias_keys || [])]) st.people[k] = p;
   st.scenes = await fetch('data/scenes.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
+  st.oldmaps = await fetch('data/oldmaps.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   st.docs = await fetch('data/docs.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   const [hk, hs] = decodeURIComponent(location.hash.slice(1)).split('/');
   // the book comes from the link (#journey/stop), else from the address (/<slug>/), else the first one
