@@ -1,12 +1,15 @@
 # Build proto/people/data/: participant profiles (crawl/out/profiles/*.json, see crawl/TASK-profile.md)
 # plus an index list. Book quotes are re-checked verbatim against the book text; a miss is flagged, not dropped.
-# Usage: python -I tools/build_people.py [book]   (default goncharov-pallada)
+# Usage: python -I tools/build_people.py [book]   (default goncharov-pallada; a profile may name its own "book")
 import glob, json, os, re, sys
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 book = sys.argv[1] if len(sys.argv) > 1 else 'goncharov-pallada'
 norm = lambda s: re.sub(r'\s+', ' ', s).strip()
-text = norm(open(f'{root}/texts/{book}/text.txt', encoding='utf-8').read())
+texts = {}
+def book_text(b):
+    if b not in texts: texts[b] = norm(open(f'{root}/texts/{b}/text.txt', encoding='utf-8').read())
+    return texts[b]
 links = json.load(open(f'{root}/kb/staging/_shared/wiki_links.json', encoding='utf-8')) \
     if os.path.exists(f'{root}/kb/staging/_shared/wiki_links.json') else {}
 
@@ -22,6 +25,7 @@ def year(d):  # dates come with a calendar, sometimes only as printed in the sou
     return m.group(0) if m else ''
 for f in sorted(glob.glob(f'{root}/crawl/out/profiles/*.json')):
     p = json.load(open(f, encoding='utf-8'))
+    text = book_text(p.get('book') or book)
     def found(t):
         parts = [x for x in re.split(r'\s*\[(?:\.\.\.|…)\]\s*|\s*…\s*', norm(t)) if x]
         return all(x.strip(' .') in text for x in parts)

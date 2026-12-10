@@ -45,6 +45,67 @@ const T = {
     c_ok: 'Спасибо, сообщение отправлено.', c_fail: 'Не получилось отправить. Напишите на hello@aurav.ae.',
   },
 };
+T.en = {
+ "nav_books": "Books",
+ "nav_how": "How it works",
+ "nav_example": "Example",
+ "nav_journeys": "Journeys",
+ "nav_contact": "Contact",
+ "hero_eyebrow": "A literary travel atlas",
+ "hero_title": "Put a book on the map of time",
+ "hero_lead": "Every travel book is a journey that really happened somewhere, at some time. We lay the text on a map of its own era, join it with an encyclopedia and a library — and the journey comes alive in time and space.",
+ "hero_cap": "Phileas Fogg’s route, 2 October – 21 December 1872",
+ "b_eyebrow": "Open now",
+ "b_title": "Choose a book and set off",
+ "b_lead": "Two journeys are already on the map: every stop with its date, quotes, people and pictures. No sign-up — just open and look.",
+ "b1_t": "The Frigate Pallada",
+ "b1_by": "Ivan Goncharov",
+ "b1_p": "From Kronstadt round Africa to Japan and home across Siberia: 53 stops, the Nagasaki roadstead, Manila, the Ryukyu Islands.",
+ "b_go": "Open the map →",
+ "b2_t": "Letters of a traveller, 1789",
+ "b2_by": "A young Russian writer in Europe",
+ "b2_p": "By coach from Moscow through Germany, Switzerland and France to London, on the eve of the Revolution: 99 stops.",
+ "b_note": "The map itself is in Russian for now.",
+ "how_eyebrow": "How it works",
+ "how_title": "Four layers, one journey",
+ "l1_t": "The book",
+ "l1_p": "The full text, chapter by chapter. Every stop, date and person is anchored to a verbatim quote.",
+ "l2_t": "The map of time",
+ "l2_p": "Borders, city names and roads as they were in that year. Königsberg, not Kaliningrad; Edo, not Tokyo.",
+ "l3_t": "The encyclopedia",
+ "l3_p": "Who the people really were, checked against encyclopedias in several languages. Where they disagree, we show both.",
+ "l4_t": "The library",
+ "l4_p": "Engravings, early photographs, postcards and maps of the period — each with its author and licence.",
+ "v_eyebrow": "Example · Jules Verne, 1872",
+ "v_title": "Around the World in Eighty Days",
+ "v_lead": "Drag the day. Watch the wager unfold: trains, steamers, an elephant and a sledge with a sail.",
+ "photos_h": "Photographs of the time",
+ "dress_v": "The traveller of 1872: dress, luggage, papers",
+ "j_eyebrow": "First journeys",
+ "j_title": "Small journeys, close up",
+ "j1_t": "A traveller in 1789: across Switzerland",
+ "j1_p": "Basel, Zurich, Bern, Geneva — on the eve of the Revolution, by coach and on foot, with the engravings the traveller could have bought on the way.",
+ "dress_1789": "How a gentleman travelled in the 1780s",
+ "j2_t": "Twelve days with a donkey in the Cévennes",
+ "j2_p": "Robert Louis Stevenson and Modestine, from Le Monastier to Saint-Jean-du-Gard: about 200 km, a route people still walk today.",
+ "dress_1878": "A walker of the 1870s: kit and companions",
+ "p_title": "What you can trust",
+ "p1": "Every fact has a source and a quote.",
+ "p2": "Only public-domain texts.",
+ "p3": "Every image has an author and a licence.",
+ "p4": "Old style dates keep their calendar.",
+ "c_eyebrow": "Contact",
+ "c_title": "Write to us",
+ "c_lead": "A book you would like to see on the map, a mistake you have found, an idea for working together — tell us.",
+ "c_name": "Your name",
+ "c_email": "E-mail for the reply",
+ "c_msg": "Message",
+ "c_send": "Send",
+ "foot": "An early project. Maps: Natural Earth, public domain. Illustrations: Wikimedia Commons, the Smithsonian Institution (CC0), Harvard Art Museums, Europeana, credited on each image.",
+ "edu": "An educational, non-commercial project about travel literature, history and geography.",
+ "contact": "Contact"
+};
+
 const EN = {};
 // in-page image viewer with a period-style caption in the site language
 let lbCur = null;
@@ -76,11 +137,12 @@ function gallery(id, list) {
 }
 function closeLb() { document.getElementById('lb').hidden = true; document.getElementById('lb-img').src = ''; lbCur = null; }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
-document.querySelectorAll('[data-i]').forEach(el => { EN[el.dataset.i] = el.textContent; });
-EN.day = 'Day';
-let lang = 'en';
-try { lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang') || 'en'; } catch (e) {}
-const t = k => (lang === 'ru' && T.ru[k]) || EN[k] || k;
+const RU = {};  // base language is Russian, in the HTML; English is the translation, T.en
+document.querySelectorAll('[data-i]').forEach(el => { RU[el.dataset.i] = el.textContent; });
+Object.assign(EN, T.en); EN.day = 'Day';
+let lang = 'ru';
+try { lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang') || 'ru'; } catch (e) {}
+const t = k => (lang === 'en' ? EN[k] : T.ru[k] || RU[k]) || RU[k] || EN[k] || k;
 function applyLang() {
   document.documentElement.lang = lang;
   document.querySelectorAll('[data-i]').forEach(el => { el.textContent = t(el.dataset.i); });

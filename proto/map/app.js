@@ -240,7 +240,7 @@ async function loadCities(y) {
   if (st.j?.year === y) map.getSource('cities')?.setData({type: 'FeatureCollection', features: feats});
 }
 
-async function openJourney(key, stopIdx = 0) {
+async function openJourney(key, stopIdx = 0, title = false) {  // title: open the book's title page first
   stopPlay();
   const j = await fetch(`data/${key}.json`, {cache: 'no-cache'}).then(r => r.json());
   st.j = j; st.cur = -1; st.jkey = key; st.ev = {};
@@ -251,7 +251,7 @@ async function openJourney(key, stopIdx = 0) {
   $('b-docs').hidden = !(st.docs?.[j.journey || key]?.docs || []).length;
   st.about = null; $('b-about').hidden = true;
   fetch(`data/about/${j.journey || key}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null)
-    .then(a => { if (a && st.j === j) { st.about = a; $('b-about').hidden = false; } });
+    .then(a => { if (a && st.j === j) { st.about = a; $('b-about').hidden = false; if (title) showAbout(); } });
   $('b-borders').textContent = `карта ${j.borders.replace('world_', '')} г.` + (j.borders === 'world_1815' ? ' (ближайшая к 1852)' : '');
 
   // carry forward known dates so undated stops show "after <last date>"
@@ -637,7 +637,7 @@ async function showPerson(x) {
   const wiki = x.wikidata && st.wiki?.[x.wikidata];
   if (st.people?.[x.key]) x = {...x, key: st.people[x.key].key};
   if (!st.people?.[x.key]) {  // no own page yet: say so, link to Wikipedia (never Wikidata)
-    box.innerHTML = `<h1>${esc(x.name)}</h1><p class="sub">Участник этой стоянки по тексту книги</p>
+    box.innerHTML = `<h1>${esc(x.name)}</h1><p class="sub">${x.stop ? `Упоминается в книге, впервые — ${esc(x.stop)}` : "Участник этой стоянки по тексту книги"}</p>
       ${x.quote ? `<blockquote>${esc(dash(x.quote))}<cite>${esc(x.para || '')}</cite></blockquote>` : ''}
       <p>Своя страница об этом человеке ещё не собрана.</p>
       ${wiki ? `<p><a href="${esc(wiki)}" target="_blank" rel="noopener">Статья в Википедии</a></p>` : ''}`;
@@ -724,7 +724,9 @@ function showDocList() {
 function showAbout() {  // title page of the book: the book, the journey, the author, the crew
   const a = st.about; if (!a) return;
   const box = el('div', {class: 'pg about'}), au = st.people?.[a.author_key];
-  const pick = k => { const pr = st.people?.[k]; if (pr) showPerson({key: pr.key, name: pr.name}); };
+  const met = {};  // people of the book without their own page: name, Wikidata key and first mention, from the stops
+  st.j.stops.forEach(s => (s.people || []).forEach(x => { met[x.key] ??= {...x, stop: s.name_then || s.name}; }));
+  const pick = k => { const pr = st.people?.[k]; showPerson(pr ? {key: pr.key, name: pr.name} : met[k] || {key: k, name: k}); };
   const stops = st.j.stops.map((s, k) => [s, k]).filter(([s, k]) => s.arrived || k === 0)
     .map(([s, k]) => `<a href="#" data-stop="${k}">${esc(s.name)}</a>`).join(' → ');
   const im = a.image;
@@ -737,14 +739,14 @@ function showAbout() {  // title page of the book: the book, the journey, the au
     ${(a.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}
       ${x.quote ? `<blockquote>«${esc(x.quote.text.replace(/^«|»$/g, ''))}»<cite>${esc(x.quote.from || '')}</cite></blockquote>` : ''}
       ${x.stops ? `<p class="route">${stops}</p>` : ''}`).join('')}
-    ${(a.crew || []).length ? `<h3>Команда и спутники</h3>${a.crew_note ? `<p>${esc(a.crew_note)}</p>` : ''}
+    ${(a.crew || []).length ? `<h3>${esc(a.crew_title || 'Команда и спутники')}</h3>${a.crew_note ? `<p>${esc(a.crew_note)}</p>` : ''}
       ${a.crew.map(g => `<h4>${esc(g.group)}</h4><div class="people crew">${g.people.map(([k, role]) => {
-        const pr = st.people?.[k], nm = pr?.name || k;
+        const pr = st.people?.[k], nm = pr?.name || met[k]?.name || k;
         return `<button type="button" class="${pr ? 'has' : ''}" data-key="${esc(k)}">${pr?.portrait ? `<img class="ph" src="${esc(commonsImg(pr.portrait, 120))}" alt="" loading="lazy">` : `<span class="ph">${esc(nm.split(' ').pop()[0] || '?')}</span>`}<b>${esc(nm)}</b><small>${esc([role, pr?.years].filter(Boolean).join(' · '))}</small></button>`;
       }).join('')}</div>`).join('')}` : ''}
     ${a.status === 'proposal' ? '<p class="sub">Текст страницы — предложение редактору, человеком ещё не проверен.</p>' : ''}
     <details><summary>Источники (${(a.sources || []).length})</summary><ol class="srcs">${(a.sources || []).map(s =>
-      `<li id="src-${+s.n}" value="${+s.n}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a> <cite>${esc(s.lang || '')}</cite></li>`).join('')}</ol></details>`;
+      `<li id="src-${+s.n}" value="${+s.n}">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)} <cite>${esc(s.lang || '')}</cite></li>`).join('')}</ol></details>`;
   box.querySelectorAll('button[data-key]').forEach(b => { b.onclick = () => pick(b.dataset.key); });
   box.querySelectorAll('a[data-stop]').forEach(x => { x.onclick = ev => { ev.preventDefault(); closeStage(); stopPlay(); setT(+x.dataset.stop, false); }; });
   openStage('О книге', box); st.stageStop = null;
@@ -1065,5 +1067,5 @@ map.once('style.load', async () => {
   // the book comes from the link (#journey/stop), else from the address (/<slug>/), else the first one
   const slug = location.pathname.split('/').filter(Boolean).pop();
   const key = st.index.some(x => x.journey === hk) ? hk : (st.index.find(x => x.slug === slug) || st.index[0]).journey;
-  openJourney(key, +hs || 0);
+  openJourney(key, +hs || 0, hs == null || hs === '');  // a book chosen without a stop opens on its title page
 });
