@@ -243,7 +243,7 @@ async function loadCities(y) {
 async function openJourney(key, stopIdx = 0) {
   stopPlay();
   const j = await fetch(`data/${key}.json`, {cache: 'no-cache'}).then(r => r.json());
-  st.j = j; st.cur = -1;
+  st.j = j; st.cur = -1; st.jkey = key; st.ev = {};
   j.year = +((j.years || '').match(/\d{3,4}/) || [1850])[0];
   loadCities(j.year);
   $('b-title').textContent = j.title_ru;
@@ -823,7 +823,7 @@ function legEvents(k) {  // k = index of the stop the leg arrives at
   out.sort((x, y) => x.f - y.f);
   out.forEach((e, n) => {
     e.f = Math.max(0.06, Math.min(0.94, e.f)); if (n && e.f < out[n - 1].f + 0.04) e.f = Math.min(0.96, out[n - 1].f + 0.04);
-    const hit = (st.gloss || []).filter(t => t.re.test(e.all || `${e.title || ''} ${e.text}`));
+    const hit = (st.gloss || []).filter(t => (!t.journeys || t.journeys.includes(st.jkey)) && t.re.test(e.all || `${e.title || ''} ${e.text}`));
     e.terms = hit.filter(t => !t.scene);
     e.title = e.title ? e.title[0].toUpperCase() + e.title.slice(1) : e.terms[0]?.title || 'В пути';
     e.k = k; e.n = n;

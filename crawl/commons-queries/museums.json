@@ -1,0 +1,23 @@
+{
+ "kibitka": ["kibitka", "Russian sledge", "Russian carriage troika", "Russian peasants cart"],
+ "post-coach": ["stagecoach", "diligence", "post chaise", "mail coach", "coach and horses 18th century"],
+ "carriage": ["carriage travellers road", "berline carriage", "travelling carriage"],
+ "inn": ["inn travellers", "tavern interior 18th century", "coaching inn", "auberge"],
+ "post-station": ["postilion", "changing horses", "post house"],
+ "road-accident": ["overturned coach", "coach accident"],
+ "ferry": ["ferry boat river crossing"],
+ "alps-walk": ["Alps travellers", "glacier Switzerland 18th century", "Swiss landscape Aberli"],
+ "packet-boat": ["packet boat", "Dover harbour", "Calais pier"],
+ "customs-gate": ["city gate", "barrier toll gate"],
+ "sledge": ["sleigh winter road", "sledge Siberia"],
+ "hurricane": ["storm at sea", "shipwreck", "ship in a gale"],
+ "torn-sails": ["dismasted ship", "ship in distress"],
+ "calm": ["becalmed", "ships in a calm"],
+ "captain-cabin": ["ship cabin interior", "cabin of a ship"],
+ "reefing": ["sailors aloft", "reefing sails"],
+ "whaler": ["whaling", "whale ship", "whale hunt"],
+ "shark": ["shark caught sailors", "catching a shark"],
+ "junks": ["junk Chinese boat", "Nagasaki harbour", "Dutch ship Nagasaki"],
+ "frigate": ["frigate under sail", "man-of-war ship"],
+ "schooner": ["schooner", "screw steamer 1850"]
+}

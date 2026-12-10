@@ -38,8 +38,15 @@ for line in (open(src, encoding="utf-8") if os.path.exists(src) else []):
     else:
         noimg += 1
     out.append(t)
+OPEN = re.compile(r"^https://(www\.artic\.edu/(artworks|iiif)/|(openaccess-api\.)?clevelandart\.org/|openaccess-cdn\.clevelandart\.org/|www\.metmuseum\.org/|images\.metmuseum\.org/)")
+
+
 def pic(im):
     m = re.search(r"commons\.wikimedia\.org/wiki/(File(?::|%3A)[^?#]+)", im.get("page") or "")
+    if not m and im.get("src") and OPEN.match(im.get("page") or "") and OPEN.match(im["src"]) and im.get("license") and im.get("author"):
+        # open-access museum (CC0): the file is served by the museum itself
+        return {"src": im["src"], "page": im["page"], "title": im.get("title"), "author": im["author"], "year": im.get("year"),
+                "licence": im["license"], "source": im.get("source")}
     if not (m and im.get("license") and im.get("author")):
         return None
     name = urllib.parse.unquote(m.group(1)).split(":", 1)[1]
@@ -64,7 +71,7 @@ for line in (open(sc, encoding="utf-8") if os.path.exists(sc) else []):
         if p and p["page"] not in seen:
             seen.add(p["page"]); ims.append(p)
     if r.get("id") and stems and ims:
-        out.append({"id": "scene:" + r["id"], "title": r.get("title"), "stems": stems, "scene": True, "images": ims}); ns += 1; ni += len(ims)
+        out.append({"id": "scene:" + r["id"], "title": r.get("title"), "stems": stems, "scene": True, "images": ims, **({"journeys": r["journeys"]} if r.get("journeys") else {})}); ns += 1; ni += len(ims)
 print("scene themes", ns, "| pictures", ni)
 os.makedirs(f"{ROOT}/proto/map/data", exist_ok=True)
 json.dump(out, open(f"{ROOT}/proto/map/data/glossary.json", "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
