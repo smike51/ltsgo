@@ -137,7 +137,7 @@ def enrich(root=ROOT):
                 s["city"] = {k: c.get(k) for k in ("year", "kind_then", "state_then", "ruler_then", "population_then", "summary_ru", "wiki_url")}
                 s["city"]["facts"] = [{k: f.get(k) for k in ("text_ru", "source_url", "source_title", "quote")} for f in c["facts"]]
                 nc += 1
-            s["media"] = media.get(s.get("wikidata") or "name:" + s["name"], [])[:4]
+            s["media"] = media.get(s.get("wikidata") or "name:" + s["name"], [])[:6]
             nm += bool(s["media"])
         json.dump(D, open(path, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
         print(jkey, "stops", len(D["stops"]), "people quotes", nq, "city cards", nc, "with media", nm)

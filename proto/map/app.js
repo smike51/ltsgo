@@ -169,21 +169,21 @@ map.addControl(new maplibregl.FullscreenControl({container: document.body}), 'to
 /* ---------- the traveller: a frigate under sail, a coach, a rider, a sledge, a walker (drawn facing east) ---------- */
 const sail = (x, y, w, h) => `<path d="M${x - w / 2} ${y} Q${x + w * 0.2} ${y + h * 0.5} ${x - w / 2} ${y + h} L${x + w / 2} ${y + h} Q${x + w * 0.85} ${y + h * 0.5} ${x + w / 2} ${y}Z"/>`;
 const HORSE = (x, y) => `<g transform="translate(${x} ${y})"><ellipse cx="12" cy="10" rx="9" ry="4.6"/><path d="M17 8 22 0l4 2-3 9zM23 0l6 3-1 3-4-2zM3 9Q-2 11 0 17l2-5z"/>
-  <path d="M6 13 3 22M9 14l1 8M16 14l-2 8M19 13l4 8" fill="none" stroke-width="2"/></g>`;
+  <path class="lg a" d="M6 13 3 22M16 14l-2 8" fill="none" stroke-width="2"/><path class="lg b" d="M9 14l1 8M19 13l4 8" fill="none" stroke-width="2"/></g>`;
 const SVG = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true"><g fill="#1B2530" stroke="#1B2530" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round">${body}</g></svg>`;
 const ICON = {
   water: SVG(70, 58, `<path d="M18 44V13M33 44V5M47 44V11M57 40 69 33" fill="none" stroke-width="1.4"/>
     <g fill="#FBFAF4">${[[18, 15, 11, 8], [18, 24, 13, 8], [33, 7, 12, 8], [33, 16, 15, 9], [33, 26, 17, 10], [47, 13, 11, 8], [47, 22, 14, 8], [47, 31, 16, 8]].map(a => sail(...a)).join('')}
       <path d="M52 30 68 33 49 12zM16 27 4 34l12 7z"/></g>
-    <path d="M33 5V1l7 2-7 2" fill="#B23A30" stroke="#B23A30"/>
+    <path class="fl" d="M33 5V1l7 2-7 2" fill="#B23A30" stroke="#B23A30"/>
     <path d="M4 42h9l2 3h36l4-4h10l-9 11H10z"/><path d="M12 47.5h41" stroke="#FBFAF4" stroke-width="1.7"/>
-    <path d="M1 55q5-3 10 0t10 0 10 0 10 0 10 0 10 0 8 0" fill="none" stroke="#2F7385" stroke-width="1.6"/>`),
-  carriage: SVG(66, 36, `<path d="M8 8h20q5 0 5 5v10H5V13q0-5 3-5z"/><path d="M10 11h8v7h-8zM21 11h8v7h-8z" fill="#FBFAF4"/>
-    <path d="M33 21h9" fill="none" stroke-width="1.6"/><g fill="#FBFAF4" stroke-width="1.8"><circle cx="11" cy="27" r="6.5"/><circle cx="28" cy="28" r="5.5"/></g>
-    <path d="M11 20.5v13M4.5 27h13M28 22.5v11M22.5 28h11" fill="none" stroke-width="1"/>${HORSE(38, 12)}`),
+    <path class="wv" d="M1 55q5-3 10 0t10 0 10 0 10 0 10 0 10 0 10 0 10 0" fill="none" stroke="#2F7385" stroke-width="1.6"/>`),
+  carriage: SVG(66, 36, `<g class="bd"><path d="M8 8h20q5 0 5 5v10H5V13q0-5 3-5z"/><path d="M10 11h8v7h-8zM21 11h8v7h-8z" fill="#FBFAF4"/></g>
+    <path d="M33 21h9" fill="none" stroke-width="1.6"/><g class="wh"><circle cx="11" cy="27" r="6.5" fill="#FBFAF4" stroke-width="1.8"/><path d="M11 20.5v13M4.5 27h13" fill="none" stroke-width="1"/></g>
+    <g class="wh"><circle cx="28" cy="28" r="5.5" fill="#FBFAF4" stroke-width="1.8"/><path d="M28 22.5v11M22.5 28h11" fill="none" stroke-width="1"/></g>${HORSE(38, 12)}`),
   horse: SVG(38, 36, `${HORSE(4, 13)}<circle cx="16" cy="4" r="3"/><path d="M16 7v11M16 10l6 4M16 18l-3 8" fill="none" stroke-width="2.4"/>`),
   sledge: SVG(66, 30, `<path d="M4 24h26q4 0 5-5" fill="none" stroke-width="1.8"/><path d="M8 12h14l4 9H8z"/><circle cx="14" cy="8" r="3"/><path d="M30 18h10" fill="none"/>${HORSE(38, 6)}`),
-  foot: SVG(26, 38, `<circle cx="12" cy="5" r="3.4"/><path d="M12 9v13M12 22l-6 13M12 22l6 13M12 12l-6 7M12 12l7 5M21 6v30" fill="none" stroke-width="2.4"/>
+  foot: SVG(26, 38, `<circle cx="12" cy="5" r="3.4"/><path d="M12 9v13M12 12l-6 7M12 12l7 5M21 6v30" fill="none" stroke-width="2.4"/><path class="lg a" d="M12 22l-6 13" fill="none" stroke-width="2.4"/><path class="lg b" d="M12 22l6 13" fill="none" stroke-width="2.4"/>
     <path d="M7 10l-3 8 5 1z"/>`),
   rail: SVG(46, 30, `<path d="M4 8h20v14H4zM24 12h14l4 10H24zM30 3h4v9h-4z"/><g fill="#FBFAF4" stroke-width="1.8"><circle cx="10" cy="24" r="4.5"/><circle cx="22" cy="24" r="4.5"/><circle cx="35" cy="24" r="4.5"/></g>`),
 };
@@ -192,7 +192,7 @@ const meMk = new maplibregl.Marker({element: meEl, anchor: 'bottom', offset: [0,
 function setMe(pos, tr, west) {
   meMk.setLngLat(pos);
   if (meEl.dataset.tr !== tr) { meEl.dataset.tr = tr; meEl.innerHTML = ICON[tr] || ICON.carriage; meEl.title = TR_RU[tr] || ''; }
-  meEl.classList.toggle('west', !!west);
+  meEl.classList.toggle('west', !!west); meEl.classList.toggle('moving', !!st.playing);  // animation only on the move
 }
 
 /* ---------- data loading ---------- */
@@ -251,7 +251,7 @@ async function openJourney(key, stopIdx = 0, title = false) {  // title: open th
   $('b-docs').hidden = !(st.docs?.[j.journey || key]?.docs || []).length;
   st.about = null; $('b-about').hidden = true;
   fetch(`data/about/${j.journey || key}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null)
-    .then(a => { if (a && st.j === j) { st.about = a; $('b-about').hidden = false; if (title) showAbout(); } });
+    .then(a => { if (a && st.j === j) { st.about = a; $('b-about').hidden = false; if (st.cur >= 0) renderStop(st.cur); if (title) showAbout(); } });
   $('b-borders').textContent = `карта ${j.borders.replace('world_', '')} г.` + (j.borders === 'world_1815' ? ' (ближайшая к 1852)' : '');
 
   // carry forward known dates so undated stops show "after <last date>"
@@ -442,9 +442,9 @@ function renderStop(i) {
 
   const hero = $('s-hero'), hk = s.media.findIndex(m => m.era !== 'now'), hm = s.media[hk < 0 ? 0 : hk];
   hero.replaceChildren(); hero.hidden = true;  // pictures in the panel are small tiles only; they open large over the map
-  if (false) {  // the place as it looked then, right under the name
+  if (i === 0 && hm) {  // only at the start: the first picture large (the ship or the town of departure), elsewhere tiles only
     const b = el('button', {type: 'button', title: 'Развернуть на месте карты'}), img = el('img', {src: hm.src, alt: hm.title || s.name});
-    img.onerror = () => { hero.hidden = true; };
+    img.onerror = () => { hero.hidden = true; }; hero.hidden = false;
     b.append(img); b.onclick = () => showImage(i, Math.max(hk, 0));
     hero.append(b, el('figcaption', {}, [hm.title, hm.author, hm.year, hm.licence].filter(Boolean).join(' · ')));
   }
@@ -469,7 +469,15 @@ function renderStop(i) {
   });
 
   const sc = $('s-scenes'), scenes = (st.scenes?.[st.j.journey || st.key]?.[s.key] || []).filter(x => x.passage == null || x.passage === s.passage);
-  sc.replaceChildren(); $('s-scenes-box').hidden = !scenes.length;
+  sc.replaceChildren();
+  const talks = (st.about?.talks || []).map((t, k) => [t, k]).filter(([t]) => t.stop_i === i);
+  $('s-scenes-box').hidden = !scenes.length && !talks.length;
+  talks.forEach(([t, k]) => {
+    const b = el('button', {type: 'button'});
+    b.append(el('b', {}, `Беседа: ${t.name}`), el('small', {}, dash(t.best_line?.quote || '')));
+    b.onclick = () => showTalk(k);
+    sc.append(b);
+  });
   scenes.forEach(x => {
     const b = el('button', {type: 'button'});
     b.append(el('b', {}, x.title), el('small', {}, x.sub || ''));
@@ -739,17 +747,37 @@ function showAbout() {  // title page of the book: the book, the journey, the au
     ${(a.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}
       ${x.quote ? `<blockquote>«${esc(x.quote.text.replace(/^«|»$/g, ''))}»<cite>${esc(x.quote.from || '')}</cite></blockquote>` : ''}
       ${x.stops ? `<p class="route">${stops}</p>` : ''}`).join('')}
+    ${(a.talks || []).length ? `<h3>Беседы</h3><p>О чём путешественник спрашивал знаменитых людей и что они отвечали — их слова дословно из книги, и что эти разговоры значат сегодня.</p>
+      <div class="scenes docs talks">${a.talks.map((t, k) => `<button type="button" data-talk="${k}"><b>${esc(t.name)} · ${esc(t.place)}</b><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
     ${(a.crew || []).length ? `<h3>${esc(a.crew_title || 'Команда и спутники')}</h3>${a.crew_note ? `<p>${esc(a.crew_note)}</p>` : ''}
       ${a.crew.map(g => `<h4>${esc(g.group)}</h4><div class="people crew">${g.people.map(([k, role]) => {
         const pr = st.people?.[k], nm = pr?.name || met[k]?.name || k;
         return `<button type="button" class="${pr ? 'has' : ''}" data-key="${esc(k)}">${pr?.portrait ? `<img class="ph" src="${esc(commonsImg(pr.portrait, 120))}" alt="" loading="lazy">` : `<span class="ph">${esc(nm.split(' ').pop()[0] || '?')}</span>`}<b>${esc(nm)}</b><small>${esc([role, pr?.years].filter(Boolean).join(' · '))}</small></button>`;
       }).join('')}</div>`).join('')}` : ''}
+    ${(a.thoughts || []).length ? `<h3>Мысли в дороге</h3><p>Что говорили люди, встреченные по пути, — не знаменитости, а попутчики, хозяева, ученики.</p>
+      ${a.thoughts.map(x => `<blockquote class="thought">«${esc(dash(x.quote))}»<cite>${esc([x.who, x.place, x.para].filter(Boolean).join(' · '))}</cite>${x.comment ? `<span>${esc(x.comment)}</span>` : ''}</blockquote>`).join('')}` : ''}
     ${a.status === 'proposal' ? '<p class="sub">Текст страницы — предложение редактору, человеком ещё не проверен.</p>' : ''}
     <details><summary>Источники (${(a.sources || []).length})</summary><ol class="srcs">${(a.sources || []).map(s =>
       `<li id="src-${+s.n}" value="${+s.n}">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)} <cite>${esc(s.lang || '')}</cite></li>`).join('')}</ol></details>`;
   box.querySelectorAll('button[data-key]').forEach(b => { b.onclick = () => pick(b.dataset.key); });
   box.querySelectorAll('a[data-stop]').forEach(x => { x.onclick = ev => { ev.preventDefault(); closeStage(); stopPlay(); setT(+x.dataset.stop, false); }; });
+  box.querySelectorAll('button[data-talk]').forEach(b => { b.onclick = () => showTalk(+b.dataset.talk); });
   openStage('О книге', box); st.stageStop = null;
+}
+function showTalk(k) {  // one conversation: who, why he came, the exchange word for word, what it means today
+  const t = st.about?.talks?.[k]; if (!t) return;
+  const box = el('div', {class: 'pg talk'});
+  box.innerHTML = `<button type="button" class="ghost back">← О книге</button>
+    <h1>${esc(t.name)}</h1><p class="sub">${esc([t.place, t.date_in_text].filter(Boolean).join(' · '))}</p>
+    ${t.who ? `<p class="lead">${esc(t.who)}</p>` : ''}${t.why_went ? `<p>${esc(t.why_went)}</p>` : ''}
+    <h3>Разговор</h3>
+    ${(t.exchange || []).map(e => `<div class="line ${e.who === 'Карамзин' ? 'me' : 'them'}"><span class="who">${esc(e.who)}</span>
+      <blockquote>«${esc(dash(e.quote))}»<cite>${esc(e.para || '')}</cite></blockquote>${e.gist ? `<p class="gist">${esc(e.gist)}</p>` : ''}</div>`).join('')}
+    ${t.today ? `<h3>Что это значит сегодня</h3><p class="sub">Наше прочтение, не факт из книги.</p>${paras(t.today).join('')}` : ''}
+    ${t.stop_i != null ? `<p><a href="#" data-stop="${+t.stop_i}">Показать место на карте →</a></p>` : ''}`;
+  box.querySelector('.back').onclick = showAbout;
+  box.querySelectorAll('a[data-stop]').forEach(x => { x.onclick = ev => { ev.preventDefault(); closeStage(); stopPlay(); setT(+x.dataset.stop, false); }; });
+  openStage('Беседа', box); st.stageStop = null;
 }
 async function showDoc(id, p) {
   const keep = p == null && st.stageStop == null, box = el('div', {class: 'pg doc'});
@@ -953,13 +981,14 @@ function tick(ts) {
 }
 function startPlay() {
   if (st.t >= st.j.stops.length - 1) setT(0, false);
+  closeStage();  // the map takes the screen while travelling
   st.playing = true; st.last = 0; st.hold = 0; legPopup?.remove(); evPopup?.remove();
   $('play').textContent = '❚❚ Стоп'; $('play').setAttribute('aria-pressed', 'true');
   requestAnimationFrame(tick);
 }
 function stopPlay() {
   st.playing = false; st.until = null;
-  $('play').textContent = '▶ Ехать'; $('play').setAttribute('aria-pressed', 'false');
+  $('play').textContent = '▶ Вперёд'; meEl.classList.remove('moving'); $('play').setAttribute('aria-pressed', 'false');
 }
 
 /* ---------- stop list ---------- */

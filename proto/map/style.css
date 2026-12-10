@@ -221,7 +221,23 @@ a.home:hover{text-decoration:underline}
 .me[data-tr=water].west svg{animation-name:sway-w}
 @keyframes sway{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(3deg) translateY(1.5px)}}
 @keyframes sway-w{0%,100%{transform:scaleX(-1) rotate(-3deg) translateY(0)}50%{transform:scaleX(-1) rotate(3deg) translateY(1.5px)}}
-@media (prefers-reduced-motion:reduce){.me svg{animation:none!important}}
+/* on the move: the frigate rocks harder and the sea runs, wheels turn, horses and walker step */
+.me .wh,.me .lg,.me .fl{transform-box:fill-box}
+.me .wh{transform-origin:center} .me .lg{transform-origin:50% 0} .me .fl{transform-origin:0 50%}
+.me.moving[data-tr=water] svg{animation-duration:1.7s}
+.me.moving .wv{animation:wave 1.1s linear infinite}
+.me.moving .fl{animation:flag .45s ease-in-out infinite alternate}
+.me.moving .wh{animation:spin .9s linear infinite}
+.me.moving .bd{animation:bump .3s ease-in-out infinite alternate}
+.me.moving .lg.a{animation:leg .42s ease-in-out infinite alternate}
+.me.moving .lg.b{animation:leg .42s ease-in-out infinite alternate-reverse}
+.me.moving[data-tr=sledge] svg,.me.moving[data-tr=horse] svg{animation:bump .3s ease-in-out infinite alternate}
+@keyframes wave{to{transform:translateX(-10px)}}
+@keyframes flag{to{transform:scaleY(.6) skewY(6deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bump{to{transform:translateY(-1.5px)}}
+@keyframes leg{from{transform:rotate(-20deg)}to{transform:rotate(20deg)}}
+@media (prefers-reduced-motion:reduce){.me svg,.me svg *{animation:none!important}}
 .wp-pop strong{display:block;font:400 1.15rem/1.2 var(--f-display);margin-bottom:2px}
 .wp-pop .nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .wp-pop .nav button{font:500 .76rem var(--f-body);background:none;border:1px solid var(--line);padding:4px 8px;cursor:pointer;color:var(--ink)}
@@ -293,3 +309,14 @@ a.home{color:var(--ink);font-weight:600}
 .pg.about .route a{text-decoration:none;border-bottom:1px dotted var(--route)}
 .pg.about blockquote cite{display:block;font:400 .66rem var(--f-mono);color:var(--muted);font-style:normal}
 #b-about:not([hidden])+#b-docs:not([hidden]){display:block}
+.talks q{display:block;quotes:none;font:italic 400 .9rem/1.4 var(--f-display);color:var(--ink);margin-top:4px}
+.pg .thought{margin:0 0 14px;border-left:2px solid var(--gold);padding-left:12px}
+.pg .thought cite{display:block;font:400 .66rem var(--f-mono);color:var(--muted);font-style:normal}
+.pg .thought span{display:block;font-size:.85rem;color:var(--muted);margin-top:2px}
+.pg.talk .back{padding-left:0;margin-bottom:8px}
+.pg.talk .line{margin:0 0 16px;padding-left:12px;border-left:2px solid var(--line)}
+.pg.talk .line.them{border-left-color:var(--gold)}
+.pg.talk .who{font:500 .68rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pg.talk blockquote{margin:2px 0 0}
+.pg.talk blockquote cite{display:block;font:400 .62rem var(--f-mono);color:var(--muted);font-style:normal}
+.pg.talk .gist{font-size:.85rem;color:var(--muted);margin:2px 0 0}
