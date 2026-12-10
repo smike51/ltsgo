@@ -8,6 +8,14 @@
     "src": "scenes/manila/index.html"
    }
   ],
+  "london": [
+   {
+    "id": "london",
+    "title": "Лондон Гончарова: прогулки по книге",
+    "sub": "ноябрь 1852 · похороны Веллингтона, аббатство, музеи, магазины, таверны",
+    "src": "scenes/scene.html?s=london&g=1"
+   }
+  ],
   "nagasaki-port": [
    {
     "id": "nagasaki",
