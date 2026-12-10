@@ -119,9 +119,13 @@ def enrich(root=ROOT):
 
         # 2. city card of the year, 3. media
         media = {}
+        rej = os.path.join(root, "crawl", "media-rejected.json")
+        rejected = {x["page_url"] for x in json.load(open(rej, encoding="utf-8"))} if os.path.exists(rej) else set()
         for r in rd(os.path.join(root, "research", f"media-{short}.jsonl")) + [x for x in extra if x.get("book") == book]:
             lic = (r.get("licence") or "").strip()
             pk = r.get("place_wikidata") or ("name:" + r["place"] if r.get("place") else None)  # a stop without a Wikidata key is matched by its name
+            if r.get("page_url") in rejected:  # pictures a person turned down: crawl/media-rejected.json
+                continue
             if not lic or lic.lower() == "unknown" or not pk or not r.get("page_url") or not r.get("author"):
                 continue
             m = {"src": thumb(r.get("page_url"), r.get("file_url")), "page": r.get("page_url"), "title": r.get("title"),
