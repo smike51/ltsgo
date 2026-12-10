@@ -515,7 +515,8 @@ const dual = (j, g) => { const a = ymd(j), b = ymd(g);  // 4 (16) декабря
   if (!a || !b) return g || j || '';
   if (a[2] !== b[2]) return `${a.join(' ')} (${b.join(' ')})`;
   return a[1] === b[1] ? `${a[0]} (${b[0]}) ${b[1]} ${b[2]}` : `${a[0]} ${a[1]} (${b[0]} ${b[1]}) ${b[2]}`; };
-const pdate = d => d ? [d.julian && d.julian !== d.gregorian ? dual(d.julian, d.gregorian) : (ymd(d.gregorian) || []).join(' ') || d.gregorian, d.place].filter(Boolean).join(', ') : '';
+const pdate = d => d ? [d.julian && d.julian !== d.gregorian ? dual(d.julian, d.gregorian) : (ymd(d.gregorian) || []).join(' ') || d.gregorian
+  || (d.as_given ? `${(ymd(d.as_given) || [d.as_given]).join(' ')} (стиль в источнике не указан)` : d.text || d.year), d.place].filter(Boolean).join(', ') : '';
 const refs = s => (s || []).map(n => `<sup><a href="#" data-src="${+n}">[${+n}]</a></sup>`).join('');
 const paras = t => esc(t).split(/\n\s*\n|\n/).filter(Boolean).map(x => `<p>${x}</p>`);
 const withRefs = (t, src) => { const p = paras(t); if (p.length) p[p.length - 1] = p[p.length - 1].replace(/<\/p>$/, refs(src) + '</p>'); return p.join(''); };
@@ -541,7 +542,8 @@ $('stage-body').addEventListener('click', e => {
 
 function personExtras(box, key, p) {  // what else we hold on this person: every mention in the book, reports and writings
   const jk = st.j.journey || st.key, same = k => k === key || st.people?.[k]?.key === key;
-  const docs = (st.docs?.[jk]?.docs || []).filter(d => d.person && same(d.person)), have = new Set(docs.map(d => d.id));
+  const wd = new Set((p?.works || []).map(w => w.doc).filter(Boolean));
+  const docs = (st.docs?.[jk]?.docs || []).filter(d => (d.person && same(d.person)) || wd.has(d.id)), have = new Set(docs.map(d => d.id));
   const works = (p?.works || []).filter(w => !(w.doc && have.has(w.doc)));
   if (docs.length || works.length) {
     box.append(el('h3', {}, 'Рапорты и сочинения'));
@@ -591,6 +593,7 @@ async function showPerson(x) {
   box.innerHTML = '<p class="sub">Загрузка…</p>'; openStage('Участник', box);
   const p = await fetch(`data/people/${x.key}.json`, {cache: 'no-cache'}).then(r => r.json()).catch(() => null);
   if (!p || $('stage').hidden) return;
+  for (const k of ['born', 'died']) if (p[k] && !pdate(p[k])) p[k] = null;
   const pt = p.portrait, ptSrc = pt && (/^https?:/.test(pt.source || '') ? pt.source : pt.url);
   const sec = (t, html) => html ? `<h3>${t}</h3>${html}` : '';
   const list = (arr, f) => arr?.length ? `<ul>${arr.map(f).join('')}</ul>` : '';
@@ -598,7 +601,7 @@ async function showPerson(x) {
     : list(p.role, r => `<li>${esc(r.text)}${refs(r.src)}</li>`);
   const eps = (p.episodes || []).map(e => `<div class="ep"><span class="where">${esc([e.stop, e.date].filter(Boolean).join(' · '))}</span>
       <h4>${esc(e.title)}</h4>${paras(e.text).join('')}
-      ${e.quote ? `<blockquote>«${esc(dash(e.quote))}»<cite>${esc(e.para || '')}${e.checked === false ? ' · <span class="warn">цитата не найдена в тексте</span>' : ''}</cite></blockquote>` : ''}</div>`).join('')
+      ${e.quote ? `<blockquote>«${esc(dash(e.quote))}»<cite>${esc(e.para || e.from || '')}${e.checked === false ? ' · <span class="warn">цитата не найдена в тексте</span>' : e.checked === null ? ' · <span class="warn">по источнику, с текстом не сверено</span>' : ''}${e.doc && !e.para ? ` · <a href="#" data-doc="${esc(e.doc)}">открыть документ</a>` : ''}</cite></blockquote>` : ''}</div>`).join('')
     || (p.book_quotes || []).map(q => `<div class="ep"><span class="where">${esc(q.why || '')}</span>
       <blockquote>«${esc(dash(q.text))}»<cite>${esc(q.para || '')}</cite></blockquote></div>`).join('');
   const bio = (p.bio || []).map(b => `<h4>${esc(b.title)}${b.years ? ` <cite>${esc(b.years)}</cite>` : ''}</h4>${withRefs(b.text, b.src)}`).join('')
@@ -613,7 +616,7 @@ async function showPerson(x) {
       ${p.wiki_best ? `<dt>Ещё</dt><dd><a href="${esc(p.wiki_best)}" target="_blank" rel="noopener">статья в Википедии</a></dd>` : ''}</dl></div></div>
     ${sec('В экспедиции', role)}
     ${sec('Характер', p.character?.text ? withRefs(p.character.text, p.character.src) : '')}
-    ${sec('В романе', eps)}
+    ${sec('В книге и документах', eps)}
     ${sec('Любопытное', list(p.facts, r => `<li>${esc(r.text)}${refs(r.src)}</li>`))}
     ${sec('Жизнь', bio)}
     ${sec('След в истории', list(p.in_history, r => `<li>${esc(r.text)}${refs(r.src)}</li>`))}
@@ -621,6 +624,7 @@ async function showPerson(x) {
     ${sec('Расхождения в источниках', (p.disputed || []).map(d => `<div class="disp">${esc(d.text)}<br>${(d.versions || []).map(esc).join('<br>')}</div>`).join(''))}
     <details><summary>Источники (${(p.sources || []).length})</summary><ol class="srcs">${(p.sources || []).map(s =>
       `<li id="src-${+s.n}" value="${+s.n}">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)} <cite>${esc(s.lang || '')}</cite></li>`).join('')}</ol></details>`;
+  box.querySelectorAll('a[data-doc]').forEach(a => { a.onclick = ev => { ev.preventDefault(); showDoc(a.dataset.doc); }; });
   const tail = el('div'); personExtras(tail, x.key, p);
   box.querySelector('details').before(...tail.childNodes);
 }
