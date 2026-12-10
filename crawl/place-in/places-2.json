@@ -1,0 +1,1136 @@
+[
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "mainz",
+  "name": "Майнц",
+  "name_then": "Маинц",
+  "name_en": "Mainz",
+  "lat": 49.999444,
+  "lon": 8.273611,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "столица, резиденция и крепость курфюршества Майнц; университетский город",
+   "state_then": "Курфюршество Майнц (Священная Римская империя)",
+   "ruler_then": "курфюрст-архиепископ Фридрих Карл Йозеф фон Эрталь (1774–1802)",
+   "population_then": {
+    "value": 32482,
+    "year": 1780,
+    "approx": true
+   },
+   "summary_ru": "Резиденция и крепость первого по рангу курфюрста империи, город с населением более 30 тысяч человек и университетом. После 1789 года курфюрст Эрталь принимал у себя бежавших из Франции дворян, а в 1790 году в городе произошло восстание ремесленников против студентов и университета. Через три года, в октябре 1792-го, Майнц без боя сдался французам.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Майнц",
+   "facts": [
+    {
+     "text_ru": "Курфюрстом и архиепископом Майнцским в 1774–1802 годах был Фридрих Карл Йозеф фон Эрталь.",
+     "source_url": "https://de.wikipedia.org/wiki/Friedrich_Karl_Joseph_von_Erthal",
+     "source_title": "Wikipedia (de): Friedrich Karl Joseph von Erthal",
+     "quote": "war von 1774 bis 1802 der vorletzte Kurfürst und Erzbischof von Mainz sowie Fürstbischof von Worms."
+    },
+    {
+     "text_ru": "Майнц — город-резиденция и крепость первого по рангу курфюрста империи; в октябре 1792 года сдался без боя.",
+     "source_url": "https://de.wikipedia.org/wiki/Friedrich_Karl_Joseph_von_Erthal",
+     "source_title": "Wikipedia (de): Friedrich Karl Joseph von Erthal",
+     "quote": "kapitulierte Mainz, Residenz- und Festungsstadt des ranghöchsten Kurfürsten des Reiches, kampflos."
+    },
+    {
+     "text_ru": "В 1790 году произошло «восстание узлов»: ремесленники напали на студентов и органы университета.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Mainz",
+     "quote": "1790 war es zum sogenannten Mainzer Knotenaufstand gekommen, bei dem aufgebrachte Handwerker Studenten und Organe der Universität angriffen."
+    },
+    {
+     "text_ru": "Курфюрст Эрталь привлекал в город бежавших из Франции дворян.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Mainz",
+     "quote": "Kurfürst Erthal wollte sich als Gegenrevolutionär profilieren und zog so viele aus Frankreich geflohene Adelige an."
+    },
+    {
+     "text_ru": "По таблице населения в 1780 году в Майнце числилось 32 482 жителя (строка таблицы: год и число).",
+     "source_url": "https://de.wikipedia.org/wiki/Einwohnerentwicklung_von_Mainz",
+     "source_title": "Wikipedia (de): Einwohnerentwicklung von Mainz",
+     "quote": "1780 32.482"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Хотя святой Бонифаций был добрый человек и обратил в христианство баварцев, однако ж кишки его не имеют для меня никакой прелести.",
+   "Мысль, что пью рейнвейн на берегу Рейна, веселила меня, как ребенка."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "mannheim",
+  "name": "Мангейм",
+  "name_then": null,
+  "name_en": "Mannheim",
+  "lat": 49.487778,
+  "lon": 8.466111,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "бывшая резиденция курфюрстов Пфальцских (до 1778), город-крепость с Национальным театром",
+   "state_then": "Курпфальц (в составе Пфальц-Баварии, Священная Римская империя)",
+   "ruler_then": "курфюрст Карл Теодор (с 1778 года — в Мюнхене)",
+   "population_then": {
+    "value": 22373,
+    "year": 1786,
+    "approx": true
+   },
+   "summary_ru": "Регулярно спланированный город с огромным дворцом, лишившийся двора: в 1778 году курфюрст Карл Теодор перенёс резиденцию в Мюнхен, и население убывало (около 22 тысяч в 1786 году). Славу городу сохранял Национальный театр, где в 1782 году впервые поставили «Разбойников» Шиллера; в 1788 году достроен дворец Бретценхайм. В 1789 году идеи Французской революции нашли отклик и здесь.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Мангейм",
+   "facts": [
+    {
+     "text_ru": "В 1778 году Карл Теодор был вынужден перенести резиденцию в Мюнхен.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_Mannheims",
+     "source_title": "Wikipedia (de): Geschichte Mannheims",
+     "quote": "Karl Theodor musste 1778 seine Residenz nach München verlegen, um von dort aus den nun Pfalzbayern genannten Staat zu regieren."
+    },
+    {
+     "text_ru": "13 января 1782 года в мангеймском Национальном театре состоялась премьера «Разбойников» Шиллера.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_Mannheims",
+     "source_title": "Wikipedia (de): Geschichte Mannheims",
+     "quote": "Am 13. Januar 1782 wurde mit Unterstützung Dalbergs das Drama Die Räuber von Friedrich Schiller im Mannheimer Nationaltheater uraufgeführt und machte das Theater überregional bekannt."
+    },
+    {
+     "text_ru": "В 1782–1788 годах построен дворец Бретценхайм напротив Мангеймского дворца.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_Mannheims",
+     "source_title": "Wikipedia (de): Geschichte Mannheims",
+     "quote": "Von 1782 bis 1788 entstand nach Plänen von Verschaffelt auch das Palais Bretzenheim im Quadrat A2 gegenüber dem Mannheimer Schloss."
+    },
+    {
+     "text_ru": "В 1789 году идеи Французской революции нашли отклик в Курпфальце и Мангейме.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_Mannheims",
+     "source_title": "Wikipedia (de): Geschichte Mannheims",
+     "quote": "Die Ideen der Französischen Revolution fanden 1789 auch in der Kurpfalz und in Mannheim Anklang, zahlreiche Zeitungen und Magazine berichteten über die Entwicklung in Frankreich."
+    },
+    {
+     "text_ru": "По таблице населения в 1786 году в Мангейме числилось 22 373 жителя (строка таблицы: год и число); перенос резиденции вызвал убыль населения.",
+     "source_url": "https://de.wikipedia.org/wiki/Einwohnerentwicklung_von_Mannheim",
+     "source_title": "Wikipedia (de): Einwohnerentwicklung von Mannheim",
+     "quote": "1786 22.373"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Если бы я не торопился в Швейцарию, то остался бы здесь на несколько недель: так полюбился мне Мангейм!"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "strasbourg",
+  "name": "Страсбург",
+  "name_then": "Стразбург",
+  "name_en": "Strasbourg",
+  "lat": 48.573333,
+  "lon": 7.752222,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "главный город Эльзаса, французская крепость и университетский город",
+   "state_then": "Королевство Франция",
+   "ruler_then": null,
+   "population_then": {
+    "value": 49943,
+    "year": 1789,
+    "approx": false
+   },
+   "summary_ru": "Бывший вольный имперский город, с 1681 года принадлежавший Франции; в 1789 году — около 50 тысяч жителей. Эльзас до 1789 года был отделён от остальной Франции таможенной границей по Вогезам. После взятия Бастилии горожане восстали, и 21 июля 1789 года была разгромлена ратуша.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Страсбург",
+   "facts": [
+    {
+     "text_ru": "В сентябре 1681 года город был занят Францией.",
+     "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+     "source_title": "Wikipedia (de): Straßburg",
+     "quote": "Die Stadt mit Königshofen und Illkirch wurde mitten im Frieden im September 1681 durch Frankreich besetzt."
+    },
+    {
+     "text_ru": "После взятия Бастилии жители Страсбурга восстали; 21 июля 1789 года разгромлена ратуша.",
+     "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Strasbourg",
+     "source_title": "Wikipédia (fr): Histoire de Strasbourg",
+     "quote": "Lorsque le 14 juillet 1789 la Bastille tombe aux mains des révolutionnaires, la population strasbourgeoise se soulève. Le 21 juillet, l’hôtel de ville est saccagé."
+    },
+    {
+     "text_ru": "До 1789 года Эльзас был отделён от остальной Франции таможенной границей вдоль Вогезов, а с империей таможенной границы не было.",
+     "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+     "source_title": "Wikipedia (de): Straßburg",
+     "quote": "durch eine entlang der Vogesen verlaufende Zollgrenze vom übrigen Frankreich getrennt, also zollrechtlich Ausland, während es keine Zollgrenze gegenüber dem Reich gab."
+    },
+    {
+     "text_ru": "По таблице населения в 1789 году в Страсбурге числилось 49 943 жителя (строка таблицы: год и число).",
+     "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+     "source_title": "Wikipedia (de): Straßburg, таблица Bevölkerungsentwicklung",
+     "quote": "1789 49.943"
+    },
+    {
+     "text_ru": "В 1770–1771 годах в Страсбурге учился Гёте.",
+     "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+     "source_title": "Wikipedia (de): Straßburg",
+     "quote": "In den Jahren 1770/71 studierte Johann Wolfgang Goethe in Straßburg."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Путешествуй, ипохондрик, чтобы исцелиться от своей ипохондрии! Путешествуй, мизантроп, чтобы полюбить человечество! Путешествуй, кто только может!",
+   "Это был осмотрщик, который за свое поздравление хотел взять с нас по нескольку французских копеек."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "basel",
+  "name": "Базель",
+  "name_then": null,
+  "name_en": "Basel",
+  "lat": 47.558056,
+  "lon": 7.587778,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город-государство, член Швейцарского союза; университетский и торговый город",
+   "state_then": "Швейцарский союз (город-государство Базель)",
+   "ruler_then": "Большой и Малый советы города",
+   "population_then": null,
+   "summary_ru": "Город-государство на Рейне, с 1501 года входивший в Швейцарский союз, со старейшим в Швейцарии университетом и сильным купечеством. Полноправными гражданами была лишь около половины жителей. Подвластные сёла ещё знали крепостную зависимость: Большой совет отменил её в декабре 1790 года под впечатлением Французской революции.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Базель",
+   "facts": [
+    {
+     "text_ru": "13 июля 1501 года Базель вступил в Швейцарский союз одиннадцатым членом.",
+     "source_url": "https://de.wikipedia.org/wiki/Basel",
+     "source_title": "Wikipedia (de): Basel",
+     "quote": "wandte sich Basel der Eidgenossenschaft zu, der es am 13. Juli 1501 als elfter Ort beitrat."
+    },
+    {
+     "text_ru": "Базель оставался городом-государством до 1798 года.",
+     "source_url": "https://de.wikipedia.org/wiki/Basel",
+     "source_title": "Wikipedia (de): Basel",
+     "quote": "Bis zum Ende des Stadtstaates 1798 konnten nur noch kleinere Erwerbungen gemacht werden."
+    },
+    {
+     "text_ru": "20 декабря 1790 года Большой совет Базеля отменил крепостную зависимость в подвластных городу землях.",
+     "source_url": "https://de.wikipedia.org/wiki/Basel",
+     "source_title": "Wikipedia (de): Basel",
+     "quote": "Am 20. Dezember 1790 hob der Grosse Rat von Basel als Reaktion auf die Französische Revolution im städtischen Herrschaftsgebiet die Leibeigenschaft auf."
+    },
+    {
+     "text_ru": "В 1779 году права гражданства имел 51 % жителей.",
+     "source_url": "https://de.wikipedia.org/wiki/Basel",
+     "source_title": "Wikipedia (de): Basel",
+     "quote": "der Einwohner das Bürgerrecht innegehalten hatten."
+    },
+    {
+     "text_ru": "Университет в Базеле основан в 1460 году.",
+     "source_url": "https://de.wikipedia.org/wiki/Basel",
+     "source_title": "Wikipedia (de): Basel",
+     "quote": "Die Gründung der Universität Basel im Jahr 1460 brachte der Stadt und auch dem Druckgewerbe und Verlagswesen grossen Aufschwung."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Итак, я уже в Швейцарии, в стране живописной натуры, в земле свободы и благополучия!",
+   "базельцы уже привыкли обманывать себя во времени дня, и народ почитает сей обман за драгоценное право своей вольности."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "zurich",
+  "name": "Цюрих",
+  "name_then": "Цирих",
+  "name_en": "Zurich",
+  "lat": 47.374444,
+  "lon": 8.541111,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город-республика с подвластными землями, председательствующий член Швейцарского союза",
+   "state_then": "Швейцарский союз (город-государство Цюрих)",
+   "ruler_then": "городской совет",
+   "population_then": {
+    "value": 10000,
+    "year": 1800,
+    "approx": true
+   },
+   "summary_ru": "Город-республика примерно с 10 тысячами жителей, созывавший союзный сейм и председательствовавший на нём. Богатели городские семьи, торговавшие шёлком и хлопком; совет правил всё более самовластно, не спрашивая горожан. С 1780 года выходила «Цюрихская газета».",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Цюрих",
+   "facts": [
+    {
+     "text_ru": "Цюрих созывал союзный сейм и председательствовал на нём до 1798 года.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+     "quote": "Zürich berief die Tagsatzung ein und führte deren Vorsitz bis zum Ende der Alten Eidgenossenschaft 1798."
+    },
+    {
+     "text_ru": "Городские семьи, занятые оптовой торговлей шёлком и хлопком, богатели благодаря торговым связям, устойчивому порядку и низким налогам.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+     "quote": "Insbesondere die städtischen Familien, die im Grosshandel mit Seide und Baumwolle tätig waren, profitierten von den weitreichenden Handelsbeziehungen, der stabilen politischen Ordnung und der tiefen Besteuerung."
+    },
+    {
+     "text_ru": "Совет правил всё более самовластно; в 1777 году он заключил союз с Францией, не спросив общину горожан.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+     "quote": "Der Rat regierte danach immer selbstherrlicher und absolutistischer über die Bürger der Stadt hinweg. 1777 schloss er mit Frankreich ein Bündnis, ohne überhaupt die Bürgergemeinde zu befragen."
+    },
+    {
+     "text_ru": "«Цюрихская газета» основана в 1780 году.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+     "quote": "Die 1780 gegründete «Zürcher Zeitung» besteht als «Neue Zürcher Zeitung» (seit 1821) bis heute."
+    },
+    {
+     "text_ru": "Около 1800 года в старом городе жило примерно 10 тысяч человек.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+     "quote": "Die Altstadt beherbergte etwa um 1800 rund 10'000 Einwohner"
+    }
+   ]
+  },
+  "book_quotes": [
+   "теперь и вы бойтесь мне на глаза показаться!",
+   "Учтивость хороша, однако ж рука устанет снимать шляпу",
+   "Где богаты люди, там дешевы деньги; где дешевы деньги, там дороги вещи."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "schaffhausen",
+  "name": "Шаффхаузен",
+  "name_then": "Шафгаузен",
+  "name_en": "Schaffhausen",
+  "lat": 47.69653,
+  "lon": 8.63386,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город-государство с цеховым правлением, полноправный член Швейцарского союза",
+   "state_then": "Швейцарский союз (город-государство Шаффхаузен)",
+   "ruler_then": "цеховое правление (12 цехов и обществ)",
+   "population_then": null,
+   "summary_ru": "Город-государство на Рейне, с 1501 года двенадцатый член Швейцарского союза, где с 1411 года политически господствовали цехи; город владел десятью сельскими фогтствами. Через Рейн вёл мост Грубенмана, построенный в 1758 году.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Шаффхаузен",
+   "facts": [
+    {
+     "text_ru": "10 августа 1501 года город-государство Шаффхаузен стал двенадцатым полноправным членом Швейцарского союза.",
+     "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+     "source_title": "Wikipedia (de): Schaffhausen",
+     "quote": "Am 10. August 1501 wurde der Stadtstaat Schaffhausen als zwölfter Ort vollwertiges Mitglied im Bund der Eidgenossen."
+    },
+    {
+     "text_ru": "До 1798 года Шаффхаузен был городом-государством.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_des_Kantons_Schaffhausen",
+     "source_title": "Wikipedia (de): Geschichte des Kantons Schaffhausen",
+     "quote": "Der heutige Kanton Schaffhausen war bis 1798 ein Stadtstaat"
+    },
+    {
+     "text_ru": "12 цехов и обществ с 1411 года имели политическое главенство в городе.",
+     "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+     "source_title": "Wikipedia (de): Schaffhausen",
+     "quote": "Der Stadtstaat brach endgültig auseinander, und die 12 Zünfte und Gesellschaften verloren ihre seit 1411 bestehende politische Vormachtstellung."
+    },
+    {
+     "text_ru": "К началу 1798 года город владел десятью сельскими фогтствами.",
+     "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+     "source_title": "Wikipedia (de): Schaffhausen",
+     "quote": "Anfangs 1798 herrschte die Stadt über die zehn folgenden Vogteien auf dem Lande:"
+    },
+    {
+     "text_ru": "Мост через Рейн построен в 1758 году по проекту Ганса Ульриха Грубенмана (сожжён французами в 1799 году).",
+     "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+     "source_title": "Wikipedia (de): Schaffhausen",
+     "quote": "Um eine Verfolgung zu vereiteln, setzten die Franzosen die Grubenmann-Brücke in Brand. Diese war 1758 nach Plänen des Appenzeller Baumeisters Hans Ulrich Grubenmann errichtet worden."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Мы стояли очень тихо и смирно, минут с пять не говорили ни слова и боялись взглянуть друг на друга.",
+   "ревущий концерт, оглушающий душу!"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "aarau",
+  "name": "Арау",
+  "name_then": "Арау",
+  "name_en": "Aarau",
+  "lat": 47.3923,
+  "lon": 8.0446,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "подвластный Берну городок с текстильными мануфактурами",
+   "state_then": "Швейцарский союз: Город и республика Берн (Бернский Аргау)",
+   "ruler_then": null,
+   "population_then": {
+    "value": 1100,
+    "year": 1789,
+    "approx": true
+   },
+   "summary_ru": "Маленький город (1000–1200 жителей) под властью Берна с 1415 года. С начала XVIII века здесь развивалось текстильное производство; фабриканты из приезжих, не имевшие политических прав, в 1787 году добились реформы городских школ в духе Просвещения.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Арау",
+   "facts": [
+    {
+     "text_ru": "С 1415 года Арау — подвластный город Берна.",
+     "source_url": "https://de.wikipedia.org/wiki/Aarau",
+     "source_title": "Wikipedia (de): Aarau",
+     "quote": "Ab 1415 war Aarau eine Untertanenstadt Berns und nach Einführung der Reformation im Jahr 1528 einer der Tagsatzungsorte der Eidgenossenschaft."
+    },
+    {
+     "text_ru": "При бернском владычестве в Арау обычно жило от 1000 до 1200 человек (оценка на весь период, не на точный год).",
+     "source_url": "https://de.wikipedia.org/wiki/Aarau",
+     "source_title": "Wikipedia (de): Aarau",
+     "quote": "Während der Berner Herrschaftszeit zählte Aarau in der Regel zwischen 1000 und 1200 Einwohner."
+    },
+    {
+     "text_ru": "С начала XVIII века в Арау утвердилась текстильная промышленность.",
+     "source_url": "https://de.wikipedia.org/wiki/Aarau",
+     "source_title": "Wikipedia (de): Aarau",
+     "quote": "Ab dem frühen 18. Jahrhundert etablierte sich in Aarau die Textilindustrie."
+    },
+    {
+     "text_ru": "В 1787 году промышленники добились коренной реформы городских школ в духе Просвещения.",
+     "source_url": "https://de.wikipedia.org/wiki/Aarau",
+     "source_title": "Wikipedia (de): Aarau",
+     "quote": "1787 konnten die Industriellen schliesslich eine grundlegende Reform des städtischen Schulwesens durchsetzen, die im Geiste der Aufklärung stand."
+    }
+   ]
+  },
+  "book_quotes": [
+   "отдавая правлению только десятую часть из собираемых ими полевых плодов"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "bern",
+  "name": "Берн",
+  "name_then": null,
+  "name_en": "Bern",
+  "lat": 46.94798,
+  "lon": 7.44743,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город-республика, крупнейший город-государство к северу от Альп; правит патрициат",
+   "state_then": "Швейцарский союз (Город и республика Берн)",
+   "ruler_then": "правящий шультгейс и Малый совет (патрициат)",
+   "population_then": {
+    "value": 12000,
+    "year": 1800,
+    "approx": true
+   },
+   "summary_ru": "Столица самого большого и могущественного города-государства к северу от Альп; в самом городе жило 11–12 тысяч человек. Правил узкий круг патрицианских родов: число семей, допущенных к власти, сократилось к концу XVIII века до 243. Во главе Малого совета стоял правящий шультгейс.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Берн",
+   "facts": [
+    {
+     "text_ru": "До 1798 года Берн считался самым могущественным и большим городом-государством к северу от Альп.",
+     "source_url": "https://de.wikipedia.org/wiki/Stadt_und_Republik_Bern",
+     "source_title": "Wikipedia (de): Stadt und Republik Bern",
+     "quote": "Bern galt bis zu seiner Auflösung 1798 als mächtigster und grösster Stadtstaat nördlich der Alpen."
+    },
+    {
+     "text_ru": "Круг действительно правящих родов — патрициат — в XVIII веке резко сузился.",
+     "source_url": "https://de.wikipedia.org/wiki/Bern",
+     "source_title": "Wikipedia (de): Bern",
+     "quote": "Der Kreis der effektiv regierenden Geschlechter, des eigentlichen Patriziates, verkleinerte sich im Verlauf des 18. Jahrhunderts drastisch."
+    },
+    {
+     "text_ru": "Правительством был Малый совет из членов Большого совета; во главе стоял правящий шультгейс.",
+     "source_url": "https://de.wikipedia.org/wiki/Bern",
+     "source_title": "Wikipedia (de): Bern",
+     "quote": "Mitglieder des Grossen Rates bildeten den Kleinen Rat, die eigentliche Regierung. An der Spitze stand der regierende Schultheiss."
+    },
+    {
+     "text_ru": "Число семей, допущенных к правлению, сократилось с 540 в середине XVII века до 243 в конце XVIII.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Bern",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Bern",
+     "quote": "Die Zahl der regimentsfähigen Familien verkleinerte sich von 540 Mitte des 17. Jahrhunderts auf 243 Ende des 18. Jahrhunderts."
+    },
+    {
+     "text_ru": "По первой переписи 1764 года в городе было 11 тысяч жителей, около 1800 года — вероятно, уже 12 тысяч.",
+     "source_url": "https://de.wikipedia.org/wiki/Bern",
+     "source_title": "Wikipedia (de): Bern",
+     "quote": "Im Jahr 1764, als die erste Bevölkerungszählung erfolgte, waren es 11'000, um 1800 vermutlich bereits 12'000"
+    }
+   ]
+  },
+  "book_quotes": [
+   "\"Счастливый путь!\" -- говорят бернцы, которые никак не рады были сим незваным гостям.",
+   "Только на горах сердце мое не было сиротою!",
+   "Здесь расстаюсь с немецким языком, и не без сожаления."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "thun",
+  "name": "Тун",
+  "name_then": null,
+  "name_en": "Thun",
+  "lat": 46.759,
+  "lon": 7.63,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "бернский подвластный город у Тунского озера; в замке — бернский шультгейс",
+   "state_then": "Швейцарский союз: Город и республика Берн",
+   "ruler_then": "бернский шультгейс в замке Тун",
+   "population_then": null,
+   "summary_ru": "Городок у выхода Аре из Тунского озера, с 1384 года окончательно принадлежавший Берну; в замке располагались служебные и жилые покои бернских шультгейсов. Тун оставался лишь местным хозяйственным центром. В 1785 году здесь основана городская библиотека.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Тун",
+   "facts": [
+    {
+     "text_ru": "В 1384 году Тун окончательно отошёл к Берну.",
+     "source_url": "https://de.wikipedia.org/wiki/Thun",
+     "source_title": "Wikipedia (de): Thun",
+     "quote": "seine Nachfahren mussten Thun 1384 zusammen mit Burgdorf endgültig an Bern abtreten."
+    },
+    {
+     "text_ru": "В замке находились служебные и жилые помещения бернских шультгейсов.",
+     "source_url": "https://de.wikipedia.org/wiki/Schloss_Thun",
+     "source_title": "Wikipedia (de): Schloss Thun",
+     "quote": "In diesem im spätgotischen Stil erbauten Gebäude waren Amts- und Wohnräume der bernischen Schultheissen untergebracht."
+    },
+    {
+     "text_ru": "Тун всегда оставался лишь региональным хозяйственным центром.",
+     "source_url": "https://de.wikipedia.org/wiki/Thun",
+     "source_title": "Wikipedia (de): Thun",
+     "quote": "Thun blieb aber stets nur ein regionales Wirtschaftszentrum."
+    },
+    {
+     "text_ru": "Городская библиотека основана в 1785 году.",
+     "source_url": "https://de.wikipedia.org/wiki/Thun",
+     "source_title": "Wikipedia (de): Thun",
+     "quote": "Die Stadtbibliothek wurde 1785 gegründet."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Величественная натура! Прости слабому!",
+   "вечное безмолвие царствует вокруг их -- здесь конец земного творения!.."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "lauterbrunnen",
+  "name": "Лаутербруннен",
+  "name_then": null,
+  "name_en": "Lauterbrunnen",
+  "lat": 46.599722,
+  "lon": 7.908611,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "горное селение и долина под властью Берна, знаменитые водопадом Штауббах",
+   "state_then": "Швейцарский союз: Город и республика Берн",
+   "ruler_then": null,
+   "population_then": null,
+   "summary_ru": "Селение в узкой долине с отвесными стенами, прежде подчинённой монастырю Интерлакен, а с Реформации — Берну. Главная достопримечательность — водопад Штауббах высотой 297 метров; за десять лет до Карамзина, в 1779 году, здесь в доме пастора гостил Гёте.",
+   "wiki_url": "https://de.wikipedia.org/wiki/Lauterbrunnen",
+   "facts": [
+    {
+     "text_ru": "Долина Лаутербруннен подчинялась монастырю Интерлакен.",
+     "source_url": "https://de.wikipedia.org/wiki/Lauterbrunnen",
+     "source_title": "Wikipedia (de): Lauterbrunnen",
+     "quote": "Das Lauterbrunnental unterstand wirtschaftlich, gerichtlich und als Teil der Pfarrei Gsteig bei Interlaken auch kirchlich der Klosterherrschaft."
+    },
+    {
+     "text_ru": "С Реформации верховной властью во владениях монастыря Интерлакен стал Берн.",
+     "source_url": "https://de.wikipedia.org/wiki/Unterseen",
+     "source_title": "Wikipedia (de): Unterseen",
+     "quote": "Im Zuge der Reformation wurde Bern Obrigkeit im Herrschaftsbereich des Klosters Interlaken."
+    },
+    {
+     "text_ru": "В 1779 году Гёте, гостивший в доме пастора в Лаутербруннене, написал под впечатлением от Штауббаха «Песнь духов над водами».",
+     "source_url": "https://de.wikipedia.org/wiki/Lauterbrunnen",
+     "source_title": "Wikipedia (de): Lauterbrunnen",
+     "quote": "Der Staubbachfall inspirierte Johann Wolfgang von Goethe bei seiner zweiten Schweizer Reise 1779 zu seinem Gesang der Geister über den Wassern, den er als Gast im Pfarrhaus von Lauterbrunnen schrieb."
+    },
+    {
+     "text_ru": "Штауббах высотой 297 метров — самый высокий свободно падающий водопад Швейцарии.",
+     "source_url": "https://de.wikipedia.org/wiki/Lauterbrunnen",
+     "source_title": "Wikipedia (de): Lauterbrunnen",
+     "quote": "Der Staubbachfall ist mit seinen 297 Metern der höchste frei fallende Wasserfall der Schweiz."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Величественная натура! Прости слабому!",
+   "вечное безмолвие царствует вокруг их -- здесь конец земного творения!.."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "grindelwald",
+  "name": "Гриндельвальд",
+  "name_then": null,
+  "name_en": "Grindelwald",
+  "lat": 46.625556,
+  "lon": 8.033333,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "горная долина-община под властью Берна, к селению которой спускались два ледника",
+   "state_then": "Швейцарский союз: Город и республика Берн",
+   "ruler_then": null,
+   "population_then": null,
+   "summary_ru": "Горная долина под властью Берна (с Реформации 1528 года). Оба гриндельвальдских ледника тогда доходили до самого селения: около 1770 года Нижний ледник сильно продвинулся и достиг дна долины. На краю его языка с 1740-х годов добывали мрамор; ледник в 1774 и 1777 годах писал Каспар Вольф.",
+   "wiki_url": "https://de.wikipedia.org/wiki/Grindelwald",
+   "facts": [
+    {
+     "text_ru": "Примерно с 1590 по 1880 год оба ледника доходили до селения.",
+     "source_url": "https://de.wikipedia.org/wiki/Grindelwald",
+     "source_title": "Wikipedia (de): Grindelwald",
+     "quote": "Die beiden Gletscher reichten in der Zeit von ungefähr 1590 bis 1880 bis vor das Dorf."
+    },
+    {
+     "text_ru": "Около 1770 года Нижний ледник сильно продвинулся и достиг дна долины.",
+     "source_url": "https://de.wikipedia.org/wiki/Unterer_Grindelwaldgletscher",
+     "source_title": "Wikipedia (de): Unterer Grindelwaldgletscher",
+     "quote": "Um 1770 stiess der Gletscher stark vor und erreichte im Bereich des heutigen Hotels «Gletscherschlucht» den Talboden."
+    },
+    {
+     "text_ru": "Около 1740 года у правого края языка ледника начали добывать мрамор.",
+     "source_url": "https://de.wikipedia.org/wiki/Unterer_Grindelwaldgletscher",
+     "source_title": "Wikipedia (de): Unterer Grindelwaldgletscher",
+     "quote": "Um 1740 wurde am rechten Rand der Zunge mit dem Abbau von Marmor begonnen."
+    },
+    {
+     "text_ru": "Ледник писал швейцарский художник Каспар Вольф в 1774 и 1777 годах.",
+     "source_url": "https://de.wikipedia.org/wiki/Unterer_Grindelwaldgletscher",
+     "source_title": "Wikipedia (de): Unterer Grindelwaldgletscher",
+     "quote": "vom Schweizer Künstler Caspar Wolf 1774 und 1777."
+    },
+    {
+     "text_ru": "В 1528 году жители долины безуспешно сопротивлялись с оружием введению Реформации Берном.",
+     "source_url": "https://de.wikipedia.org/wiki/Grindelwald",
+     "source_title": "Wikipedia (de): Grindelwald",
+     "quote": "Erfolglos wehrten sich die Grindelwalder 1528 mit Waffengewalt gegen die Einführung der Reformation durch Bern."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Хорошо, что я взял из Берна в запас новую пару!"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "meiringen",
+  "name": "Майринген",
+  "name_then": "Мейринген",
+  "name_en": "Meiringen",
+  "lat": 46.7275,
+  "lon": 8.187222,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "главное селение долины Хасли, подвластной Берну",
+   "state_then": "Швейцарский союз: Город и республика Берн (долина Хасли)",
+   "ruler_then": null,
+   "population_then": null,
+   "summary_ru": "Церковный, политический и торговый центр долины Хасли в верховьях Аре, с 1334 года подвластной Берну. В селении издавна были ярмарка и еженедельный рынок, стояла церковь Святого Михаила 1684 года с отдельной колокольней. Рядом — каскад Райхенбахского водопада.",
+   "wiki_url": "https://de.wikipedia.org/wiki/Meiringen",
+   "facts": [
+    {
+     "text_ru": "Майринген был церковным, политическим и хозяйственным центром долины Хасли.",
+     "source_url": "https://de.wikipedia.org/wiki/Meiringen",
+     "source_title": "Wikipedia (de): Meiringen",
+     "quote": "Meiringen war bereits zu dieser Zeit der kirchliche, politische und wirtschaftliche Mittelpunkt der Talschaft Hasli."
+    },
+    {
+     "text_ru": "В 1334 году Берн получил долину в залог, и Хасли стала бернской подвластной землёй.",
+     "source_url": "https://de.wikipedia.org/wiki/Haslital",
+     "source_title": "Wikipedia (de): Haslital",
+     "quote": "Nach dem Verlust der Reichsfreiheit 1310 übernahm die Stadt Bern 1334 die Pfandschaft. Das Haslital wurde bernisches Untertanenland."
+    },
+    {
+     "text_ru": "Ярмарка существовала с 1417 года, еженедельный рынок — с 1490 года.",
+     "source_url": "https://de.wikipedia.org/wiki/Meiringen",
+     "source_title": "Wikipedia (de): Meiringen",
+     "quote": "Ein Jahrmarkt bestand seit 1417, ein Wochenmarkt seit 1490."
+    },
+    {
+     "text_ru": "Церковь Святого Михаила построена в 1684 году, колокольня стоит отдельно.",
+     "source_url": "https://de.wikipedia.org/wiki/Meiringen",
+     "source_title": "Wikipedia (de): Meiringen",
+     "quote": "Eine weitere Sehenswürdigkeit ist die Sankt-Michaels-Kirche aus dem Jahre 1684 mit achteckigem frei stehendem Glockenturm"
+    },
+    {
+     "text_ru": "Райхенбахский водопад — каскад из семи водопадов высотой 300 метров к югу от Майрингена.",
+     "source_url": "https://de.wikipedia.org/wiki/Reichenbachfall",
+     "source_title": "Wikipedia (de): Reichenbachfall",
+     "quote": "ist eine 300 Meter hohe Kaskade von sieben Wasserfällen im Verlauf des Reichenbachs auf dem Gebiet der Gemeinde Schattenhalb südlich von Meiringen"
+    }
+   ]
+  },
+  "book_quotes": [
+   "\"В России!.. Да, я слыхал об этой земле от стариков наших. Да где бишь она?\""
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "lausanne",
+  "name": "Лозанна",
+  "name_then": null,
+  "name_en": "Lausanne",
+  "lat": 46.533333,
+  "lon": 6.633333,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город под властью Берна, резиденция бернского фогта, академический центр",
+   "state_then": "Бернская республика (подвластная ей земля Во), Швейцарский союз",
+   "ruler_then": "власти Берна; бернский фогт в замке Сен-Мер",
+   "population_then": {
+    "value": 9000,
+    "year": 1798,
+    "approx": true
+   },
+   "summary_ru": "В 1789 году Лозанна жила под властью Берна, как и с 1536 года: в замке Сен-Мер сидел бернский фогт. В городе было около 7–9 тысяч жителей. Век Просвещения стал для него временем подъёма — в академию съезжались студенты со всей Европы. Как раз в 1789 году через границу в Во пошли революционные памфлеты из Франции.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Лозанна",
+   "facts": [
+    {
+     "text_ru": "Лозанна находилась под господством Берна с 1536 по 1798 год.",
+     "source_url": "https://en.wikipedia.org/wiki/Lausanne",
+     "source_title": "Lausanne — Wikipedia (en)",
+     "quote": "It was invaded by forces from the canton of Bern and remained under their domination from 1536 to 1798."
+    },
+    {
+     "text_ru": "Замок Сен-Мер до 1798 года был местом бернской власти и резиденцией фогтов.",
+     "source_url": "https://fr.wikipedia.org/wiki/Lausanne",
+     "source_title": "Lausanne — Wikipédia (fr)",
+     "quote": "il devient ensuite le siège du pouvoir bernois en servant de résidence aux baillis, ce jusqu'en 1798"
+    },
+    {
+     "text_ru": "В век Просвещения академия принимала всё больше студентов со всего континента.",
+     "source_url": "https://fr.wikipedia.org/wiki/Lausanne",
+     "source_title": "Lausanne — Wikipédia (fr)",
+     "quote": "Le siècle des Lumières marque un tournant dans l'histoire de la Lausanne bernoise. L'académie accueille de plus en plus d'étudiants venus de tout le continent."
+    },
+    {
+     "text_ru": "В 1789 году революционные памфлеты и брошюры из Франции стали проникать в землю Во.",
+     "source_url": "https://fr.wikipedia.org/wiki/Lausanne",
+     "source_title": "Lausanne — Wikipédia (fr)",
+     "quote": "Des pamphlets et autres brochures révolutionnaires vont franchir la frontière suisse et entrer en terre vaudoise."
+    },
+    {
+     "text_ru": "Население: 7191 человек в 1764 году, более 9000 в 1798 году (таблица исторического населения).",
+     "source_url": "https://en.wikipedia.org/wiki/Lausanne",
+     "source_title": "Lausanne — Wikipedia (en), таблица Historic population data",
+     "quote": "1798 over 9,000"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Гордясь именем швейцара, не забывайте благороднейшего своего имени -- имени человека!",
+   "для сего путешественник пишет имя свое на гробе бургундцев"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "vevey",
+  "name": "Веве",
+  "name_then": null,
+  "name_en": "Vevey",
+  "lat": 46.466667,
+  "lon": 6.85,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город на Женевском озере под властью Берна, резиденция бернского фогта",
+   "state_then": "Бернская республика (подвластная ей земля Во), Швейцарский союз",
+   "ruler_then": "власти Берна; бернский фогт",
+   "population_then": null,
+   "summary_ru": "В 1789 году Веве был городом бернской земли Во: бернский фогт с 1733 года жил прямо в городе. Городских чиновников по обычаю Старого порядка выбирали жребием — «баллотой». Путешественников сюда влекла слава Руссо: окрестности Веве — место действия «Юлии, или Новой Элоизы». С XVIII века здесь делали шоколад.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Веве",
+   "facts": [
+    {
+     "text_ru": "Земля Во завоёвана Бернской республикой в 1536 году.",
+     "source_url": "https://fr.wikipedia.org/wiki/Pays_de_Vaud",
+     "source_title": "Pays de Vaud — Wikipédia (fr)",
+     "quote": "Il est conquis par la république de Berne en 1536."
+    },
+    {
+     "text_ru": "Бернский фогт сначала жил в Шильонском замке, а с 1733 года — в Веве, в здании нынешнего музея.",
+     "source_url": "https://fr.wikipedia.org/wiki/Vevey",
+     "source_title": "Vevey — Wikipédia (fr)",
+     "quote": "Le bailli bernois est logé dans un premier temps au château de Chillon, puis dès 1733 dans le bâtiment de l'actuel musée du Vieux-Vevey."
+    },
+    {
+     "text_ru": "При Старом порядке городские власти и главных чиновников выбирали жребием («баллота»).",
+     "source_url": "https://fr.wikipedia.org/wiki/Vevey",
+     "source_title": "Vevey — Wikipédia (fr)",
+     "quote": "Sous l'Ancien Régime, les autorités de la ville et les principaux fonctionnaires étaient choisis par un tirage au sort dit ballotte"
+    },
+    {
+     "text_ru": "Руссо жил в Веве в 1731 году; окрестности города — место действия его романа «Юлия, или Новая Элоиза».",
+     "source_url": "https://fr.wikipedia.org/wiki/Vevey",
+     "source_title": "Vevey — Wikipédia (fr)",
+     "quote": "Son roman Julie ou la Nouvelle Héloïse a pour cadre les environs de Vevey"
+    },
+    {
+     "text_ru": "Веве — центр швейцарского шоколадного дела с XVIII века.",
+     "source_url": "https://en.wikipedia.org/wiki/Vevey",
+     "source_title": "Vevey — Wikipedia (en)",
+     "quote": "Vevey is a major center of the Swiss chocolate industry since the 18th century."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Я развернул карманную книжку свою и записал: \"Такого-то числа, в Лозанне, нашел доброго человека, который бескорыстно услуживает ближним\".",
+   "Если бы теперь спросили меня: \"Чем нельзя никогда насытиться?\", то я отвечал бы: \"Хорошими видами\"."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "geneva",
+  "name": "Женева",
+  "name_then": null,
+  "name_en": "Geneva",
+  "lat": 46.2,
+  "lon": 6.15,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город-республика, союзник швейцарских кантонов; центр часового дела, торговли и книгопечатания",
+   "state_then": "Женевская республика",
+   "ruler_then": "патрицианское правительство республики (Малый совет)",
+   "population_then": {
+    "value": 27000,
+    "year": 1790,
+    "approx": true
+   },
+   "summary_ru": "В 1789 году Женева была самостоятельной городской республикой с примерно 27 тысячами жителей. Треть работающих была занята в часовом деле и смежных ремёслах — «Фабрике». Власть оставалась у патрициата: восстание 1782 года подавили войска Франции, Сардинии и Берна. В январе 1789 года правительство подняло цену на хлеб.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Женева",
+   "facts": [
+    {
+     "text_ru": "К 1790 году население Женевы достигло 27 000 человек.",
+     "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Genève",
+     "source_title": "Histoire de Genève — Wikipédia (fr)",
+     "quote": "pour atteindre 27 000 habitants en 1790"
+    },
+    {
+     "text_ru": "С 1534 по 1798 год Женева была независимой республикой — центром торговли, финансов, часового дела и книгоиздания.",
+     "source_url": "https://en.wikipedia.org/wiki/Republic_of_Geneva",
+     "source_title": "Republic of Geneva — Wikipedia (en)",
+     "quote": "From its declaration of independence in 1534 until its annexation by revolutionary France in 1798, Geneva evolved into a prosperous hub of trade, finance, watchmaking, and publishing"
+    },
+    {
+     "text_ru": "В экономике преобладало часовое дело со смежными ремёслами («Фабрика») — 32 % занятых.",
+     "source_url": "https://fr.wikipedia.org/wiki/Genève",
+     "source_title": "Genève — Wikipédia (fr)",
+     "quote": "L'économie genevoise est alors dominée — 32 % des actifs — par le secteur de l'horlogerie et ses métiers annexes regroupés sous le nom de « Fabrique »"
+    },
+    {
+     "text_ru": "Революцию 1782 года подавили французские, сардинские и бернские войска: город сдался 2 июля 1782 года.",
+     "source_url": "https://fr.wikipedia.org/wiki/Genève",
+     "source_title": "Genève — Wikipédia (fr)",
+     "quote": "trois armées coalisées — française, sarde et bernoise — assiègent Genève qui capitule le 2 juillet 1782"
+    },
+    {
+     "text_ru": "26 января 1789 года женевское правительство повысило цену на хлеб.",
+     "source_url": "https://fr.wikipedia.org/wiki/Genève",
+     "source_title": "Genève — Wikipédia (fr)",
+     "quote": "Le 26 janvier 1789, le gouvernement genevois augmente le prix du pain"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Трактирная жизнь моя кончилась.",
+   "Тот, кто знает все подробности парижских происшествий, едва ли знает, что у России со Швециею война."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "aubonne",
+  "name": "Обон",
+  "name_then": "Обонь",
+  "name_en": "Aubonne",
+  "lat": 46.5,
+  "lon": 6.383333,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "городок с замком над Женевским озером, владение Берна",
+   "state_then": "Бернская республика (подвластная ей земля Во), Швейцарский союз",
+   "ruler_then": "власти Берна",
+   "population_then": null,
+   "summary_ru": "В 1789 году Обон был городком бернской земли Во. Сеньорию с замком в 1670 году купил путешественник Жан-Батист Тавернье, построивший замковую башню, похожую на минарет; с 1701 года всё это принадлежало Берну. Бернская власть продержалась здесь до революции в Во 1798 года.",
+   "wiki_url": "https://fr.wikipedia.org/wiki/Aubonne_(Vaud)",
+   "facts": [
+    {
+     "text_ru": "С завоеванием Во в 1536 году Обон оказался под властью Берна.",
+     "source_url": "https://en.wikipedia.org/wiki/Aubonne",
+     "source_title": "Aubonne — Wikipedia (en)",
+     "quote": "When the canton of Vaud was conquered by Bern in 1536, Aubonne came under Bernese domination"
+    },
+    {
+     "text_ru": "В 1670 году город купил Жан-Батист Тавернье, в 1685 — Анри Дюкен, который в 1701 году продал его Берну.",
+     "source_url": "https://en.wikipedia.org/wiki/Aubonne",
+     "source_title": "Aubonne — Wikipedia (en)",
+     "quote": "In 1670, the city was bought by the Frenchman Jean-Baptiste Tavernier, and in 1685 by Henri Duquesne, who sold it to Bern again in 1701."
+    },
+    {
+     "text_ru": "Замковая башня в виде минарета построена в 1680 году для Тавернье.",
+     "source_url": "https://en.wikipedia.org/wiki/Aubonne",
+     "source_title": "Aubonne — Wikipedia (en)",
+     "quote": "Church and castle with its minaret-style tower, built 1680 for Jean-Baptiste Tavernier, at Aubonne"
+    },
+    {
+     "text_ru": "Бернская власть кончилась с революцией в Во 1798 года.",
+     "source_url": "https://fr.wikipedia.org/wiki/Aubonne_(Vaud)",
+     "source_title": "Aubonne (Vaud) — Wikipédia (fr)",
+     "quote": "La Révolution vaudoise de 1798 émancipe Aubonne"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Вознося к небесам главу свою, она вопрошает Европу: \"Что выше меня?\", и Европа ответствует ей почтительным молчанием.",
+   "Построю хижину на голубой Юре, и жизнь моя протечет, как восхитительный сон!.. Но ах! Здесь нет друзей моих!"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "lyon",
+  "name": "Лион",
+  "name_then": null,
+  "name_en": "Lyon",
+  "lat": 45.7675,
+  "lon": 4.835,
+  "year": 1790,
+  "card": {
+   "year": 1790,
+   "kind_then": "большой торговый и промышленный город, центр шёлкового ткачества; с января 1790 года — главный город департамента Рона и Луара",
+   "state_then": "Королевство Франция",
+   "ruler_then": "король Людовик XVI; Учредительное собрание",
+   "population_then": {
+    "value": 150000,
+    "year": 1788,
+    "approx": true
+   },
+   "summary_ru": "В 1790 году в Лионе жило около 150 тысяч человек, а главным его богатством было шёлковое ткачество. Декретом от 13 января 1790 года город сделали центром департамента Рона и Луара. Революция шла бурно: летом 1789 года толпа громила заставы, где брали пошлины на привозные товары, а 7 февраля 1790 года буржуазное ополчение сменила национальная гвардия.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Лион",
+   "facts": [
+    {
+     "text_ru": "При абсолютной монархии главным богатством Лиона была обработка шёлка.",
+     "source_url": "https://fr.wikipedia.org/wiki/Lyon",
+     "source_title": "Lyon — Wikipédia (fr)",
+     "quote": "Durant la monarchie absolue, Lyon reste une cité française moyenne, dont la principale richesse est le travail de la soie."
+    },
+    {
+     "text_ru": "Население около 150 000 человек в 1788 году (к 1800 году упало до 100 000).",
+     "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+     "source_title": "Histoire de Lyon — Wikipédia (fr)",
+     "quote": "passant d'environ 150 000 à 100 000 entre 1788 et 1800"
+    },
+    {
+     "text_ru": "Декретом от 13 января 1790 года Лион стал главным городом департамента Рона и Луара.",
+     "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+     "source_title": "Histoire de Lyon — Wikipédia (fr)",
+     "quote": "par décret du 13 janvier 1790, fait de Lyon le chef-lieu du département de Rhône-et-Loire"
+    },
+    {
+     "text_ru": "29 июня 1789 года толпа напала на заставы, где собирали городские пошлины.",
+     "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+     "source_title": "Histoire de Lyon — Wikipédia (fr)",
+     "quote": "Le 29 juin 1789, à l'annonce de la fusion des trois ordres, une émeute prend d'assauts les octrois"
+    },
+    {
+     "text_ru": "7 февраля 1790 года ополчение из буржуазных добровольцев было свергнуто и заменено национальной гвардией.",
+     "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+     "source_title": "Histoire de Lyon — Wikipédia (fr)",
+     "quote": "le 7 février 1790, les milices de volontaires issues de la bourgeoisie, qui sont remplacées par la garde nationale"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Мы въехали в набережную улицу -- и я вспомнил берег Невы."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "macon",
+  "name": "Макон",
+  "name_then": null,
+  "name_en": "Mâcon",
+  "lat": 46.30667,
+  "lon": 4.83194,
+  "year": 1789,
+  "card": {
+   "year": 1790,
+   "kind_then": "город на Соне; с 1790 года — главный город нового департамента Сона и Луара",
+   "state_then": "Королевство Франция",
+   "ruler_then": "король Людовик XVI; Учредительное собрание",
+   "population_then": {
+    "value": 12000,
+    "year": 1793,
+    "approx": true
+   },
+   "summary_ru": "В 1790 году Макон, город на Соне примерно с 12 тысячами жителей, стал центром только что созданного департамента Сона и Луара. От XVIII века в нём были ратуша, законченная в 1751 году, и больница Отель-Дьё, построенная по проекту Суффло и его ученика. В октябре того же 1790 года здесь родился поэт Альфонс де Ламартин.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Макон",
+   "facts": [
+    {
+     "text_ru": "В 1790 году Макон стал главным городом нового департамента Сона и Луара.",
+     "source_url": "https://fr.wikipedia.org/wiki/Mâcon",
+     "source_title": "Mâcon — Wikipédia (fr)",
+     "quote": "En 1790, la ville devint chef-lieu du département de Saône-et-Loire nouvellement créé."
+    },
+    {
+     "text_ru": "Население в 1793 году — 12 000 человек (таблица исторического населения).",
+     "source_url": "https://en.wikipedia.org/wiki/Mâcon",
+     "source_title": "Mâcon — Wikipedia (en), таблица Historical population",
+     "quote": "1793 12,000"
+    },
+    {
+     "text_ru": "Ратуша закончена в 1751 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Mâcon",
+     "source_title": "Mâcon — Wikipedia (en)",
+     "quote": "The Hôtel de Ville (town hall) was completed in 1751."
+    },
+    {
+     "text_ru": "Больница Отель-Дьё построена в XVIII веке Мельхиором Мюне и его учителем Суффло.",
+     "source_url": "https://fr.wikipedia.org/wiki/Mâcon",
+     "source_title": "Mâcon — Wikipédia (fr)",
+     "quote": "L'Hôtel-Dieu construit au XVIIIe siècle par Melchior Munet et son maître Soufflot."
+    },
+    {
+     "text_ru": "21 октября 1790 года в Маконе родился Альфонс де Ламартин.",
+     "source_url": "https://en.wikipedia.org/wiki/Mâcon",
+     "source_title": "Mâcon — Wikipedia (en)",
+     "quote": "On 21 October 1790, the matriarch of a prominent local family gave birth to a son who remains highly visible in his hometown, the Romantic poet and historian Alphonse de Lamartine."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Но весьма не полюбились мне деревянные башмаки французских поселян, и я не понимаю, как они не натирают ими ног своих.",
+   "Французская почта не дороже и притом несравненно лучше немецкой."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "chalon-sur-saone",
+  "name": "Шалон-на-Соне",
+  "name_then": null,
+  "name_en": "Chalon-sur-Saône",
+  "lat": 46.78111,
+  "lon": 4.85389,
+  "year": 1789,
+  "card": {
+   "year": 1790,
+   "kind_then": "речной порт на Соне, куда выходил строившийся Центральный канал",
+   "state_then": "Королевство Франция",
+   "ruler_then": "король Людовик XVI; Учредительное собрание",
+   "population_then": {
+    "value": 8798,
+    "year": 1793,
+    "approx": false
+   },
+   "summary_ru": "В 1790 году Шалон был оживлённым портом на Соне с настоящими каменными набережными, построенными в XVIII веке; в 1793 году в нём насчитали 8798 жителей. Как раз заканчивали Центральный канал от Луары к Соне: его начали в 1784 году и открыли в 1792-м. Инженер канала Эмилан Готе построил в городе и театр, фасад которого закончили в 1783 году.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Шалон-сюр-Сон",
+   "facts": [
+    {
+     "text_ru": "В XVIII веке для порта построили настоящие набережные.",
+     "source_url": "https://fr.wikipedia.org/wiki/Chalon-sur-Saône",
+     "source_title": "Chalon-sur-Saône — Wikipédia (fr)",
+     "quote": "Pour améliorer le trafic du port de la ville, de véritables quais sont construits au XVIIIe siècle"
+    },
+    {
+     "text_ru": "Первый камень Центрального канала заложили в 1784 году, работы закончили в 1792 году, несмотря на наводнение 1790 года и революцию.",
+     "source_url": "https://en.wikipedia.org/wiki/Canal_du_Centre_(France)",
+     "source_title": "Canal du Centre (France) — Wikipedia (en)",
+     "quote": "The first stone was laid in 1784 by Prince de Condé and despite the intervention of exceptional floods on the Loire in 1790, which totally wrecked a new port in Digoin, and the Revolution, the works were completed in 1792."
+    },
+    {
+     "text_ru": "Театр спроектирован Эмиланом Готе в 1769 году, построен в 1776-м, фасад закончен в 1783-м.",
+     "source_url": "https://fr.wikipedia.org/wiki/Chalon-sur-Saône",
+     "source_title": "Chalon-sur-Saône — Wikipédia (fr)",
+     "quote": "Théâtre à l'italienne, dessiné par Émiland Gauthey en 1769, édifié en 1776, façade terminée en 1783."
+    },
+    {
+     "text_ru": "Население в 1793 году — 8798 человек (таблица исторического населения).",
+     "source_url": "https://en.wikipedia.org/wiki/Chalon-sur-Saône",
+     "source_title": "Chalon-sur-Saône — Wikipedia (en), таблица Historical population",
+     "quote": "1793 8,798"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Но весьма не полюбились мне деревянные башмаки французских поселян, и я не понимаю, как они не натирают ими ног своих.",
+   "Французская почта не дороже и притом несравненно лучше немецкой."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "paris",
+  "name": "Париж",
+  "name_then": null,
+  "name_en": "Paris",
+  "lat": 48.85667,
+  "lon": 2.35222,
+  "year": 1790,
+  "card": {
+   "year": 1790,
+   "kind_then": "столица Франции и главная сцена революции; с октября 1789 года — местопребывание короля и Национального собрания",
+   "state_then": "Королевство Франция (конституционная монархия в становлении)",
+   "ruler_then": "король Людовик XVI; Национальное (Учредительное) собрание; мэр Парижа Жан Сильвен Байи",
+   "population_then": {
+    "value": 600000,
+    "year": 1789,
+    "approx": true
+   },
+   "summary_ru": "В 1790 году Париж, город примерно в 600 тысяч жителей, был центром революции. После взятия Бастилии городом управляла Коммуна с мэром Байи; в октябре 1789 года парижане привезли из Версаля королевскую семью, а Национальное собрание стало заседать в Манеже у Тюильри. Летом 1790 года на Марсовом поле, тогда далеко за городом, устроили праздник Федерации.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Париж",
+   "facts": [
+    {
+     "text_ru": "С 1640 по 1789 год население Парижа выросло с 400 до 600 тысяч.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_Paris",
+     "source_title": "History of Paris — Wikipedia (en)",
+     "quote": "Between 1640 and 1789, Paris grew in population from 400,000 to 600,000."
+    },
+    {
+     "text_ru": "После взятия Бастилии первая независимая Коммуна 15 июля 1789 года избрала мэром астронома Байи.",
+     "source_url": "https://en.wikipedia.org/wiki/Paris",
+     "source_title": "Paris — Wikipedia (en)",
+     "quote": "The first independent Paris Commune, or city council, met in the Hôtel de Ville and elected a Mayor, the astronomer Jean Sylvain Bailly, on 15 July."
+    },
+    {
+     "text_ru": "5–6 октября 1789 года толпа парижан привела королевскую семью и правительство из Версаля в Париж.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_Paris",
+     "source_title": "History of Paris — Wikipedia (en)",
+     "quote": "On 5 October 1789, a large crowd of Parisians marched to Versailles and, the following day, brought the royal family and government back to Paris, virtually as prisoners."
+    },
+    {
+     "text_ru": "Национальное собрание стало заседать в Манеже возле дворца Тюильри.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_Paris",
+     "source_title": "History of Paris — Wikipedia (en)",
+     "quote": "The new government of France, the National Assembly, began to meet in the Salle du Manège near the Tuileries Palace."
+    },
+    {
+     "text_ru": "Праздник Федерации 1790 года прошёл на Марсовом поле, которое тогда было далеко за городом.",
+     "source_url": "https://en.wikipedia.org/wiki/Fête_de_la_Fédération",
+     "source_title": "Fête de la Fédération — Wikipedia (en)",
+     "quote": "The event took place on the Champ de Mars, which was at the time far outside Paris."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Ни к какому городу не приближался я с такими живыми чувствами, с таким любопытством, с таким нетерпением!"
+  ]
+ }
+]

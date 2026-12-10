@@ -91,7 +91,7 @@ for jk, i, cid, why in PICK:
     y = p.get('y') or str(p.get('year'))
     src = clean(p.get('source'))
     out.append({'book': BOOK[jk], 'place': s['name'], 'place_wikidata': s.get('wikidata'), 'kind': 'photo', 'era': 'then',
-                'title': f"{clean(p.get('title'))}, {y}", 'author': clean(p.get('author')) or 'автор не указан',
+                'title': f"{clean(p.get('title')).rstrip('. ')}, {y}", 'author': clean(p.get('author')) or 'автор не указан',
                 'year': p.get('year'), 'institution': 'pastvu.com', 'page_url': f'https://pastvu.com/p/{cid}',
                 'file_url': f'img/pastvu/{cid}.{ext}', 'licence': 'из открытых источников (pastvu.com)', 'notes': why,
                 'provenance': f"загружено на pastvu.com участником {p.get('user', {}).get('login', '?')}; источник по PastVu: {src or 'не указан'}; "

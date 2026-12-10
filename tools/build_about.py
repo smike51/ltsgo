@@ -19,6 +19,7 @@ for f in sorted(glob.glob(f'{root}/kb/staging/*/about.json')):
     if os.path.exists(tk):
         T = json.load(open(tk, encoding='utf-8'))
         a['talks'], a['thoughts'], a['talks_note'] = T.get('talks', []), T.get('thoughts', []), T.get('why')
+        a['traveller'] = T.get('traveller') or a.get('traveller')
     ns = {s['n'] for s in a.get('sources', [])}
     bad = [s['title'] for s in a.get('sections', []) for n in s.get('src', []) if n not in ns]
     with open(f'{out}/{a["journey"]}.json', 'w', encoding='utf-8', newline='\n') as fh:

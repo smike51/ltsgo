@@ -1,0 +1,1132 @@
+[
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "moscow",
+  "name": "Москва",
+  "name_then": null,
+  "name_en": "Moscow",
+  "lat": 55.750556,
+  "lon": 37.6175,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "«первопрестольная» столица, место коронации императоров",
+   "state_then": "Российская империя",
+   "ruler_then": "императрица Екатерина II",
+   "population_then": {
+    "value": 161000,
+    "year": 1776,
+    "approx": true
+   },
+   "summary_ru": "Москва сохраняла звание «первопрестольной» столицы и оставалась местом коронаций. Город оправлялся от чумы 1771 года, унёсшей около четверти жителей; по ревизии 1776 года в нём числилась 161 тысяча человек. С 1785 года в Москве действовала Городская дума с выборным городским головой.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+   "facts": [
+    {
+     "text_ru": "Москва сохраняла статус «первопрестольной» столицы и была местом коронации императоров.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B",
+     "source_title": "Википедия (ru): История Москвы",
+     "quote": "Москва сохранила статус «первопрестольной» столицы и была местом коронации императоров."
+    },
+    {
+     "text_ru": "По ревизии 1776 года в Москве жила 161 тысяча человек.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+     "source_title": "Википедия (ru): Москва",
+     "quote": "в 1776 году — 161 тысячу человек"
+    },
+    {
+     "text_ru": "Эпидемия чумы 1771 года унесла более 50 тысяч жизней — четверть населения города.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B",
+     "source_title": "Википедия (ru): История Москвы",
+     "quote": "В 1771 году в Москве разгорелась эпидемия чумы, которая унесла жизни более чем 50 тысяч человек (четверть тогдашнего населения города)."
+    },
+    {
+     "text_ru": "В 1785 году по Жалованной грамоте городам учреждена Городская дума и выборная должность городского головы.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B",
+     "source_title": "Википедия (ru): История Москвы",
+     "quote": "В 1785 году в соответствии с Жалованной грамотой городам была учреждена Городская Дума, введена выборная должность городского головы"
+    },
+    {
+     "text_ru": "В 1789 году Россией правила Екатерина II (на престоле с 1762 года).",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0_II",
+     "source_title": "Википедия (ru): Екатерина II",
+     "quote": "царствующая императрица Всероссийская с 1762 года"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Колокольчик зазвенел, лошади помчались... и друг ваш осиротел в мире, осиротел в душе своей!"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "tver",
+  "name": "Тверь",
+  "name_then": null,
+  "name_en": "Tver",
+  "lat": 56.857828,
+  "lon": 35.921928,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город на пути из Петербурга в Москву, заново отстроенный в камне после пожара 1763 года",
+   "state_then": "Российская империя",
+   "ruler_then": "императрица Екатерина II",
+   "population_then": {
+    "value": 15100,
+    "year": 1787,
+    "approx": true
+   },
+   "summary_ru": "Тверь 1789 года — город, только что перестроенный по регулярному плану: пожар 1763 года уничтожил центр, и его возвели заново в камне. Главным зданием был Путевой дворец Екатерины II, где останавливались члены императорской семьи по дороге из Петербурга в Москву. По таблице населения, в 1787 году здесь жило около 15 тысяч человек.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B2%D0%B5%D1%80%D1%8C",
+   "facts": [
+    {
+     "text_ru": "В 1763 году пожар уничтожил центр Твери, через десять лет выгорела Заволжская сторона.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B2%D0%B5%D1%80%D1%8C",
+     "source_title": "Википедия (ru): Тверь",
+     "quote": "В 1763 году сильнейший пожар уничтожил центральную часть Твери, а десятью годами позже выгорела уже Заволжская сторона."
+    },
+    {
+     "text_ru": "После пожара город застраивался в камне по регулярному плану.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B2%D0%B5%D1%80%D1%8C",
+     "source_title": "Википедия (ru): Тверь",
+     "quote": "После пожара 1763 года город застраивался в камне по регулярному плану"
+    },
+    {
+     "text_ru": "В 1764—1766 годах по проекту М. Ф. Казакова построен Путевой дворец Екатерины II.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B2%D0%B5%D1%80%D1%8C",
+     "source_title": "Википедия (ru): Тверь",
+     "quote": "В 1764—1766 годах была возведена главная достопримечательность Твери — Путевой дворец императрицы Екатерины в стиле классицизм с элементами барокко по проекту М. Ф. Казакова."
+    },
+    {
+     "text_ru": "Дворец служил для отдыха императорской семьи по пути из Петербурга в Москву.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B2%D0%B5%D1%80%D1%8C",
+     "source_title": "Википедия (ru): Тверь",
+     "quote": "Дворец предназначался для отдыха членов императорской семьи по пути из Петербурга в Москву, откуда и получил своё название."
+    },
+    {
+     "text_ru": "В таблице численности населения на 1787 год показано 15 100 жителей (ячейка таблицы, год и число стоят в разных строках).",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B2%D0%B5%D1%80%D1%8C",
+     "source_title": "Википедия (ru): Тверь",
+     "quote": "15 100"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Колокольчик зазвенел, лошади помчались... и друг ваш осиротел в мире, осиротел в душе своей!"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "saint-petersburg",
+  "name": "Санкт-Петербург",
+  "name_then": null,
+  "name_en": "Saint Petersburg",
+  "lat": 59.95,
+  "lon": 30.316667,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "столица Российской империи",
+   "state_then": "Российская империя",
+   "ruler_then": "императрица Екатерина II",
+   "population_then": {
+    "value": 200000,
+    "year": 1800,
+    "approx": true
+   },
+   "summary_ru": "Столица империи, место пребывания двора и всех высших учреждений. К 1780 году в городе было более 1200 улиц и переулков и 3,3 тысячи домов, а к концу века население перевалило за 200 тысяч. За семь лет до приезда Карамзина, в 1782 году, открыли Медного всадника.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3",
+   "facts": [
+    {
+     "text_ru": "С 1712 года Петербург — столица Российского государства.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0",
+     "source_title": "Википедия (ru): История Санкт-Петербурга",
+     "quote": "С 1712 года город стал столицей Российского государства."
+    },
+    {
+     "text_ru": "К концу XVIII века население превысило 200 тысяч человек.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0",
+     "source_title": "Википедия (ru): История Санкт-Петербурга",
+     "quote": "К концу XVIII века население города превысило 200 тысяч человек, в городе действовало более 60 православных и 15 иноверческих церквей."
+    },
+    {
+     "text_ru": "В 1780 году в городе насчитывалось более 1200 улиц и переулков и 3,3 тысячи домов.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0",
+     "source_title": "Википедия (ru): История Санкт-Петербурга",
+     "quote": "Насчитывалось (1780) более 1200 улиц и переулков, 3,3 тысячи домов"
+    },
+    {
+     "text_ru": "7 августа 1782 года открыт памятник Петру I — Медный всадник.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0",
+     "source_title": "Википедия (ru): История Санкт-Петербурга",
+     "quote": "7 августа 1782 года был торжественно открыт памятник основателю города Петру Великому — Медный всадник"
+    },
+    {
+     "text_ru": "В 1789 году Россией правила Екатерина II (на престоле с 1762 года).",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0_II",
+     "source_title": "Википедия (ru): Екатерина II",
+     "quote": "царствующая императрица Всероссийская с 1762 года"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Надлежало объявить мой паспорт в адмиралтействе; но там не хотели надписать его, потому что он дан из московского, а не из петербургского губернского правления"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "riga",
+  "name": "Рига",
+  "name_then": null,
+  "name_en": "Riga",
+  "lat": 56.9475,
+  "lon": 24.106944,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "центр Рижского наместничества, город-крепость",
+   "state_then": "Российская империя",
+   "ruler_then": "императрица Екатерина II",
+   "population_then": null,
+   "summary_ru": "В 1783—1796 годах Рига была центром Рижского наместничества. Ещё в начале века это была одна из крупнейших крепостей Европы; к концу столетия город стал и музыкальной столицей Прибалтики — в 1782 году здесь основали оперный театр.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B3%D0%B0",
+   "facts": [
+    {
+     "text_ru": "В 1783—1796 годах Рига была центром Рижского наместничества.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B3%D0%B0",
+     "source_title": "Википедия (ru): Рига",
+     "quote": "в 1783—1796 годах была центром Рижского наместничества"
+    },
+    {
+     "text_ru": "В начале XVIII века Рига была одной из крупнейших крепостей Европы.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B3%D0%B0",
+     "source_title": "Википедия (ru): Рига",
+     "quote": "В начале XVIII века Рига являлась одной из крупнейших крепостей Европы."
+    },
+    {
+     "text_ru": "В XVIII веке Рига стала крупнейшим музыкальным центром Прибалтики.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B3%D0%B0",
+     "source_title": "Википедия (ru): Рига",
+     "quote": "В XVIII веке в Риге начался расцвет европейской музыки, что превратило город в крупнейший музыкальный центр Прибалтики."
+    },
+    {
+     "text_ru": "В 1782 году в Риге основан оперный театр.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B3%D0%B0",
+     "source_title": "Википедия (ru): Рига",
+     "quote": "в 1782 году был основан оперный театр"
+    },
+    {
+     "text_ru": "В 1789 году Россией правила Екатерина II (на престоле с 1762 года).",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0_II",
+     "source_title": "Википедия (ru): Екатерина II",
+     "quote": "царствующая императрица Всероссийская с 1762 года"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Я еще не выехал из России, но давно уже в чужих краях, потому что давно с вами расстался."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "palanga",
+  "name": "Паланга",
+  "name_then": null,
+  "name_en": "Palanga",
+  "lat": 55.916667,
+  "lon": 21.066667,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "прибрежное местечко",
+   "state_then": "Речь Посполитая (Великое княжество Литовское)",
+   "ruler_then": "король Станислав Август Понятовский",
+   "population_then": null,
+   "summary_ru": "В 1789 году Паланга ещё принадлежала Речи Посполитой: к России она отошла только в 1795 году, после третьего раздела. В 1701 году, в Северную войну, шведы разрушили Палангу и портовые сооружения в соседнем Швянтойи.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB%D0%B0%D0%BD%D0%B3%D0%B0",
+   "facts": [
+    {
+     "text_ru": "Паланга вошла в состав Российской империи в 1795 году, после третьего раздела Речи Посполитой.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB%D0%B0%D0%BD%D0%B3%D0%B0",
+     "source_title": "Википедия (ru): Паланга",
+     "quote": "В 1795 году, после третьего раздела Речи Посполитой, Паланга вошла в состав Российской империи"
+    },
+    {
+     "text_ru": "В 1701 году шведская армия разрушила Палангу и портовые сооружения в Швянтойи.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB%D0%B0%D0%BD%D0%B3%D0%B0",
+     "source_title": "Википедия (ru): Паланга",
+     "quote": "Во время Северной войны в 1701 году шведская армия разрушила Палангу и портовые сооружения в Швянтойи."
+    },
+    {
+     "text_ru": "Королём польским и великим князем литовским в 1764—1795 годах был Станислав Август Понятовский.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82_%D0%9F%D0%BE%D0%BD%D1%8F%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9",
+     "source_title": "Википедия (ru): Станислав Август Понятовский",
+     "quote": "последний монарх Речи Посполитой, король польский и великий князь литовский (в 1764—1795)"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Я дал приставам копеек сорок: после чего они только заглянули в мой чемодан, веря, что у меня нет ничего нового.",
+   "Море от корчмы не далее двухсот сажен. Я около часа сидел на берегу и смотрел на пространство волнующихся вод. Вид величественный и унылый!"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "klaipeda",
+  "name": "Клайпеда",
+  "name_then": "Мемель",
+  "name_en": "Klaipėda",
+  "lat": 55.7125,
+  "lon": 21.135,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город с крепостью, живший лесной торговлей",
+   "state_then": "Королевство Пруссия (Восточная Пруссия)",
+   "ruler_then": "король Фридрих Вильгельм II",
+   "population_then": {
+    "value": 5559,
+    "year": 1782,
+    "approx": true
+   },
+   "summary_ru": "Мемель — прусский город с крепостью, которая к началу века была одной из крупнейших в королевстве. После русской оккупации в Семилетнюю войну город оживал за счёт торговли лесом для кораблестроения. В 1782 году здесь насчитали 5559 жителей в 514 домах, не считая военных.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D0%B9%D0%BF%D0%B5%D0%B4%D0%B0",
+   "facts": [
+    {
+     "text_ru": "С 1701 года Мемель принадлежал Прусскому королевству; в 1762 году, после русской оккупации, возвращён Пруссии.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D0%B9%D0%BF%D0%B5%D0%B4%D0%B0",
+     "source_title": "Википедия (ru): Клайпеда",
+     "quote": "После заключения мира в 1762 году город был возвращён Пруссии."
+    },
+    {
+     "text_ru": "После 1762 года город переживал хозяйственный подъём благодаря лесной торговле для судостроения.",
+     "source_url": "https://de.wikipedia.org/wiki/Klaip%C4%97da",
+     "source_title": "Википедия (de): Klaipėda",
+     "quote": "Danach folgte eine Zeit der wirtschaftlichen Erholung, bedingt durch einen Ausbau der Holzwirtschaft für den Schiffbau."
+    },
+    {
+     "text_ru": "К началу XVIII века мемельская крепость стала одной из крупнейших в Пруссии.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D0%B9%D0%BF%D0%B5%D0%B4%D0%B0",
+     "source_title": "Википедия (ru): Клайпеда",
+     "quote": "к началу XVIII века мемельская крепость стала одной из крупнейших в Пруссии"
+    },
+    {
+     "text_ru": "В 1782 году в городе было 5559 жителей в 514 домах, без военных (строка таблицы населения).",
+     "source_url": "https://de.wikipedia.org/wiki/Klaip%C4%97da",
+     "source_title": "Википедия (de): Klaipėda",
+     "quote": "1782 5559 in 514 Wohnhäusern, ohne das Militär"
+    },
+    {
+     "text_ru": "Королём Пруссии с 1786 года был Фридрих Вильгельм II.",
+     "source_url": "https://de.wikipedia.org/wiki/Friedrich_Wilhelm_II._%28Preu%C3%9Fen%29",
+     "source_title": "Википедия (de): Friedrich Wilhelm II. (Preußen)",
+     "quote": "von 1786 bis zu seinem Tod König von Preußen"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Мы же в самом деле едем через Тильзит; но русский человек смекнул, что за 30 миль взяли бы с него более, нежели за 18!"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "kaliningrad",
+  "name": "Калининград",
+  "name_then": "Кенигсберг",
+  "name_en": "Kaliningrad",
+  "lat": 54.716667,
+  "lon": 20.5,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "главный город Восточной Пруссии, королевская резиденция, университетский город",
+   "state_then": "Королевство Пруссия (Восточная Пруссия)",
+   "ruler_then": "король Фридрих Вильгельм II",
+   "population_then": {
+    "value": 54368,
+    "year": 1781,
+    "approx": true
+   },
+   "summary_ru": "Кёнигсберг был главным городом Восточной Пруссии и носил титул «королевской прусской столицы и резиденции». В 1781 году в нём насчитали 54 368 жителей. Благодаря Канту здешний университет стал центром философии.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4",
+   "facts": [
+    {
+     "text_ru": "После 1772 года различали Западную и Восточную Пруссию; главным городом Восточной был Кёнигсберг.",
+     "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_%28Preu%C3%9Fen%29",
+     "source_title": "Википедия (de): Königsberg (Preußen)",
+     "quote": "Seitdem unterschied man die Provinzen Westpreußen und Ostpreußen. Hauptstadt der Letzteren war Königsberg."
+    },
+    {
+     "text_ru": "Официально город именовался «Королевская прусская столица и резиденция Кёнигсберг».",
+     "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_%28Preu%C3%9Fen%29",
+     "source_title": "Википедия (de): Königsberg (Preußen)",
+     "quote": "Die Amtsbezeichnung war nun Königlich Preußische Haupt- und Residenzstadt Königsberg."
+    },
+    {
+     "text_ru": "В 1781 году в городе было 54 368 жителей (строка таблицы населения).",
+     "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_%28Preu%C3%9Fen%29",
+     "source_title": "Википедия (de): Königsberg (Preußen)",
+     "quote": "1781 54.368 darunter 719 Hospitaliken"
+    },
+    {
+     "text_ru": "Благодаря Канту Кёнигсбергский университет стал центром философии.",
+     "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_%28Preu%C3%9Fen%29",
+     "source_title": "Википедия (de): Königsberg (Preußen)",
+     "quote": "Durch ihn wurde die Königsberger Universität zu einem Zentrum der Philosophie."
+    },
+    {
+     "text_ru": "Королём Пруссии с 1786 года был Фридрих Вильгельм II.",
+     "source_url": "https://de.wikipedia.org/wiki/Friedrich_Wilhelm_II._%28Preu%C3%9Fen%29",
+     "source_title": "Википедия (de): Friedrich Wilhelm II. (Preußen)",
+     "quote": "von 1786 bis zu seinem Tod König von Preußen"
+    }
+   ]
+  },
+  "book_quotes": [
+   "рассудил я за благо обедать один в своей комнате, растворив окна в сад, откуда лились в мой немецкий суп ароматические испарения сочной зелени."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "gdansk",
+  "name": "Гданьск",
+  "name_then": "Данциг",
+  "name_en": "Gdańsk",
+  "lat": 54.348291,
+  "lon": 18.654023,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "вольная городская республика под верховной властью польской короны",
+   "state_then": "Речь Посполитая (город-республика Данциг)",
+   "ruler_then": "король Станислав Август Понятовский (верховная власть польской короны)",
+   "population_then": {
+    "value": 37408,
+    "year": 1796,
+    "approx": true
+   },
+   "summary_ru": "В 1789 году Данциг ещё оставался вольной городской республикой под властью польской короны — прусским он стал только в 1793 году. После первого раздела Польши Пруссия владела устьем Вислы и душила данцигский порт пошлинами со всех входящих и выходящих судов. Ближайшая оценка населения — 37 408 человек без военных (1796).",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B4%D0%B0%D0%BD%D1%8C%D1%81%D0%BA",
+   "facts": [
+    {
+     "text_ru": "В 1454—1793 годах Данциг — вольная городская республика под верховной властью польской короны; прусским стал в 1793 году.",
+     "source_url": "https://de.wikipedia.org/wiki/Danzig",
+     "source_title": "Википедия (de): Danzig",
+     "quote": "war Danzig eine freie Stadtrepublik unter Oberhoheit der polnischen Krone (1454–1793), bis sie 1793 preußisch wurde"
+    },
+    {
+     "text_ru": "При первом разделе 1772 года Данциг не отошёл к Пруссии главным образом из-за возражения России.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+     "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+     "quote": "Vor allem der russische Einspruch verhinderte, dass Danzig bereits mit der ersten polnischen Teilung 1772 an Preußen fiel."
+    },
+    {
+     "text_ru": "Пруссия использовала контроль над устьем Вислы, чтобы отрезать данцигский порт.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+     "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+     "quote": "Preußen benutzte die Kontrolle über die Weichselmündung zur Abschnürung des Danziger Hafens."
+    },
+    {
+     "text_ru": "В 1796 году — 37 408 жителей без военных (строка таблицы населения).",
+     "source_url": "https://de.wikipedia.org/wiki/Danzig",
+     "source_title": "Википедия (de): Danzig",
+     "quote": "37.408 ohne Militär"
+    },
+    {
+     "text_ru": "Королём польским и великим князем литовским в 1764—1795 годах был Станислав Август Понятовский.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82_%D0%9F%D0%BE%D0%BD%D1%8F%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9",
+     "source_title": "Википедия (ru): Станислав Август Понятовский",
+     "quote": "последний монарх Речи Посполитой, король польский и великий князь литовский (в 1764—1795)"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Данциг у нас под ногами, как на блюдечке, так что можно считать кровли.",
+   "жители сего города в глубоком унынии взывают друг ко другу: \"Данциг! Данциг! Где твоя слава?\""
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "stargard",
+  "name": "Старгард",
+  "name_then": "Штаргард",
+  "name_en": "Stargard",
+  "lat": 53.338719,
+  "lon": 15.04475,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город Задней Померании, бывшая столица провинции",
+   "state_then": "Королевство Пруссия (Задняя Померания)",
+   "ruler_then": "король Фридрих Вильгельм II",
+   "population_then": {
+    "value": 5912,
+    "year": 1791,
+    "approx": true
+   },
+   "summary_ru": "Штаргард — один из главных городов Задней Померании, принадлежавшей Бранденбургу с 1648 года. Столичную роль он уступил Штеттину после 1720 года и от этой потери так и не оправился. В 1791 году в городе жило 5912 человек.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B3%D0%B0%D1%80%D0%B4",
+   "facts": [
+    {
+     "text_ru": "В 1648 году Штаргард с Задней Померанией отошёл к Бранденбургу.",
+     "source_url": "https://de.wikipedia.org/wiki/Stargard",
+     "source_title": "Википедия (de): Stargard",
+     "quote": "kam Stargard 1648 durch den Westfälischen Frieden mit Hinterpommern an Brandenburg"
+    },
+    {
+     "text_ru": "После 1720 года столичные функции перешли к Штеттину, и потерю не возместил свободный выход к Одеру.",
+     "source_url": "https://de.wikipedia.org/wiki/Stargard",
+     "source_title": "Википедия (de): Stargard",
+     "quote": "Die Nachteile des Übergangs der Hauptstadtfunktion an Stettin nach der Annexion Altvorpommerns durch Preußen 1720 konnte durch den nunmehr freien Zugang zur Oder nicht ausgeglichen werden."
+    },
+    {
+     "text_ru": "В 1791 году в Штаргарде жило 5912 человек.",
+     "source_url": "https://de.wikipedia.org/wiki/Stargard",
+     "source_title": "Википедия (de): Stargard",
+     "quote": "Im Jahr 1791 lebten in Stargard 5912 Personen, darunter 243 Juden."
+    },
+    {
+     "text_ru": "Королём Пруссии с 1786 года был Фридрих Вильгельм II.",
+     "source_url": "https://de.wikipedia.org/wiki/Friedrich_Wilhelm_II._%28Preu%C3%9Fen%29",
+     "source_title": "Википедия (de): Friedrich Wilhelm II. (Preußen)",
+     "quote": "von 1786 bis zu seinem Tod König von Preußen"
+    }
+   ]
+  },
+  "book_quotes": [
+   "\"Насилие! насилие! -- закричал почтмейстер. -- Хотят драться, бить меня!\"",
+   "Итак, если вы, друзья мои, будете когда в Лупове, то вспомните, что друг ваш там обедал,-- вспомните и велите подать себе форелей и бишофу."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "berlin",
+  "name": "Берлин",
+  "name_then": null,
+  "name_en": "Berlin",
+  "lat": 52.516667,
+  "lon": 13.383333,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "столица Прусского королевства",
+   "state_then": "Королевство Пруссия",
+   "ruler_then": "король Фридрих Вильгельм II",
+   "population_then": {
+    "value": 170000,
+    "year": 1800,
+    "approx": true
+   },
+   "summary_ru": "Берлин — столица Пруссии: около 1800 года в нём было порядка 170 тысяч жителей. При новом короле Фридрихе Вильгельме II город строился: в 1786 году закончен дворец Бельвю, а Бранденбургские ворота были завершены в 1791 году.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%BB%D0%B8%D0%BD",
+   "facts": [
+    {
+     "text_ru": "Берлин был столицей Бранденбурга и Пруссии.",
+     "source_url": "https://de.wikipedia.org/wiki/Berlin",
+     "source_title": "Википедия (de): Berlin",
+     "quote": "Die Stadt war Hauptstadt der Mark Brandenburg, Preußens und des Deutschen Reichs."
+    },
+    {
+     "text_ru": "Около 1800 года в Берлине жило примерно 170 тысяч человек.",
+     "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_%28Preu%C3%9Fen%29",
+     "source_title": "Википедия (de): Königsberg (Preußen)",
+     "quote": "Um 1800 zählte Königsberg mit etwa 60.000 Einwohnern zu den größten deutschen Städten (zum Vergleich: Berlin ca. 170.000"
+    },
+    {
+     "text_ru": "Бранденбургские ворота построены к 1791 году.",
+     "source_url": "https://de.wikipedia.org/wiki/Berlin",
+     "source_title": "Википедия (de): Berlin",
+     "quote": "Das 1791 errichtete Brandenburger Tor ist eines der bedeutendsten Berliner Wahrzeichen"
+    },
+    {
+     "text_ru": "Дворец Бельвю построен в 1786 году.",
+     "source_url": "https://de.wikipedia.org/wiki/Berlin",
+     "source_title": "Википедия (de): Berlin",
+     "quote": "Die klassizistische Dreiflügelanlage wurde 1786 erbaut"
+    },
+    {
+     "text_ru": "Королём Пруссии с 1786 года был Фридрих Вильгельм II.",
+     "source_url": "https://de.wikipedia.org/wiki/Friedrich_Wilhelm_II._%28Preu%C3%9Fen%29",
+     "source_title": "Википедия (de): Friedrich Wilhelm II. (Preußen)",
+     "quote": "von 1786 bis zu seinem Tod König von Preußen"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Неужели нет у берлинцев обоняния?",
+   "\"Боже мой! Какая осторожность! Разве Берлин в осаде?\""
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "potsdam",
+  "name": "Потсдам",
+  "name_then": null,
+  "name_en": "Potsdam",
+  "lat": 52.400931,
+  "lon": 13.05914,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "королевская резиденция и гарнизонный город",
+   "state_then": "Королевство Пруссия",
+   "ruler_then": "король Фридрих Вильгельм II",
+   "population_then": null,
+   "summary_ru": "Потсдам — вторая резиденция прусских королей и крупный гарнизон. Облик города-резиденции ему придал Фридрих Великий. В 1789 году новый король Фридрих Вильгельм II строил здесь Мраморный дворец (1787—1792).",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%82%D1%81%D0%B4%D0%B0%D0%BC",
+   "facts": [
+    {
+     "text_ru": "При Фридрихе Вильгельме I Потсдам стал важным гарнизонным городом.",
+     "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+     "source_title": "Википедия (de): Potsdam",
+     "quote": "Unter dem Soldatenkönig Friedrich Wilhelm I. wurde die Stadt ein wichtiger Garnisonsstandort."
+    },
+    {
+     "text_ru": "Фридрих II решил сделать Потсдам резиденцией и по облику.",
+     "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+     "source_title": "Википедия (de): Potsdam",
+     "quote": "Er entschied sich endgültig, Potsdam auch vom Stadtbild her zur Residenzstadt zu machen"
+    },
+    {
+     "text_ru": "В 1787—1792 годах Фридрих Вильгельм II строил Мраморный дворец.",
+     "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+     "source_title": "Википедия (de): Potsdam",
+     "quote": "ließ Friedrich Wilhelm II. in den Jahren 1787–1792 das Marmorpalais errichten"
+    },
+    {
+     "text_ru": "Королём Пруссии с 1786 года был Фридрих Вильгельм II.",
+     "source_url": "https://de.wikipedia.org/wiki/Friedrich_Wilhelm_II._%28Preu%C3%9Fen%29",
+     "source_title": "Википедия (de): Friedrich Wilhelm II. (Preußen)",
+     "quote": "von 1786 bis zu seinem Tod König von Preußen"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Вообразите, что целый дом в два этажа можно нанять там за пятьдесят рублей в год; да и то нанимать некому."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "dresden",
+  "name": "Дрезден",
+  "name_then": null,
+  "name_en": "Dresden",
+  "lat": 51.049329,
+  "lon": 13.738144,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "столица и резиденция курфюрстов Саксонии",
+   "state_then": "Курфюршество Саксония (Священная Римская империя)",
+   "ruler_then": "курфюрст Фридрих Август III",
+   "population_then": null,
+   "summary_ru": "Дрезден — резиденция саксонских курфюрстов. Город ещё помнил Семилетнюю войну: в 1760 году пруссаки обстреляли его центр. В 1785 году Шиллер написал здесь для масонской ложи оду «К радости».",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D0%B5%D0%B7%D0%B4%D0%B5%D0%BD",
+   "facts": [
+    {
+     "text_ru": "Дрезден — резиденция курфюрстов, позднее королей Саксонии.",
+     "source_url": "https://de.wikipedia.org/wiki/Dresden",
+     "source_title": "Википедия (de): Dresden",
+     "quote": "entwickelte sich zur kurfürstlichen, später königlichen Residenz"
+    },
+    {
+     "text_ru": "В 1760 году Пруссия осаждала Дрезден и обстреляла центр города.",
+     "source_url": "https://de.wikipedia.org/wiki/Dresden",
+     "source_title": "Википедия (de): Dresden",
+     "quote": "1760 belagerte Preußen Dresden erfolglos und beschoss dabei die Innenstadt."
+    },
+    {
+     "text_ru": "В 1785 году Шиллер написал в Дрездене оду «К радости».",
+     "source_url": "https://de.wikipedia.org/wiki/Dresden",
+     "source_title": "Википедия (de): Dresden",
+     "quote": "1785 schrieb Friedrich Schiller für die Tafel der Freimaurerloge „Zu den drei Schwertern“ in Dresden das Gedicht An die Freude."
+    },
+    {
+     "text_ru": "Саксонией с 1763 года правил курфюрст Фридрих Август III.",
+     "source_url": "https://de.wikipedia.org/wiki/Friedrich_August_I._%28Sachsen%29",
+     "source_title": "Википедия (de): Friedrich August I. (Sachsen)",
+     "quote": "war ab 1763 als Friedrich August III. Kurfürst"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Итак, ваш друг уже в Саксонии!",
+   "Nothing can be so sweet as liberty"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "leipzig",
+  "name": "Лейпциг",
+  "name_then": null,
+  "name_en": "Leipzig",
+  "lat": 51.340632,
+  "lon": 12.374733,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "ярмарочный и университетский город",
+   "state_then": "Курфюршество Саксония (Священная Римская империя)",
+   "ruler_then": "курфюрст Фридрих Август III",
+   "population_then": null,
+   "summary_ru": "Лейпциг — саксонский город ярмарок европейского значения. В Семилетнюю войну его семь лет занимали пруссаки. К приезду Карамзина здесь уже работали художественная академия (1764) и оркестр Гевандхауза (1781).",
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B9%D0%BF%D1%86%D0%B8%D0%B3",
+   "facts": [
+    {
+     "text_ru": "Лейпциг — ярмарочный город европейского значения.",
+     "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+     "source_title": "Википедия (de): Leipzig",
+     "quote": "wurde Leipzig zu einer Messestadt von europäischem Rang"
+    },
+    {
+     "text_ru": "В 1756—1763 годах город занимала Пруссия.",
+     "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+     "source_title": "Википедия (de): Leipzig",
+     "quote": "Während des Siebenjährigen Krieges war Leipzig von 1756 bis 1763 durch Preußen besetzt."
+    },
+    {
+     "text_ru": "Оркестр Гевандхауза основан в 1781 году.",
+     "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+     "source_title": "Википедия (de): Leipzig",
+     "quote": "Als ältestes bürgerliches Konzertorchester Deutschlands wurde es 1781 gegründet."
+    },
+    {
+     "text_ru": "В 1764 году основана академия рисунка, живописи и архитектуры.",
+     "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+     "source_title": "Википедия (de): Leipzig",
+     "quote": "wurde bereits 1764 als Zeichnungs-, Mahlerey- und Architecturakademie"
+    },
+    {
+     "text_ru": "Саксонией с 1763 года правил курфюрст Фридрих Август III.",
+     "source_url": "https://de.wikipedia.org/wiki/Friedrich_August_I._%28Sachsen%29",
+     "source_title": "Википедия (de): Friedrich August I. (Sachsen)",
+     "quote": "war ab 1763 als Friedrich August III. Kurfürst"
+    }
+   ]
+  },
+  "book_quotes": [
+   "\"Надобно искать его в сердце\", -- сказал я.",
+   "\"Вы ищете за милю того, что у вас под носом\", -- сказал ему шафнер с сердцем"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "stotteritz",
+  "name": "Штёттериц (деревня Вейсе)",
+  "name_then": null,
+  "name_en": "Stötteritz",
+  "lat": 51.3192,
+  "lon": 12.4187,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "деревня с рыцарским имением под Лейпцигом",
+   "state_then": "Курфюршество Саксония (Священная Римская империя)",
+   "ruler_then": "курфюрст Фридрих Август III",
+   "population_then": null,
+   "summary_ru": "Штёттериц — деревня лейпцигского округа при рыцарском имении. С 1765 года многие жители кормились главным образом табаком. В 1780—1790 годах в нижнем имении строили барочный господский дом; в 1790 году, через год после Карамзина, имение купил лейпцигский поэт Христиан Феликс Вейсе.",
+   "wiki_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "facts": [
+    {
+     "text_ru": "Деревня относилась к лейпцигскому окружному амту.",
+     "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+     "source_title": "Википедия (de): Stötteritz",
+     "quote": "verschonte er den Ort, der zum Kreisamt Leipzig gehörte"
+    },
+    {
+     "text_ru": "С 1765 по 1860 год главным занятием многих жителей было табаководство.",
+     "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+     "source_title": "Википедия (de): Stötteritz",
+     "quote": "Für viele Bewohner wurde der Tabakanbau u. a. am Schwarzacker in der Zeit von 1765 bis 1860 zum Haupterwerbszweig."
+    },
+    {
+     "text_ru": "В 1780—1790 годах в нижнем имении построен барочный господский дом.",
+     "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+     "source_title": "Википедия (de): Stötteritz",
+     "quote": "1780–1790 wurde auf dem Gut unteren Teils das barocke Herrenhaus gebaut."
+    },
+    {
+     "text_ru": "В 1790 году нижнее имение купил Христиан Феликс Вейсе.",
+     "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+     "source_title": "Википедия (de): Stötteritz",
+     "quote": "1790 erwarb Christian Felix Weiße, Kreissteuereinnehmer und als Dichter von „Komischen Opern“ Beherrscher der Bühne in Leipzig, das untere Gut."
+    },
+    {
+     "text_ru": "Саксонией с 1763 года правил курфюрст Фридрих Август III.",
+     "source_url": "https://de.wikipedia.org/wiki/Friedrich_August_I._%28Sachsen%29",
+     "source_title": "Википедия (de): Friedrich August I. (Sachsen)",
+     "quote": "war ab 1763 als Friedrich August III. Kurfürst"
+    }
+   ]
+  },
+  "book_quotes": [
+   "маленький человечек в красном халате и в белой шляпе",
+   "Один взгляд на доброго есть счастие для того, в ком не загрубело чувство добра."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "weimar",
+  "name": "Веймар",
+  "name_then": null,
+  "name_en": "Weimar",
+  "lat": 50.981111,
+  "lon": 11.329444,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "небольшой город-резиденция герцогов Саксен-Веймарских",
+   "state_then": "Герцогство Саксен-Веймар-Эйзенах (Священная Римская империя)",
+   "ruler_then": "герцог Карл Август",
+   "population_then": {
+    "value": 6041,
+    "year": 1779,
+    "approx": true
+   },
+   "summary_ru": "Маленькая герцогская резиденция с населением около шести тысяч человек, ставшая при герцогине Анне Амалии и её сыне Карле Августе центром немецкой литературы: здесь жили Виланд, Гёте, Гердер. Старый замок сгорел в 1774 году, и на его месте шло строительство нового.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Веймар",
+   "facts": [
+    {
+     "text_ru": "В конце XVIII века Веймар — место «веймарской классики» при герцогине Анне Амалии и её сыне герцоге Карле Августе; здесь жили Виланд, Гёте, Гердер, Шиллер.",
+     "source_url": "https://de.wikipedia.org/wiki/Weimar",
+     "source_title": "Wikipedia (de): Weimar",
+     "quote": "Eine wichtige Rolle spielte die Stadt als Ort der Weimarer Klassik während der Regentschaft der Herzogin Anna Amalia und unter ihrem Sohn Herzog Carl August Ende des 18./Anfang des 19. Jahrhunderts durch die Anwesenheit Wielands, Goethes, Herders, Schillers und Falks"
+    },
+    {
+     "text_ru": "Веймар был маленьким городом-резиденцией, но стал средоточием мировой литературы.",
+     "source_url": "https://de.wikipedia.org/wiki/Weimar",
+     "source_title": "Wikipedia (de): Weimar",
+     "quote": "Allerdings wurde die kleine Residenzstadt Weimar zu einem Hort der Weltliteratur."
+    },
+    {
+     "text_ru": "Городской замок сгорел в 1774 году, после чего строился новый.",
+     "source_url": "https://de.wikipedia.org/wiki/Weimar",
+     "source_title": "Wikipedia (de): Weimar",
+     "quote": "Nicht erspart blieb auch der Schlossbrand des Weimarer Stadtschlosses von 1774, dem ein Neubau folgte."
+    },
+    {
+     "text_ru": "С 1741 года герцогства Саксен-Веймар и Саксен-Эйзенах объединены под властью веймарских герцогов.",
+     "source_url": "https://de.wikipedia.org/wiki/Eisenach",
+     "source_title": "Wikipedia (de): Eisenach",
+     "quote": "1741 fiel das Herzogtum Sachsen-Eisenach vertragsgemäß mit dem Tode des Herzogs Wilhelm Heinrich an Ernst August I. von Sachsen-Weimar."
+    },
+    {
+     "text_ru": "По таблице населения в 1779 году в Веймаре числилось 6041 жителей (строка таблицы: год и число).",
+     "source_url": "https://de.wikipedia.org/wiki/Weimar",
+     "source_title": "Wikipedia (de): Weimar, таблица Einwohnerentwicklung",
+     "quote": "1779 6.041"
+    }
+   ]
+  },
+  "book_quotes": [
+   "\"Во дворце! Во дворце!\" -- повторил я, передразнивая слугу"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "erfurt",
+  "name": "Эрфурт",
+  "name_then": null,
+  "name_en": "Erfurt",
+  "lat": 50.978056,
+  "lon": 11.028889,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "главный город «Эрфуртского государства» — владения майнцских курфюрстов в Тюрингии",
+   "state_then": "Курфюршество Майнц (Священная Римская империя)",
+   "ruler_then": "курфюрст-архиепископ Майнцский Фридрих Карл Йозеф фон Эрталь; наместник в Эрфурте — Карл Теодор фон Дальберг",
+   "population_then": {
+    "value": 16896,
+    "year": 1792,
+    "approx": true
+   },
+   "summary_ru": "Крупный по тюрингенским меркам город (около 17 тысяч жителей), которым от имени майнцского курфюрста управлял наместник. На 1772–1802 годы пришлось наместничество Карла Теодора фон Дальберга — вершина и конец майнцской эпохи. Население было на две трети протестантским и на треть католическим.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Эрфурт",
+   "facts": [
+    {
+     "text_ru": "Эрфуртом как столицей «Эрфуртского государства» управлял майнцский наместник, сидевший в курмайнцской резиденции наместника.",
+     "source_url": "https://de.wikipedia.org/wiki/Erfurt",
+     "source_title": "Wikipedia (de): Erfurt",
+     "quote": "Erfurt wurde nun als Hauptstadt des Erfurter Staats zusammen mit dem Eichsfeld von einem Mainzer Statthalter regiert, der seinen Sitz in der Kurmainzischen Statthalterei (heutige Staatskanzlei) hatte."
+    },
+    {
+     "text_ru": "В 1772–1802 годах наместником был Карл Теодор фон Дальберг; это вершина и конец курмайнцской эпохи.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Erfurt",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Erfurt",
+     "quote": "Höhe- und Endpunkt der kurmainzischen Epoche bildete die Amtszeit des Statthalters Karl Theodor von Dalberg 1772–1802."
+    },
+    {
+     "text_ru": "Курфюрстом и архиепископом Майнцским в 1774–1802 годах был Фридрих Карл Йозеф фон Эрталь.",
+     "source_url": "https://de.wikipedia.org/wiki/Friedrich_Karl_Joseph_von_Erthal",
+     "source_title": "Wikipedia (de): Friedrich Karl Joseph von Erthal",
+     "quote": "war von 1774 bis 1802 der vorletzte Kurfürst und Erzbischof von Mainz sowie Fürstbischof von Worms."
+    },
+    {
+     "text_ru": "В 1793 году население города было примерно на две трети евангелическим и на треть католическим.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Erfurt",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Erfurt",
+     "quote": "Die Bevölkerung der Stadt Erfurt war im Jahre 1793 zu etwa zwei Dritteln evangelisch und zu einem Drittel katholisch."
+    },
+    {
+     "text_ru": "По таблице населения в 1792 году в Эрфурте числилось 16 896 жителей (строка таблицы: год и число).",
+     "source_url": "https://de.wikipedia.org/wiki/Einwohnerentwicklung_von_Erfurt",
+     "source_title": "Wikipedia (de): Einwohnerentwicklung von Erfurt",
+     "quote": "1792 16.896"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Мне казалось, что я пришел в мрачное жилище фанатизма.",
+   "\"Ты сестра моя, -- отвечает графиня, подымая и целуя сарацинку, -- супруг мой будет твоим супругом; разделим сердце его\"."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "gotha",
+  "name": "Гота",
+  "name_then": null,
+  "name_en": "Gotha",
+  "lat": 50.949444,
+  "lon": 10.701389,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город-резиденция герцогов Саксен-Гота-Альтенбургских",
+   "state_then": "Герцогство Саксен-Гота-Альтенбург (Священная Римская империя)",
+   "ruler_then": "герцог Эрнст II (правил в 1772–1804)",
+   "population_then": null,
+   "summary_ru": "Столица герцогства Саксен-Гота-Альтенбург, город наук: герцог Эрнст II на собственные средства строил современную обсерваторию (на горе Зеберг она заработала в 1790 году). В 1785 году здесь основано географическое издательство Юстуса Пертеса.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Гота",
+   "facts": [
+    {
+     "text_ru": "С 1640 по 1825 год Гота — город-резиденция герцогства Саксен-Гота-Альтенбург.",
+     "source_url": "https://de.wikipedia.org/wiki/Gotha",
+     "source_title": "Wikipedia (de): Gotha",
+     "quote": "Gotha war von 1640 bis 1825 Residenzstadt des Herzogtums Sachsen-Gotha-Altenburg"
+    },
+    {
+     "text_ru": "Герцог Эрнст II правил с 1772 года до своей смерти в 1804 году.",
+     "source_url": "https://de.wikipedia.org/wiki/Ernst_II._(Sachsen-Gotha-Altenburg)",
+     "source_title": "Wikipedia (de): Ernst II. (Sachsen-Gotha-Altenburg)",
+     "quote": "war von 1772 bis zu seinem Tod Landesfürst des thüringischen Herzogtums Sachsen-Gotha-Altenburg"
+    },
+    {
+     "text_ru": "Герцог из личных средств финансировал современную обсерваторию.",
+     "source_url": "https://de.wikipedia.org/wiki/Gotha",
+     "source_title": "Wikipedia (de): Gotha",
+     "quote": "Der Herzog finanzierte aus Privatmitteln eine moderne Sternwarte, die nach testamentarischem Wunsch als sein einziges Denkmal erhalten werden sollte."
+    },
+    {
+     "text_ru": "Обсерватория на Малом Зеберге введена в строй в 1790 году.",
+     "source_url": "https://de.wikipedia.org/wiki/Sternwarte_Gotha",
+     "source_title": "Wikipedia (de): Sternwarte Gotha",
+     "quote": "1790 wurde die Seeberg-Sternwarte auf dem Kleinen Seeberg in Betrieb genommen."
+    },
+    {
+     "text_ru": "В 1785 году основано географическое издательство Юстуса Пертеса.",
+     "source_url": "https://de.wikipedia.org/wiki/Gotha",
+     "source_title": "Wikipedia (de): Gotha",
+     "quote": "1785 wurde der geographische Verlag Justus Perthes gegründet, in dem von 1785 bis 1944 der Gothaer Adelskalender (Der Gotha) erschien."
+    }
+   ]
+  },
+  "book_quotes": []
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "bad-hersfeld",
+  "name": "Бад-Херсфельд",
+  "name_then": "Гиршфельд",
+  "name_en": "Bad Hersfeld",
+  "lat": 50.868333,
+  "lon": 9.706667,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "город Херсфельд — центр светского княжества Херсфельд (бывшее имперское аббатство)",
+   "state_then": "Ландграфство Гессен-Кассель (Священная Римская империя)",
+   "ruler_then": "ландграф Вильгельм IX Гессен-Кассельский (с 1785)",
+   "population_then": {
+    "value": 3500,
+    "year": 1750,
+    "approx": true
+   },
+   "summary_ru": "Небольшой гессенский город (порядка 3,5 тысячи жителей) на месте бывшего имперского аббатства, с 1648 года принадлежавшего ландграфам Гессен-Кассельским. Монастырская церковь и постройки аббатства сгорели в 1761 году в Семилетнюю войну и стояли в руинах. С 1763 года выходила местная газета.",
+   "wiki_url": "https://de.wikipedia.org/wiki/Bad_Hersfeld",
+   "facts": [
+    {
+     "text_ru": "В 1648 году бывшее аббатство превращено в светское княжество Херсфельд и передано ландграфам Гессен-Кассельским.",
+     "source_url": "https://de.wikipedia.org/wiki/Abtei_Hersfeld",
+     "source_title": "Wikipedia (de): Abtei Hersfeld",
+     "quote": "Ab 1606 wurde das Stiftsterritorium von Administratoren aus dem Haus Hessen verwaltet, 1648 wurde es in das weltliche Fürstentum Hersfeld umgewandelt und den Landgrafen von Hessen-Kassel zugesprochen."
+    },
+    {
+     "text_ru": "В Семилетнюю войну, в 1761 году, сгорели монастырская церковь и здания аббатства.",
+     "source_url": "https://de.wikipedia.org/wiki/Bad_Hersfeld",
+     "source_title": "Wikipedia (de): Bad Hersfeld",
+     "quote": "Im Siebenjährigen Krieg 1761 brannten die Stiftskirche und die Klostergebäude nieder"
+    },
+    {
+     "text_ru": "С 1785 года правящим ландграфом Гессен-Касселя был Вильгельм IX.",
+     "source_url": "https://de.wikipedia.org/wiki/Wilhelm_I._(Hessen-Kassel)",
+     "source_title": "Wikipedia (de): Wilhelm I. (Hessen-Kassel)",
+     "quote": "war als Wilhelm IX. ab 1760 Graf von Hanau, ab 1764 dort Regent und ab 1785 regierender Landgraf von Hessen-Kassel."
+    },
+    {
+     "text_ru": "Довоенного уровня (оценка 3300–3600 жителей) население города вновь достигло лишь в середине XVIII века.",
+     "source_url": "https://de.wikipedia.org/wiki/Bad_Hersfeld",
+     "source_title": "Wikipedia (de): Bad Hersfeld",
+     "quote": "Die gesamte Einwohnerzahl der Stadt wird in dieser Zeit auf 3300 bis 3600 geschätzt. Diese Einwohnerzahl erreichte die Stadt erst wieder in der Mitte des 18. Jahrhunderts."
+    },
+    {
+     "text_ru": "Газета «Hersfelder Zeitung» основана в 1763 году.",
+     "source_url": "https://de.wikipedia.org/wiki/Bad_Hersfeld",
+     "source_title": "Wikipedia (de): Bad Hersfeld",
+     "quote": "Hier erscheint die Tageszeitung „Hersfelder Zeitung“ (gegründet 1763)"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Сердца их разумели друг друга, страшились своих чувств и -- питали их.",
+   "\"Ничего, -- отвечали мне с поклоном, -- вы не в трактире, а в гостях у честного мещанина, который очень рад тому, что вам полюбился его рейнвейн\"."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "frankfurt",
+  "name": "Франкфурт-на-Майне",
+  "name_then": null,
+  "name_en": "Frankfurt am Main",
+  "lat": 50.110556,
+  "lon": 8.682222,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "вольный имперский город, место коронации императоров",
+   "state_then": "Священная Римская империя",
+   "ruler_then": null,
+   "population_then": {
+    "value": 32000,
+    "year": 1750,
+    "approx": true
+   },
+   "summary_ru": "Вольный имперский город с населением свыше 30 тысяч человек, в соборе которого короновали императоров (следующие коронации — в 1790 и 1792 годах). Евреи до 1796 года были обязаны жить в гетто — на Еврейской улице. В городском театре в 1784 году впервые поставили «Коварство и любовь» Шиллера.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Франкфурт-на-Майне",
+   "facts": [
+    {
+     "text_ru": "Франкфурт с 1372 года — имперский город.",
+     "source_url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
+     "source_title": "Wikipedia (de): Frankfurt am Main",
+     "quote": "Im Jahr 794 erstmals urkundlich erwähnt, war es seit 1372 Reichsstadt."
+    },
+    {
+     "text_ru": "С 1562 года во Франкфурте проходили коронации императоров, последняя — в 1792 году.",
+     "source_url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
+     "source_title": "Wikipedia (de): Frankfurt am Main",
+     "quote": "Ab 1562 fanden die Kaiserkrönungen in Frankfurt statt, zuletzt 1792 die des Habsburgers Franz II."
+    },
+    {
+     "text_ru": "В середине XVIII века население оценивается примерно в 32 тысячи человек.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+     "source_title": "Wikipedia (de): Geschichte von Frankfurt am Main",
+     "quote": "Der Frankfurter Stadthistoriker Heinrich Voelcker bezifferte die Bevölkerung um die Mitte des 18. Jahrhunderts auf etwa 32 000 Einwohner"
+    },
+    {
+     "text_ru": "С 1462 по 1796 год евреи были обязаны жить в гетто — на Еврейской улице (Judengasse).",
+     "source_url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
+     "source_title": "Wikipedia (de): Frankfurt am Main",
+     "quote": "Von 1462 bis 1796 mussten sie in einem Ghetto leben, der Judengasse."
+    },
+    {
+     "text_ru": "В 1784 году во франкфуртском театре (Comoedienhaus) состоялась премьера «Коварства и любви» Шиллера.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+     "source_title": "Wikipedia (de): Geschichte von Frankfurt am Main",
+     "quote": "1784 wurde Schillers Kabale und Liebe im Comoedienhaus uraufgeführt."
+    }
+   ]
+  },
+  "book_quotes": [
+   "каменная русская грудь не боится простуды, и питомец железного севера смеется над слабым усилием маинских бурь."
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "darmstadt",
+  "name": "Дармштадт",
+  "name_then": "Дармштат",
+  "name_en": "Darmstadt",
+  "lat": 49.866667,
+  "lon": 8.65,
+  "year": 1789,
+  "card": {
+   "year": 1789,
+   "kind_then": "столица и город-резиденция ландграфства Гессен-Дармштадт (при ландграфе, жившем в Пирмазенсе)",
+   "state_then": "Ландграфство Гессен-Дармштадт (Священная Римская империя)",
+   "ruler_then": "ландграф Людвиг IX (1768–1790)",
+   "population_then": {
+    "value": 9800,
+    "year": 1772,
+    "approx": true
+   },
+   "summary_ru": "Небольшая столица (около 10 тысяч жителей) ландграфства Гессен-Дармштадт, оставшаяся без двора: ландграф Людвиг IX после 1772 года почти не бывал в городе и правил письменными указами из Пирмазенса. Лишь его преемник Людвиг X в 1790 году вернул правительство в Дармштадт.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Дармштадт",
+   "facts": [
+    {
+     "text_ru": "Дармштадт с 1567 года — столица и резиденция ландграфства Гессен-Дармштадт.",
+     "source_url": "https://de.wikipedia.org/wiki/Darmstadt",
+     "source_title": "Wikipedia (de): Darmstadt",
+     "quote": "Darmstadt war von 1567 bis 1945 Haupt- und Residenzstadt der Landgrafschaft Hessen-Darmstadt, des Großherzogtums Hessen und des Volksstaats Hessen."
+    },
+    {
+     "text_ru": "Ландграфом в 1768–1790 годах был Людвиг IX, основатель города Пирмазенс.",
+     "source_url": "https://de.wikipedia.org/wiki/Ludwig_IX._(Hessen-Darmstadt)",
+     "source_title": "Wikipedia (de): Ludwig IX. (Hessen-Darmstadt)",
+     "quote": "war von 1768 bis 1790 Landgraf von Hessen-Darmstadt, Gründer der Stadt Pirmasens"
+    },
+    {
+     "text_ru": "После 1772 года ландграф почти не бывал в Дармштадте и правил письменными указами из Пирмазенса.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Darmstadt",
+     "quote": "Darmstadt besuchte er nach 1772 kaum noch, sondern regierte mit schriftlichen Dekreten von Pirmasens aus."
+    },
+    {
+     "text_ru": "Людвиг X принял власть в 1790 году и вернул правительство в Дармштадт.",
+     "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+     "source_title": "Wikipedia (de): Geschichte der Stadt Darmstadt",
+     "quote": "Ludwig X. übernahm 1790 die Herrschaft und verlegte den Regierungssitz wieder nach Darmstadt."
+    },
+    {
+     "text_ru": "По таблице населения в 1772 году в Дармштадте числилось 9800 жителей (строка таблицы: год и число).",
+     "source_url": "https://de.wikipedia.org/wiki/Darmstadt",
+     "source_title": "Wikipedia (de): Darmstadt, таблица Einwohnerstatistik",
+     "quote": "1772 9.800"
+    }
+   ]
+  },
+  "book_quotes": [
+   "\"Господин проповедник был очень болен,-- сказал сидевший подле меня человек, -- берлинцы зажгли в нем кровь, и наши медики с трудом могли потушить пожар\".",
+   "\"Рейн, Рейн! Наконец вижу тебя, -- думал я, -- вижу и благословляю царя вод германских в гордом его течении!\""
+  ]
+ }
+]

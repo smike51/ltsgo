@@ -1,0 +1,1121 @@
+[
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "ermenonville",
+  "name": "Эрменонвиль",
+  "name_then": null,
+  "name_en": "Ermenonville",
+  "lat": 49.12611,
+  "lon": 2.69583,
+  "year": 1790,
+  "card": {
+   "year": 1790,
+   "kind_then": "деревня с замком и пейзажным парком маркиза де Жирардена; место могилы Руссо",
+   "state_then": "Королевство Франция",
+   "ruler_then": "король Людовик XVI; владелец имения — маркиз Рене-Луи де Жирарден",
+   "population_then": {
+    "value": 477,
+    "year": 1793,
+    "approx": false
+   },
+   "summary_ru": "Эрменонвиль в 1790 году — деревня в несколько сотен жителей при имении маркиза де Жирардена, который с 1763 года превратил здешнее болото в пейзажный парк по мыслям Руссо. Сам Руссо провёл здесь последние шесть недель жизни и умер в 1778 году; его гробница стояла на Тополином острове, и парк стал местом литературного паломничества. Прах перенесли в Пантеон только по декрету 1794 года.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Эрменонвиль",
+   "facts": [
+    {
+     "text_ru": "Рене-Луи де Жирарден унаследовал имение в 1763 году и устроил парк на месте болота.",
+     "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+     "source_title": "Ermenonville — Wikipédia (fr)",
+     "quote": "Son gendre René-Louis de Girardin en hérite en 1763. Il aménage le parc, qui n'était qu'un marais"
+    },
+    {
+     "text_ru": "Руссо провёл здесь последние шесть недель жизни и умер в 1778 году.",
+     "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+     "source_title": "Ermenonville — Wikipédia (fr)",
+     "quote": "Il doit son nom au célèbre philosophe Jean-Jacques Rousseau qui y séjourne les six dernières semaines de sa vie et y meurt en 1778."
+    },
+    {
+     "text_ru": "Гробница Руссо по рисунку Юбера Робера стоит на Тополином острове посреди озера.",
+     "source_url": "https://en.wikipedia.org/wiki/Ermenonville",
+     "source_title": "Ermenonville — Wikipedia (en)",
+     "quote": "Rousseau's tomb was designed by the painter Hubert Robert, and sits on the Isle of Poplars in its lake."
+    },
+    {
+     "text_ru": "Парк стал местом литературного паломничества; прах Руссо перенесён в Пантеон по декрету 1794 года.",
+     "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+     "source_title": "Ermenonville — Wikipédia (fr)",
+     "quote": "En 1794, un décret impose le transfert des cendres de Rousseau au Panthéon."
+    },
+    {
+     "text_ru": "По переписи 1793 года в коммуне 477 жителей (первая графа таблицы «Évolution de la population»; переписи известны с 1793 года).",
+     "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+     "source_title": "Ermenonville — Wikipédia (fr), таблица Évolution de la population",
+     "quote": "L'évolution du nombre d'habitants est connue à travers les recensements de la population effectués dans la commune depuis 1793."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Харон говорит вам о Жан-Жаке",
+   "Что есть правда? Бог. Кто ложный пророк его? Магомет. Кто истинный? Руссо"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "calais",
+  "name": "Кале",
+  "name_then": null,
+  "name_en": "Calais",
+  "lat": 50.9475,
+  "lon": 1.85556,
+  "year": 1789,
+  "card": {
+   "year": 1790,
+   "kind_then": "портовый город на Па-де-Кале, ближайший к Англии французский город и место переправы",
+   "state_then": "Королевство Франция",
+   "ruler_then": "король Людовик XVI; Учредительное собрание",
+   "population_then": {
+    "value": 6549,
+    "year": 1793,
+    "approx": false
+   },
+   "summary_ru": "В 1790 году Кале был небольшим (6549 жителей в 1793 году) портом у самого узкого места пролива, откуда переправлялись в Англию. Торговля порта в XVIII веке шла на убыль в пользу Булони и Дюнкерка. Самой известной гостиницей была «Англетер» Дессена, прославленная «Сентиментальным путешествием» Стерна. Революция город почти не затронула.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Кале",
+   "facts": [
+    {
+     "text_ru": "Кале стоит у самого узкого места пролива и ближе всех французских городов к Англии.",
+     "source_url": "https://en.wikipedia.org/wiki/Calais",
+     "source_title": "Calais — Wikipedia (en)",
+     "quote": "Calais overlooks the Strait of Dover, the narrowest point in the English Channel, which is only 34 km (21 mi) wide here, and is the closest French town to England."
+    },
+    {
+     "text_ru": "В XVIII веке порт Кале был в упадке и уступал Булони и Дюнкерку.",
+     "source_url": "https://fr.wikipedia.org/wiki/Calais",
+     "source_title": "Calais — Wikipédia (fr)",
+     "quote": "Au XVIIIe siècle, le port de Calais est en difficulté et ses activités disparaissent peu à peu au profit de Boulogne, son éternel rival, et de Dunkerque"
+    },
+    {
+     "text_ru": "Самая известная гостиница — «Англетер», которую звали по имени владельцев Дессенов; её прославил роман Стерна 1768 года.",
+     "source_url": "https://en.wikipedia.org/wiki/Calais",
+     "source_title": "Calais — Wikipedia (en)",
+     "quote": "Its popularity increased after Laurence Sterne set the early chapters of his 1768 novel A Sentimental Journey through France and Italy there."
+    },
+    {
+     "text_ru": "Революция конца XVIII века Кале не потревожила, казней не было.",
+     "source_url": "https://en.wikipedia.org/wiki/Calais",
+     "source_title": "Calais — Wikipedia (en)",
+     "quote": "The French revolution at the end of the 18th century did not disturb Calais and no executions took place."
+    },
+    {
+     "text_ru": "Население в 1793 году — 6549 человек (таблица исторического населения).",
+     "source_url": "https://en.wikipedia.org/wiki/Calais",
+     "source_title": "Calais — Wikipedia (en), таблица Historical population",
+     "quote": "1793 6,549"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Ни для чего в свете не хотел бы я жить здесь долго!",
+   "Vraiment, Monsieur, vous etes savant comme tous les diables!"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "dover",
+  "name": "Дувр",
+  "name_then": null,
+  "name_en": "Dover",
+  "lat": 51.1275,
+  "lon": 1.31222,
+  "year": 1789,
+  "card": {
+   "year": 1790,
+   "kind_then": "портовый город на проливе, один из Пяти портов; место переправы во Францию",
+   "state_then": "Королевство Великобритания",
+   "ruler_then": "король Георг III",
+   "population_then": {
+    "value": 10000,
+    "year": 1800,
+    "approx": true
+   },
+   "summary_ru": "В 1790 году Дувр был портом почти в 10 тысяч жителей у самого узкого места пролива, одним из старинных Пяти портов, с замком на высоком берегу. В 1784–1790 годах замок служил одной из точек англо-французской съёмки, связавшей Парижскую и Гринвичскую обсерватории: через пролив засекали сигнальные огни.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Дувр",
+   "facts": [
+    {
+     "text_ru": "Дувр смотрит на Францию через самое узкое место пролива.",
+     "source_url": "https://en.wikipedia.org/wiki/Dover",
+     "source_title": "Dover — Wikipedia (en)",
+     "quote": "It faces France across the Strait of Dover, the narrowest part of the English Channel at 33 kilometres (21 mi) from Cap Gris-Nez in France."
+    },
+    {
+     "text_ru": "Дувр — один из Пяти портов.",
+     "source_url": "https://en.wikipedia.org/wiki/Dover",
+     "source_title": "Dover — Wikipedia (en)",
+     "quote": "It is one of the Cinque Ports."
+    },
+    {
+     "text_ru": "В 1800 году в городе было почти 10 000 жителей (по Эдварду Хейстеду).",
+     "source_url": "https://en.wikipedia.org/wiki/Dover",
+     "source_title": "Dover — Wikipedia (en)",
+     "quote": "In 1800, the year before Britain's first national census, Edward Hasted (1732–1812) reported that the town had a population of almost 10,000 people."
+    },
+    {
+     "text_ru": "В англо-французской съёмке 1784–1790 годов через пролив наблюдали сигнальные огни на Дуврском замке.",
+     "source_url": "https://en.wikipedia.org/wiki/Calais",
+     "source_title": "Calais — Wikipedia (en)",
+     "quote": "Cross-channel sightings were made of signal lights at Dover Castle and Fairlight, East Sussex."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Je suis mal, tres mal; ma poitrine se dechire -- Dieu! je crois mourir!",
+   "\"Там, где живет Анюта!\" -- \"Там, где живет Лиза!\" -- \"Дай бог! Дай бог!\""
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "london",
+  "name": "Лондон",
+  "name_then": null,
+  "name_en": "London",
+  "lat": 51.50722,
+  "lon": -0.1275,
+  "year": 1790,
+  "card": {
+   "year": 1790,
+   "kind_then": "столица Великобритании, крупнейший город Европы, главный порт и финансовый центр",
+   "state_then": "Королевство Великобритания",
+   "ruler_then": "король Георг III; премьер-министр Уильям Питт Младший",
+   "population_then": {
+    "value": 1000000,
+    "year": 1800,
+    "approx": true
+   },
+   "summary_ru": "В 1790 году Лондон приближался к миллиону жителей и уже давно обогнал Париж. XVIII век был для него временем быстрого роста: на западе появились новые кварталы вроде Мейфэра, новые мосты открыли путь на южный берег, порт разрастался вниз по реке. Десятью годами раньше, в 1780-м, город пережил мятеж лорда Гордона.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Лондон",
+   "facts": [
+    {
+     "text_ru": "XVIII век — время быстрого роста Лондона.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+     "source_title": "History of London — Wikipedia (en)",
+     "quote": "The 18th century was a period of rapid growth for London, reflecting an increasing national population, the early stirrings of the Industrial Revolution, and London's role at the centre of the evolving British Empire."
+    },
+    {
+     "text_ru": "К 1800 году население достигло 1 миллиона.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+     "source_title": "History of London — Wikipedia (en)",
+     "quote": "Its population expanded from 1 million in 1800 to 6.7 million a century later."
+    },
+    {
+     "text_ru": "Лондон обогнал Париж по населению около 1700 года.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_Paris",
+     "source_title": "History of Paris — Wikipedia (en)",
+     "quote": "London passed it in population in about 1700"
+    },
+    {
+     "text_ru": "В георгианское время на западе выросли новые кварталы (Мейфэр), новые мосты дали толчок застройке южного берега, порт расширялся вниз по реке.",
+     "source_url": "https://en.wikipedia.org/wiki/London",
+     "source_title": "London — Wikipedia (en)",
+     "quote": "During the Georgian era new districts such as Mayfair were formed in the west, while new bridges encouraged development in South London. In the east, the Port of London expanded downstream, while the financial centre matured."
+    },
+    {
+     "text_ru": "В 1780 году Лондон потряс мятеж лорда Гордона.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+     "source_title": "History of London — Wikipedia (en)",
+     "quote": "In 1780, London was rocked by the Gordon Riots, an uprising by Protestants against Roman Catholic emancipation led by Lord George Gordon."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Вот первая пристань в свете, средоточие всемирной торговли!"
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "windsor",
+  "name": "Виндзор",
+  "name_then": null,
+  "name_en": "Windsor, Berkshire",
+  "lat": 51.48333,
+  "lon": -0.6,
+  "year": 1789,
+  "card": {
+   "year": 1790,
+   "kind_then": "город на Темзе при королевском замке, загородная резиденция Георга III",
+   "state_then": "Королевство Великобритания",
+   "ruler_then": "король Георг III",
+   "population_then": null,
+   "summary_ru": "Виндзор в 1790 году снова был королевской резиденцией: Георг III с 1778 года приезжал сюда, но жил не в обветшавшем замке, а в перестроенном доме напротив — Верхней, или Королевиной, ложе, и понемногу восстанавливал замок и парки. Порядки были простые: местные дети играли во дворах замка, а королевскую семью видели на прогулках. В 1788 году именно в Виндзоре с королём случился первый приступ болезни.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Виндзор",
+   "facts": [
+    {
+     "text_ru": "В 1778 году королевские приезды в Виндзор возобновились, но не в замок, который был в упадке.",
+     "source_url": "https://en.wikipedia.org/wiki/Windsor,_Berkshire",
+     "source_title": "Windsor, Berkshire — Wikipedia (en)",
+     "quote": "In 1778, royal visits to Windsor resumed, although not to the castle as this was in a state of decay."
+    },
+    {
+     "text_ru": "Георг III поселился в Верхней ложе (позже — Королевина ложа) и начал долгое обновление замка и парков.",
+     "source_url": "https://en.wikipedia.org/wiki/Windsor_Castle",
+     "source_title": "Windsor Castle — Wikipedia (en)",
+     "quote": "Instead, George had to move into the Upper Lodge, later called the Queen's Lodge, and started the long process of renovating the castle and the surrounding parks."
+    },
+    {
+     "text_ru": "Поначалу в замке было очень непринуждённо: местные дети играли во дворах, а королевскую семью часто видели на прогулках.",
+     "source_url": "https://en.wikipedia.org/wiki/Windsor_Castle",
+     "source_title": "Windsor Castle — Wikipedia (en)",
+     "quote": "Initially the atmosphere at the castle remained very informal, with local children playing games inside the Upper and Lower Wards, and the royal family frequently seen as they walked around the grounds."
+    },
+    {
+     "text_ru": "В 1788 году король впервые заболел во время обеда в Виндзорском замке.",
+     "source_url": "https://en.wikipedia.org/wiki/Windsor_Castle",
+     "source_title": "Windsor Castle — Wikipedia (en)",
+     "quote": "In 1788 the king first became ill during a dinner at Windsor Castle"
+    }
+   ]
+  },
+  "book_quotes": [
+   "\"Несносные, грубые британцы! -- думал я. -- Обсыпайте нас пылью; но зачем смеяться?\""
+  ]
+ },
+ {
+  "book": "karamzin-letters",
+  "journey": "karamzin-1789",
+  "key": "kronstadt",
+  "name": "Кронштадт",
+  "name_then": "Кронштат",
+  "name_en": "Kronstadt",
+  "lat": 59.99083,
+  "lon": 29.77472,
+  "year": 1789,
+  "card": {
+   "year": 1790,
+   "kind_then": "город-крепость на острове Котлин, главная база Балтийского флота и морские ворота Петербурга",
+   "state_then": "Российская империя",
+   "ruler_then": "императрица Екатерина II",
+   "population_then": null,
+   "summary_ru": "В 1790 году Кронштадт был главной базой русского флота: после пожара 1764 года город отстраивали по генеральному плану Саввы Чевакинского, в 1780–1790-х годах строили комплекс Адмиралтейства, в 1789 году пустили казённый чугунолитейный завод. Шла война со Швецией: 23–24 мая (3–4 июня по новому стилю) 1790 года Кронштадтская эскадра вице-адмирала Круза у Красной Горки не пропустила шведский флот к столице. Современник отмечал канал Петра Великого и доки, где чинили по десять и более кораблей разом.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Кронштадт",
+   "facts": [
+    {
+     "text_ru": "Кронштадт основан Петром I в 1704 году и стал главной базой русского военного флота.",
+     "source_url": "https://ru.wikipedia.org/wiki/Кронштадт",
+     "source_title": "Кронштадт — Википедия",
+     "quote": "Кронштадт был основан Петром I в 1704 году и стал главной базой российского военно-морского флота."
+    },
+    {
+     "text_ru": "После пожара 23 июля 1764 года (старый стиль) город восстанавливали по генеральному плану С. И. Чевакинского.",
+     "source_url": "https://ru.wikipedia.org/wiki/Кронштадт",
+     "source_title": "Кронштадт — Википедия",
+     "quote": "После катастрофического пожара 23 июля 1764 года Кронштадт восстанавливался по генеральному плану, составленному архитектором С. И. Чевакинским."
+    },
+    {
+     "text_ru": "Комплекс Кронштадтского адмиралтейства строили в 1780–1790-х годах; в 1789 году построен казённый чугунолитейный завод.",
+     "source_url": "https://ru.wikipedia.org/wiki/Кронштадт",
+     "source_title": "Кронштадт — Википедия",
+     "quote": "В 1789 году был построен казённый Кронштадтский чугунолитейный завод"
+    },
+    {
+     "text_ru": "Красногорское сражение русской и шведской эскадр произошло 23–24 мая (3–4 июня) 1790 года в Финском заливе.",
+     "source_url": "https://ru.wikipedia.org/wiki/Красногорское_сражение",
+     "source_title": "Красногорское сражение — Википедия",
+     "quote": "произошедшее 23—24 мая (3-4 июня) 1790 года в Финском заливе Балтийского моря"
+    },
+    {
+     "text_ru": "И. Г. Георги (1794) писал о кронштадтских доках, где можно чинить сразу десять и более кораблей.",
+     "source_url": "https://ru.wikipedia.org/wiki/Кронштадт",
+     "source_title": "Кронштадт — Википедия (цитата из И. Г. Георги, 1794)",
+     "quote": "Подле канала находятся доки, в коих 10 и более кораблей вдруг починивать можно."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Вы знаете, что трудно найти город хуже Кронштата, но мне он мил!"
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "kronstadt",
+  "name": "Кронштадт",
+  "name_then": "Кронштат",
+  "name_en": "Kronstadt",
+  "lat": 59.99083,
+  "lon": 29.77472,
+  "year": 1853,
+  "card": {
+   "year": 1852,
+   "kind_then": "город-крепость и военный порт, главная база Балтийского флота",
+   "state_then": "Российская империя",
+   "ruler_then": "император Николай I",
+   "population_then": {
+    "value": 53000,
+    "year": 1854,
+    "approx": true
+   },
+   "summary_ru": "В 1852 году Кронштадт — главная база Балтийского флота, прикрывающая подходы к Петербургу. В городе жило около 44 тысяч человек в 1840-х годах и около 53 тысяч к 1854 году. Весь XIX век крепость перестраивали и усиливали.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Кронштадт",
+   "facts": [
+    {
+     "text_ru": "В Кронштадте находилась главная база русского Балтийского флота, прикрывавшая подходы к Санкт-Петербургу.",
+     "source_url": "https://en.wikipedia.org/wiki/Kronstadt",
+     "source_title": "Kronstadt — Wikipedia",
+     "quote": "The main base of the Russian Baltic Fleet was located in Kronstadt, guarding the approaches to Saint Petersburg."
+    },
+    {
+     "text_ru": "К 1840-м годам население города составляло 44 тысячи человек.",
+     "source_url": "https://en.wikipedia.org/wiki/Kronstadt",
+     "source_title": "Kronstadt — Wikipedia",
+     "quote": "The population by the 1840s was 44,000."
+    },
+    {
+     "text_ru": "В таблице населения Кронштадта на 1854 год указано 53 000 жителей.",
+     "source_url": "https://en.wikipedia.org/wiki/Kronstadt",
+     "source_title": "Kronstadt — Wikipedia (раздел Population)",
+     "quote": "1854 53,000"
+    },
+    {
+     "text_ru": "В XIX веке укрепления Кронштадта были основательно перестроены.",
+     "source_url": "https://en.wikipedia.org/wiki/Kronstadt",
+     "source_title": "Kronstadt — Wikipedia",
+     "quote": "Kronstadt was thoroughly refortified in the 19th century."
+    },
+    {
+     "text_ru": "Николай I царствовал с 1 декабря 1825 по 2 марта 1855 года (даты по новому стилю).",
+     "source_url": "https://en.wikipedia.org/wiki/Nicholas_I_of_Russia",
+     "source_title": "Nicholas I of Russia — Wikipedia",
+     "quote": "1 December 1825 – 2 March 1855"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Морских ног нет у вас\", -- сказал он.",
+   "Робко ходит в первый раз человек на корабле: каюта ему кажется гробом, а между тем едва ли он безопаснее в многолюдном городе, на шумной улице, чем на крепком парусном судне, в океане."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "oresund",
+  "name": "Эресунн (Зунд)",
+  "name_then": "Зунд",
+  "name_en": "Øresund",
+  "lat": 55.75,
+  "lon": 12.75,
+  "year": 1852,
+  "card": {
+   "year": 1852,
+   "kind_then": "пролив между Данией и Швецией, ворота Балтики; у Хельсингёра (Эльсинора) с судов брали Зундскую пошлину",
+   "state_then": "западный берег — Дания, восточный — Швеция",
+   "ruler_then": "король Дании Фредерик VII",
+   "population_then": null,
+   "summary_ru": "В 1852 году в Зунде ещё действовала Зундская пошлина, введённая в 1429 году и отменённая только в 1857-м: каждое иностранное судно обязано было остановиться в Хельсингёре и заплатить датской короне. Восточный берег пролива с 1658 года шведский. Хельсингёр до середины XIX века оставался одним из крупнейших городов Дании.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Эресунн",
+   "facts": [
+    {
+     "text_ru": "Зундскую пошлину ввёл в 1429 году король Эрик Померанский; она действовала более четырёх веков, до 1857 года.",
+     "source_url": "https://en.wikipedia.org/wiki/Øresund",
+     "source_title": "Øresund — Wikipedia",
+     "quote": "In 1429, King Eric of Pomerania introduced the Sound Dues which remained in effect for more than four centuries, until 1857."
+    },
+    {
+     "text_ru": "Все иностранные суда, проходившие пролив, должны были остановиться в Хельсингёре и уплатить пошлину датской короне.",
+     "source_url": "https://en.wikipedia.org/wiki/Sound_Dues",
+     "source_title": "Sound Dues — Wikipedia",
+     "quote": "All foreign ships passing through the strait, whether en route to or from Denmark or not, had to stop in Helsingør and pay a toll to the Danish Crown."
+    },
+    {
+     "text_ru": "Восточный берег пролива отошёл Швеции в 1658 году по Роскилльскому миру.",
+     "source_url": "https://en.wikipedia.org/wiki/Øresund",
+     "source_title": "Øresund — Wikipedia",
+     "quote": "the eastern shore was ceded to Sweden in 1658, based on the Treaty of Roskilde."
+    },
+    {
+     "text_ru": "До середины XIX века Хельсингёр был одним из крупнейших городов Дании.",
+     "source_url": "https://en.wikipedia.org/wiki/Helsingør",
+     "source_title": "Helsingør — Wikipedia",
+     "quote": "Up until the middle of the 19th century, Helsingør was among the largest cities in the country."
+    },
+    {
+     "text_ru": "Фредерик VII был королём Дании с 1848 по 1863 год.",
+     "source_url": "https://en.wikipedia.org/wiki/Frederick_VII_of_Denmark",
+     "source_title": "Frederick VII of Denmark — Wikipedia",
+     "quote": "was King of Denmark from 1848 to 1863."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Морских ног нет у вас\", -- сказал он.",
+   "Робко ходит в первый раз человек на корабле: каюта ему кажется гробом, а между тем едва ли он безопаснее в многолюдном городе, на шумной улице, чем на крепком парусном судне, в океане."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "spithead",
+  "name": "Спитхед",
+  "name_then": "Спитгедский рейд",
+  "name_en": "Spithead",
+  "lat": 50.7514,
+  "lon": -1.1367,
+  "year": 1852,
+  "card": {
+   "year": 1852,
+   "kind_then": "рейд в проливе Солент у Портсмута, якорная стоянка военного флота",
+   "state_then": "Великобритания (Соединённое королевство Великобритании и Ирландии)",
+   "ruler_then": "королева Виктория",
+   "population_then": null,
+   "summary_ru": "Спитхед — рейд в восточной части Солента, главный подход к Портсмутской гавани и важная якорная стоянка флота; здесь по традиции монарх проводит смотры Королевского флота. Морских фортов, которые защищают рейд сегодня, в 1852 году ещё не было: их начали строить в 1865-м.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Спитхед",
+   "facts": [
+    {
+     "text_ru": "Спитхед — восточная часть пролива Солент и рейд для судов у мыса Гилкикер в Гэмпшире.",
+     "source_url": "https://en.wikipedia.org/wiki/Spithead",
+     "source_title": "Spithead — Wikipedia",
+     "quote": "Spithead is an eastern area of the Solent and a roadstead for vessels off Gilkicker Point in Hampshire, England."
+    },
+    {
+     "text_ru": "Спитхед и фарватер к северу от него — главный подход для судов к Портсмутской гавани.",
+     "source_url": "https://en.wikipedia.org/wiki/Spithead",
+     "source_title": "Spithead — Wikipedia",
+     "quote": "Spithead and the channel to the north is the main approach for shipping to Portsmouth Harbour and onwards to Southampton."
+    },
+    {
+     "text_ru": "Смотр флота — британская традиция: монарх обычно проводит его на Спитхеде.",
+     "source_url": "https://en.wikipedia.org/wiki/Spithead",
+     "source_title": "Spithead — Wikipedia",
+     "quote": "The Fleet Review is a British tradition that usually takes place at Spithead, where the monarch reviews the massed Royal Navy."
+    },
+    {
+     "text_ru": "Морские форты Солента начали строить только в 1865 году и закончили к 1880-му.",
+     "source_url": "https://en.wikipedia.org/wiki/Spithead",
+     "source_title": "Spithead — Wikipedia",
+     "quote": "The forts were begun in 1865 under Lord Palmerston and completed by 1880."
+    },
+    {
+     "text_ru": "Виктория была королевой Соединённого королевства с 20 июня 1837 года до смерти в 1901 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Queen_Victoria",
+     "source_title": "Queen Victoria — Wikipedia",
+     "quote": "was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Морских ног нет у вас\", -- сказал он.",
+   "Робко ходит в первый раз человек на корабле: каюта ему кажется гробом, а между тем едва ли он безопаснее в многолюдном городе, на шумной улице, чем на крепком парусном судне, в океане."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "portsmouth",
+  "name": "Портсмут",
+  "name_then": null,
+  "name_en": "Portsmouth",
+  "lat": 50.8058,
+  "lon": -1.0872,
+  "year": 1852,
+  "card": {
+   "year": 1852,
+   "kind_then": "город-крепость, главный военный порт Великобритании с королевской верфью",
+   "state_then": "Великобритания (Соединённое королевство Великобритании и Ирландии)",
+   "ruler_then": "королева Виктория",
+   "population_then": {
+    "value": 72096,
+    "year": 1851,
+    "approx": false
+   },
+   "summary_ru": "Портсмут середины XIX века — самый укреплённый город мира и главный военный порт Британии. По переписи 1851 года в нём 72 096 жителей; железная дорога пришла сюда в 1847 году. Верфь перестраивалась под паровой флот: в 1852 году рядом с паровой фабрикой открыли большую паровую кузницу.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Портсмут",
+   "facts": [
+    {
+     "text_ru": "К началу XIX века Портсмут был самым укреплённым городом мира и считался «величайшим военным портом мира».",
+     "source_url": "https://en.wikipedia.org/wiki/Portsmouth",
+     "source_title": "Portsmouth — Wikipedia",
+     "quote": "By the early-19th century, Portsmouth was the most heavily fortified city in the world, and was considered \"the world's greatest naval port\" at the height of the British Empire throughout Pax Britannica."
+    },
+    {
+     "text_ru": "По переписи 1851 года в Портсмуте 12 825 домов и 72 096 жителей.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_Portsmouth",
+     "source_title": "History of Portsmouth — Wikipedia (таблица Population change)",
+     "quote": "1851 12,825 72,096 1851 census"
+    },
+    {
+     "text_ru": "Первую железную дорогу Портсмут получил в 1847 году, прямую линию до Лондона — в 1859-м.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_Portsmouth",
+     "source_title": "History of Portsmouth — Wikipedia",
+     "quote": "Portsmouth gained its first railway link in 1847, with a direct route to London arriving in 1859."
+    },
+    {
+     "text_ru": "В 1852 году на верфи рядом с паровой фабрикой открылась большая паровая кузница.",
+     "source_url": "https://en.wikipedia.org/wiki/HMNB_Portsmouth",
+     "source_title": "HMNB Portsmouth — Wikipedia",
+     "quote": "in 1852 the Great Steam Smithery was opened alongside the Steam Factory"
+    },
+    {
+     "text_ru": "Виктория была королевой Соединённого королевства с 20 июня 1837 года до смерти в 1901 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Queen_Victoria",
+     "source_title": "Queen Victoria — Wikipedia",
+     "quote": "was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Тяжеловато, грубовато, а впрочем, очень хорошо и дешево: был бы здоровый желудок; но англичане на это пожаловаться не могут."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "london",
+  "name": "Лондон",
+  "name_then": null,
+  "name_en": "London",
+  "lat": 51.50722,
+  "lon": -0.1275,
+  "year": 1852,
+  "card": {
+   "year": 1852,
+   "kind_then": "столица Соединённого королевства и Британской империи, крупнейший город мира",
+   "state_then": "Великобритания (Соединённое королевство Великобритании и Ирландии)",
+   "ruler_then": "королева Виктория",
+   "population_then": {
+    "value": 2363000,
+    "year": 1851,
+    "approx": true
+   },
+   "summary_ru": "Лондон 1852 года — крупнейший город мира и столица Британской империи; в 1851 году в нём около 2,36 млн жителей. Годом раньше здесь прошла Всемирная выставка в Хрустальном дворце. В 1852 году по городу ездило 3593 лицензированных кэба.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Лондон",
+   "facts": [
+    {
+     "text_ru": "В XIX веке Лондон превратился в крупнейший город мира и столицу Британской империи.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+     "source_title": "History of London — Wikipedia",
+     "quote": "During the 19th century, London was transformed into the world's largest city and capital of the British Empire."
+    },
+    {
+     "text_ru": "В исторической таблице населения на 1851 год указано 2 363 000 жителей.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+     "source_title": "History of London — Wikipedia (таблица Population)",
+     "quote": "1851 2,363,000"
+    },
+    {
+     "text_ru": "Одним из самых знаменитых событий Лондона XIX века была Всемирная выставка 1851 года в Хрустальном дворце.",
+     "source_url": "https://en.wikipedia.org/wiki/19th-century_London",
+     "source_title": "19th-century London — Wikipedia",
+     "quote": "One of the most famous events of 19th-century London was the Great Exhibition of 1851. Held at The Crystal Palace, the fair attracted visitors from across the world and displayed Britain at the height of its imperial dominance."
+    },
+    {
+     "text_ru": "В 1852 году в Лондоне было 3593 лицензированных кэба.",
+     "source_url": "https://en.wikipedia.org/wiki/19th-century_London",
+     "source_title": "19th-century London — Wikipedia",
+     "quote": "There were 3,593 licensed cabs in London in 1852;"
+    },
+    {
+     "text_ru": "Виктория была королевой Соединённого королевства с 20 июня 1837 года до смерти в 1901 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Queen_Victoria",
+     "source_title": "Queen Victoria — Wikipedia",
+     "quote": "was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Эти добродетели приложены там, где их нужно, и вертятся, как колеса, оттого они лишены теплоты и прелести.",
+   "Меня выручила из недоумения процессия похорон Веллингтона."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "funchal",
+  "name": "Фуншал",
+  "name_then": "Фунчал",
+  "name_en": "Funchal",
+  "lat": 32.65,
+  "lon": -16.9167,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "главный город и порт острова Мадейра, центр виноторговли",
+   "state_then": "Португалия",
+   "ruler_then": "королева Мария II",
+   "population_then": null,
+   "summary_ru": "Фуншал — город с 1508 года, выросший на виноделии: английские виноторговцы, переселившиеся на остров, изменили его хозяйство, архитектуру и быт. К приходу «Паллады» отрасль была в беде: в 1851 году на Мадейре обнаружили мучнистую росу, и урожаи три года резко падали. Одновременно остров входил в моду как курорт — в 1850 году вышел первый путеводитель по Мадейре.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Фуншал",
+   "facts": [
+    {
+     "text_ru": "В 1508 году король Мануэл I дал Фуншалу статус города.",
+     "source_url": "https://en.wikipedia.org/wiki/Funchal",
+     "source_title": "Funchal — Wikipedia",
+     "quote": "In 1508, it was elevated to the status of city by King Manuel I of Portugal"
+    },
+    {
+     "text_ru": "Многие английские виноделы-коммерсанты переселились на остров и изменили его экономику, архитектуру и образ жизни.",
+     "source_url": "https://en.wikipedia.org/wiki/Funchal",
+     "source_title": "Funchal — Wikipedia",
+     "quote": "Many commercial wine-makers from England moved to the island, changing the economy, architecture forms and lifestyle of the community."
+    },
+    {
+     "text_ru": "В 1851 году на Мадейре обнаружили мучнистую росу, и производство вина резко упало на три следующих года.",
+     "source_url": "https://en.wikipedia.org/wiki/Madeira_wine",
+     "source_title": "Madeira wine — Wikipedia",
+     "quote": "First came the 1851 discovery of powdery mildew, which severely reduced production over the next three years."
+    },
+    {
+     "text_ru": "Первый туристический путеводитель по Мадейре вышел в 1850 году.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_Madeira",
+     "source_title": "History of Madeira — Wikipedia",
+     "quote": "The first tourist guide of Madeira appeared in 1850 and focused on elements of history, geology, flora, fauna and customs of the island."
+    },
+    {
+     "text_ru": "Мария II была королевой Португалии в 1826–1828 и 1834–1853 годах.",
+     "source_url": "https://en.wikipedia.org/wiki/Maria_II_of_Portugal",
+     "source_title": "Maria II of Portugal — Wikipedia",
+     "quote": "was Queen of Portugal from 1826 to 1828, and again from 1834 to 1853."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Гребцы, все португальцы, одетые очень картинно, в белых спенсерах с отложными воротниками, в маленьких, едва покрывающих темя, красных или синих шапочках, но без обуви.",
+   "Везде по стенам и около окон фестоном лепится бесконечный плющ да целая ширма широколиственного винограда."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "praia",
+  "name": "Прая",
+  "name_then": "Порто-Прайя",
+  "name_en": "Praia",
+  "lat": 14.9177,
+  "lon": -23.5092,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "главное поселение и столица португальских островов Зелёного Мыса на острове Сантьягу (статус города — только с 1858 года)",
+   "state_then": "Португалия (колония Кабо-Верде)",
+   "ruler_then": "королева Мария II",
+   "population_then": {
+    "value": 2000,
+    "year": 1850,
+    "approx": true
+   },
+   "summary_ru": "Прая стоит на плато, которое защищало её от пиратов; с 1770 года она столица островов Зелёного Мыса. В середине XIX века здесь жило всего 1500–2000 человек, а статус города Прая получила лишь в 1858 году — через пять лет после захода «Паллады».",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Прая",
+   "facts": [
+    {
+     "text_ru": "Прая постепенно вытеснила Сидаде-Велья, стала главным поселением Кабо-Верде и в 1770 году — столицей.",
+     "source_url": "https://en.wikipedia.org/wiki/Praia",
+     "source_title": "Praia — Wikipedia",
+     "quote": "It gradually superseded Cidade Velha to become the most important settlement of Cape Verde, and became the capital of Cape Verde in 1770."
+    },
+    {
+     "text_ru": "Положение на плато лучше защищало её от нападений пиратов.",
+     "source_url": "https://en.wikipedia.org/wiki/Praia",
+     "source_title": "Praia — Wikipedia",
+     "quote": "Due to its strategic position on a plateau it had better protection against pirate attacks"
+    },
+    {
+     "text_ru": "В середине XIX века население оценивалось в 1500–2000 человек.",
+     "source_url": "https://en.wikipedia.org/wiki/Praia",
+     "source_title": "Praia — Wikipedia",
+     "quote": "As of the mid-19th century, the population was estimated at 1,500 to 2,000."
+    },
+    {
+     "text_ru": "Официально городом (cidade) Прая стала в 1858 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Praia",
+     "source_title": "Praia — Wikipedia",
+     "quote": "Praia officially became a city (cidade) in 1858, which secured its status as the capital of Cape Verde"
+    },
+    {
+     "text_ru": "Мария II была королевой Португалии в 1826–1828 и 1834–1853 годах.",
+     "source_url": "https://en.wikipedia.org/wiki/Maria_II_of_Portugal",
+     "source_title": "Maria II of Portugal — Wikipedia",
+     "quote": "was Queen of Portugal from 1826 to 1828, and again from 1834 to 1853."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Пальмы уныло повесили головы; никто нейдет искать под ними прохлады: они дают столько же тени, сколько метла.",
+   "Я решился купить у старой негритянки (я всегда, где можно, отдаю предпочтение дамам) всю корзину апельсинов."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "simons-town",
+  "name": "Саймонстаун",
+  "name_then": "Саймонстоун",
+  "name_en": "Simon's Town",
+  "lat": -34.1932,
+  "lon": 18.4359,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "городок и база британского Королевского флота в бухте Саймонс-Бей",
+   "state_then": "Капская колония (Великобритания)",
+   "ruler_then": "королева Виктория; губернатор Капской колонии Джордж Кэткарт",
+   "population_then": null,
+   "summary_ru": "Саймонстаун лежит на берегу бухты Саймонс-Бей в заливе Фолс-Бей и служил базой и гаванью британского Королевского флота. С 1832 года он имел статус порта со свободным складированием товаров. Башню Мартелло около 1843 года побелили: она служила навигационным знаком для входящих в бухту судов.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Саймонстаун",
+   "facts": [
+    {
+     "text_ru": "Более двух столетий Саймонстаун — военно-морская база и гавань, сначала британского Королевского флота.",
+     "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+     "source_title": "Simon's Town — Wikipedia",
+     "quote": "For more than two centuries, Simon's Town has been a naval base and harbour, first for the British Royal Navy and now the South African Navy."
+    },
+    {
+     "text_ru": "В апреле 1832 года Саймонстаун объявлен портом со свободным складированием (free warehousing port).",
+     "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+     "source_title": "Simon's Town — Wikipedia",
+     "quote": "it was in fact declared a free warehousing port in April 1832"
+    },
+    {
+     "text_ru": "Башня Мартелло служила навигационным знаком для судов, входящих в Саймонс-Бей, и около 1843 года была побелена.",
+     "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+     "source_title": "Simon's Town — Wikipedia",
+     "quote": "The Martello tower was used as a navigational beacon for ships entering Simon's Bay and was consequently white-washed in about 1843."
+    },
+    {
+     "text_ru": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+     "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
+     "source_title": "George Cathcart — Wikipedia",
+     "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Соломенная шляпа, как цветок, видна была между бычачьей ногой и арбузами.",
+   "А вон на ту гору охота влезть!"
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "cape-town",
+  "name": "Кейптаун",
+  "name_then": "Капштат",
+  "name_en": "Cape Town",
+  "lat": -33.9253,
+  "lon": 18.4239,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "столица и главный порт Капской колонии",
+   "state_then": "Капская колония (Великобритания)",
+   "ruler_then": "королева Виктория; губернатор Капской колонии Джордж Кэткарт",
+   "population_then": {
+    "value": 20016,
+    "year": 1840,
+    "approx": true
+   },
+   "summary_ru": "Капштат — столица британской Капской колонии. Городское самоуправление появилось в 1840 году, тогда в городе жило 20 016 человек; рабов в колонии освободили в 1834-м. Год захода «Паллады» переломный: в 1853 году колония получила представительное правление.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Кейптаун",
+   "facts": [
+    {
+     "text_ru": "Столица Капской колонии — Кейптаун.",
+     "source_url": "https://en.wikipedia.org/wiki/Cape_Colony",
+     "source_title": "Cape Colony — Wikipedia (карточка)",
+     "quote": "CapitalCape Town"
+    },
+    {
+     "text_ru": "Муниципалитет Кейптауна создан в 1840 году; население тогда составляло 20 016 человек, из них 10 560 белых.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_Cape_Town",
+     "source_title": "History of Cape Town — Wikipedia",
+     "quote": "Further political development occurred in 1840 when the Cape Town Municipality was formed. At its inception, the population stood at 20,016, of which 10,560 were white."
+    },
+    {
+     "text_ru": "Рабы — около 39 000 человек — были освобождены в 1834 году.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_Cape_Town",
+     "source_title": "History of Cape Town — Wikipedia",
+     "quote": "estimated to be around 39,000 in number – were emancipated in 1834."
+    },
+    {
+     "text_ru": "В 1853 году Капская колония стала коронной колонией с представительным правлением.",
+     "source_url": "https://en.wikipedia.org/wiki/Cape_Colony",
+     "source_title": "Cape Colony — Wikipedia",
+     "quote": "In 1853, the Cape Colony became a British Crown colony with representative government."
+    },
+    {
+     "text_ru": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+     "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
+     "source_title": "George Cathcart — Wikipedia",
+     "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Англичанам было хорошо: они были здесь как у себя дома, но голландцы, и без того недовольные английским владычеством, роптали, требуя для колонии законодательной власти независимо от Англии."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "stellenbosch",
+  "name": "Стелленбос",
+  "name_then": "Стелленбош",
+  "name_en": "Stellenbosch",
+  "lat": -33.9367,
+  "lon": 18.8614,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "окружной город Капской колонии, центр виноделия",
+   "state_then": "Капская колония (Великобритания)",
+   "ruler_then": "королева Виктория; губернатор Капской колонии Джордж Кэткарт",
+   "population_then": null,
+   "summary_ru": "Стелленбос основан в 1679 году губернатором Симоном ван дер Стелом и рано стал центром капского виноделия. В 1850 году это один из округов Капской колонии. После освобождения рабов в 1838 году население центра города выросло: бывшие рабы перебирались сюда с отдалённых ферм.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Стелленбос",
+   "facts": [
+    {
+     "text_ru": "Город основал в 1679 году губернатор Капской колонии Симон ван дер Стел, назвавший его в свою честь.",
+     "source_url": "https://en.wikipedia.org/wiki/Stellenbosch",
+     "source_title": "Stellenbosch — Wikipedia",
+     "quote": "The town was founded in 1679 by the Governor of the Cape Colony, Simon van der Stel, who named it after himself"
+    },
+    {
+     "text_ru": "В плодородных долинах вокруг Стелленбоса посадили виноград, и вскоре он стал центром южноафриканского виноделия.",
+     "source_url": "https://en.wikipedia.org/wiki/Stellenbosch",
+     "source_title": "Stellenbosch — Wikipedia",
+     "quote": "grapes were planted in the fertile valleys around Stellenbosch and soon it became the centre of the South African wine industry."
+    },
+    {
+     "text_ru": "После освобождения рабов в 1838 году население центра Стелленбоса выросло: бывшие рабы переселялись туда.",
+     "source_url": "https://en.wikipedia.org/wiki/Stellenbosch",
+     "source_title": "Stellenbosch — Wikipedia",
+     "quote": "With the manumission of enslaved people in 1838, the population of Stellenbosch's town centre increased as formerly enslaved people moved there"
+    },
+    {
+     "text_ru": "В 1850 году Стелленбос — один из округов Капской колонии.",
+     "source_url": "https://en.wikipedia.org/wiki/Cape_Colony",
+     "source_title": "Cape Colony — Wikipedia",
+     "quote": "The districts of the colony in 1850 were: Clanwilliam The Cape Stellenbosch"
+    },
+    {
+     "text_ru": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+     "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
+     "source_title": "George Cathcart — Wikipedia",
+     "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Соломенная шляпа, как цветок, видна была между бычачьей ногой и арбузами.",
+   "А вон на ту гору охота влезть!"
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "paarl",
+  "name": "Паарл",
+  "name_then": "Паарль",
+  "name_en": "Paarl",
+  "lat": -33.7242,
+  "lon": 18.9558,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "городок в винодельческой и фруктовой долине Капской колонии",
+   "state_then": "Капская колония (Великобритания)",
+   "ruler_then": "королева Виктория; губернатор Капской колонии Джордж Кэткарт",
+   "population_then": null,
+   "summary_ru": "Первые фермы в окрестностях Паарла роздали вольным бюргерам в 1687 году, годом позже здесь осели французские гугеноты. Поселенцы разбили сады, огороды и прежде всего виноградники — с этого началась слава Паарла как винного и фруктового края.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Парл",
+   "facts": [
+    {
+     "text_ru": "В 1687 году губернатор Симон ван дер Стел дал «вольным бюргерам» права на первые колониальные фермы в этих местах.",
+     "source_url": "https://en.wikipedia.org/wiki/Paarl",
+     "source_title": "Paarl — Wikipedia",
+     "quote": "In 1687, Governor Simon van der Stel gave the title to the first colonial farms in the area to \"free burghers\"."
+    },
+    {
+     "text_ru": "На следующий год в Западный Кап прибыли французские гугеноты и стали селиться на здешних фермах.",
+     "source_url": "https://en.wikipedia.org/wiki/Paarl",
+     "source_title": "Paarl — Wikipedia",
+     "quote": "The following year, the French Huguenots arrived in the Western Cape and began to settle on farms in the area."
+    },
+    {
+     "text_ru": "Поселенцы разбили сады, огороды и виноградники; так началась история Паарла как крупного винного и фруктового района.",
+     "source_url": "https://en.wikipedia.org/wiki/Paarl",
+     "source_title": "Paarl — Wikipedia",
+     "quote": "Thus began Paarl's long and continuing history as a major wine- and fruit-producing area of South Africa."
+    },
+    {
+     "text_ru": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+     "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
+     "source_title": "George Cathcart — Wikipedia",
+     "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Соломенная шляпа, как цветок, видна была между бычачьей ногой и арбузами.",
+   "А вон на ту гору охота влезть!"
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "wellington-south-africa",
+  "name": "Веллингтон (ЮАР)",
+  "name_then": null,
+  "name_en": "Wellington, Western Cape",
+  "lat": -33.6333,
+  "lon": 18.9833,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "молодой городок Капской колонии (основан в 1840 году) у подножия перевала Бейнсклоф",
+   "state_then": "Капская колония (Великобритания)",
+   "ruler_then": "королева Виктория; губернатор Капской колонии Джордж Кэткарт",
+   "population_then": null,
+   "summary_ru": "Городок официально основан в 1840 году и назван в честь герцога Веллингтона; до того долину, где в конце XVII века осели французские гугеноты, звали Долиной каретников (Вагенмакерсваллей). В 1853 году рядом с ним инженер Бейн заканчивал дорогу через перевал Бейнсклоф.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Веллингтон_(ЮАР)",
+   "facts": [
+    {
+     "text_ru": "Местность называли Валь-дю-Шаррон, или Вагенмакерсваллей (Долина каретников), с конца XVII века, когда здесь поселились французские гугеноты.",
+     "source_url": "https://en.wikipedia.org/wiki/Wellington,_South_Africa",
+     "source_title": "Wellington, South Africa — Wikipedia",
+     "quote": "the area became known as Val du Charron or Wagenmakersvallei (Valley of the Wagonmaker) toward the end of the seventeenth century when the French Huguenots settled there."
+    },
+    {
+     "text_ru": "После официального основания города в 1840 году его назвали Веллингтоном в честь герцога Веллингтона.",
+     "source_url": "https://en.wikipedia.org/wiki/Wellington,_South_Africa",
+     "source_title": "Wellington, South Africa — Wikipedia",
+     "quote": "After the formal establishment of the town in 1840, the name was changed to Wellington in honour of the Arthur Wellesley, 1st Duke of Wellington"
+    },
+    {
+     "text_ru": "Перевал Бейнсклоф близ Веллингтона Эндрю Геддес Бейн закончил в 1853 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Andrew_Geddes_Bain",
+     "source_title": "Andrew Geddes Bain — Wikipedia",
+     "quote": "subsequently followed on completion by Bain's Kloof Pass near Wellington in 1853."
+    },
+    {
+     "text_ru": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+     "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
+     "source_title": "George Cathcart — Wikipedia",
+     "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Соломенная шляпа, как цветок, видна была между бычачьей ногой и арбузами.",
+   "А вон на ту гору охота влезть!"
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "worcester-south-africa",
+  "name": "Вустер (ЮАР)",
+  "name_then": "Устер",
+  "name_en": "Worcester, Western Cape",
+  "lat": -33.645,
+  "lon": 19.4436,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "окружной городок Капской колонии, основанный в 1820 году",
+   "state_then": "Капская колония (Великобритания)",
+   "ruler_then": "королева Виктория; губернатор Капской колонии Джордж Кэткарт",
+   "population_then": {
+    "value": 1300,
+    "year": 1840,
+    "approx": true
+   },
+   "summary_ru": "Вустер основан в 1820 году и назван лордом Чарльзом Сомерсетом в честь старшего брата, маркиза Вустера. К 1840 году были проданы 132 из 144 первоначальных участков, и в растущем городке жило около 1300 человек. В 1850 году округ значится в списке округов колонии как Тульбах/Вустер.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Вустер_(ЮАР)",
+   "facts": [
+    {
+     "text_ru": "Официальная дата основания Вустера — 28 февраля 1820 года.",
+     "source_url": "https://en.wikipedia.org/wiki/Worcester,_South_Africa",
+     "source_title": "Worcester, South Africa — Wikipedia",
+     "quote": "On 28 February 1820, the official date of the establishment of Worcester, 89 of the proclaimed 144 plots were sold."
+    },
+    {
+     "text_ru": "Лорд Чарльз Сомерсет назвал город в честь старшего брата, маркиза Вустера; к 1840 году проданы 132 из 144 участков.",
+     "source_url": "https://en.wikipedia.org/wiki/Worcester,_South_Africa",
+     "source_title": "Worcester, South Africa — Wikipedia",
+     "quote": "Lord Charles Somerset named the new town for his eldest brother, the Marquis of Worcester and by 1840, 132 of the original 144 plots were sold."
+    },
+    {
+     "text_ru": "Путешественник Джеймс Бэкхаус в 1840 году нашёл в растущем городке 1300 жителей.",
+     "source_url": "https://en.wikipedia.org/wiki/Worcester,_South_Africa",
+     "source_title": "Worcester, South Africa — Wikipedia",
+     "quote": "An early visitor, James Backhouse found 1300 people living in the rising town in 1840."
+    },
+    {
+     "text_ru": "В списке округов Капской колонии на 1850 год значится округ Тульбах/Вустер.",
+     "source_url": "https://en.wikipedia.org/wiki/Cape_Colony",
+     "source_title": "Cape Colony — Wikipedia",
+     "quote": "Tulbagh/Worcester"
+    },
+    {
+     "text_ru": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+     "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
+     "source_title": "George Cathcart — Wikipedia",
+     "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Соломенная шляпа, как цветок, видна была между бычачьей ногой и арбузами.",
+   "А вон на ту гору охота влезть!"
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "anjer",
+  "name": "Аньер (Анжер)",
+  "name_then": "Анжер",
+  "name_en": "Anyer (Anjer)",
+  "lat": -6.0641,
+  "lon": 105.9207,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "портовый городок на яванском берегу Зондского пролива, начало Большой почтовой дороги",
+   "state_then": "Нидерландская Ост-Индия (Нидерланды)",
+   "ruler_then": "генерал-губернатор Нидерландской Ост-Индии А. Я. Дюймар ван Твист",
+   "population_then": null,
+   "summary_ru": "В XIX веке Анжер был значительным портом на берегу Зондского пролива; отсюда начиналась построенная голландцами Большая почтовая дорога длиной около 1000 км до восточной оконечности Явы. Того городка, который видел Гончаров, больше нет: в 1883 году его уничтожило цунами после извержения Кракатау.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Аньер_(Индонезия)",
+   "facts": [
+    {
+     "text_ru": "Аньер — значительный прибрежный город, обращённый к Зондскому проливу.",
+     "source_url": "https://en.wikipedia.org/wiki/Anyar,_Serang",
+     "source_title": "Anyer — Wikipedia",
+     "quote": "A significant coastal town late 18th century, Anyer faces the Sunda Strait."
+    },
+    {
+     "text_ru": "В XIX веке город был значительным портом, но его уничтожило 30-метровое цунами, вызванное извержением Кракатау в 1883 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Anyar,_Serang",
+     "source_title": "Anyer — Wikipedia",
+     "quote": "The town was a considerable port in the 19th century but was destroyed by a 100-foot-high tsunami which was caused by the 1883 eruption of Krakatoa."
+    },
+    {
+     "text_ru": "Отсюда начиналась Большая почтовая дорога, построенная голландцами в XIX веке, — около 1000 км до восточной оконечности Явы.",
+     "source_url": "https://en.wikipedia.org/wiki/Anyar,_Serang",
+     "source_title": "Anyer — Wikipedia",
+     "quote": "It was also the starting point of the Great Post Road, built by the Dutch in the nineteenth century, which ran around 1,000 kilometers (620 mi) to the eastern tip of Java."
+    },
+    {
+     "text_ru": "Альбертус Якобус Дюймар ван Твист был генерал-губернатором Нидерландской Ост-Индии в 1851–1856 годах.",
+     "source_url": "https://en.wikipedia.org/wiki/Albertus_Jacobus_Duymaer_van_Twist",
+     "source_title": "Albertus Jacobus Duymaer van Twist — Wikipedia",
+     "quote": "was the Governor-General of the Dutch East Indies from 1851 to 1856."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Все они кричали, показывая один -- обезьяну, другой -- корзинку с кораллами и раковинами, третий -- кучу ананасов и бананов, четвертый -- живую черепаху или попугаев.",
+   "Мы шли по деревне, видели в первый раз китайцев, сначала ребятишек с полуобритой головой, потом старух, с целым стогом волос на голове, поддерживаемых большою бронзового булавкой."
+  ]
+ }
+]

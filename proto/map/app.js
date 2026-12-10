@@ -249,7 +249,9 @@ async function openJourney(key, stopIdx = 0, title = false) {  // title: open th
   $('b-title').textContent = j.title_ru;
   $('b-by').textContent = `${j.author_ru} · ${j.years}`;
   $('b-docs').hidden = !(st.docs?.[j.journey || key]?.docs || []).length;
-  st.about = null; $('b-about').hidden = true;
+  st.about = null; $('b-about').hidden = true; st.places = new Set();
+  fetch(`data/places/${j.journey || key}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : []).catch(() => [])
+    .then(ks => { if (st.j === j) { st.places = new Set(ks); if (st.cur >= 0) renderStop(st.cur); } });
   fetch(`data/about/${j.journey || key}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null)
     .then(a => { if (a && st.j === j) { st.about = a; $('b-about').hidden = false; if (st.cur >= 0) renderStop(st.cur); if (title) showAbout(); } });
   $('b-borders').textContent = `карта ${j.borders.replace('world_', '')} г.` + (j.borders === 'world_1815' ? ' (ближайшая к 1852)' : '');
@@ -522,6 +524,9 @@ function renderStop(i) {
     fig.append(a, cap); md.append(fig);
   });
 
+  const pb = $('s-place'); pb.hidden = false;
+  pb.textContent = st.places?.has(s.key) ? `${s.name_then || s.name} в ${s.city?.year || (s.arrived || '').slice(0, 4) || 'те'} году: всё о месте →` : 'Всё о месте: факты, изображения, люди →';
+  pb.onclick = () => showPlace(i);
   const ct = $('s-city'), c = s.city; ct.replaceChildren(); ct.hidden = !c;
   if (c) {  // the place in the year of the journey (agents' proposals, every fact with a source and a quote)
     const eh = el('span', {class: 'eyebrow'}, `Место в ${c.year} году `);
@@ -701,6 +706,44 @@ async function showPerson(x) {
   if (tk.childNodes.length) at.before(...tk.childNodes);
 }
 
+async function showPlace(i) {  // the full page of a place in the year of the visit: facts, all images, the book, people, today
+  const s = st.j.stops[i], c = s.city, jk = st.j.journey || st.key;
+  const box = el('div', {class: 'pg place'});
+  box.innerHTML = '<p class="sub">Загрузка…</p>'; openStage('Место', box);
+  const p = st.places?.has(s.key) ? await fetch(`data/places/${jk}/${s.key}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null) : null;
+  if (!box.isConnected) return;
+  const year = c?.year || p?.year || (s.arrived || '').slice(0, 4);
+  const hk = s.media.findIndex(m => m.era !== 'now'), hm = s.media[hk < 0 ? 0 : hk];
+  const pop = c?.population_then;
+  const nums = [[c?.kind_then, 'Чем было'], [c?.state_then, 'Государство'], [c?.ruler_then, 'Власть'],
+    [pop?.value && `${pop.approx ? 'около ' : ''}${pop.value.toLocaleString('ru-RU')} (${pop.year})`, 'Жителей'],
+    ...(p?.numbers || []).filter(x => !(x.label === 'Жителей' && pop?.value)).map(x => [`${x.value}${refs(x.src)}`, x.label, true])].filter(x => x[0]);
+  const facts = p?.facts?.length ? p.facts : (c?.facts || []).map((f, k) => ({...f, n: k + 1}));
+  const ppl = (s.people || []).filter(x => x.key);
+  const talks = (st.about?.talks || []).map((t, k) => [t, k]).filter(([t]) => t.stop_i === i);
+  box.innerHTML = `<div class="hero">
+      ${hm ? `<figure><img src="${esc(hm.src)}" alt="${esc(hm.title || s.name)}"><figcaption>${esc([hm.title, hm.author, hm.year].filter(Boolean).join(' · '))}</figcaption></figure>` : '<span></span>'}
+      <div><h1>${esc(s.name_then || s.name)}${year ? ` в ${esc(year)} году` : ''}</h1>
+        <p class="sub">${esc([s.name_then && s.name_then !== s.name ? `сегодня ${s.name}` : '', s.date_in_text ? `в книге: ${s.date_in_text}` : ''].filter(Boolean).join(' · '))}</p>
+        ${p?.lead || c?.summary_ru ? `<p class="lead">${esc(p?.lead || c.summary_ru)}</p>` : ''}
+        ${nums.length ? `<dl>${nums.map(([v, k, raw]) => `<dt>${esc(k)}</dt><dd>${raw ? v : esc(v)}</dd>`).join('')}</dl>` : ''}</div></div>
+    ${(p?.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}`).join('')}
+    ${!p && c ? `<p class="sub">Подробная страница этого места ещё собирается; ниже — короткая карточка и всё, что у нас есть.</p>` : ''}
+    ${(p?.timeline || []).length ? `<h3>Годы вокруг визита</h3><ul class="tl">${p.timeline.map(x => `<li><b>${esc(x.date)}</b> ${esc(x.text)}${refs(x.src)}</li>`).join('')}</ul>` : ''}
+    ${s.media.length ? `<h3>Изображения (${s.media.length})</h3><div class="gal">${s.media.map((m, k) => `<figure data-k="${k}"><img src="${esc(m.src)}" alt="${esc(m.title || '')}" loading="lazy"><figcaption><i>${esc(m.title || '')}</i> ${esc([m.author, m.year].filter(Boolean).join(', '))}</figcaption></figure>`).join('')}</div>` : ''}
+    ${(s.quotes || []).length ? `<h3>Что написал путешественник</h3>${s.quotes.slice(0, 6).map(q => `<blockquote>«${esc(dash(q))}»</blockquote>`).join('')}` : ''}
+    ${talks.length ? `<h3>Разговор здесь</h3><div class="scenes docs talks">${talks.map(([t, k]) => `<button type="button" data-talk="${k}"><b>${esc(t.title || t.name)}</b><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
+    ${ppl.length ? `<h3>Кто здесь</h3><div class="people crew">${ppl.map(x => { const pr = st.people?.[x.key]; return `<button type="button" class="${pr ? 'has' : ''}" data-key="${esc(x.key)}">${pr?.portrait ? `<img class="ph" src="${esc(commonsImg(pr.portrait, 120))}" alt="" loading="lazy">` : `<span class="ph">${esc((x.name || '?').split(' ').pop()[0] || '?')}</span>`}<b>${esc(x.name)}</b></button>`; }).join('')}</div>` : ''}
+    ${(s.now || []).length ? `<h3>Сегодня</h3>${s.now.map(f => `<p>${esc(f.value)} <a href="${esc(f.source_url)}" target="_blank" rel="noopener">${esc(f.source_title || 'источник')}</a></p>`).join('')}` : ''}
+    <p>${[p?.wiki_url || c?.wiki_url].filter(Boolean).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">Статья в Википедии</a>`).join('')}</p>
+    <p class="sub">Собрано по открытым источникам, у каждого факта — источник и цитата; редактор ещё не утвердил.</p>
+    <details><summary>Источники (${facts.length})</summary><ol class="srcs">${facts.map(f =>
+      `<li id="src-${+f.n}" value="${+f.n}">${esc(f.text_ru)} <a href="${esc(f.source_url)}" target="_blank" rel="noopener" title="${esc(f.quote || '')}">${esc(f.source_title || 'источник')}</a></li>`).join('')}</ol></details>`;
+  box.querySelectorAll('.gal figure').forEach(f => { f.onclick = () => showImage(i, +f.dataset.k); });
+  box.querySelector('.hero img')?.addEventListener('click', () => showImage(i, hk < 0 ? 0 : hk));
+  box.querySelectorAll('button[data-talk]').forEach(b => { b.onclick = () => showTalk(+b.dataset.talk, () => showPlace(i)); });
+  box.querySelectorAll('button[data-key]').forEach(b => { const x = ppl.find(y => y.key === b.dataset.key); b.onclick = () => showPerson(x); });
+}
 function showImage(i, k) {
   const s = st.j.stops[i], m = s.media[k], n = s.media.length;
   const box = el('div', {class: 'pic'}), im = el('div', {class: 'im'}), cap = el('div', {class: 'cap'});
@@ -757,7 +800,7 @@ function showAbout() {  // title page of the book: the book, the journey, the au
     ${(a.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}
       ${x.quote ? `<blockquote>«${esc(x.quote.text.replace(/^«|»$/g, ''))}»<cite>${esc(x.quote.from || '')}</cite></blockquote>` : ''}
       ${x.stops ? `<p class="route">${stops}</p>` : ''}`).join('')}
-    ${(a.talks || []).length ? `<h3>Беседы</h3><p>О чём путешественник спрашивал знаменитых людей и что они отвечали — их слова дословно из книги, и что эти разговоры значат сегодня.</p>
+    ${(a.talks || []).length ? `<h3>Беседы</h3><p>О чём путешественник говорил с людьми в пути — со знаменитыми и с простыми: их слова дословно из книги и что эти разговоры значат сегодня.</p>
       <div class="scenes docs talks">${a.talks.map((t, k) => `<button type="button" data-talk="${k}"><b>${esc(t.title || t.name)}</b><small>${esc(t.place)}</small><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
     ${(a.crew || []).length ? `<h3>${esc(a.crew_title || 'Команда и спутники')}</h3>${a.crew_note ? `<p>${esc(a.crew_note)}</p>` : ''}
       ${a.crew.map(g => `<h4>${esc(g.group)}</h4><div class="people crew">${g.people.map(([k, role]) => {
@@ -775,7 +818,7 @@ function showAbout() {  // title page of the book: the book, the journey, the au
   openStage('О книге', box); st.stageStop = null;
 }
 const talksOf = key => (st.about?.talks || []).map((t, k) => [t, k]).filter(([t]) => t.person_key && (t.person_key === key || st.people?.[t.person_key]?.key === key));
-const talkBody = t => `${(t.exchange || []).map(e => `<div class="line ${e.who === 'Карамзин' ? 'me' : 'them'}"><span class="who">${esc(e.who)}</span>
+const talkBody = t => `${(t.exchange || []).map(e => `<div class="line ${e.who === (st.about?.traveller || 'Карамзин') ? 'me' : 'them'}"><span class="who">${esc(e.who)}</span>
       <blockquote>«${esc(dash(e.quote))}»<cite>${esc(e.para || '')}</cite></blockquote>${e.gist ? `<p class="gist">${esc(e.gist)}</p>` : ''}</div>`).join('')}
     ${t.today ? `<h3>Что это значит сегодня</h3><p class="sub">Наше прочтение, не факт из книги.</p>${paras(t.today).join('')}` : ''}`;
 function showTalk(k, back) {  // one conversation: who, why he came, the exchange word for word, what it means today

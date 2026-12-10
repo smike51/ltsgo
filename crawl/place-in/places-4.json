@@ -1,0 +1,944 @@
+[
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "singapore",
+  "name": "Сингапур",
+  "name_then": null,
+  "name_en": "Singapore",
+  "lat": 1.29,
+  "lon": 103.85,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "вольный порт, административный центр британских Стрейтс-Сетлментс",
+   "state_then": "Великобритания (владения Ост-Индской компании, Бенгальское президентство)",
+   "ruler_then": "губернатор Стрейтс-Сетлментс Уильям Джон Баттеруорт",
+   "population_then": {
+    "value": 59043,
+    "year": 1849,
+    "approx": false
+   },
+   "summary_ru": "Сингапур с 1832 года — столица Стрейтс-Сетлментс, которые в 1830–1867 годах были резидентством Бенгальского президентства Британской Индии. Это вольный порт: Раффлз запретил собирать портовые пошлины. К 1849 году на острове жило 59 043 человека, из них 24 790 китайцев.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Сингапур",
+   "facts": [
+    {
+     "text_ru": "С 1832 года Сингапур — столица и местопребывание правительства Стрейтс-Сетлментс.",
+     "source_url": "https://en.wikipedia.org/wiki/Singapore_in_the_Straits_Settlements",
+     "source_title": "Singapore in the Straits Settlements — Wikipedia",
+     "quote": "Singapore was the capital and the seat of government of the Straits Settlements after it had been moved from George Town in 1832."
+    },
+    {
+     "text_ru": "В 1830–1867 годах Стрейтс-Сетлментс были резидентством Бенгальского президентства в Британской Индии.",
+     "source_url": "https://en.wikipedia.org/wiki/Singapore_in_the_Straits_Settlements",
+     "source_title": "Singapore in the Straits Settlements — Wikipedia",
+     "quote": "From 1830 to 1867, the Straits Settlements was a residency, or subdivision, of the Presidency of Bengal, in British India."
+    },
+    {
+     "text_ru": "Раффлз решил, что Сингапур будет вольным портом, и запретил собирать портовые пошлины.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_Singapore",
+     "source_title": "History of Singapore — Wikipedia",
+     "quote": "was prohibited from collecting port duties to raise revenue as Raffles had decided that Singapore would be a free port."
+    },
+    {
+     "text_ru": "К 1849 году население достигло 59 043 человек, из них 24 790 китайцев.",
+     "source_url": "https://en.wikipedia.org/wiki/Demographics_of_Singapore",
+     "source_title": "Demographics of Singapore — Wikipedia",
+     "quote": "By 1849, the population had reached 59,043, 24,790 of them Chinese."
+    },
+    {
+     "text_ru": "Уильям Джон Баттеруорт был губернатором Стрейтс-Сетлментс с августа 1843 по 21 марта 1855 года.",
+     "source_url": "https://en.wikipedia.org/wiki/William_John_Butterworth",
+     "source_title": "William John Butterworth — Wikipedia",
+     "quote": "was the governor of the Straits Settlements from August 1843 to 21 March 1855."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Глаз, привыкший к необозримым полям ржи, видит плантации сахара и риса; вечнозеленая сосна сменилась неизменно зеленым бананом, кокосом; клюква и морошка уступили место ананасам и мангу.",
+   "Я разрезал плод: под красною мякотью скрывалась белая, кисло-сладкая сердцевина, состоящая из нескольких отделений, с крупным зерном в каждом из них."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "hong-kong",
+  "name": "Гонконг",
+  "name_then": "Гон-Конг",
+  "name_en": "Hong Kong",
+  "lat": 22.28,
+  "lon": 114.16,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "молодая британская колония на острове Гонконг с городом Виктория",
+   "state_then": "Великобритания",
+   "ruler_then": "королева Виктория; губернатор Джордж Бонэм",
+   "population_then": {
+    "value": 32983,
+    "year": 1851,
+    "approx": false
+   },
+   "summary_ru": "Гонконг в 1853 году — колония одиннадцати лет от роду: остров уступлен Британии по Нанкинскому договору 1842 года, а Коулун присоединён только в 1860-м. Город на северном берегу в 1843 году назвали Викторией. По данным на 1851 год в колонии 32 983 жителя.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Гонконг",
+   "facts": [
+    {
+     "text_ru": "Империя Цин уступила Гонконг Британии в 1842 году по Нанкинскому договору, завершившему Первую опиумную войну.",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_Hong_Kong",
+     "source_title": "History of Hong Kong — Wikipedia",
+     "quote": "The Qing dynasty ceded Hong Kong to the British Empire in 1842 in perpetuity through the Treaty of Nanjing, ending the First Opium War."
+    },
+    {
+     "text_ru": "Остров Гонконг уступлен в 1842 году, полуостров Коулун — только в 1860-м.",
+     "source_url": "https://en.wikipedia.org/wiki/British_Hong_Kong",
+     "source_title": "British Hong Kong — Wikipedia (подпись к карте)",
+     "quote": "Hong Kong Island ceded in 1842 (in red), then Kowloon Peninsula in 1860"
+    },
+    {
+     "text_ru": "Город, расположенный в нынешнем Сентрале, в 1843 году назван в честь королевы Виктории.",
+     "source_url": "https://en.wikipedia.org/wiki/Victoria,_Hong_Kong",
+     "source_title": "Victoria, Hong Kong — Wikipedia",
+     "quote": "The city is centred in present-day Central, and named after Queen Victoria in 1843."
+    },
+    {
+     "text_ru": "В таблице исторического населения Гонконга на 1851 год — 32 983 человека.",
+     "source_url": "https://en.wikipedia.org/wiki/Demographics_of_Hong_Kong",
+     "source_title": "Demographics of Hong Kong — Wikipedia (таблица Historical population)",
+     "quote": "1851 32,983"
+    },
+    {
+     "text_ru": "Джордж Бонэм назначен губернатором Гонконга 21 марта 1848 года (занимал пост до 1854 года).",
+     "source_url": "https://en.wikipedia.org/wiki/George_Bonham",
+     "source_title": "George Bonham — Wikipedia",
+     "quote": "Bonham was appointed Governor of Hong Kong and plenipotentiary and superintendent of trade in China on 21 March 1848."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Китайцам, конечно, не грезилось, когда они в 1842 году, по нанкинскому трактату, уступали англичанам этот бесплодный камень, вместо цветущего острова Чусана, во что превратят камень рыжие варвары.",
+   "Везде увидишь семейные сцены: обедают, занимаются рукодельем, или мать кормит грудью ребенка."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "chichijima",
+  "name": "Титидзима (остров Пиль)",
+  "name_then": "Пиль",
+  "name_en": "Chichijima (Peel Island)",
+  "lat": 27.0667,
+  "lon": 142.2083,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "остров Пиль с маленьким поселением колонистов разных наций в Порт-Ллойде",
+   "state_then": "ничьё владение: объявлен британским в 1827 году, в июне 1853 года американцы учредили «колонию острова Пиль»; японским остров стал позже",
+   "ruler_then": "глава поселенцев Натаниэл Сейвори",
+   "population_then": {
+    "value": 31,
+    "year": 1853,
+    "approx": false
+   },
+   "summary_ru": "В 1827 году британский капитан объявил острова Бонин британскими, главный остров получил имя Пиль; в 1830 году с Гавайев пришли первые колонисты. К 1840 году их фактическим главой стал американец Натаниэл Сейвори. В 1853 году, незадолго до «Паллады», здесь побывал коммодор Перри и купил у Сейвори участок в Порт-Ллойде; на острове тогда жил 31 человек.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Титидзима_(остров)",
+   "facts": [
+    {
+     "text_ru": "В 1827 году проходивший британский капитан объявил острова британскими; в 1830 году с Гавайев прибыли колонисты — американцы, европейцы и гавайцы.",
+     "source_url": "https://en.wikipedia.org/wiki/Bonin_Islands",
+     "source_title": "Bonin Islands — Wikipedia",
+     "quote": "claimed by a passing British captain in 1827. American, European, and Hawaiian colonists arrived from the Kingdom of Hawaii in 1830."
+    },
+    {
+     "text_ru": "Бичи назвал остров Титидзима «Пиль» в честь министра внутренних дел Роберта Пиля.",
+     "source_url": "https://en.wikipedia.org/wiki/Bonin_Islands",
+     "source_title": "Bonin Islands — Wikipedia",
+     "quote": "He also named the island of Chichijima \"Peel\" after then British Home Secretary Sir Robert Peel."
+    },
+    {
+     "text_ru": "К 1840 году после борьбы за власть с Маццаро фактическое руководство поселенцами перешло к Натаниэлу Сейвори, моряку из Массачусетса.",
+     "source_url": "https://en.wikipedia.org/wiki/Chichijima",
+     "source_title": "Chichijima — Wikipedia",
+     "quote": "By 1840, following a power struggle between Mazzaro and Nathaniel Savory, a mariner from Massachusetts, de facto leadership of the settlers passed to Savory."
+    },
+    {
+     "text_ru": "В 1853 году острова посетил коммодор Перри и купил у Сейвори участок в Порт-Ллойде за 50 долларов; была создана американская «колония острова Пиль», Сейвори назначен губернатором.",
+     "source_url": "https://en.wikipedia.org/wiki/Bonin_Islands",
+     "source_title": "Bonin Islands — Wikipedia",
+     "quote": "Commodore Matthew C. Perry of the United States Navy visited the islands in 1853 and bought a property at Port Lloyd from Savory for $50. The US \"Colony of Peel Island\" (Chichijima) was created, and Savory was appointed governor."
+    },
+    {
+     "text_ru": "В 1853 году на острове Пиль жил 31 человек: четверо англичан, четверо американцев, один португалец, остальные — уроженцы тихоокеанских островов.",
+     "source_url": "https://en.wikipedia.org/wiki/Bonin_Islands",
+     "source_title": "Bonin Islands — Wikipedia",
+     "quote": "In 1853 there were Peel Island 31 inhabitants, made up as follows; four English, four American, one Portuguese"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Наступил вечер: лес с каждой минутой менял краски и, наконец, стемнел; по заливу, как тени, качались отражения скал с деревьями.",
+   "Между тем около нас все так красиво: над нами веерные пальмы и томаны расстилали густую тень, берега плотно заросли травой и лесом."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "nagasaki-port",
+  "name": "Нагасакский рейд",
+  "name_then": "Нагасакский рейд",
+  "name_en": "Port of Nagasaki",
+  "lat": 32.7445,
+  "lon": 129.866583,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "рейд сёгунского города Нагасаки — единственного места в Японии, открытого европейцам (голландская фактория на острове Дэдзима)",
+   "state_then": "Япония (сёгунат Токугава)",
+   "ruler_then": "сёгунат Токугава; городом управлял наместник сёгуна — нагасакский бугё",
+   "population_then": null,
+   "summary_ru": "В 1853 году Япония ещё была закрытой страной, и Нагасаки оставался городом под прямым управлением сёгуната: им ведал назначаемый из Эдо чиновник — нагасакский бугё. Европейцам была доступна только голландская фактория на насыпном острове Дэдзима, которой с ноября 1852 года руководил Донкер Курциус. Путятин пришёл сюда 12 августа 1853 года, через месяц после появления Перри в Ураге, и лишь 9 сентября бугё согласился принять привезённое им письмо. Договорным портом Нагасаки стал только в 1859 году.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Нагасаки",
+   "facts": [
+    {
+     "text_ru": "В эпоху Эдо городом управлял сёгунат, назначавший главным администратором нагасакского бугё.",
+     "source_url": "https://en.wikipedia.org/wiki/Nagasaki",
+     "source_title": "Nagasaki — Википедия (en)",
+     "quote": "During the Edo period, the Tokugawa shogunate governed the city, appointing a hatamoto, the Nagasaki bugyō, as its chief administrator."
+    },
+    {
+     "text_ru": "Остров Дэдзима в Нагасаки 220 лет был главным каналом внешней торговли и единственной японской территорией, открытой европейцам.",
+     "source_url": "https://en.wikipedia.org/wiki/Dejima",
+     "source_title": "Dejima — Википедия (en)",
+     "quote": "For 220 years, it was the central conduit for foreign trade and cultural exchange with Japan during the isolationist Edo period (1600–1869), and the only Japanese territory open to Westerners."
+    },
+    {
+     "text_ru": "Путятин пришёл в Нагасаки 12 августа 1853 года, через месяц после прихода Перри в Урагу; только 9 сентября нагасакский бугё согласился принять его официальное письмо.",
+     "source_url": "https://en.wikipedia.org/wiki/Yevfimiy_Putyatin",
+     "source_title": "Yevfimiy Putyatin — Википедия (en)",
+     "quote": "Putyatin arrived at Nagasaki in Japan on 12 August 1853 – a month after the arrival of Perry at Uraga, and it was not until September 9 (after considerable discussion) that the Nagasaki bugyō agreed to accept the official letter Putyatin carried"
+    },
+    {
+     "text_ru": "Главой голландской фактории на Дэдзиме с ноября 1852 по февраль 1860 года был Янус Хенрикус Донкер Курциус.",
+     "source_url": "https://en.wikipedia.org/wiki/Dejima",
+     "source_title": "Dejima — Википедия (en)",
+     "quote": "Janus Henricus Donker Curtius: November 1852 – February 1860"
+    },
+    {
+     "text_ru": "Договорным портом Нагасаки стал только в 1859 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Nagasaki",
+     "source_title": "Nagasaki — Википедия (en)",
+     "quote": "Nagasaki became a treaty port in 1859 and modernization began in earnest in 1868."
+    }
+   ]
+  },
+  "book_quotes": [
+   "9-го августа, при той же ясной, но, к сожалению, чересчур жаркой погоде, завидели мы тридесятое государство.",
+   "Часа в три мы снялись с якоря, пробыв ровно три месяца в Нагасаки: 10 августа пришли и 11 ноября ушли.",
+   "Холмы те же, да не те: бурые, будто выжженные солнцем.",
+   "Другой выстрел, за ним выстрел на корвете, опять у нас, опять там: хохот в горах удвоился.",
+   "Это тот самый Батан, у которого нас прихватил, в прошлом году в июле месяце, тифон, или тайфун по-китайски, то есть сильный ветер.",
+   "Этим спектаклем ознаменовалось наше прощание с тропиками, из которых мы выходили в то время и куда более уже не возвращались."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "saddle-islands",
+  "name": "Седельные острова",
+  "name_then": null,
+  "name_en": "Saddle Islands",
+  "lat": 30.7286,
+  "lon": 122.4756,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "группа островов в море против устья Янцзы, на подходе к Шанхаю",
+   "state_then": "Империя Цин (архипелаг Чжоушань, провинция Чжэцзян)",
+   "ruler_then": null,
+   "population_then": null,
+   "summary_ru": "Седельные острова (ныне острова Шэнсы) — северная часть архипелага Чжоушань, лежащая в море против устья Янцзы. Из почти четырёх сотен островов пригодны для жизни лишь восемнадцать. Архипелаг Чжоушань принадлежал империи Цин, которая в 1687 году образовала здесь уезд Динхай.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Шэнсы",
+   "facts": [
+    {
+     "text_ru": "Острова Шэнсы — часть архипелага Чжоушань к югу от устья Янцзы; из 394 островов обитаемы только 18.",
+     "source_url": "https://en.wikipedia.org/wiki/Shengsi_Islands",
+     "source_title": "Shengsi Islands — Википедия (en)",
+     "quote": "are part of the Zhoushan Archipelago and located south of the mouth of the Yangtze (east of Hangzhou Bay). They comprise 394 islands, each with an area larger than 500 square metres (5,400 sq ft), but of which just 18 are inhabitable."
+    },
+    {
+     "text_ru": "Остров Сэддл (Седельный) лежит у устья Янцзы; позже через него вывели телеграфный кабель к Шанхаю.",
+     "source_url": "https://en.wikipedia.org/wiki/Geomundo",
+     "source_title": "Geomundo — Википедия (en)",
+     "quote": "Permission was obtained from China for a cable to be landed at Saddle Island (at the mouth of the Yangtze River)."
+    },
+    {
+     "text_ru": "В 1687 году империя Цин вновь образовала на архипелаге Чжоушань уезд — Динхай.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%8D%D0%BD%D1%81%D1%8B",
+     "source_title": "Шэнсы — Википедия (ru)",
+     "quote": "на архипелаге Чжоушань в 1687 году был вновь образован уезд, получивший название Динхай (定海县)."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Я думал, что увижу десятка два рыбачьих лодок, и не хотел выходить: вообразите, мы насчитали до пятисот.",
+   "Сегодня они купцы, завтра рыболовы, а при всяком удобном случае -- разбойники."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "shanghai",
+  "name": "Шанхай",
+  "name_then": null,
+  "name_en": "Shanghai",
+  "lat": 31.2325,
+  "lon": 121.469167,
+  "year": 1853,
+  "card": {
+   "year": 1853,
+   "kind_then": "обнесённый стеной уездный город и договорный порт с иностранными сеттльментами за стеной",
+   "state_then": "Империя Цин; китайский город с 1853 года был в руках повстанцев «Общества малых мечей»",
+   "ruler_then": "империя Цин; обнесённый стеной китайский город удерживали повстанцы «Общества малых мечей»",
+   "population_then": null,
+   "summary_ru": "Шанхай был одним из пяти портов, открытых для иностранной торговли по Нанкинскому договору 1842 года. Англичане, французы и американцы селились за стенами китайского города; в 1852 году в сеттльментах жило всего около 500 человек, из них 265 иностранцев. В 1853 году китайский город захватили повстанцы «Общества малых мечей» и удерживали его до февраля 1855 года, а китайская знать и купцы искали убежища в иностранных кварталах.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Шанхай",
+   "facts": [
+    {
+     "text_ru": "Нанкинский договор 1842 года открыл Шанхай как один из пяти договорных портов.",
+     "source_url": "https://en.wikipedia.org/wiki/Shanghai",
+     "source_title": "Shanghai — Википедия (en)",
+     "quote": "The war ended in 1842 with the Treaty of Nanking, which opened Shanghai as one of the five treaty ports for international trade."
+    },
+    {
+     "text_ru": "Британия, Франция и США обосновались за стенами города, который оставался под китайским управлением.",
+     "source_url": "https://en.wikipedia.org/wiki/Shanghai",
+     "source_title": "Shanghai — Википедия (en)",
+     "quote": "Britain, France, and the United States established a presence outside the walled city of Shanghai, which remained under the direct administration of the Chinese."
+    },
+    {
+     "text_ru": "В 1853 году Старый город захватили повстанцы «Общества малых мечей»; цинские власти вернули его в феврале 1855 года.",
+     "source_url": "https://en.wikipedia.org/wiki/Shanghai",
+     "source_title": "Shanghai — Википедия (en)",
+     "quote": "The Chinese-held Old City of Shanghai fell to rebels from the Small Swords Society in 1853, but was regained by the Qing government in February 1855."
+    },
+    {
+     "text_ru": "В 1852 году в сеттльментах жило около 500 человек, в том числе 265 иностранцев.",
+     "source_url": "https://en.wikipedia.org/wiki/Shanghai_International_Settlement",
+     "source_title": "Shanghai International Settlement — Википедия (en)",
+     "quote": "In 1852, the total population of the settlements was about 500, including 265 foreigners."
+    },
+    {
+     "text_ru": "Китайская знать и купцы укрывались в британском и французском кварталах.",
+     "source_url": "https://en.wikipedia.org/wiki/Small_Swords_Society",
+     "source_title": "Small Swords Society — Википедия (en)",
+     "quote": "Chinese gentry and merchants took refuge in the British and French concessions, which were regarded as the only safe places."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Империалистами командует здесь правитель шанхайского округа, Таутай Самква.",
+   "Только Петр Александрович Тихменев, оставаясь один в Шанхае, перебрался в лучшую комнату и, общий баловень на фрегате, приобрел и тут как-то внимание целого дома."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "naha",
+  "name": "Наха",
+  "name_then": "Напа-Киян",
+  "name_en": "Naha",
+  "lat": 26.212222,
+  "lon": 127.679167,
+  "year": 1854,
+  "card": {
+   "year": 1854,
+   "kind_then": "главный торговый порт королевства Рюкю (столица — соседний Сюри)",
+   "state_then": "Королевство Рюкю — вассал японского княжества Сацума и данник империи Цин",
+   "ruler_then": "король Сё Тай (на троне с 1848 года, ребёнок)",
+   "population_then": null,
+   "summary_ru": "В 1854 году Наха была портом королевства Рюкю — небольшим городом, важным как гавань, но не как политический центр: двор находился в Сюри. Королевство с 1609 года подчинялось японскому княжеству Сацума, сохраняя формальную независимость. Королём был Сё Тай, вступивший на престол шести лет от роду. Незадолго до «Паллады», в 1853 году, в Наху заходила эскадра коммодора Перри, и американские корабли возвращались сюда ещё несколько раз.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Наха",
+   "facts": [
+    {
+     "text_ru": "Во времена королевства Рюкю Наха была небольшим городом, важным как порт, но не как политический центр.",
+     "source_url": "https://en.wikipedia.org/wiki/Naha",
+     "source_title": "Naha — Википедия (en)",
+     "quote": "in the period of the Ryūkyū Kingdom, it was a smaller city, prominent as a major port, but not as a political center."
+    },
+    {
+     "text_ru": "Рюкю с 1609 года было вассалом княжества Сацума, но сохраняло формальную независимость до 1872 года.",
+     "source_url": "https://en.wikipedia.org/wiki/Ryukyu_Kingdom",
+     "source_title": "Ryukyu Kingdom — Википедия (en)",
+     "quote": "The Ryukyu Kingdom became a vassal state of the Satsuma Domain of Japan after the invasion of Ryukyu in 1609 but retained de jure independence until it was transformed into the Ryukyu Domain by the Empire of Japan in 1872."
+    },
+    {
+     "text_ru": "Сё Тай стал королём Рюкю в шесть лет и правил почти 31 год.",
+     "source_url": "https://en.wikipedia.org/wiki/Sh%C5%8D_Tai",
+     "source_title": "Shō Tai — Википедия (en)",
+     "quote": "Shō Tai became King of Ryukyu at the age of six and reigned for nearly 31 years."
+    },
+    {
+     "text_ru": "Эскадра коммодора Перри заходила в Наху в 1853 году, американские корабли бывали здесь ещё несколько раз.",
+     "source_url": "https://en.wikipedia.org/wiki/Naha",
+     "source_title": "Naha — Википедия (en)",
+     "quote": "Commodore Matthew C. Perry's expeditionary squadron stopped in Naha en route to Tokyo in 1853; and the American ships visited several more times."
+    },
+    {
+     "text_ru": "Рюкю оставалось данником империи Цин с 1646 по 1872 год.",
+     "source_url": "https://en.wikipedia.org/wiki/Ryukyu_Kingdom",
+     "source_title": "Ryukyu Kingdom — Википедия (en)",
+     "quote": "Tributary state of the Qing dynasty (1646–1872)"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Берег темен; но вдруг луч падал на какой-нибудь клочок, покрытый свежим всходом, и как ярко зеленел этот клочок!",
+   "Низменная часть тонет в густых садах; холмы покрыты нивами, точно красивыми разноцветными заплатами; вершины холмов увенчаны кедрами, которые стоят дружными кучками с своими горизонтальными ветвями."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "manila",
+  "name": "Манила",
+  "name_then": null,
+  "name_en": "Manila",
+  "lat": 14.595833,
+  "lon": 120.977222,
+  "year": 1854,
+  "card": {
+   "year": 1854,
+   "kind_then": "столица испанских Филиппин: город-крепость Интрамурос у реки Пасиг",
+   "state_then": "Испания (генерал-капитанство Филиппины)",
+   "ruler_then": "генерал-губернатор Мануэль Павия-и-Ласи, маркиз де Новаличес (2 февраля — 28 октября 1854)",
+   "population_then": null,
+   "summary_ru": "В 1854 году Манила была столицей испанского генерал-капитанства Филиппины, которым после отпадения Мексики в 1821 году управляли прямо из Мадрида. Власть сидела в Интрамуросе — обнесённом стенами и рвом городе у реки Пасиг, где жил генерал-губернатор. В дни стоянки «Паллады» этот пост только что занял Мануэль Павия, маркиз де Новаличес.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Манила",
+   "facts": [
+    {
+     "text_ru": "Интрамурос был местом пребывания правительства генерал-капитанства и резиденцией генерал-губернатора с 1571 до 1865 года.",
+     "source_url": "https://en.wikipedia.org/wiki/Intramuros",
+     "source_title": "Intramuros — Википедия (en)",
+     "quote": "Intramuros served as the seat of government of the Captaincy General of the Philippines, a component realm of the Spanish Empire, housing the colony's governor-general from its founding in 1571 until 1865"
+    },
+    {
+     "text_ru": "Город окружал ров, с одной стороны естественной преградой служила река Пасиг.",
+     "source_url": "https://en.wikipedia.org/wiki/Intramuros",
+     "source_title": "Intramuros — Википедия (en)",
+     "quote": "A moat was built around the city with the Pasig River serving as a natural barrier on one side."
+    },
+    {
+     "text_ru": "После независимости Мексики в 1821 году управление Филиппинами перешло к Мадриду.",
+     "source_url": "https://en.wikipedia.org/wiki/Captaincy_General_of_the_Philippines",
+     "source_title": "Captaincy General of the Philippines — Википедия (en)",
+     "quote": "However, in 1821, following the independence of the Mexican Empire, all control was transferred to Madrid."
+    },
+    {
+     "text_ru": "Генерал-губернатором со 2 февраля по 28 октября 1854 года был Мануэль Павия-и-Ласи, 1-й маркиз де Новаличес.",
+     "source_url": "https://en.wikipedia.org/wiki/Governor-General_of_the_Philippines",
+     "source_title": "Governor-General of the Philippines — Википедия (en)",
+     "quote": "Manuel Pavía y Lacy 1st Marquess of Novaliches (1814–1896) February 2, 1854 October 28, 1854"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Лишь только встали мы утром 16 февраля, я вышел на ют смотреть Манилу.",
+   "Мне захотелось вдруг побывать в древнем монастыре, побродить в сумраке церквей, поглядеть на развалины, рядом с свежей зеленью, на нищету в золотых лохмотьях, на лень испанца, на красоту испанки -- чувства и картины, от которых я было стал уставать и отвыкать."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "camiguin-babuyan",
+  "name": "остров Камигуин, порт Пио-Квинто",
+  "name_then": "Пио-Квинто",
+  "name_en": "Camiguin (Babuyan), Port Pio Quinto",
+  "lat": 18.8336,
+  "lon": 121.8611,
+  "year": 1854,
+  "card": {
+   "year": 1854,
+   "kind_then": "вулканический остров в группе Бабуян к северу от Лусона с якорной бухтой Пио-Квинто",
+   "state_then": "Испания (генерал-капитанство Филиппины)",
+   "ruler_then": null,
+   "population_then": null,
+   "summary_ru": "Камигуин — остров с действующим вулканом в группе Бабуян, в Лусонском проливе к северу от Лусона. Извержение вулкана отмечено около 1857 года — через три года после захода «Паллады».",
+   "wiki_url": "https://en.wikipedia.org/wiki/Camiguin_de_Babuyanes",
+   "facts": [
+    {
+     "text_ru": "Камигуин-де-Бабуянес — действующий стратовулкан на острове Камигуин в группе Бабуян, в Лусонском проливе к северу от Лусона.",
+     "source_url": "https://en.wikipedia.org/wiki/Camiguin_de_Babuyanes",
+     "source_title": "Camiguin de Babuyanes — Википедия (en)",
+     "quote": "is an active stratovolcano on Camiguin Island which is part of the Babuyan Islands group that is located in Luzon Strait in the Philippines, north of the island of Luzon"
+    },
+    {
+     "text_ru": "Извержение вулкана отмечено около 1857 года.",
+     "source_url": "https://en.wikipedia.org/wiki/Camiguin_de_Babuyanes",
+     "source_title": "Camiguin de Babuyanes — Википедия (en)",
+     "quote": "An eruption was recorded around 1857. It was reported as phreatic and possibly partly submarine."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Ветер не свежий, а волны, сшибаясь с двух противных сторон, вздымаются как горы, самыми разнообразными формами.",
+   "На острове есть потухший волкан; есть пальмы, бананы; раковин множество; при мне матросы привезли Посьету набранный ими целый мешок."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "port-hamilton",
+  "name": "Комундо (порт Гамильтон)",
+  "name_then": "Гамильтон",
+  "name_en": "Geomundo (Port Hamilton)",
+  "lat": 34.026389,
+  "lon": 127.3125,
+  "year": 1854,
+  "card": {
+   "year": 1854,
+   "kind_then": "группа островов с закрытой гаванью в проливе у южного берега Кореи",
+   "state_then": "Корея (государство Чосон)",
+   "ruler_then": "ван Чхольчон (правил в 1849–1864 годах)",
+   "population_then": null,
+   "summary_ru": "Острова Комундо в проливе у южного берега Кореи европейцы знали как порт Гамильтон: в 1845 году их описал британский офицер Эдвард Белчер и назвал в честь секретаря Адмиралтейства. Просторную гавань оценил и Путятин, не раз заходивший сюда; в 1857 году он получил от жителей разрешение устроить угольный склад.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Комундо",
+   "facts": [
+    {
+     "text_ru": "Гавань описал в 1845 году британский офицер Эдвард Белчер на корабле «Самаранг» и назвал в честь секретаря Адмиралтейства Гамильтона.",
+     "source_url": "https://en.wikipedia.org/wiki/Geomundo",
+     "source_title": "Geomundo — Википедия (en)",
+     "quote": "Port Hamilton was surveyed in 1845 by British naval officer Sir Edward Belcher in HMS Samarang and was named after the then secretary of the Admiralty, Captain W. A. B. Hamilton"
+    },
+    {
+     "text_ru": "Путятин несколько раз посещал острова и в 1857 году получил от жителей разрешение устроить угольный склад.",
+     "source_url": "https://en.wikipedia.org/wiki/Geomundo",
+     "source_title": "Geomundo — Википедия (en)",
+     "quote": "Russian Vice-Admiral Yevfimy Putyatin, who visited the islands several times and obtained permission from natives in 1857 to establish a coal depot"
+    },
+    {
+     "text_ru": "Комундо — небольшая группа островов в проливе Чеджу у южных берегов Корейского полуострова.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D0%B4%D0%BE",
+     "source_title": "Комундо — Википедия (ru)",
+     "quote": "небольшая группа островов в проливе Чеджу у южных берегов Корейского полуострова."
+    },
+    {
+     "text_ru": "Корейским ваном в 1849–1864 годах был Чхольчон.",
+     "source_url": "https://en.wikipedia.org/wiki/Cheoljong_of_Joseon",
+     "source_title": "Cheoljong of Joseon — Википедия (en)",
+     "quote": "King of Joseon from 1849 to 1864"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Кое-где над сонными водами маленьких бухт жались в кучу хижины корейцев.",
+   "Я очень пристально вглядывался в лица наших гостей: как хотите, а это всё дети одного семейства, то есть китайцы, японцы, корейцы и ликейцы."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "wonsan",
+  "name": "Вонсан (порт Лазарев)",
+  "name_then": "порт Лазарев",
+  "name_en": "Wonsan (Port Lazarev)",
+  "lat": 39.2381,
+  "lon": 127.5,
+  "year": 1854,
+  "card": {
+   "year": 1854,
+   "kind_then": "бухта на восточном берегу Кореи с селением Вонсанджин; для иностранцев порт закрыт",
+   "state_then": "Корея (государство Чосон)",
+   "ruler_then": "ван Чхольчон (правил в 1849–1864 годах)",
+   "population_then": null,
+   "summary_ru": "В 1854 году русские моряки описали эту бухту на восточном берегу Кореи и нашли её очень удобной; на русских картах она получила имя порт Лазарев. Корейское поселение здесь известно с конца XIV века и называлось Вонсанджин. Торговым портом Вонсан стал только в 1880 году.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Вонсан",
+   "facts": [
+    {
+     "text_ru": "В 1854 году русские описали этот район и нашли его весьма привлекательным.",
+     "source_url": "https://en.wikipedia.org/wiki/Wonsan",
+     "source_title": "Wonsan — Википедия (en)",
+     "quote": "In 1854, the Russian Empire surveyed the area and found it highly desirable."
+    },
+    {
+     "text_ru": "Торговым портом Вонсан стал в 1880 году; прежнее название — Вонсанджин, русское — порт Лазарев.",
+     "source_url": "https://en.wikipedia.org/wiki/Wonsan",
+     "source_title": "Wonsan — Википедия (en)",
+     "quote": "Wonsan opened as a trade port in 1880. Its original name was Wonsanjin (元山津), but it was also known by the Russian name of Port Lazarev (Lazaref)."
+    },
+    {
+     "text_ru": "Поселение известно с конца XIV века.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BD%D1%81%D0%B0%D0%BD",
+     "source_title": "Вонсан — Википедия (ru)",
+     "quote": "Поселение известно с конца XIV века."
+    },
+    {
+     "text_ru": "Корейским ваном в 1849–1864 годах был Чхольчон.",
+     "source_url": "https://en.wikipedia.org/wiki/Cheoljong_of_Joseon",
+     "source_title": "Cheoljong of Joseon — Википедия (en)",
+     "quote": "King of Joseon from 1849 to 1864"
+    }
+   ]
+  },
+  "book_quotes": [
+   "Это тот самый Батан, у которого нас прихватил, в прошлом году в июле месяце, тифон, или тайфун по-китайски, то есть сильный ветер.",
+   "Этим спектаклем ознаменовалось наше прощание с тропиками, из которых мы выходили в то время и куда более уже не возвращались."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "imperial-harbour",
+  "name": "Императорская гавань (Советская Гавань)",
+  "name_then": "Императорская бухта",
+  "name_en": "Imperial Harbour (Sovetskaya Gavan bay)",
+  "lat": 49.0097,
+  "lon": 140.296,
+  "year": 1854,
+  "card": {
+   "year": 1854,
+   "kind_then": "только что открытая гавань с русским военным Константиновским постом",
+   "state_then": "Россия (военный пост Амурской экспедиции с 1853 года)",
+   "ruler_then": "император Николай I; пост подчинялся начальнику Амурской экспедиции Г. И. Невельскому",
+   "population_then": null,
+   "summary_ru": "Залив Хаджи открыл 23 мая (4 июня) 1853 года лейтенант Николай Бошняк и назвал гаванью Императора Николая; на берегу тогда жило около полусотни орочей. В том же году в одной из бухт поставили Константиновский пост. Зимой 1853–1854 годов здесь остались команды двух транспортов, около 90 человек. В январе 1856 года в Постовой бухте затопили саму «Палладу».",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Советская_Гавань_(залив)",
+   "facts": [
+    {
+     "text_ru": "Залив Хаджи обнаружил 23 мая (4 июня) 1853 года лейтенант Николай Бошняк.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%8C_(%D0%B7%D0%B0%D0%BB%D0%B8%D0%B2)",
+     "source_title": "Советская Гавань (залив) — Википедия (ru)",
+     "quote": "Залив Хаджи был обнаружен 23 мая (4 июня) 1853 года лейтенантом Николаем Бошняком."
+    },
+    {
+     "text_ru": "На берегу одной из бухт основали Константиновский пост, бухту назвали Постовой.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%8C_(%D0%B7%D0%B0%D0%BB%D0%B8%D0%B2)",
+     "source_title": "Советская Гавань (залив) — Википедия (ru)",
+     "quote": "На берегу одной из бухт был основан Константиновский пост, а сама бухта была названа Постовой."
+    },
+    {
+     "text_ru": "Бошняк насчитал на берегах залива около 50 орочей в 10 жилищах.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%8C",
+     "source_title": "Советская Гавань — Википедия (ru)",
+     "quote": "На берегах залива Бошняк насчитал около 50 орочей, которые проживали в 10 жилищах, разбросанных в 5 местах по берегам бухт залива."
+    },
+    {
+     "text_ru": "На зиму 1853–1854 годов в заливе остались команды транспортов «Иртыш» и «Николай I», около 90 человек.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%8C",
+     "source_title": "Советская Гавань — Википедия (ru)",
+     "quote": "На зиму 1853—1854 годов в заливе остались зимовать команды транспортов «Иртыш» и «Николай I», всего около 90 человек."
+    },
+    {
+     "text_ru": "В январе 1856 года в Постовой бухте затопили фрегат «Паллада».",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%8C_(%D0%B7%D0%B0%D0%BB%D0%B8%D0%B2)",
+     "source_title": "Советская Гавань (залив) — Википедия (ru)",
+     "quote": "В январе 1856 года, во время Крымской войны в Постовой бухте был затоплен фрегат Паллада, во избежание захвата судна английскими войсками."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Это тот самый Батан, у которого нас прихватил, в прошлом году в июле месяце, тифон, или тайфун по-китайски, то есть сильный ветер.",
+   "Этим спектаклем ознаменовалось наше прощание с тропиками, из которых мы выходили в то время и куда более уже не возвращались."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "ayan",
+  "name": "Аян",
+  "name_then": null,
+  "name_en": "Ayan",
+  "lat": 56.468611,
+  "lon": 138.186667,
+  "year": 1853,
+  "card": {
+   "year": 1854,
+   "kind_then": "порт и фактория Российско-американской компании на Охотском море, начало тракта на Якутск",
+   "state_then": "Российская империя (Восточная Сибирь)",
+   "ruler_then": "начальник порта А. Ф. Кашеваров (1850–1856)",
+   "population_then": null,
+   "summary_ru": "Аян был совсем молодым портом: Российско-американская компания основала его в 1843 году как начало нового тракта на Якутск, в 1845 году сюда перевели Охотскую факторию, а в 1846 году он получил статус порта. Начальником порта в 1854 году был А. Ф. Кашеваров. Тракт на Якутск официально открыли лишь в 1852 году.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Аян_(Хабаровский_край)",
+   "facts": [
+    {
+     "text_ru": "Посёлок основан в 1843 году Российско-американской компанией как начальный пункт тракта на Якутск.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8F%D0%BD_(%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9)",
+     "source_title": "Аян (Хабаровский край) — Википедия (ru)",
+     "quote": "Посёлок был основан в 1843 году Русско-Американской компанией как начальный пункт нового тракта, который должен был связать Якутск с охотским побережьем с целью перевозки груза оленьим транспортом."
+    },
+    {
+     "text_ru": "Тракт проложили в 1844–1845 годах, в 1845 году в Аян переехала Охотская фактория.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8F%D0%BD_(%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9)",
+     "source_title": "Аян (Хабаровский край) — Википедия (ru)",
+     "quote": "Тракт был проложен в 1844—1845 годах, в 1845 году в Аян переехала Охотская фактория."
+    },
+    {
+     "text_ru": "В 1846 году Аян получил статус порта; начальником с 1850 по 1856 год был А. Ф. Кашеваров.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8F%D0%BD_(%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9)",
+     "source_title": "Аян (Хабаровский край) — Википедия (ru)",
+     "quote": "В 1846 году Аян получил статус порта; начальником его с 1850 по 1856 год был А. Ф. Кашеваров."
+    },
+    {
+     "text_ru": "Тракт официально открыт в 1852 году.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8F%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D1%80%D0%B0%D0%BA%D1%82",
+     "source_title": "Аянский тракт — Википедия (ru)",
+     "quote": "в 1852 году тракт был официально открыт."
+    },
+    {
+     "text_ru": "В 1854 году в Аяне высадился Гончаров.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8F%D0%BD_(%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9)",
+     "source_title": "Аян (Хабаровский край) — Википедия (ru)",
+     "quote": "В 1854 году в Аяне высадился писатель Иван Гончаров, который затем проехал сухим путём через всю Россию и вернулся в Петербург."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Теперь же пока это скромный, маленький уголок России, в десяти тысячах пятистах верстах от Петербурга, с двумястами жителей, состоящих, кроме командира порта и некоторых служащих при конторе лиц с семействами, из нижних чинов, командированных сюда на службу казаков и, наконец, якутов.",
+   "Казаки исправляют здесь военную службу, а якуты статскую."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "nelkan",
+  "name": "Нелькан",
+  "name_then": null,
+  "name_en": "Nelkan",
+  "lat": 57.6542,
+  "lon": 136.1714,
+  "year": 1854,
+  "card": {
+   "year": 1854,
+   "kind_then": "станция Аянского тракта на реке Мае с хлебным магазином Российско-американской компании",
+   "state_then": "Российская империя (Якутская область)",
+   "ruler_then": null,
+   "population_then": null,
+   "summary_ru": "Нелькан вырос из хлебозапасного магазина, открытого в урочище 1 августа 1818 года для помощи тунгусам. В 1848 году магазин перешёл к Российско-американской компании, а в 1851 году Амгино-Аянский тракт стал казённым почтовым, и Нелькан сделался одной из его станций.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Нелькан_(Хабаровский_край)",
+   "facts": [
+    {
+     "text_ru": "1 августа 1818 года в урочище Нелькан открыт хлебозапасный магазин.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BB%D1%8C%D0%BA%D0%B0%D0%BD_(%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9)",
+     "source_title": "Нелькан (Хабаровский край) — Википедия (ru)",
+     "quote": "1 августа 1818 года сделана первая запись об открытии хлебозапасного магазина в урочище Нелькан"
+    },
+    {
+     "text_ru": "В 1848 году магазин перешёл в ведение Российско-американской компании.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BB%D1%8C%D0%BA%D0%B0%D0%BD_(%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9)",
+     "source_title": "Нелькан (Хабаровский край) — Википедия (ru)",
+     "quote": "Суть хлебозапасного магазина не менялась вплоть до 1848 года, когда он перешёл в ведение Российско-Американской компании"
+    },
+    {
+     "text_ru": "В 1851 году тракт стал казённым почтовым, Нелькан — его станцией.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BB%D1%8C%D0%BA%D0%B0%D0%BD_(%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9)",
+     "source_title": "Нелькан (Хабаровский край) — Википедия (ru)",
+     "quote": "В 1851 году Амгино-Аянский тракт становится казённым почтовым, а Нелькан — одной из его станций."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Шкуна \"Восток\", с своим, как стрелы, тонким и стройным рангоутом, покачивалась, стоя на якоре, между крутыми, но зелеными берегами Амура, а мы гуляли по прибрежному песку, чертили на нем прутиком фигуры, лениво посматривали на шкуну и праздно ждали, когда скажут нам трогаться в путь, сделать последний шаг огромного пройденного пути: остается всего каких-нибудь пятьсот верст до Аяна, первого пристанища на берегах Сибири.",
+   "Теперь же пока это скромный, маленький уголок России, в десяти тысячах пятистах верстах от Петербурга, с двумястами жителей, состоящих, кроме командира порта и некоторых служащих при конторе лиц с семействами, из нижних чинов, командированных сюда на службу казаков и, наконец, якутов."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "ust-maya",
+  "name": "Усть-Мая",
+  "name_then": null,
+  "name_en": "Ust-Maya",
+  "lat": 60.415278,
+  "lon": 134.547222,
+  "year": 1854,
+  "card": {
+   "year": 1854,
+   "kind_then": "пристань на Алдане против устья Маи, станция Якутско-Аянского тракта",
+   "state_then": "Российская империя (Якутская область)",
+   "ruler_then": null,
+   "population_then": null,
+   "summary_ru": "Усть-Майскую пристань основали русские казаки в середине XVII века. Со второй половины XVII века через неё шёл Якутско-Охотский тракт, а с 1845 года — новый Якутско-Аянский, по которому в 1854 году ехал Гончаров.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Усть-Мая",
+   "facts": [
+    {
+     "text_ru": "Усть-Майская пристань основана русскими казаками в середине XVII века.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%81%D1%82%D1%8C-%D0%9C%D0%B0%D1%8F",
+     "source_title": "Усть-Мая — Википедия (ru)",
+     "quote": "Усть-Майская пристань была основана русскими казаками в середине XVII века."
+    },
+    {
+     "text_ru": "Со второй половины XVII века через пристань шёл Якутско-Охотский тракт, с 1845 года — Якутско-Аянский.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%81%D1%82%D1%8C-%D0%9C%D0%B0%D1%8F",
+     "source_title": "Усть-Мая — Википедия (ru)",
+     "quote": "Со 2-й половины XVII века через Усть-Майскую пристань проходил Якутско-Охотский тракт, а с 1845 — Якутско-Аянский тракт."
+    },
+    {
+     "text_ru": "Усть-Мая стоит на Алдане напротив устья Маи.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%8F_(%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D0%BA_%D0%90%D0%BB%D0%B4%D0%B0%D0%BD%D0%B0)",
+     "source_title": "Мая (приток Алдана) — Википедия (ru)",
+     "quote": "на реке Алдан напротив устья — Усть-Мая."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Шкуна \"Восток\", с своим, как стрелы, тонким и стройным рангоутом, покачивалась, стоя на якоре, между крутыми, но зелеными берегами Амура, а мы гуляли по прибрежному песку, чертили на нем прутиком фигуры, лениво посматривали на шкуну и праздно ждали, когда скажут нам трогаться в путь, сделать последний шаг огромного пройденного пути: остается всего каких-нибудь пятьсот верст до Аяна, первого пристанища на берегах Сибири.",
+   "Теперь же пока это скромный, маленький уголок России, в десяти тысячах пятистах верстах от Петербурга, с двумястами жителей, состоящих, кроме командира порта и некоторых служащих при конторе лиц с семействами, из нижних чинов, командированных сюда на службу казаков и, наконец, якутов."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "amga",
+  "name": "Амга",
+  "name_then": "Амгинская станция",
+  "name_en": "Amga",
+  "lat": 60.897222,
+  "lon": 131.980556,
+  "year": 1854,
+  "card": {
+   "year": 1854,
+   "kind_then": "слобода русских пашенных крестьян на реке Амге, станция Аянского тракта",
+   "state_then": "Российская империя (Якутская область)",
+   "ruler_then": null,
+   "population_then": null,
+   "summary_ru": "Амга-Слобода основана в 1652 году как поселение пашенных крестьян и считается одним из старейших русских селений Восточной Сибири. В середине XIX века через неё проходил Амгино-Аянский тракт из Якутска к Охотскому морю.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Амга_(село)",
+   "facts": [
+    {
+     "text_ru": "Амга возникла как слобода пашенных крестьян.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D0%B3%D0%B0_(%D0%AF%D0%BA%D1%83%D1%82%D0%B8%D1%8F)",
+     "source_title": "Амга (Якутия) — Википедия (ru)",
+     "quote": "Амга возникла как слобода, поселение пашенных крестьян, когда здесь поселили русских крестьян для занятия земледелием."
+    },
+    {
+     "text_ru": "Основана в 1652 году под названием Амга-Слобода, одно из старейших русских поселений Восточной Сибири.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D0%B3%D0%B0_(%D0%AF%D0%BA%D1%83%D1%82%D0%B8%D1%8F)",
+     "source_title": "Амга (Якутия) — Википедия (ru)",
+     "quote": "Основано в 1652 году отрядом Воина Богданова под названием Амга-Слобода, является одним из старейших русских поселений в Восточной Сибири."
+    },
+    {
+     "text_ru": "Аянский тракт шёл через Нелькан, Аим, Усть-Маю и Амгу.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8F%D0%BD_(%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9)",
+     "source_title": "Аян (Хабаровский край) — Википедия (ru)",
+     "quote": "Тракт, получивший название Амгино-Аянский, пролегал через Нелькан, Аим, Усть-Маю и Амгу."
+    }
+   ]
+  },
+  "book_quotes": [
+   "Шкуна \"Восток\", с своим, как стрелы, тонким и стройным рангоутом, покачивалась, стоя на якоре, между крутыми, но зелеными берегами Амура, а мы гуляли по прибрежному песку, чертили на нем прутиком фигуры, лениво посматривали на шкуну и праздно ждали, когда скажут нам трогаться в путь, сделать последний шаг огромного пройденного пути: остается всего каких-нибудь пятьсот верст до Аяна, первого пристанища на берегах Сибири.",
+   "Теперь же пока это скромный, маленький уголок России, в десяти тысячах пятистах верстах от Петербурга, с двумястами жителей, состоящих, кроме командира порта и некоторых служащих при конторе лиц с семействами, из нижних чинов, командированных сюда на службу казаков и, наконец, якутов."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "yakutsk",
+  "name": "Якутск",
+  "name_then": null,
+  "name_en": "Yakutsk",
+  "lat": 62.027222,
+  "lon": 129.731944,
+  "year": 1853,
+  "card": {
+   "year": 1854,
+   "kind_then": "областной город, центр Якутской области",
+   "state_then": "Российская империя (Якутская область Восточно-Сибирского генерал-губернаторства)",
+   "ruler_then": "губернатор Якутской области К. Н. Григорьев (с 1852 года)",
+   "population_then": {
+    "value": 2699,
+    "year": 1852,
+    "approx": false
+   },
+   "summary_ru": "Якутск был маленьким областным городом: в 1852 году в нём жило 1438 мужчин и 1261 женщина. Незадолго до приезда Гончарова, в 1851 году, Якутия стала самостоятельной областью на правах губернии, и в апреле 1852 года сюда прибыл первый губернатор К. Н. Григорьев. В 1853 году в городе учредили Статистический комитет.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Якутск",
+   "facts": [
+    {
+     "text_ru": "В 1851 году Якутия стала самостоятельной областью на правах губернии с центром в Якутске.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA%D1%83%D1%82%D1%81%D0%BA",
+     "source_title": "Якутск — Википедия (ru)",
+     "quote": "В 1851 году Якутия получила статус самостоятельной области на правах губернии Восточно-Сибирского губернаторства с центром в Якутске."
+    },
+    {
+     "text_ru": "В 1852 году в Якутске жило 1438 мужчин и 1261 женщина.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA%D1%83%D1%82%D1%81%D0%BA",
+     "source_title": "Якутск — Википедия (ru)",
+     "quote": "В 1852 году население Якутска составляло 1438 мужчин и 1261 женщина."
+    },
+    {
+     "text_ru": "В апреле 1852 года в Якутск прибыл первый губернатор — К. Н. Григорьев.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA%D1%83%D1%82%D1%81%D0%BA",
+     "source_title": "Якутск — Википедия (ru)",
+     "quote": "В апреле 1852 года в Якутск прибыл первый руководитель Якутской области в статусе губернатора - действительный статский советник Константин Никифорович Григорьев."
+    },
+    {
+     "text_ru": "В 1853 году в Якутске учреждён Статистический комитет.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA%D1%83%D1%82%D1%81%D0%BA",
+     "source_title": "Якутск — Википедия (ru)",
+     "quote": "В 1853 году в Якутске учредили Статистический комитет, главной задачей которого стал сбор и систематизация сведений о регионе."
+    }
+   ]
+  },
+  "book_quotes": [
+   "У юрты встретил меня старик лет шестидесяти пяти в мундире станционного смотрителя со шпагой.",
+   "\"Однако гостиницы нет в Якутске\", -- перебил смотритель."
+  ]
+ },
+ {
+  "book": "goncharov-pallada",
+  "journey": "goncharov-1852",
+  "key": "irkutsk",
+  "name": "Иркутск",
+  "name_then": null,
+  "name_en": "Irkutsk",
+  "lat": 52.289167,
+  "lon": 104.28,
+  "year": 1854,
+  "card": {
+   "year": 1854,
+   "kind_then": "губернский город, столица Восточно-Сибирского генерал-губернаторства",
+   "state_then": "Российская империя (Иркутская губерния)",
+   "ruler_then": "генерал-губернатор Восточной Сибири Н. Н. Муравьёв (1848–1861)",
+   "population_then": {
+    "value": 24100,
+    "year": 1856,
+    "approx": true
+   },
+   "summary_ru": "Иркутск с 1822 года был центром Восточно-Сибирского генерал-губернаторства; в 1854 году краем управлял Н. Н. Муравьёв. В 1840-е годы город стал «столицей ленского золота», где собирались капиталы золотопромышленников. В 1851 году здесь открылся Сибирский отдел Русского географического общества и появилась первая театральная труппа.",
+   "wiki_url": "https://ru.wikipedia.org/wiki/Иркутск",
+   "facts": [
+    {
+     "text_ru": "В 1822 году образовано Восточно-Сибирское генерал-губернаторство с центром в Иркутске.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA",
+     "source_title": "Иркутск — Википедия (ru)",
+     "quote": "В 1822 году было образовано Восточно-Сибирское генерал-губернаторство с центром в Иркутске."
+    },
+    {
+     "text_ru": "С 1848 по 1861 год генерал-губернатором был Н. Н. Муравьёв-Амурский.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA",
+     "source_title": "Иркутск — Википедия (ru)",
+     "quote": "С 1848 по 1861 год генерал-губернатором был граф Николай Николаевич Муравьёв-Амурский."
+    },
+    {
+     "text_ru": "В 1840-е годы Иркутск стал «столицей ленского золота».",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA",
+     "source_title": "Иркутск — Википедия (ru)",
+     "quote": "В 1840-е годы Иркутск превращается в «столицу ленского золота», место концентрации капиталов золотопромышленников."
+    },
+    {
+     "text_ru": "В 1851 году основан Сибирский отдел Русского географического общества.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA",
+     "source_title": "Иркутск — Википедия (ru)",
+     "quote": "Начало научной деятельности положило основание в 1851 году Сибирского отдела Русского географического общества."
+    },
+    {
+     "text_ru": "Первая театральная труппа появилась в Иркутске в 1851 году.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA",
+     "source_title": "Иркутск — Википедия (ru)",
+     "quote": "Первая труппа в Иркутске появилась в 1851 году"
+    }
+   ]
+  },
+  "book_quotes": [
+   "\"Нет, это Иркутск\". -- \"А Веселая гора?\" -- \"Э, уж давно проехали!\"",
+   "В самую заутреню Рождества Христова я въехал в город."
+  ]
+ }
+]
