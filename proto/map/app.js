@@ -138,7 +138,7 @@ const map = new maplibregl.Map({
         paint: {'line-color': TR_STYLE[tr].color, 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 3.6, 8, 7],
                 ...(TR_STYLE[tr].dash ? {'line-dasharray': TR_STYLE[tr].dash} : {})},
       })),
-      {id: 'route-now', type: 'line', source: 'now', layout: {'line-cap': 'round'},
+      {id: 'route-now', type: 'line', source: 'now', layout: {'line-cap': 'round', 'line-join': 'round'},
        paint: {'line-color': '#B07D12', 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 4.4, 8, 8]}},
       {id: 'route-hit', type: 'line', source: 'route', layout: {'line-cap': 'round'},
        paint: {'line-color': '#000', 'line-opacity': 0.01, 'line-width': 22}},
@@ -260,7 +260,7 @@ async function openJourney(key, stopIdx = 0) {
   for (let i = 1; i < j.stops.length; i++) {
     const a = j.stops[i - 1], b = j.stops[i];
     // real leg geometry from the build (sea route through text waypoints), else a great circle
-    const coords = b.leg?.length > 1 ? b.leg : gcLine([a.lon, a.lat], [b.lon, b.lat]);
+    const coords = smoothLine(b.leg?.length > 1 ? b.leg : gcLine([a.lon, a.lat], [b.lon, b.lat]));
     let km = 0; const cum = [0];
     for (let k = 1; k < coords.length; k++) { km += gcDist(coords[k - 1], coords[k]); cum.push(km); }
     st.segs.push({coords, tr: b.transport, km, cum});
@@ -328,6 +328,27 @@ function setT(t, fromPlay) {
   }
 }
 
+function smoothLine(c) {  // turns of a leg become arcs: keep the corner points, round each with a curve; road lines stay as built
+  if (c.length < 3 || c.length > 400 || c.some((p, k) => k && Math.abs(p[0] - c[k - 1][0]) > 90)) return c;
+  const keep = new Array(c.length).fill(false); keep[0] = keep[c.length - 1] = true;
+  (function dp(i, j) {  // Douglas-Peucker, about 5 km
+    let m = -1, md = 0.05; const [x1, y1] = c[i], [x2, y2] = c[j], L = Math.hypot(x2 - x1, y2 - y1) || 1e-9;
+    for (let k = i + 1; k < j; k++) { const d = Math.abs((x2 - x1) * (y1 - c[k][1]) - (x1 - c[k][0]) * (y2 - y1)) / L; if (d > md) { md = d; m = k; } }
+    if (m > 0) { keep[m] = true; dp(i, m); dp(m, j); }
+  })(0, c.length - 1);
+  const v = c.filter((_, k) => keep[k]), o = [v[0]];
+  for (let k = 1; k < v.length - 1; k++) {
+    const P = v[k], A = v[k - 1], B = v[k + 1], la = Math.hypot(P[0] - A[0], P[1] - A[1]), lb = Math.hypot(B[0] - P[0], B[1] - P[1]);
+    const d = Math.min(0.45 * la, 0.45 * lb, 2.5);  // the arc starts at most ~250 km before the corner
+    if (d < 0.02) { o.push(P); continue; }
+    const S = [P[0] + (A[0] - P[0]) * d / la, P[1] + (A[1] - P[1]) * d / la], E = [P[0] + (B[0] - P[0]) * d / lb, P[1] + (B[1] - P[1]) * d / lb];
+    for (let n = 0; n <= 14; n++) { const t = n / 14, u = 1 - t; o.push([u * u * S[0] + 2 * u * t * P[0] + t * t * E[0], u * u * S[1] + 2 * u * t * P[1] + t * t * E[1]]); }
+  }
+  o.push(v[v.length - 1]);
+  const out = [o[0]];  // long straight runs get points back, so the globe draws them along the sphere
+  for (let k = 1; k < o.length; k++) { const p = o[k - 1], q = o[k], n = Math.ceil(Math.hypot(q[0] - p[0], q[1] - p[1]) / 1.5); for (let m = 1; m <= n; m++) out.push([p[0] + (q[0] - p[0]) * m / n, p[1] + (q[1] - p[1]) * m / n]); }
+  return out;
+}
 function zoomFor(i) {
   // close to the place: scaled by the shorter neighbouring leg, never farther than a region
   const s = st.segs, d = Math.min(s[i - 1]?.km || 1e9, s[i]?.km || 1e9);
