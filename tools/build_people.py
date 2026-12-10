@@ -34,7 +34,7 @@ for f in sorted(glob.glob(f'{root}/crawl/out/profiles/*.json')):
     index.append({'key': p['key'], 'name': p['name'], 'lead': p.get('lead', ''),
                   'years': '–'.join(x for x in [(p.get('born') or {}).get('gregorian', '')[:4],
                                                 (p.get('died') or {}).get('gregorian', '')[:4]] if x),
-                  'portrait': (p.get('portrait') or {}).get('url')})
+                  'portrait': (p.get('portrait') or {}).get('url'), 'alias_keys': p.get('alias_keys') or []})
     print(p['key'], len(p.get('sources') or []), 'sources,', len(p.get('book_quotes') or []), 'quotes', f'({bad} not found)' if bad else '')
 with open(f'{out}/index.json', 'w', encoding='utf-8', newline='\n') as fh:
     json.dump(index, fh, ensure_ascii=False, indent=1)

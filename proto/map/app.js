@@ -11,7 +11,7 @@ const TR_STYLE = {
   horse:    {color: '#22476E', dash: [3, 1.2, 0.4, 1.2]},
   sledge:   {color: '#6B4E8A', dash: [1.6, 0.8]},
   rail:     {color: '#1B2530', dash: [3, 0.6]},
-  water:    {color: '#2F7385', dash: [3, 1.6]},
+  water:    {color: '#1F6577', dash: null},
 };
 const STATUS = {
   verified_source: ['источник ✓', 'c-ok'], verified_wiki: ['вики ✓', 'c-ok'],
@@ -126,17 +126,22 @@ const map = new maplibregl.Map({
                 'text-font': ['Noto Sans Regular'], 'text-size': ['interpolate', ['linear'], ['zoom'], 3, 9.5, 7, 12],
                 'text-offset': [0, 0.5], 'text-anchor': 'top', 'text-optional': true, 'symbol-sort-key': ['get', 'rank']},
        paint: {'text-color': '#4A4038', 'text-halo-color': 'rgba(237,240,234,.85)', 'text-halo-width': 1.2}},
+      {id: 'route-case', type: 'line', source: 'route', layout: {'line-cap': 'round', 'line-join': 'round'},
+       paint: {'line-color': '#FFFFFF', 'line-opacity': 0.85, 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 6, 8, 11]}},
       {id: 'route-future', type: 'line', source: 'route', filter: ['==', ['get', 'idx'], -1],
        layout: {'line-cap': 'round', 'line-join': 'round'},
-       paint: {'line-color': '#22476E', 'line-opacity': 0.28, 'line-width': 1.6, 'line-dasharray': [1.5, 1.5]}},
+       paint: {'line-color': '#22476E', 'line-opacity': 0.55, 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 2.2, 8, 4],
+               'line-dasharray': [1.5, 1.5]}},
       ...TR.map(tr => ({
         id: 'route-' + tr, type: 'line', source: 'route', filter: ['==', ['get', 'idx'], -1],
         layout: {'line-cap': TR_STYLE[tr].dash ? 'butt' : 'round', 'line-join': 'round'},
-        paint: {'line-color': TR_STYLE[tr].color, 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 2, 8, 4],
+        paint: {'line-color': TR_STYLE[tr].color, 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 3.6, 8, 7],
                 ...(TR_STYLE[tr].dash ? {'line-dasharray': TR_STYLE[tr].dash} : {})},
       })),
       {id: 'route-now', type: 'line', source: 'now', layout: {'line-cap': 'round'},
-       paint: {'line-color': '#B07D12', 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 2.5, 8, 4.5]}},
+       paint: {'line-color': '#B07D12', 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 4.4, 8, 8]}},
+      {id: 'route-hit', type: 'line', source: 'route', layout: {'line-cap': 'round'},
+       paint: {'line-color': '#000', 'line-opacity': 0.01, 'line-width': 22}},
       {id: 'wp-dot', type: 'circle', source: 'wps', minzoom: 1.5,
        paint: {'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 2.5, 6, 4.5],
                'circle-color': ['case', ['get', 'interp'], '#F8F9F5', '#2F7385'],
@@ -154,14 +159,41 @@ const map = new maplibregl.Map({
                 'symbol-sort-key': ['-', 2, ['get', 'state']]},
        paint: {'text-color': '#1B2530', 'text-halo-color': '#F8F9F5', 'text-halo-width': 1.5,
                'text-opacity': ['case', ['==', ['get', 'state'], 0], 0.55, 1]}},
-      {id: 'me', type: 'circle', source: 'me',
-       paint: {'circle-radius': 6, 'circle-color': '#B07D12', 'circle-stroke-color': '#fff', 'circle-stroke-width': 2}},
     ],
   },
 });
 map.addControl(new maplibregl.NavigationControl({visualizePitch: true}), 'top-right');
 map.addControl(new maplibregl.ScaleControl({unit: 'metric'}), 'bottom-right');
 map.addControl(new maplibregl.FullscreenControl({container: document.body}), 'top-right');
+
+/* ---------- the traveller: a frigate under sail, a coach, a rider, a sledge, a walker (drawn facing east) ---------- */
+const sail = (x, y, w, h) => `<path d="M${x - w / 2} ${y} Q${x + w * 0.2} ${y + h * 0.5} ${x - w / 2} ${y + h} L${x + w / 2} ${y + h} Q${x + w * 0.85} ${y + h * 0.5} ${x + w / 2} ${y}Z"/>`;
+const HORSE = (x, y) => `<g transform="translate(${x} ${y})"><ellipse cx="12" cy="10" rx="9" ry="4.6"/><path d="M17 8 22 0l4 2-3 9zM23 0l6 3-1 3-4-2zM3 9Q-2 11 0 17l2-5z"/>
+  <path d="M6 13 3 22M9 14l1 8M16 14l-2 8M19 13l4 8" fill="none" stroke-width="2"/></g>`;
+const SVG = (w, h, body) => `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true"><g fill="#1B2530" stroke="#1B2530" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round">${body}</g></svg>`;
+const ICON = {
+  water: SVG(70, 58, `<path d="M18 44V13M33 44V5M47 44V11M57 40 69 33" fill="none" stroke-width="1.4"/>
+    <g fill="#FBFAF4">${[[18, 15, 11, 8], [18, 24, 13, 8], [33, 7, 12, 8], [33, 16, 15, 9], [33, 26, 17, 10], [47, 13, 11, 8], [47, 22, 14, 8], [47, 31, 16, 8]].map(a => sail(...a)).join('')}
+      <path d="M52 30 68 33 49 12zM16 27 4 34l12 7z"/></g>
+    <path d="M33 5V1l7 2-7 2" fill="#B23A30" stroke="#B23A30"/>
+    <path d="M4 42h9l2 3h36l4-4h10l-9 11H10z"/><path d="M12 47.5h41" stroke="#FBFAF4" stroke-width="1.7"/>
+    <path d="M1 55q5-3 10 0t10 0 10 0 10 0 10 0 10 0 8 0" fill="none" stroke="#2F7385" stroke-width="1.6"/>`),
+  carriage: SVG(66, 36, `<path d="M8 8h20q5 0 5 5v10H5V13q0-5 3-5z"/><path d="M10 11h8v7h-8zM21 11h8v7h-8z" fill="#FBFAF4"/>
+    <path d="M33 21h9" fill="none" stroke-width="1.6"/><g fill="#FBFAF4" stroke-width="1.8"><circle cx="11" cy="27" r="6.5"/><circle cx="28" cy="28" r="5.5"/></g>
+    <path d="M11 20.5v13M4.5 27h13M28 22.5v11M22.5 28h11" fill="none" stroke-width="1"/>${HORSE(38, 12)}`),
+  horse: SVG(38, 36, `${HORSE(4, 13)}<circle cx="16" cy="4" r="3"/><path d="M16 7v11M16 10l6 4M16 18l-3 8" fill="none" stroke-width="2.4"/>`),
+  sledge: SVG(66, 30, `<path d="M4 24h26q4 0 5-5" fill="none" stroke-width="1.8"/><path d="M8 12h14l4 9H8z"/><circle cx="14" cy="8" r="3"/><path d="M30 18h10" fill="none"/>${HORSE(38, 6)}`),
+  foot: SVG(26, 38, `<circle cx="12" cy="5" r="3.4"/><path d="M12 9v13M12 22l-6 13M12 22l6 13M12 12l-6 7M12 12l7 5M21 6v30" fill="none" stroke-width="2.4"/>
+    <path d="M7 10l-3 8 5 1z"/>`),
+  rail: SVG(46, 30, `<path d="M4 8h20v14H4zM24 12h14l4 10H24zM30 3h4v9h-4z"/><g fill="#FBFAF4" stroke-width="1.8"><circle cx="10" cy="24" r="4.5"/><circle cx="22" cy="24" r="4.5"/><circle cx="35" cy="24" r="4.5"/></g>`),
+};
+const meEl = document.createElement('div'); meEl.className = 'me';
+const meMk = new maplibregl.Marker({element: meEl, anchor: 'bottom', offset: [0, 4]}).setLngLat([0, 0]).addTo(map);
+function setMe(pos, tr, west) {
+  meMk.setLngLat(pos);
+  if (meEl.dataset.tr !== tr) { meEl.dataset.tr = tr; meEl.innerHTML = ICON[tr] || ICON.carriage; meEl.title = TR_RU[tr] || ''; }
+  meEl.classList.toggle('west', !!west);
+}
 
 /* ---------- data loading ---------- */
 async function loadBorders(name) {
@@ -218,7 +250,6 @@ async function openJourney(key, stopIdx = 0) {
   $('b-by').textContent = `${j.author_ru} · ${j.years}`;
   $('b-docs').hidden = !(st.docs?.[j.journey || key]?.docs || []).length;
   $('b-borders').textContent = `карта ${j.borders.replace('world_', '')} г.` + (j.borders === 'world_1815' ? ' (ближайшая к 1852)' : '');
-  for (const b of $('books').children) b.setAttribute('aria-selected', b.dataset.k === key);
 
   // carry forward known dates so undated stops show "after <last date>"
   let lastDate = null;
@@ -230,9 +261,9 @@ async function openJourney(key, stopIdx = 0) {
     const a = j.stops[i - 1], b = j.stops[i];
     // real leg geometry from the build (sea route through text waypoints), else a great circle
     const coords = b.leg?.length > 1 ? b.leg : gcLine([a.lon, a.lat], [b.lon, b.lat]);
-    let km = 0;
-    for (let k = 1; k < coords.length; k++) km += gcDist(coords[k - 1], coords[k]);
-    st.segs.push({coords, tr: b.transport, km});
+    let km = 0; const cum = [0];
+    for (let k = 1; k < coords.length; k++) { km += gcDist(coords[k - 1], coords[k]); cum.push(km); }
+    st.segs.push({coords, tr: b.transport, km, cum});
     feats.push({type: 'Feature', properties: {idx: i, tr: b.transport}, geometry: {type: 'LineString', coordinates: coords}});
   }
   map.getSource('route').setData({type: 'FeatureCollection', features: feats});
@@ -265,24 +296,23 @@ function setT(t, fromPlay) {
   const i = Math.floor(st.t + 1e-6), f = st.t - i;
   $('pos').value = Math.round(st.t * 100);
 
-  const past = ['<=', ['get', 'idx'], i];
-  for (const tr of TR) map.setFilter('route-' + tr, ['all', ['==', ['get', 'tr'], tr], past]);
-  map.setFilter('route-future', ['>', ['get', 'idx'], i]);
-
-  let me = [st.j.stops[i].lon, st.j.stops[i].lat], partial = [];
+  let me = [st.j.stops[i].lon, st.j.stops[i].lat], partial = [], west = st.west;
   if (f > 0.001 && i < n) {
-    const c = st.segs[i].coords, k = f * (c.length - 1), k0 = Math.floor(k);
-    const p0 = c[k0], p1 = c[Math.min(k0 + 1, c.length - 1)], r = k - k0;
-    me = [p0[0] + (p1[0] - p0[0]) * r, p0[1] + (p1[1] - p0[1]) * r];
-    partial = [...c.slice(0, k0 + 1), me];
-  }
+    const a = along(st.segs[i], f);
+    me = a.p; if (a.west != null) west = a.west; partial = [...st.segs[i].coords.slice(0, a.k), me];
+  } else if (i < n) west = along(st.segs[i], 0.03).west ?? west;
+  st.west = west; st.me = me;
   map.getSource('now').setData(partial.length > 1
     ? {type: 'Feature', properties: {}, geometry: {type: 'LineString', coordinates: partial}}
     : {type: 'FeatureCollection', features: []});
-  map.getSource('me').setData({type: 'Feature', properties: {}, geometry: {type: 'Point', coordinates: me}});
+  setMe(me, (st.segs[i] || st.segs[i - 1])?.tr, west);
+  if (fromPlay) followCam(false);
 
   if (i !== st.cur) {
     st.cur = i;
+    const past = ['<=', ['get', 'idx'], i];
+    for (const tr of TR) map.setFilter('route-' + tr, ['all', ['==', ['get', 'tr'], tr], past]);
+    map.setFilter('route-future', ['>', ['get', 'idx'], i]);
     map.getSource('stops').setData({type: 'FeatureCollection', features: st.j.stops.map((s, k) => ({
       type: 'Feature', properties: {idx: k, name: s.name_then || s.name, ...(s.name_then && s.name_then !== s.name ? {now: s.name} : {}), state: k === i ? 2 : k < i ? 1 : 0},
       geometry: {type: 'Point', coordinates: [s.lon, s.lat]}}))});
@@ -291,7 +321,7 @@ function setT(t, fromPlay) {
       geometry: {type: 'Point', coordinates: [w.lon, w.lat]}}))});
     renderStop(i);
     markList(i);
-    if ($('l-follow').checked) flyToStop(i, fromPlay);
+    if ($('l-follow').checked && !fromPlay) flyToStop(i);
     history.replaceState(null, '', `${location.pathname}${location.search}#${st.j.journey}/${i}`);
   }
 }
@@ -300,10 +330,24 @@ function zoomFor(i) {
   const s = st.segs, d = Math.max(s[i - 1]?.km || 0, s[i]?.km || 0) || 100;
   return Math.max(2.2, Math.min(8.5, 9.5 - Math.log2(Math.max(d, 10) / 12)));
 }
-function flyToStop(i, fromPlay) {
+function flyToStop(i) {
   const s = st.j.stops[i];
-  map.easeTo({center: [s.lon, s.lat], zoom: zoomFor(i), padding: padding(),
-              duration: reduceMotion ? 0 : fromPlay ? 1600 : 900});
+  map.easeTo({center: [s.lon, s.lat], zoom: zoomFor(i), padding: padding(), duration: reduceMotion ? 0 : 1500,
+              easing: x => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2});
+}
+function along(seg, f) {  // the point at the share f of the leg's length, and whether the traveller heads west
+  const c = seg.coords, cum = seg.cum, d = f * seg.km;
+  let k = 1; while (k < cum.length - 1 && cum[k] < d) k++;
+  const r = Math.max(0, Math.min(1, (d - cum[k - 1]) / (cum[k] - cum[k - 1] || 1))), p0 = c[k - 1], p1 = c[k];
+  return {k, p: [p0[0] + (p1[0] - p0[0]) * r, p0[1] + (p1[1] - p0[1]) * r],
+          west: (dx => Math.abs(dx) < 0.02 ? null : dx < 0)(c[Math.min(k + 6, c.length - 1)][0] - c[Math.max(k - 6, 0)][0])};
+}
+function followCam(snap) {  // while playing the camera glides after the traveller instead of jumping from stop to stop
+  if (!$('l-follow').checked || !st.me) return;
+  const n = st.j.stops.length - 1, i = Math.min(Math.floor(st.t + 1e-6), n), f = st.t - i, s = f * f * (3 - 2 * f);
+  const zt = zoomFor(i) + (zoomFor(Math.min(i + 1, n)) - zoomFor(i)) * s, c = map.getCenter(), a = snap || reduceMotion ? 1 : 0.07;
+  const dx = ((st.me[0] - c.lng + 540) % 360) - 180;
+  map.jumpTo({center: [c.lng + dx * a, c.lat + (st.me[1] - c.lat) * a], zoom: map.getZoom() + (zt - map.getZoom()) * a * 0.6, padding: padding()});
 }
 
 /* ---------- panel ---------- */
@@ -316,7 +360,7 @@ function el(tag, attrs = {}, text) {
 function renderStop(i) {
   const s = st.j.stops[i], n = st.j.stops.length;
   $('s-n').textContent = `Остановка ${i + 1} из ${n}`;
-  $('s-name').textContent = s.name_then && s.name_then !== s.name ? `${s.name_then} (${s.name})` : s.name;
+  $('s-name').textContent = s.name_then && !s.name.includes(s.name_then) ? `${s.name_then} (${s.name})` : s.name;
   $('pos-lbl').textContent = `${i + 1} / ${n}`;
 
   const p = parseDate(s.arrived);
@@ -336,6 +380,15 @@ function renderStop(i) {
   $('s-tr').textContent = i === 0 ? 'начало пути' : (TR_RU[s.transport] || s.transport) +
     (s.transport_text && !/^[a-z _-]+$/i.test(s.transport_text) && s.transport_text !== TR_RU[s.transport] ? ` · ${s.transport_text}` : '');
   $('s-letter').textContent = s.heading ? `Глава: ${s.heading}` : '';
+
+  const hero = $('s-hero'), hk = s.media.findIndex(m => m.era !== 'now'), hm = s.media[hk < 0 ? 0 : hk];
+  hero.replaceChildren(); hero.hidden = !hm;
+  if (hm) {  // the place as it looked then, right under the name
+    const b = el('button', {type: 'button', title: 'Развернуть на месте карты'}), img = el('img', {src: hm.src, alt: hm.title || s.name});
+    img.onerror = () => { hero.hidden = true; };
+    b.append(img); b.onclick = () => showImage(i, Math.max(hk, 0));
+    hero.append(b, el('figcaption', {}, [hm.title, hm.author, hm.year, hm.licence].filter(Boolean).join(' · ')));
+  }
 
   const q = $('s-quotes'); q.replaceChildren();
   s.quotes.forEach(t => q.append(el('blockquote', {}, t)));
@@ -481,14 +534,53 @@ $('stage-body').addEventListener('click', e => {
   $('stage-body').querySelector(`#src-${a.dataset.src}`)?.scrollIntoView({block: 'center'});
 });
 
+function personExtras(box, key, p) {  // what else we hold on this person: every mention in the book, reports and writings
+  const jk = st.j.journey || st.key, same = k => k === key || st.people?.[k]?.key === key;
+  const docs = (st.docs?.[jk]?.docs || []).filter(d => d.person && same(d.person)), have = new Set(docs.map(d => d.id));
+  const works = (p?.works || []).filter(w => !(w.doc && have.has(w.doc)));
+  if (docs.length || works.length) {
+    box.append(el('h3', {}, 'Рапорты и сочинения'));
+    const list = el('div', {class: 'scenes docs'});
+    docs.forEach(d => {
+      const b = el('button', {type: 'button'});
+      b.append(el('b', {}, d.short), el('small', {}, `${d.published} · полный текст у нас`));
+      b.onclick = () => showDoc(d.id); list.append(b);
+    });
+    box.append(list);
+    if (works.length) {
+      const ul = el('ul');
+      works.forEach(w => {
+        const li = el('li');
+        li.append(w.url ? el('a', {href: w.url, target: '_blank', rel: 'noopener'}, w.title) : w.title, [w.year, w.published].filter(Boolean).length ? ` — ${[w.published, w.year].filter(Boolean).join(', ')}` : '');
+        ul.append(li);
+      });
+      box.append(ul);
+    }
+  }
+  const ms = [];
+  st.j.stops.forEach((s, i) => s.people.filter(y => same(y.key) && y.quote).forEach(y => ms.push({i, stop: s.name, text: y.quote, para: y.para, surface: y.surface})));
+  const seen = new Set(ms.map(m => m.para));
+  (p?.mentions || []).filter(m => m.text && !seen.has(m.para)).forEach(m => ms.push({stop: m.about || '', text: m.text, para: m.para}));
+  if (ms.length) {
+    box.append(el('h3', {}, `Упоминания в книге (${ms.length})`));
+    ms.forEach(m => {
+      const d = el('div', {class: 'ep men'}), q = el('blockquote');
+      if (m.i != null) { const b = el('button', {type: 'button', class: 'where'}, `${m.stop} →`); b.onclick = () => { closeStage(); setT(m.i, false); }; d.append(b); }
+      else if (m.stop) d.append(el('span', {class: 'where'}, m.stop));
+      markName(q, dash(m.text), m.surface); q.append(el('cite', {}, m.para || '')); d.append(q); box.append(d);
+    });
+  }
+}
 async function showPerson(x) {
   const box = el('div', {class: 'pg'});
   const wiki = x.wikidata && st.wiki?.[x.wikidata];
+  if (st.people?.[x.key]) x = {...x, key: st.people[x.key].key};
   if (!st.people?.[x.key]) {  // no own page yet: say so, link to Wikipedia (never Wikidata)
     box.innerHTML = `<h1>${esc(x.name)}</h1><p class="sub">Участник этой стоянки по тексту книги</p>
       ${x.quote ? `<blockquote>${esc(dash(x.quote))}<cite>${esc(x.para || '')}</cite></blockquote>` : ''}
       <p>Своя страница об этом человеке ещё не собрана.</p>
       ${wiki ? `<p><a href="${esc(wiki)}" target="_blank" rel="noopener">Статья в Википедии</a></p>` : ''}`;
+    personExtras(box, x.key, null);
     return openStage('Участник', box);
   }
   box.innerHTML = '<p class="sub">Загрузка…</p>'; openStage('Участник', box);
@@ -524,6 +616,8 @@ async function showPerson(x) {
     ${sec('Расхождения в источниках', (p.disputed || []).map(d => `<div class="disp">${esc(d.text)}<br>${(d.versions || []).map(esc).join('<br>')}</div>`).join(''))}
     <details><summary>Источники (${(p.sources || []).length})</summary><ol class="srcs">${(p.sources || []).map(s =>
       `<li id="src-${+s.n}" value="${+s.n}">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)} <cite>${esc(s.lang || '')}</cite></li>`).join('')}</ol></details>`;
+  const tail = el('div'); personExtras(tail, x.key, p);
+  box.querySelector('details').before(...tail.childNodes);
 }
 
 function showImage(i, k) {
@@ -613,28 +707,53 @@ map.on('click', 'wp-dot', e => showWp(e.features[0].properties.k, false));
 map.on('mouseenter', 'wp-dot', () => { map.getCanvas().style.cursor = 'pointer'; });
 map.on('mouseleave', 'wp-dot', () => { map.getCanvas().style.cursor = ''; });
 
+/* ---------- a leg of the route: click the line between two stops ---------- */
+const HOW = {searoute: 'морской путь в обход суши', sea: 'морской путь', road: 'по дорогам', river: 'по реке', gc: 'по прямой', straight: 'по прямой'};
+let legPopup = null;
+function showLeg(i, at) {  // i = index of the stop the leg arrives at
+  const a = st.j.stops[i - 1], b = st.j.stops[i], seg = st.segs[i - 1], d = el('div', {class: 'wp-pop leg'});
+  const pa = parseDate(a.arrived), pb = parseDate(b.arrived), wps = (st.j.waypoints || []).filter(w => w.after === i - 1).length;
+  d.append(el('b', {}, `Переход ${i} из ${st.j.stops.length - 1}`), el('strong', {}, `${a.name_then || a.name} → ${b.name_then || b.name}`));
+  d.append(el('small', {}, [TR_RU[b.transport] || b.transport, `около ${Math.round(seg.km / (seg.km > 300 ? 10 : 1)) * (seg.km > 300 ? 10 : 1)} км`, HOW[b.leg_how]].filter(Boolean).join(' · ')));
+  if (pa || pb) d.append(el('small', {}, [pa && `из: ${fmt(pa)}`, pb && `прибытие: ${fmt(pb)}`].filter(Boolean).join(' · ')));
+  if (wps) d.append(el('small', {}, `Точек по тексту книги в пути: ${wps} — они в панели остановки «${a.name}»`));
+  const nav = el('div', {class: 'nav'}), go = (t, f) => { const x = el('button', {type: 'button'}, t); x.onclick = () => { legPopup?.remove(); f(); }; nav.append(x); };
+  go(`← ${a.name}`, () => { stopPlay(); setT(i - 1, false); });
+  go('▶ Проехать', () => { stopPlay(); setT(i - 1, false); st.until = i; startPlay(); });
+  go(`${b.name} →`, () => { stopPlay(); setT(i, false); });
+  d.append(nav);
+  legPopup?.remove();
+  legPopup = new maplibregl.Popup({closeButton: true, maxWidth: '300px', offset: 10}).setLngLat(at).setDOMContent(d).addTo(map);
+}
+map.on('click', 'route-hit', e => {
+  if (map.queryRenderedFeatures(e.point, {layers: ['stop-dot', 'wp-dot']}).length) return;
+  showLeg(e.features[0].properties.idx, e.lngLat);
+});
+map.on('mouseenter', 'route-hit', () => { map.getCanvas().style.cursor = 'pointer'; });
+map.on('mouseleave', 'route-hit', () => { map.getCanvas().style.cursor = ''; });
+
 /* ---------- playback ---------- */
 function tick(ts) {
   if (!st.playing) return;
-  const dt = Math.min(0.5, (ts - (st.last || ts)) / 1000) * st.speed; st.last = ts;
-  const i = Math.floor(st.t), seg = st.segs[i];
-  // ~1.2 s per short hop, up to ~4 s for an ocean crossing
-  const dur = seg ? 1.2 + Math.min(2.8, Math.log10(1 + seg.km / 50)) : 1;
-  if (st.hold > 0) { st.hold -= dt; requestAnimationFrame(tick); return; } // linger at a stop
-  let t = st.t + dt / dur;
-  if (Math.floor(t) > i) { t = i + 1; st.hold = 1.1; }
+  const dt = Math.min(0.1, (ts - (st.last || ts)) / 1000) * st.speed; st.last = ts;
+  const i = Math.floor(st.t), seg = st.segs[i], f = st.t - i;
+  // ~2.5 s per short hop, up to ~9 s for an ocean crossing; the traveller starts and arrives gently
+  const dur = seg ? 2.4 + Math.min(6.5, 2.6 * Math.log10(1 + seg.km / 40)) : 1;
+  if (st.hold > 0) { st.hold -= dt; followCam(false); requestAnimationFrame(tick); return; } // linger at a stop
+  let t = st.t + dt / dur * (0.3 + 1.4 * Math.sin(Math.PI * f));
+  if (Math.floor(t) > i) { t = i + 1; st.hold = 1.5; }
   setT(t, true);
-  if (st.t >= st.j.stops.length - 1) { stopPlay(); return; }
+  if (st.t >= st.j.stops.length - 1 || st.until === st.t) { stopPlay(); return; }
   requestAnimationFrame(tick);
 }
 function startPlay() {
   if (st.t >= st.j.stops.length - 1) setT(0, false);
-  st.playing = true; st.last = 0; st.hold = 0;
+  st.playing = true; st.last = 0; st.hold = 0; legPopup?.remove();
   $('play').textContent = '❚❚ Стоп'; $('play').setAttribute('aria-pressed', 'true');
   requestAnimationFrame(tick);
 }
 function stopPlay() {
-  st.playing = false;
+  st.playing = false; st.until = null;
   $('play').textContent = '▶ Ехать'; $('play').setAttribute('aria-pressed', 'false');
 }
 
@@ -718,20 +837,26 @@ $('l-globe').onchange = e => map.setProjection({type: e.target.checked ? 'globe'
 $('l-follow').onchange = e => { if (e.target.checked && st.j) flyToStop(st.cur, false); };
 
 map.on('click', 'stop-dot', e => { stopPlay(); setT(e.features[0].properties.idx, false); });
-map.on('mouseenter', 'stop-dot', () => { map.getCanvas().style.cursor = 'pointer'; });
-map.on('mouseleave', 'stop-dot', () => { map.getCanvas().style.cursor = ''; });
+let tip = null;
+map.on('mouseenter', 'stop-dot', e => {
+  map.getCanvas().style.cursor = 'pointer';
+  const s = st.j.stops[e.features[0].properties.idx], m = s.media.find(x => x.era !== 'now') || s.media[0], d = el('div', {class: 'wp-pop tip'}), p = parseDate(s.arrived);
+  if (m) { const img = el('img', {src: m.src, alt: ''}); img.onerror = () => img.remove(); d.append(img); }
+  d.append(el('strong', {}, s.name_then || s.name), el('small', {}, [p && fmt(p), m && [m.title, m.year].filter(Boolean).join(', ')].filter(Boolean).join(' · ')));
+  tip?.remove();
+  tip = new maplibregl.Popup({closeButton: false, closeOnClick: false, maxWidth: '240px', offset: 12, className: 'tip-pop'}).setLngLat([s.lon, s.lat]).setDOMContent(d).addTo(map);
+});
+map.on('mouseleave', 'stop-dot', () => { map.getCanvas().style.cursor = ''; tip?.remove(); tip = null; });
+map.on('dragstart', e => { if (st.playing && e.originalEvent) $('l-follow').checked = false; });
 
 map.once('style.load', async () => {
   st.index = await fetch('data/index.json', {cache: 'no-cache'}).then(r => r.json());
   st.wiki = await fetch('data/wiki.json').then(r => r.json()).catch(() => ({}));  // Q -> best Wikipedia article (tools/wiki_links.py)
-  st.people = Object.fromEntries((await fetch('data/people/index.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => [])).map(p => [p.key, p]));
+  st.people = {};  // own pages of participants; a second key of the same person points to the same page
+  for (const p of await fetch('data/people/index.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => []))
+    for (const k of [p.key, ...(p.alias_keys || [])]) st.people[k] = p;
   st.scenes = await fetch('data/scenes.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   st.docs = await fetch('data/docs.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
-  for (const x of st.index) {
-    const b = el('button', {type: 'button', role: 'tab', 'data-k': x.journey}, x.author_ru.split(' ').pop());
-    b.onclick = () => openJourney(x.journey);
-    $('books').append(b);
-  }
   const [hk, hs] = decodeURIComponent(location.hash.slice(1)).split('/');
   // the book comes from the link (#journey/stop), else from the address (/<slug>/), else the first one
   const slug = location.pathname.split('/').filter(Boolean).pop();

@@ -43,7 +43,7 @@ index = {}
 os.makedirs(f'{root}/proto/map/docs', exist_ok=True)
 for did, D in srcs.items():
     J = index.setdefault(D['journey'], {'docs': [], 'stops': {}})
-    card = {k: D[k] for k in ('id', 'kind', 'short', 'author', 'published') if D.get(k)}
+    card = {k: D[k] for k in ('id', 'kind', 'short', 'author', 'person', 'published') if D.get(k)}
     J['docs'].append(card)
     for s in D.get('stops', []):
         src_doc = s.get('find_in', did)

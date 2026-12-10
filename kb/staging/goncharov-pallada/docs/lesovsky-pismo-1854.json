@@ -1,0 +1,23 @@
+{
+ "id": "lesovsky-pismo-1854",
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "kind": "письмо",
+ "title": "Выписка из письма командира фрегата «Диана» капитан-лейтенанта Лесовского. Гонолулу, 8/20 мая 1854 года",
+ "short": "Письмо Лесовского из Гонолулу",
+ "author": "С. С. Лесовский, командир фрегата «Диана»",
+ "written": {
+  "place": "Гонолулу",
+  "julian": "1854-05-08",
+  "gregorian": "1854-05-20"
+ },
+ "published": "«Морской сборник», 1854, № 8 (т. XII), «Смесь», с. 381–384",
+ "licence": "PD",
+ "text": "texts/goncharov-pallada/related/lesovsky-pismo-1854/text.txt",
+ "url_text": "https://www.vostlit.info/Texts/Dokumenty/Reisen/XIX/1840-1860/MSb/1854_08_I.htm",
+ "url_text_label": "«Восточная литература» (vostlit.info), современная орфография",
+ "url_scan": "https://commons.wikimedia.org/w/index.php?title=File:Морской_сборник_1854_№8_том_XII.pdf",
+ "scan_note": "Скан номера журнала на Викискладе; страница в файле не определена — искать по номеру страницы журнала.",
+ "about": "Частное письмо командира фрегата, шедшего на смену «Палладе»: назначение, переход из Вальпараисо, Гонолулу и приём у короля.",
+ "stops": []
+}

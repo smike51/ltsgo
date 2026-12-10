@@ -1,0 +1,23 @@
+{
+ "id": "msb-karta-korei-1855",
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "kind": "статья",
+ "title": "Карта полуострова Кореи",
+ "short": "Заметка о карте Кореи",
+ "author": "подпись «Г. А. П.»",
+ "published": "«Морской сборник», 1855, № 4 (т. XV), с. 78–82",
+ "licence": "PD",
+ "text": "texts/goncharov-pallada/related/msb-karta-korei-1855/text.txt",
+ "url_text": "https://www.vostlit.info/Texts/Dokumenty/Korea/XIX/1840-1860/Pesurov_A_A/zametka_1855.htm",
+ "url_text_label": "«Восточная литература» (vostlit.info), современная орфография",
+ "url_scan": "https://commons.wikimedia.org/w/index.php?title=File:Морской_сборник_1855_№4_том_XV.pdf",
+ "scan_note": "Скан номера журнала на Викискладе; страница в файле не определена — искать по номеру страницы журнала.",
+ "about": "Пояснение к карте восточного берега Кореи, снятой с «Паллады» в 1854 году: что было известно о Корее раньше и кто из офицеров что делал при съёмке. Подпись не раскрыта.",
+ "stops": [
+  {
+   "key": "wonsan",
+   "find": "Опись и съемка берегов производилась поручиком"
+  }
+ ]
+}

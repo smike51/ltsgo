@@ -1,0 +1,27 @@
+{
+ "id": "schilling-vospominaniya-1892",
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "kind": "воспоминания",
+ "title": "Из воспоминаний старого моряка",
+ "short": "Шиллинг. Воспоминания старого моряка",
+ "author": "барон Н. Г. Шиллинг, лейтенант фрегата «Диана»",
+ "published": "«Русский архив», 1892, № 5 и следующие",
+ "licence": "PD",
+ "text": "texts/goncharov-pallada/related/schilling-vospominaniya-1892/text.txt",
+ "url_text": "https://www.vostlit.info/Texts/Dokumenty/Japan/XIX/1840-1860/Schilling_N_G/text1.htm",
+ "url_text_label": "«Восточная литература» (vostlit.info), современная орфография",
+ "url_scan": null,
+ "scan_note": "скан издания в открытом доступе не найден",
+ "about": "Воспоминания офицера «Дианы»: Амур и мыс Лазарева, где фрегат сменил «Палладу», Япония, гибель «Дианы», плен у англичан и возвращение.",
+ "stops": [
+  {
+   "key": "amur-liman",
+   "find": "надеялся за ним увидать мачты фрегата Паллады"
+  },
+  {
+   "key": "imperial-harbour",
+   "find": "а фрегат отвести в Императорскую бухту"
+  }
+ ]
+}

@@ -66,7 +66,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-o
 
 .legend{position:absolute;right:max(12px,env(safe-area-inset-right));bottom:84px;background:var(--card);border:1px solid var(--line);padding:10px 12px;display:flex;flex-direction:column;gap:4px;font-size:.78rem;z-index:2}
 .legend div{display:flex;gap:8px;align-items:center}
-.lg-route{stroke:var(--route)} .lg-water{stroke:var(--sea)} .lg-sledge{stroke:var(--sledge)}
+.lg-route{stroke:var(--route)} .lg-water{stroke:#1F6577} .lg-sledge{stroke:var(--sledge)}
 
 .maplibregl-ctrl-attrib{font-size:10px}
 @media (max-width:760px){
@@ -211,3 +211,30 @@ a.home:hover{text-decoration:underline}
 .doctext p{margin:0 0 .8em;font:400 1.08rem/1.6 var(--f-display)}
 .doctext p.hit{background:#F3E9D2;box-shadow:-10px 0 0 #F3E9D2,10px 0 0 #F3E9D2;border-left:0}
 .pgm{font:500 .66rem var(--f-mono);color:var(--muted);white-space:nowrap}
+
+/* v24: the traveller's icon, a leg of the route, the picture of the place */
+.me{pointer-events:none;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 1px 2px rgba(0,0,0,.35));line-height:0}
+.me svg{display:block;transform-origin:50% 100%}
+.me.west svg{transform:scaleX(-1)}
+.me[data-tr=water] svg{animation:sway 3.2s ease-in-out infinite}
+.me[data-tr=water].west svg{animation-name:sway-w}
+@keyframes sway{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(3deg) translateY(1.5px)}}
+@keyframes sway-w{0%,100%{transform:scaleX(-1) rotate(-3deg) translateY(0)}50%{transform:scaleX(-1) rotate(3deg) translateY(1.5px)}}
+@media (prefers-reduced-motion:reduce){.me svg{animation:none!important}}
+.wp-pop strong{display:block;font:400 1.15rem/1.2 var(--f-display);margin-bottom:2px}
+.wp-pop .nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.wp-pop .nav button{font:500 .76rem var(--f-body);background:none;border:1px solid var(--line);padding:4px 8px;cursor:pointer;color:var(--ink)}
+.wp-pop .nav button:hover{border-color:var(--ink)}
+.wp-pop.tip img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;margin-bottom:6px;background:var(--paper)}
+.tip-pop{pointer-events:none}
+.heroimg{margin:0}
+.heroimg[hidden]{display:none}
+.heroimg button{all:unset;cursor:zoom-in;display:block;width:100%}
+.heroimg button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.heroimg img{width:100%;max-height:300px;object-fit:cover;display:block;border:1px solid var(--line);background:var(--paper)}
+.heroimg figcaption{font:400 .66rem/1.35 var(--f-mono);color:var(--muted);margin-top:4px}
+a.home{color:var(--ink);font-weight:600}
+.pg .men{margin-bottom:12px}
+.pg button.where{all:unset;cursor:pointer;font:500 .68rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--route)}
+.pg button.where:hover{text-decoration:underline}
+.pg .men blockquote{font-size:1rem}
