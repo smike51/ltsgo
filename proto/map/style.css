@@ -166,10 +166,10 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-o
 .pg summary{cursor:pointer;font:500 .85rem var(--f-body);color:var(--muted)}
 .pg ol.srcs{font-size:.8rem;padding-left:22px}
 .pg .disp{background:#F3E9D2;border:1px solid #E0CFA5;padding:8px 12px;margin:8px 0;font-size:.85rem}
-.pic{display:grid;grid-template-rows:minmax(0,1fr) auto;height:100%}
+.pic{display:grid;grid-template-rows:minmax(160px,1fr) auto;height:100%}
 .pic .im{background:#1B2530;position:relative;min-height:0;overflow:hidden}
 .pic img{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);max-width:calc(100% - 28px);max-height:calc(100% - 28px);object-fit:contain;display:block}
-.pic .cap{position:relative;z-index:1;background:var(--card);padding:14px 22px 18px;border-top:1px solid var(--line);max-height:34%;overflow-y:auto}
+.pic .cap{position:relative;z-index:1;background:var(--card);padding:14px 22px 18px;border-top:1px solid var(--line);max-height:60vh;overflow-y:auto}
 .pic .im img{border:6px solid #F6F1E6;box-sizing:border-box;box-shadow:0 2px 14px rgba(0,0,0,.45)}
 .pic h4{font:400 1.5rem/1.2 var(--f-display);margin:0 0 4px}
 .pic p{margin:6px 0 0;font-size:.9rem}
