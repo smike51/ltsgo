@@ -257,3 +257,15 @@ a.home{color:var(--ink);font-weight:600}
 .media img{width:56px;height:48px;aspect-ratio:auto;padding:2px}
 .media figcaption{font-size:.68rem}
 .media figcaption i{font:500 .85rem/1.25 var(--f-body)}
+
+/* v30: events of the way */
+.wp-pop.ev{cursor:pointer}
+.wp-pop.ev img{width:100%;max-height:150px;object-fit:contain;display:block;margin:4px 0 6px;background:#EFE9DC;border:1px solid var(--line);padding:3px;box-sizing:border-box}
+.wp-pop.ev q{display:block;quotes:none;font:italic 400 .92rem/1.35 var(--f-display);margin:4px 0}
+.ev-pop .maplibregl-popup-content{border:2px solid var(--gold);box-shadow:0 4px 18px rgba(0,0,0,.3)}
+.ev-pop .maplibregl-popup-tip{border-top-color:var(--gold);border-bottom-color:var(--gold)}
+.evpg .evfig{margin:8px 0}
+.evpg .evfig img{max-width:100%;max-height:420px;object-fit:contain;display:block;background:#EFE9DC;border:1px solid var(--line);padding:4px;box-sizing:border-box}
+.evpg .evfig figcaption{font:400 .66rem/1.35 var(--f-mono);color:var(--muted);margin-top:4px}
+.evpg button.where{margin:10px 8px 0 0}
+.onway blockquote b.evt{display:block;font:500 .72rem/1.3 var(--f-mono);font-style:normal;color:#1F6577;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}

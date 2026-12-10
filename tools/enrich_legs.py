@@ -4,21 +4,22 @@
 #   Every excerpt is a verbatim run of whole sentences with its "§ chapter.paragraph"; nothing is written by a model.
 #   The place of a stop in the text is found by its own quotes, so a stop without a found quote gives no excerpts.
 #   Agents' proposals in crawl/out/legs/<journey>.jsonl come on top: "add" (para + verbatim text, checked against the
-#   paragraph, else thrown out) and "drop" (a program pick that is not about the way). A leg with proposals shows only them.
+#   paragraph, else thrown out) and "drop" (a program pick that is not about the way). Proposals go first, then what is left
+#   of the program's picks, in book order, at most CAP per leg.
 # Usage: python -I -X utf8 tools/enrich_legs.py
 import json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOURNEYS = {"karamzin-1789": "karamzin-letters", "goncharov-1852": "goncharov-pallada"}
 norm = lambda s: " ".join((s or "").split())
-SPLIT = re.compile(r'(?<=[.!?…])["»)]*\s+(?=[-–—«"(]*\s*[A-ZА-ЯЁ])')
+SPLIT = re.compile(r'(?<=[.!?…"»)])\s+(?=[-–—«"(]*\s*[A-ZА-ЯЁ])')  # the closing quote stays with its sentence
 STRONG = re.compile(r"шторм|бур[яюеи]\b|буря|ураган|шквал|тайфун|качк|качал|штил|туман|гроз[аыу]\b|крушени|мел[ьи]\b|риф|"
                     r"опрокин|сломал|разбойник|заблуди|метел|мороз", re.I)
 SEA = re.compile(r"ветер|ветр|волн|зыб|пассат|экватор|парус|якор|океан|мор[ея]\b|морем|плавани|плыли|узл|риф[аы]? брать|"
                  r"снялись|широт|долгот|палуб|вахт|мачт", re.I)
 LAND = re.compile(r"дорог|ехал|верст|станци|лошад|ямщик|коляск|почт|ночева|переправ|лодк|рек[аиуой]|гор[аыу]\b|лес|мил[ьи]\b|"
                   r"трактир|постоял|повозк|нарт|олен", re.I)
-MAX_SPAN, MAX_LEN, TOP, TAIL = 700, 720, 4, 45  # the way itself stands right before the arrival, the stay before it
+MAX_SPAN, MAX_LEN, TOP, TAIL, CAP = 700, 720, 4, 45, 5  # the way itself stands right before the arrival, the stay before it
 
 
 def excerpt(par):
@@ -80,14 +81,20 @@ def enrich():
         for i, s in enumerate(D["stops"]):
             s.pop("on_way", None)
             pr = prop.get(i)
-            if pr and pr["add"]:
-                s["on_way"] = [{"text": t, "para": f"§ {q}.{n}", "heading": P[q][0], "why": w, "by": "agent"} for q, n, t, w in sorted(pr["add"])]
-                n_legs += 1; n_ex += len(s["on_way"]); continue
+            mine = [{"text": t, "para": f"§ {q}.{n}", "heading": P[q][0], "why": w, "by": "agent", "_o": (q, n)} for q, n, t, w in sorted(pr["add"])] if pr else []
+            def done(ow):
+                nonlocal n_legs, n_ex
+                have = {e["para"] for e in mine}
+                ow = mine + [e for e in ow if e["para"] not in have and not (pr and e["para"] in pr["drop"])][:max(0, CAP - len(mine))]
+                ow.sort(key=lambda e: e["_o"])
+                for e in ow: e.pop("_o")
+                if ow:
+                    s["on_way"] = ow; n_legs += 1; n_ex += len(ow)
             if i == 0 or not A[i - 1] or not A[i]:
-                continue
+                done([]); continue
             (s0, _, hi), (s1, lo, _) = A[i - 1], A[i]
             if (s0, hi) >= (s1, lo):
-                continue
+                done([]); continue
             cand = []
             for seq in seqs:
                 if s0 <= seq <= s1:
@@ -95,18 +102,13 @@ def enrich():
                         if (s0, hi) < (seq, n) < (s1, lo) and len(par) >= 140 and not (n <= 2 and par.count(' -- ') >= 4):  # not the chapter summary
                             cand.append((seq, n, par))
             if not cand or len(cand) > MAX_SPAN:
-                continue
+                done([]); continue
             cand = cand[-TAIL:]
             W = SEA if s.get("transport") == "water" else LAND
             scored = [(3 * len(STRONG.findall(p)) + min(4, len(W.findall(p))), k) for k, (_, _, p) in enumerate(cand)]
             best = sorted([x for x in scored if x[0] >= 3], key=lambda x: (-x[0], x[1]))[:TOP]
             pick = sorted(k for _, k in best)
-            if not pick:
-                continue
-            ow = [{"text": excerpt(cand[k][2]), "para": f"§ {cand[k][0]}.{cand[k][1]}", "heading": P[cand[k][0]][0]} for k in pick]
-            ow = [e for e in ow if not (pr and e["para"] in pr["drop"])]
-            if ow:
-                s["on_way"] = ow; n_legs += 1; n_ex += len(ow)
+            done([{"text": excerpt(cand[k][2]), "para": f"§ {cand[k][0]}.{cand[k][1]}", "heading": P[cand[k][0]][0], "_o": (cand[k][0], cand[k][1])} for k in pick])
         json.dump(D, open(path, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
         print(jkey, "stops with a place in the text", sum(bool(a) for a in A), "of", len(A), "| legs with excerpts", n_legs, "| excerpts", n_ex)
 

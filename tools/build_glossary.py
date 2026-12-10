@@ -1,0 +1,43 @@
+# Build proto/map/data/glossary.json from crawl/out/glossary.jsonl (agents' proposals: terms of the way -- reefing, calm,
+# running aground, post station -- with a plain explanation, its source and quote, and a period picture from Commons).
+# A term is taken only with a source and a quote; a picture only with licence, author and a Commons file page.
+# Usage: python -I -X utf8 tools/build_glossary.py
+import json, os, re, urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+src = f"{ROOT}/crawl/out/glossary.jsonl"
+out, dropped, noimg = [], 0, 0
+for line in (open(src, encoding="utf-8") if os.path.exists(src) else []):
+    if not line.strip():
+        continue
+    r = json.loads(line)
+    stems = []
+    for s in r.get("stems") or []:
+        try:
+            re.compile(s); stems.append(s)
+        except re.error:
+            pass
+    if not (r.get("id") and r.get("title") and r.get("text_ru") and r.get("source_url") and r.get("quote") and stems) \
+            or "wikidata.org" in r["source_url"]:
+        dropped += 1; continue
+    t = {k: r.get(k) for k in ("id", "title", "text_ru", "source_url", "source_title", "quote")}
+    t["stems"] = stems
+    o = r.get("origin") or {}
+    if o.get("word") and o.get("lang") and o.get("source_url") and "wikidata.org" not in o["source_url"]:
+        t["origin"] = {k: o.get(k) for k in ("lang", "word", "meaning", "source_url", "source_title", "quote")}
+    g = r.get("book_glossary") or {}
+    if g.get("quote") and g.get("edition"):
+        q = g["quote"] if g.get("pd") else " ".join(g["quote"].split()[:15])  # a modern editors' list: at most 15 words
+        t["book_glossary"] = {"edition": g["edition"], "by": g.get("by"), "url": g.get("url"), "quote": q}
+    im = r.get("image") or {}
+    m = re.search(r"commons\.wikimedia\.org/wiki/(File(?::|%3A)[^?#]+)", im.get("page") or "")
+    if m and im.get("license") and im.get("author"):
+        name = urllib.parse.unquote(m.group(1)).split(":", 1)[1]
+        t["image"] = {"src": "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name) + "?width=640",
+                      "page": im["page"], "title": im.get("title"), "author": im["author"], "year": im.get("year"), "licence": im["license"]}
+    else:
+        noimg += 1
+    out.append(t)
+os.makedirs(f"{ROOT}/proto/map/data", exist_ok=True)
+json.dump(out, open(f"{ROOT}/proto/map/data/glossary.json", "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
+print("terms", len(out), "| without picture", noimg, "| thrown out", dropped)
