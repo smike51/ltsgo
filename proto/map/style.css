@@ -314,9 +314,11 @@ a.home{color:var(--ink);font-weight:600}
 .pg .thought cite{display:block;font:400 .66rem var(--f-mono);color:var(--muted);font-style:normal}
 .pg .thought span{display:block;font-size:.85rem;color:var(--muted);margin-top:2px}
 .pg.talk .back{padding-left:0;margin-bottom:8px}
-.pg.talk .line{margin:0 0 16px;padding-left:12px;border-left:2px solid var(--line)}
-.pg.talk .line.them{border-left-color:var(--gold)}
-.pg.talk .who{font:500 .68rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.talk-in .line,.pg.talk .line{margin:0 0 16px;padding-left:12px;border-left:2px solid var(--line)}
+.talk-in .line.them,.pg.talk .line.them{border-left-color:var(--gold)}
+.talk-in .who,.pg.talk .who{font:500 .68rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .pg.talk blockquote{margin:2px 0 0}
-.pg.talk blockquote cite{display:block;font:400 .62rem var(--f-mono);color:var(--muted);font-style:normal}
-.pg.talk .gist{font-size:.85rem;color:var(--muted);margin:2px 0 0}
+.talk-in blockquote cite,.pg.talk blockquote cite{display:block;font:400 .62rem var(--f-mono);color:var(--muted);font-style:normal}
+.talk-in .gist,.pg.talk .gist{font-size:.85rem;color:var(--muted);margin:2px 0 0}
+#s-talks q{display:block;quotes:none;font:italic 400 .9rem/1.4 var(--f-display);color:var(--ink);margin:4px 0 2px}
+.talk-in{margin-bottom:10px}

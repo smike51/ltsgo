@@ -469,14 +469,14 @@ function renderStop(i) {
   });
 
   const sc = $('s-scenes'), scenes = (st.scenes?.[st.j.journey || st.key]?.[s.key] || []).filter(x => x.passage == null || x.passage === s.passage);
-  sc.replaceChildren();
-  const talks = (st.about?.talks || []).map((t, k) => [t, k]).filter(([t]) => t.stop_i === i);
-  $('s-scenes-box').hidden = !scenes.length && !talks.length;
-  talks.forEach(([t, k]) => {
+  sc.replaceChildren(); $('s-scenes-box').hidden = !scenes.length;
+  const tb = $('s-talks'), talks = (st.about?.talks || []).map((t, k) => [t, k]).filter(([t]) => t.stop_i === i);
+  tb.replaceChildren(); $('s-talks-box').hidden = !talks.length;
+  talks.forEach(([t, k]) => {  // a conversation held here: its title, the best line, opens the whole talk
     const b = el('button', {type: 'button'});
-    b.append(el('b', {}, `Беседа: ${t.name}`), el('small', {}, dash(t.best_line?.quote || '')));
-    b.onclick = () => showTalk(k);
-    sc.append(b);
+    b.append(el('b', {}, t.title || t.name), el('q', {}, dash(t.best_line?.quote || '')), el('small', {}, 'весь разговор и что он значит сегодня →'));
+    b.onclick = () => showTalk(k, () => { closeStage(); });
+    tb.append(b);
   });
   scenes.forEach(x => {
     const b = el('button', {type: 'button'});
@@ -602,6 +602,13 @@ $('stage-body').addEventListener('click', e => {
   $('stage-body').querySelector(`#src-${a.dataset.src}`)?.scrollIntoView({block: 'center'});
 });
 
+function personTalks(box, key) {  // conversations of the traveller with this person, word for word
+  talksOf(key).forEach(([t, k]) => {
+    const d = el('div', {class: 'talk-in'});
+    d.innerHTML = `<h3>${esc(t.title || 'Разговор')}</h3><p class="sub">${esc([t.place, t.date_in_text].filter(Boolean).join(' · '))}</p>${t.why_went ? `<p>${esc(t.why_went)}</p>` : ''}${talkBody(t)}`;
+    box.append(d);
+  });
+}
 function personExtras(box, key, p) {  // what else we hold on this person: every mention in the book, reports and writings
   const jk = st.j.journey || st.key, same = k => k === key || st.people?.[k]?.key === key;
   const wd = new Set((p?.works || []).map(w => w.doc).filter(Boolean));
@@ -649,7 +656,7 @@ async function showPerson(x) {
       ${x.quote ? `<blockquote>${esc(dash(x.quote))}<cite>${esc(x.para || '')}</cite></blockquote>` : ''}
       <p>Своя страница об этом человеке ещё не собрана.</p>
       ${wiki ? `<p><a href="${esc(wiki)}" target="_blank" rel="noopener">Статья в Википедии</a></p>` : ''}`;
-    personExtras(box, x.key, null);
+    personTalks(box, x.key); personExtras(box, x.key, null);
     return openStage('Участник', box);
   }
   box.innerHTML = '<p class="sub">Загрузка…</p>'; openStage('Участник', box);
@@ -676,7 +683,7 @@ async function showPerson(x) {
       <p class="lead">${esc(p.lead)}</p>
       <dl>${p.born ? `<dt>Родился</dt><dd>${esc(pdate(p.born))}</dd>` : ''}${p.died ? `<dt>Умер</dt><dd>${esc(pdate(p.died))}</dd>` : ''}
       ${p.wiki_best ? `<dt>Ещё</dt><dd><a href="${esc(p.wiki_best)}" target="_blank" rel="noopener">статья в Википедии</a></dd>` : ''}</dl></div></div>
-    ${sec('В экспедиции', role)}
+    ${sec(st.about?.role_title || 'В экспедиции', role)}
     ${sec('Характер', p.character?.text ? withRefs(p.character.text, p.character.src) : '')}
     ${sec('В книге и документах', eps)}
     ${sec('Любопытное', list(p.facts, r => `<li>${esc(r.text)}${refs(r.src)}</li>`))}
@@ -689,6 +696,9 @@ async function showPerson(x) {
   box.querySelectorAll('a[data-doc]').forEach(a => { a.onclick = ev => { ev.preventDefault(); showDoc(a.dataset.doc); }; });
   const tail = el('div'); personExtras(tail, x.key, p);
   box.querySelector('details').before(...tail.childNodes);
+  const tk = el('div'); personTalks(tk, x.key);  // the conversation goes high, right after who he was to the traveller
+  const at = [...box.querySelectorAll(':scope > h3')].find(h => !/^(В экспедиции|В путешествии|Характер)/.test(h.textContent) && h.textContent !== st.about?.role_title) || box.querySelector('details');
+  if (tk.childNodes.length) at.before(...tk.childNodes);
 }
 
 function showImage(i, k) {
@@ -748,7 +758,7 @@ function showAbout() {  // title page of the book: the book, the journey, the au
       ${x.quote ? `<blockquote>«${esc(x.quote.text.replace(/^«|»$/g, ''))}»<cite>${esc(x.quote.from || '')}</cite></blockquote>` : ''}
       ${x.stops ? `<p class="route">${stops}</p>` : ''}`).join('')}
     ${(a.talks || []).length ? `<h3>Беседы</h3><p>О чём путешественник спрашивал знаменитых людей и что они отвечали — их слова дословно из книги, и что эти разговоры значат сегодня.</p>
-      <div class="scenes docs talks">${a.talks.map((t, k) => `<button type="button" data-talk="${k}"><b>${esc(t.name)} · ${esc(t.place)}</b><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
+      <div class="scenes docs talks">${a.talks.map((t, k) => `<button type="button" data-talk="${k}"><b>${esc(t.title || t.name)}</b><small>${esc(t.place)}</small><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
     ${(a.crew || []).length ? `<h3>${esc(a.crew_title || 'Команда и спутники')}</h3>${a.crew_note ? `<p>${esc(a.crew_note)}</p>` : ''}
       ${a.crew.map(g => `<h4>${esc(g.group)}</h4><div class="people crew">${g.people.map(([k, role]) => {
         const pr = st.people?.[k], nm = pr?.name || met[k]?.name || k;
@@ -764,18 +774,21 @@ function showAbout() {  // title page of the book: the book, the journey, the au
   box.querySelectorAll('button[data-talk]').forEach(b => { b.onclick = () => showTalk(+b.dataset.talk); });
   openStage('О книге', box); st.stageStop = null;
 }
-function showTalk(k) {  // one conversation: who, why he came, the exchange word for word, what it means today
-  const t = st.about?.talks?.[k]; if (!t) return;
-  const box = el('div', {class: 'pg talk'});
-  box.innerHTML = `<button type="button" class="ghost back">← О книге</button>
-    <h1>${esc(t.name)}</h1><p class="sub">${esc([t.place, t.date_in_text].filter(Boolean).join(' · '))}</p>
-    ${t.who ? `<p class="lead">${esc(t.who)}</p>` : ''}${t.why_went ? `<p>${esc(t.why_went)}</p>` : ''}
-    <h3>Разговор</h3>
-    ${(t.exchange || []).map(e => `<div class="line ${e.who === 'Карамзин' ? 'me' : 'them'}"><span class="who">${esc(e.who)}</span>
+const talksOf = key => (st.about?.talks || []).map((t, k) => [t, k]).filter(([t]) => t.person_key && (t.person_key === key || st.people?.[t.person_key]?.key === key));
+const talkBody = t => `${(t.exchange || []).map(e => `<div class="line ${e.who === 'Карамзин' ? 'me' : 'them'}"><span class="who">${esc(e.who)}</span>
       <blockquote>«${esc(dash(e.quote))}»<cite>${esc(e.para || '')}</cite></blockquote>${e.gist ? `<p class="gist">${esc(e.gist)}</p>` : ''}</div>`).join('')}
-    ${t.today ? `<h3>Что это значит сегодня</h3><p class="sub">Наше прочтение, не факт из книги.</p>${paras(t.today).join('')}` : ''}
-    ${t.stop_i != null ? `<p><a href="#" data-stop="${+t.stop_i}">Показать место на карте →</a></p>` : ''}`;
-  box.querySelector('.back').onclick = showAbout;
+    ${t.today ? `<h3>Что это значит сегодня</h3><p class="sub">Наше прочтение, не факт из книги.</p>${paras(t.today).join('')}` : ''}`;
+function showTalk(k, back) {  // one conversation: who, why he came, the exchange word for word, what it means today
+  const t = st.about?.talks?.[k]; if (!t) return;
+  const box = el('div', {class: 'pg talk'}), pk = t.person_key && (st.people?.[t.person_key]?.key || t.person_key);
+  box.innerHTML = `<button type="button" class="ghost back">← ${back ? 'Назад' : 'О книге'}</button>
+    <h1>${esc(t.title || t.name)}</h1><p class="sub">${esc([t.title ? t.name : '', t.place, t.date_in_text].filter(Boolean).join(' · '))}</p>
+    ${t.who ? `<p class="lead">${esc(t.who)}</p>` : ''}${t.why_went ? `<p>${esc(t.why_went)}</p>` : ''}
+    <h3>Разговор</h3>${talkBody(t)}
+    <p>${t.stop_i != null ? `<a href="#" data-stop="${+t.stop_i}">Показать место на карте →</a>` : ''}
+      ${pk && st.people?.[pk] ? ` · <a href="#" data-person="${esc(pk)}">Страница: ${esc(t.name)} →</a>` : ''}</p>`;
+  box.querySelector('.back').onclick = back || showAbout;
+  box.querySelectorAll('a[data-person]').forEach(a => { a.onclick = ev => { ev.preventDefault(); showPerson({key: a.dataset.person, name: t.name}); }; });
   box.querySelectorAll('a[data-stop]').forEach(x => { x.onclick = ev => { ev.preventDefault(); closeStage(); stopPlay(); setT(+x.dataset.stop, false); }; });
   openStage('Беседа', box); st.stageStop = null;
 }
