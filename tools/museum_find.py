@@ -82,6 +82,29 @@ def europeana(q, n):
             return
 
 
+def harvard(q, n):
+    """Harvard Art Museums: images are not CC0 - taken for a non-commercial educational site with the museum's credit line,
+    by the owner's decision (10.12.2026). Only objects with imagepermissionlevel 0 (free to show)."""
+    key = os.environ.get("HARVARD_ART_API")  # onpoint/site .env, passed in the environment, never written down
+    if not key:
+        return
+    d = get("https://api.harvardartmuseums.org/object?" + urllib.parse.urlencode(
+        {"apikey": key, "keyword": q, "hasimage": 1, "size": n * 3,
+         "fields": "title,people,dated,primaryimageurl,url,imagepermissionlevel,creditline,culture,classification"}))
+    k = 0
+    for a in d.get("records") or []:
+        if a.get("imagepermissionlevel") != 0 or not a.get("primaryimageurl"):
+            continue
+        who = ", ".join(p.get("name", "") for p in (a.get("people") or [])[:2]) or "автор неизвестен"
+        yield {"source": "Harvard Art Museums", "page": a.get("url"), "file_url": a["primaryimageurl"] + "?width=1200",
+               "title": a.get("title") or "", "author": who, "date": a.get("dated") or "",
+               "license": "Harvard Art Museums; " + (a.get("creditline") or "") + "; © President and Fellows of Harvard College; некоммерческое образовательное использование",
+               "desc": " · ".join(x for x in (a.get("classification"), a.get("culture")) if x)}
+        k += 1
+        if k >= n:
+            return
+
+
 def main():
     qs = json.load(open(sys.argv[1], encoding="utf-8"))
     per = int(sys.argv[3]) if len(sys.argv) > 3 else 4
@@ -95,7 +118,7 @@ def main():
     for theme, queries in qs.items():
         for q in queries:
             srcs = [x for x in os.environ.get("MUSEUMS", "aic,cma,met,europeana").split(",")]
-            for name, fn in [(k, v) for k, v in (("aic", aic), ("cma", cma), ("met", met), ("europeana", europeana)) if k in srcs]:
+            for name, fn in [(k, v) for k, v in (("aic", aic), ("cma", cma), ("met", met), ("europeana", europeana), ("harvard", harvard)) if k in srcs]:
                 if (theme, q, name) in seen:
                     continue
                 got = 0

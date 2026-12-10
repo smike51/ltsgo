@@ -117,6 +117,15 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   (`MUSEUMS=europeana`), найдено 128 кандидатов (`crawl/out/commons/europeana.jsonl`), ещё не отобраны. В `/opt/onpoint/site/.env` есть
   `HARWARD_ART_API` (Harvard Art Museums) — не подключён: у Гарварда картинки не CC0, лицензию смотреть по объекту.
 - **Ключи картинок:** Europeana — на «Ключах» (см. выше); Pexels и Unsplash — проекта ai-stack, без слова владельца не брать.
+- **Harvard Art Museums (10.12, на сайте):** ключ `HARWARD_ART_API` в `/opt/onpoint/site/.env` (бесплатный, владелец разрешил брать);
+  `museum_find.py` с `MUSEUMS=harvard` и `HARVARD_ART_API` в окружении -> `crawl/out/commons/harvard.jsonl`. Картинки не CC0: берём только
+  `imagepermissionlevel 0`, подпись «Harvard Art Museums, © President and Fellows of Harvard College; некоммерческое образовательное
+  использование» (решение владельца). В событиях пути 10 картин (Жерико, Роуландсон, Тёрнер, Линк — Гриндельвальд, японские листы).
+- **etoretro.ru (10.12, на сайте):** старые фото, загружены участниками, лицензии нет — публикуем с подписью «из открытых источников
+  (etoretro.ru)» по решению владельца, каждый снимок называть владельцу. Поиск сайта закрыт проверкой Cloudflare (не обходить), листинг
+  города отдаётся только при обычном открытии страницы в браузере (`city<id>.htm`, fetch/curl получают пустой) — отбор делать в панели
+  браузера. Файл: `data/media/<cat>/<имя миниатюры>.jpg`, копии храним у себя `proto/map/img/etoretro/` (у открыток обрезан оборот),
+  записи — `crawl/out/city-media/etoretro.jsonl`. Взято 5: Иркутск 1856 и 1870, Якутск 1880-х и башни острога, Тверь — Путевой дворец.
 
 ## Как проверить и выложить
 Рецепт построения карты по книге — global skill `book-route-map` (источники -> точки -> участки суши/моря/реки -> люди -> города эпохи);

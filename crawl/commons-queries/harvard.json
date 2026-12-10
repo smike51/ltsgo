@@ -1,0 +1,15 @@
+{
+ "post-coach": ["stagecoach", "diligence", "mail coach", "post chaise"],
+ "inn": ["inn travellers", "tavern", "auberge"],
+ "kibitka": ["sledge Russia", "troika", "Russian sleigh"],
+ "alps": ["Alps travellers", "Swiss mountain pass", "Grindelwald", "glacier Switzerland"],
+ "packet-boat": ["packet boat Calais", "Dover harbour", "channel crossing"],
+ "storm": ["shipwreck", "ship in storm", "stormy sea ship"],
+ "calm": ["becalmed", "calm sea ships"],
+ "whales": ["whaling", "whale ship"],
+ "junks": ["junk ship", "Chinese junk", "Nagasaki"],
+ "ships": ["frigate", "man-of-war", "Commodore Perry", "Japanese print American ship"],
+ "cape": ["Cape Town", "Table Mountain"],
+ "manila": ["Manila", "Philippines nineteenth century"],
+ "siberia": ["Siberia", "Yakut", "Irkutsk"]
+}

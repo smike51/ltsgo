@@ -52,7 +52,7 @@ for line in (open(src, encoding="utf-8") if os.path.exists(src) else []):
     else:
         noimg += 1
     out.append(t)
-OPEN = re.compile(r"^https://(www\.artic\.edu/(artworks|iiif)/|(openaccess-api\.)?clevelandart\.org/|openaccess-cdn\.clevelandart\.org/|www\.metmuseum\.org/|images\.metmuseum\.org/)")
+OPEN = re.compile(r"^https://(www\.artic\.edu/(artworks|iiif)/|(openaccess-api\.)?clevelandart\.org/|openaccess-cdn\.clevelandart\.org/|www\.metmuseum\.org/|images\.metmuseum\.org/|www\.harvardartmuseums\.org/collections/|nrs\.harvard\.edu/)")
 
 
 def pic(im):
