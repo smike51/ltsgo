@@ -1087,6 +1087,7 @@ function showArrive(j, e) {  // a card over the map, as tall as its text, unfold
       if (s.city?.kind_then) d.append(el('small', {}, s.city.kind_then));
       const q = s.quotes?.[0] || '';
       if (q) { d.append(el('q', {}, cut(q, run.length > 2 ? 180 : 300))); text += Math.min(q.length, 300); }
+      (st.about?.talks || []).forEach((t, n) => { if (t.stop_i !== k) return; const b = el('button', {type: 'button', class: 'talk'}, `${t.title} →`); b.onclick = () => { closeArrive(); showTalk(n, () => showPlace(k)); }; d.append(b); text += 150; });
       box.append(d);
     });
     const nav = el('div', {class: 'nav'}), go = el('button', {type: 'button', class: 'go'}, 'Дальше ▶'), bar = el('i', {class: 'bar'});

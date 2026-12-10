@@ -17,7 +17,9 @@ def who(a):
 
 src = f"{ROOT}/crawl/out/glossary.jsonl"
 out, dropped, noimg = [], 0, 0
-for line in (open(src, encoding="utf-8") if os.path.exists(src) else []):
+extra = f"{ROOT}/crawl/out/glossary-extra.jsonl"  # terms written by hand (not rebuilt by glossary_compose.py)
+lines = [l for f in (src, extra) if os.path.exists(f) for l in open(f, encoding="utf-8")]
+for line in lines:
     if not line.strip():
         continue
     r = json.loads(line)
