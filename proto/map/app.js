@@ -268,8 +268,14 @@ async function openJourney(key, stopIdx = 0, title = false) {  // title: open th
     const coords = smoothLine(b.leg?.length > 1 ? b.leg : gcLine([a.lon, a.lat], [b.lon, b.lat]));
     let km = 0; const cum = [0];
     for (let k = 1; k < coords.length; k++) { km += gcDist(coords[k - 1], coords[k]); cum.push(km); }
-    st.segs.push({coords, tr: b.transport, km, cum});
-    feats.push({type: 'Feature', properties: {idx: i, tr: b.transport}, geometry: {type: 'LineString', coordinates: coords}});
+    // a leg of several transports (by rail to the port, then the frigate): parts end at the point nearest to 'until'
+    const parts = (b.leg_parts || []).map(p => { let best = 0, bd = Infinity;
+      coords.forEach((c, m) => { const d = (c[0] - p.until[0]) ** 2 + (c[1] - p.until[1]) ** 2; if (d < bd) { bd = d; best = m; } });
+      return {tr: p.tr, m: best, f: cum[best] / (km || 1)}; });
+    st.segs.push({coords, tr: b.transport, km, cum, parts});
+    let m0 = 0;
+    for (const p of parts) { feats.push({type: 'Feature', properties: {idx: i, tr: p.tr}, geometry: {type: 'LineString', coordinates: coords.slice(m0, p.m + 1)}}); m0 = p.m; }
+    feats.push({type: 'Feature', properties: {idx: i, tr: b.transport}, geometry: {type: 'LineString', coordinates: coords.slice(m0)}});
   }
   map.getSource('route').setData({type: 'FeatureCollection', features: feats});
   $('pos').max = (j.stops.length - 1) * 100;
@@ -312,6 +318,7 @@ function setT(t, fromPlay) {
     : {type: 'FeatureCollection', features: []});
   // on the way: the leg's transport; standing at a stop: how he came there, and on foot in a town reached by land
   let tr = (f > 0.001 && i < n ? st.segs[i] : st.segs[i - 1] || st.segs[i])?.tr;
+  if (f > 0.001 && i < n) { const p = (st.segs[i].parts || []).find(p => f <= p.f); if (p) tr = p.tr; }
   if (!(f > 0.001) && st.j.stops[i].kind === 'stay' && tr && tr !== 'water') tr = 'foot';
   setMe(me, tr, west);
   const way = f > 0.02 && i < n ? i + 1 : null;  // between stops the panel tells what the book says about the way

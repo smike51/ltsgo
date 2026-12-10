@@ -1,0 +1,4 @@
+{
+ "_note": "A leg made of several transports: the part from the leg's start to the stop 'to' goes by 'tr', the rest by the stop's own transport. enrich_stops.py writes stop.leg_parts; app.js colours and picks the marker by part.",
+ "lizard-point": [{"tr": "rail", "to": "portsmouth", "why": "§ 2.99: «по возвращении из Лондона в Портсмут»; § 2.66: «съездил опять в Портсмут» — из Лондона поездом, оттуда фрегат"}]
+}

@@ -143,6 +143,15 @@ def enrich(root=ROOT):
                 nc += 1
             s["media"] = media.get(s.get("wikidata") or "name:" + s["name"], [])[:6]
             nm += bool(s["media"])
+        # legs made of several transports (London -> Portsmouth by rail, then the frigate): kb/staging/<book>/route/leg_parts.json
+        lp_path = f"{ROOT}/kb/staging/{book}/route/leg_parts.json"
+        LP = json.load(open(lp_path, encoding="utf-8")) if os.path.exists(lp_path) else {}
+        keys = {x["key"]: x for x in D["stops"]}
+        for s in D["stops"]:
+            s.pop("leg_parts", None)
+            parts = [{"tr": p["tr"], "until": [keys[p["to"]]["lon"], keys[p["to"]]["lat"]]} for p in LP.get(s["key"], []) if p.get("to") in keys]
+            if parts and s.get("leg"):
+                s["leg_parts"] = parts
         json.dump(D, open(path, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
         print(jkey, "stops", len(D["stops"]), "people quotes", nq, "city cards", nc, "with media", nm)
 
