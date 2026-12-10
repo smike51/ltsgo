@@ -667,6 +667,7 @@ async function showDoc(id, p) {
   const src = [`<b>Напечатано:</b> ${esc(d.published)}`,
     d.url_scan ? `<b>Оригинал:</b> ${link(d.url_scan, 'скан журнала')}. ${esc(d.scan_note || '')}` : `<b>Оригинал:</b> ${esc(d.scan_note || 'скан не найден')}`,
     d.url_text ? `<b>Текст по публикации:</b> ${link(d.url_text, d.url_text_label || d.url_text)}` : '',
+    d.text_note ? `<b>Текст:</b> ${esc(d.text_note)}` : '',
     d.licence === 'PD' ? 'Текст — общественное достояние. В квадратных скобках — страницы журнала.' : ''].filter(Boolean);
   box.innerHTML = `<h1>${esc(d.title)}</h1>
     <p class="sub">${esc([d.author, d.written ? pdate(d.written) : ''].filter(Boolean).join(' · '))}</p>

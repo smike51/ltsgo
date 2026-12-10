@@ -58,7 +58,7 @@ for did, D in srcs.items():
                 e[k] = s[k]
         J['stops'].setdefault(s['key'], []).append(e)
     out = {k: D[k] for k in ('id', 'kind', 'title', 'short', 'author', 'person', 'written', 'published', 'licence', 'about',
-                             'url_text', 'url_text_label', 'url_scan', 'scan_note') if D.get(k) is not None}
+                             'url_text', 'url_text_label', 'text_note', 'url_scan', 'scan_note') if D.get(k) is not None}
     if D.get('book_ref'):
         ref, hit = D['book_ref'], None
         for line in open(f"{root}/texts/{D['book']}/passages.jsonl", encoding='utf-8'):
