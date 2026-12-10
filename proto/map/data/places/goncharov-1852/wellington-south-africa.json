@@ -1,0 +1,128 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "wellington-south-africa",
+ "year": 1853,
+ "lead": "Веллингтон в 1853 году — молодой городок, основанный в 1840 году, у подножия гор, по которым строят новую дорогу. Год визита «Паллады» совпал с открытием перевала Бейнсклоф — и со знакомством Гончарова с его строителем.",
+ "sections": [
+  {
+   "title": "Имя и основание",
+   "text": "Долину сначала звали Лимьет (пограничная, приграничная), а к концу XVII века, когда здесь поселились французские гугеноты, — Валь-дю-Шаррон, или Вагенмакерсваллей, «Долина каретников». После официального основания города в 1840 году его назвали Веллингтоном в честь герцога Веллингтона, победителя Наполеона при Ватерлоо, — по предложению сэра Джорджа Нейпира.",
+   "src": [
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "title": "Дорога через горы",
+   "text": "Городок стоит у подножия одного из старейших горных перевалов Южной Африки — Бейнсклоф, который построил мастер-дорожник Эндрю Геддес Бейн. Бейн в 1845 году был назначен инженерным инспектором Дорожного совета колонии, в 1848-м начал перевал Мишелс, а в 1853 году завершил Бейнсклоф близ Веллингтона. Он был первым, кто попытался проложить дорогу через горы Лимьет вглубь страны, и за это благодарные колонисты поднесли ему столовое серебро и канделябр.",
+   "src": [
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "title": "Встреча с Гончаровым",
+   "text": "В 1853 году Бейн встретился с русским писателем И. А. Гончаровым, который совершал плавание в Японию на фрегате «Паллада».",
+   "src": [
+    5
+   ]
+  },
+  {
+   "title": "Власть",
+   "text": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1840",
+   "text": "Официальное основание города, названного Веллингтоном",
+   "src": [
+    2,
+    7
+   ]
+  },
+  {
+   "date": "1845",
+   "text": "Бейн назначен инженерным инспектором Дорожного совета",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1853",
+   "text": "Закончен перевал Бейнсклоф; Бейн встречается с Гончаровым",
+   "src": [
+    4,
+    5
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Местность называли Валь-дю-Шаррон, или Вагенмакерсваллей (Долина каретников), с конца XVII века, когда здесь поселились французские гугеноты.",
+   "source_url": "https://en.wikipedia.org/wiki/Wellington,_South_Africa",
+   "source_title": "Wellington, South Africa — Википедия (en)",
+   "quote": "the area became known as Val du Charron or Wagenmakersvallei (Valley of the Wagonmaker) toward the end of the seventeenth century when the French Huguenots settled there."
+  },
+  {
+   "n": 2,
+   "text_ru": "После официального основания города в 1840 году его назвали Веллингтоном в честь герцога Веллингтона.",
+   "source_url": "https://en.wikipedia.org/wiki/Wellington,_South_Africa",
+   "source_title": "Wellington, South Africa — Википедия (en)",
+   "quote": "After the formal establishment of the town in 1840, the name was changed to Wellington in honour of the Arthur Wellesley, 1st Duke of Wellington"
+  },
+  {
+   "n": 3,
+   "text_ru": "Городок стоит у подножия одного из старейших перевалов Южной Африки — Бейнсклофа, построенного Эндрю Геддесом Бейном.",
+   "source_url": "https://en.wikipedia.org/wiki/Wellington,_Western_Cape",
+   "source_title": "Wellington, Western Cape — Википедия (en)",
+   "quote": "The town is at the base of one of the oldest mountain passes in South Africa, Bain's Kloof Pass, built by master road-builder Andrew Geddes Bain."
+  },
+  {
+   "n": 4,
+   "text_ru": "Бейн закончил Бейнсклоф близ Веллингтона в 1853 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Andrew_Geddes_Bain",
+   "source_title": "Andrew Geddes Bain — Википедия (en)",
+   "quote": "Appointed Engineering Inspector by the Cape Roads Board in 1845 he began construction at Michell's Pass near Ceres in 1848, subsequently followed on completion by Bain's Kloof Pass near Wellington in 1853."
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1853 году Бейн встретился с Гончаровым, плывшим в Японию на «Палладе».",
+   "source_url": "https://en.wikipedia.org/wiki/Andrew_Geddes_Bain",
+   "source_title": "Andrew Geddes Bain — Википедия (en)",
+   "quote": "During 1853 he met with Russian novelist I. A. Goncharov, while the latter was conducting a journey to Japan on frigate Pallada."
+  },
+  {
+   "n": 6,
+   "text_ru": "Бейн первым пытался проложить дорогу через горы Лимьет; колонисты подарили ему серебро и канделябр.",
+   "source_url": "https://en.wikipedia.org/wiki/Andrew_Geddes_Bain",
+   "source_title": "Andrew Geddes Bain — Википедия (en)",
+   "quote": "He was the first man to attempt to build a road across the Limiet Mountains into the interior for which feat he was presented with table silver and a candelabrum by grateful colonists."
+  },
+  {
+   "n": 7,
+   "text_ru": "Название «Веллингтон» — в честь герцога, по предложению сэра Джорджа Нейпира.",
+   "source_url": "https://en.wikipedia.org/wiki/Wellington,_Western_Cape",
+   "source_title": "Wellington, Western Cape — Википедия (en)",
+   "quote": "After the formal establishment of the town in 1840, the name was changed to Wellington in honour of the Arthur Wellesley, 1st Duke of Wellington, renowned soldier and conqueror of Napoleon at the Battle of Waterloo, as suggested by Sir George Napier."
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+   "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
+   "source_title": "George Cathcart — Википедия (en)",
+   "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Веллингтон_(ЮАР)",
+ "status": "proposal",
+ "why": "Население, дома, гостиницы и цены Веллингтона 1853 года в источниках не найдены. Гончаров, по самой книге, видел местность на пути в глубь колонии; прямой связи между его осмотром города и перевалом в источниках нет — только факт встречи с Бейном в 1853 году."
+}

@@ -1,0 +1,158 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "leipzig",
+ "year": 1789,
+ "lead": "Лейпциг 1789 года — торговый и университетский город Саксонии, где ярмарка и книжная торговля соединялись с музыкой и учёностью. Здесь работали Гевандхауз (с 1781 года) и художественная академия (с 1764 года), а четыре года назад в соседнем Голисе Шиллер дописывал оду «К радости».",
+ "sections": [
+  {
+   "title": "Ярмарочный город",
+   "src": [
+    1,
+    2,
+    3,
+    10
+   ],
+   "text": "Со времён императора Максимилиана I Лейпциг — имперский ярмарочный город: в 1497 году он получил это звание, а через десять лет право складочного места было распространено на 115 километров вокруг, так что в этом радиусе не разрешалось проводить других ярмарок. Это сделало Лейпциг ярмарочным городом европейского ранга и важнейшим немецким торговым пунктом для обмена товарами между Восточной и Западной Европой. Процветало состоятельное лейпцигское купеческое бюргерство; с 1701 года на улицах по вечерам зажигали около 700 масляных фонарей."
+  },
+  {
+   "title": "Война и университет",
+   "src": [
+    4,
+    5,
+    6
+   ],
+   "text": "В Семилетнюю войну, с 1756 по 1763 год, Лейпциг был занят пруссаками. Университет, «Alma Mater Lipsiensis», основан ещё в 1409 году и входит в тройку старейших в Германии. В 1764 году основали рисовальную, живописную и архитектурную академию — предшественницу нынешней Высшей школы графики и книжного искусства."
+  },
+  {
+   "title": "Музыка и поэзия",
+   "src": [
+    7,
+    8,
+    9
+   ],
+   "text": "В 1781 году основан оркестр Гевандхауза — старейший бюргерский концертный оркестр Германии. Самым известным кантором церкви Св. Фомы был Иоганн Себастьян Бах (1723–1750). В 1785 году Шиллер провёл несколько месяцев в Лейпциге и в Голисе, тогда ещё лежавшем за городской чертой."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Радиус складочного права",
+   "value": "115 км (с 1507)",
+   "src": [
+    2
+   ]
+  },
+  {
+   "label": "Уличные фонари",
+   "value": "около 700 масляных (с 1701)",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1756–1763",
+   "text": "Лейпциг занят Пруссией",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1764",
+   "text": "Основана Академия рисунка, живописи и архитектуры",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1781",
+   "text": "Основан оркестр Гевандхауза",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1785",
+   "text": "Шиллер живёт в Лейпциге и Голисе, пишет «К радости»",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Лейпциг получил статус имперского ярмарочного города в 1497 году, а складочное право в радиусе 115 км — десятью годами позже; он стал ярмарочным городом европейского ранга.",
+   "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+   "source_title": "Википедия (de): Leipzig",
+   "quote": "Nach Erhebung zur Reichsmessestadt 1497 und Ausdehnung des Stapelrechts auf einen Umkreis von 115 Kilometern zehn Jahre später durch den späteren Kaiser Maximilian I. wurde Leipzig zu einer Messestadt von europäischem Rang."
+  },
+  {
+   "n": 2,
+   "text_ru": "Лейпциг стал важнейшим немецким торговым пунктом для обмена товарами между Востоком и Западом Европы.",
+   "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+   "source_title": "Википедия (de): Leipzig",
+   "quote": "Für den Güteraustausch zwischen Ost- und Westeuropa entwickelte es sich zum wichtigsten deutschen Handelsplatz."
+  },
+  {
+   "n": 3,
+   "text_ru": "С 1701 года в Лейпциге было уличное освещение: около 700 масляных фонарей.",
+   "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+   "source_title": "Википедия (de): Leipzig",
+   "quote": "1701 wurde in Leipzig eine Straßenbeleuchtung eingeführt. Die etwa 700 Laternen, nach Amsterdamer Vorbild gefertigt und mit Öl betrieben, wurden erstmals am Abend des 24. Dezember 1701 angezündet."
+  },
+  {
+   "n": 4,
+   "text_ru": "В Семилетнюю войну, 1756–1763, Лейпциг был занят Пруссией.",
+   "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+   "source_title": "Википедия (de): Leipzig",
+   "quote": "Während des Siebenjährigen Krieges war Leipzig von 1756 bis 1763 durch Preußen besetzt."
+  },
+  {
+   "n": 5,
+   "text_ru": "Университет Лейпцига основан в 1409 году и входит в тройку старейших в Германии.",
+   "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+   "source_title": "Википедия (de): Leipzig",
+   "quote": "Am 2. Dezember 1409 wurde die Universität Leipzig als „Alma Mater Lipsiensis“ gegründet und gehört damit zu den drei ältesten Universitäten in Deutschland."
+  },
+  {
+   "n": 6,
+   "text_ru": "Академия рисунка, живописи и архитектуры основана в 1764 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+   "source_title": "Википедия (de): Leipzig",
+   "quote": "Die Hochschule für Grafik und Buchkunst Leipzig (HGB) wurde bereits 1764 als Zeichnungs-, Mahlerey- und Architecturakademie gegründet."
+  },
+  {
+   "n": 7,
+   "text_ru": "Оркестр Гевандхауза основан в 1781 году как старейший бюргерский концертный оркестр Германии.",
+   "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+   "source_title": "Википедия (de): Leipzig",
+   "quote": "Als ältestes bürgerliches Konzertorchester Deutschlands wurde es 1781 gegründet."
+  },
+  {
+   "n": 8,
+   "text_ru": "Самым известным кантором церкви Св. Фомы был Бах (1723–1750).",
+   "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+   "source_title": "Википедия (de): Leipzig",
+   "quote": "Der bekannteste Thomaskantor war der Leipziger Musikdirektor Johann Sebastian Bach, der diese Stellung von 1723 bis zu seinem Tod 1750 innehatte."
+  },
+  {
+   "n": 9,
+   "text_ru": "Шиллер провёл несколько месяцев 1785 года в Лейпциге и Голисе.",
+   "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+   "source_title": "Википедия (de): Leipzig",
+   "quote": "Friedrich Schiller verbrachte 1785 einige Monate in Leipzig beziehungsweise im damals noch außerhalb der Stadtgrenzen gelegenen Gohlis."
+  },
+  {
+   "n": 10,
+   "text_ru": "Лейпциг как торговый город выигрывал от богатого купеческого бюргерства.",
+   "source_url": "https://de.wikipedia.org/wiki/Leipzig",
+   "source_title": "Википедия (de): Leipzig",
+   "quote": "Als immer bedeutendere Handels- und Messestadt profitierte Leipzig dabei vom wohlhabenden Leipziger Handelsbürgertum."
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/Leipzig",
+ "status": "proposal",
+ "why": "Население Лейпцига на 1789 год в статье не найдено; нет сведений для путешественника (гостиницы, почта, цены). Про Гевандхауз в источнике сказано «es» — отнесено к оркестру по контексту, проверить. Формулировка «важнейший немецкий торговый пункт» относится к ярмарочной эпохе вообще, не к 1789 году."
+}

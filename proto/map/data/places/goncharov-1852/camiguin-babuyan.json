@@ -1,0 +1,120 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "camiguin-babuyan",
+ "year": 1854,
+ "lead": "Камигуин в 1854 году — безлюдный для путешественника вулканический остров в группе Бабуян, в Лусонском проливе между Лусоном и Тайванем. Формально он принадлежит испанским Филиппинам, но испанская власть здесь, по историкам, держалась лишь урывками; фрегат стоит у острова, вынужденный укрыться от шторма.",
+ "sections": [
+  {
+   "title": "Остров и архипелаг",
+   "text": "Бабуянские острова лежат в Лусонском проливе к северу от Лусона и к югу от Тайваня: пять крупных островов — Бабуян, Калаян, Далупири, Фуга и Камигуин — и множество мелких. Всего в архипелаге двадцать четыре вулканическо-коралловых острова общей площадью около 590 квадратных километров. Камигуин тянется примерно на 22 километра. На его юго-западной оконечности стоит лесистый вулкан высотой 712 метров, один из действующих вулканов Филиппин.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Власть",
+   "text": "Формально Калаян, а с ним и соседние острова испанцы начали завоёвывать с 1619 года, но из-за удалённости присутствие их властей оставалось лишь эпизодическим. Сегодня весь архипелаг входит в провинцию Кагаян. Это объясняет, почему для русских моряков остров выглядел безлюдным: заметной испанской администрации здесь не было.",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "О вулкане известно, что до 1857 года на его счету было лишь одно извержение; около 1857 года зафиксировано новое — фреатическое, возможно частично подводное. Это случилось через три года после захода «Паллады». В книге вулкан назван «потухшим», и до тех пор он действительно не подавал признаков жизни.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Высота вулкана",
+   "value": "712 м",
+   "src": [
+    3
+   ]
+  },
+  {
+   "label": "Островов в архипелаге",
+   "value": "24",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1619",
+   "text": "Испания начинает завоевание Калаяна.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1857",
+   "text": "Зафиксировано извержение вулкана Камигуин.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Бабуянские острова — архипелаг в Лусонском проливе к северу от Лусона и к югу от Тайваня; пять крупных островов, среди них Камигуин.",
+   "source_url": "https://en.wikipedia.org/wiki/Babuyan_Islands",
+   "source_title": "Babuyan Islands — Wikipedia",
+   "quote": "The archipelago consists of five major islands and their surrounding smaller islands."
+  },
+  {
+   "n": 2,
+   "text_ru": "В архипелаге 24 вулканическо-коралловых острова общей площадью около 590 км².",
+   "source_url": "https://en.wikipedia.org/wiki/Babuyan_Islands",
+   "source_title": "Babuyan Islands — Wikipedia",
+   "quote": "The archipelago, comprising 24 volcanic-coralline islands, has a total area of about 590 km2 (230 sq mi)."
+  },
+  {
+   "n": 3,
+   "text_ru": "Вулкан Камигуин-де-Бабуянес высотой 712 м — на юго-западной оконечности острова длиной 22 км.",
+   "source_url": "https://en.wikipedia.org/wiki/Camiguin_de_Babuyanes",
+   "source_title": "Camiguin de Babuyanes — Wikipedia",
+   "quote": "The well-forested mountain has an elevation of 712 metres (2,336 ft) asl, and a base diameter of 3,200 metres (10,500 ft)."
+  },
+  {
+   "n": 4,
+   "text_ru": "Испанское завоевание Калаяна начато в 1619 году, но присутствие было лишь эпизодическим из-за удалённости.",
+   "source_url": "https://en.wikipedia.org/wiki/Calayan,_Cagayan",
+   "source_title": "Calayan, Cagayan — Wikipedia",
+   "quote": "While Calayan was officially conquered by the Spanish starting in 1619, authorities were only able to maintain a sporadic presence in the area due to its isolated location."
+  },
+  {
+   "n": 5,
+   "text_ru": "Весь архипелаг входит в провинцию Кагаян.",
+   "source_url": "https://en.wikipedia.org/wiki/Babuyan_Islands",
+   "source_title": "Babuyan Islands — Wikipedia",
+   "quote": "The whole archipelago is administered under the province of Cagayan"
+  },
+  {
+   "n": 6,
+   "text_ru": "До 1857 года вулкан извергался лишь один раз; извержение около 1857 года было фреатическим.",
+   "source_url": "https://en.wikipedia.org/wiki/Camiguin_de_Babuyanes",
+   "source_title": "Camiguin de Babuyanes — Wikipedia",
+   "quote": "An eruption was recorded around 1857. It was reported as phreatic and possibly partly submarine."
+  },
+  {
+   "n": 7,
+   "text_ru": "Население острова Камигуин — 5 231 человек в 2020 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Camiguin_de_Babuyanes",
+   "source_title": "Camiguin de Babuyanes — Wikipedia",
+   "quote": "The island has a population of 5,231 people in 2020."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Camiguin_de_Babuyanes",
+ "status": "proposal",
+ "why": "Данных именно о 1854 годе нет вовсе: страница построена на общей истории архипелага и вулкана. Фразы «выглядел безлюдным» и про фрегат, укрывшийся от шторма, — вывод по цитатам книги, не из источников; «в книге вулкан назван потухшим» — по цитате Гончарова из задания. Население 2020 года в тексте не используется."
+}

@@ -1,0 +1,201 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "geneva",
+ "year": 1789,
+ "lead": "Женева 1789 года — независимая городская республика примерно с двадцатью семью тысячами жителей, центр часового дела и книгопечатания. Политические права принадлежали меньшинству, а восстание 1782 года подавили чужие войска. В январе 1789 года правительство подняло цену хлеба, а к концу 1792 года старый порядок рухнет.",
+ "sections": [
+  {
+   "title": "Республика и её порядки",
+   "text": "С 1534 по 1798 год Женева была независимой республикой — центром торговли, финансов, часового дела и книгоиздания. После договоров 1749 и 1754 годов с Францией и Савойей она стала хозяйкой своей сельской округи, хотя та оставалась анклавом среди чужих владений. Политические и гражданские права принадлежали меньшинству — 27 процентам в 1781 году; остальные имели лишь некоторые гражданские права.",
+   "src": [
+    2,
+    13,
+    8
+   ]
+  },
+  {
+   "title": "Чем жили",
+   "text": "XVIII век был временем большого процветания: город стал научным центром, а книгопечатание пользовалось относительно большой свободой. К 1790 году население достигло 27 тысяч человек. Часовое дело и смежные ремёсла, «Фабрика», занимали 32 процента работающих — это сеть мелких мастерских на верхних этажах домов.",
+   "src": [
+    6,
+    1,
+    3
+   ]
+  },
+  {
+   "title": "Борьба за права",
+   "text": "В 1762 году Малый совет приговорил к сожжению перед ратушей две книги Руссо — «Эмиль» и «Об общественном договоре». В феврале 1781 года горожане, граждане и натифы заняли город силой, но в апреле 1782 года аристократия призвала на помощь Людовика XVI: французская, сардинская и бернская армии осадили Женеву, и она капитулировала 2 июля.",
+   "src": [
+    9,
+    11,
+    4
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "Конец высокой конъюнктуры в 1785–1789 годах ударил по населению ростом цен. 26 января 1789 года правительство повысило цену хлеба после плохого урожая. В декабре 1792 года движение свергло правительство Старого порядка и объявило политическое равенство всех групп населения.",
+   "src": [
+    10,
+    5,
+    12
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "27 000 (1790)",
+   "src": [
+    1
+   ]
+  },
+  {
+   "label": "Занятых в часовом деле и смежных ремёслах",
+   "value": "32 %",
+   "src": [
+    3
+   ]
+  },
+  {
+   "label": "С политическими правами",
+   "value": "27 % (1781)",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1762",
+   "text": "Книги Руссо приговорены к сожжению",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "февраль 1781",
+   "text": "Горожане занимают город",
+   "src": [
+    11
+   ]
+  },
+  {
+   "date": "2 июля 1782",
+   "text": "Женева капитулирует перед тремя армиями",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "26 января 1789",
+   "text": "Правительство повышает цену хлеба",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "28 декабря 1792",
+   "text": "Свержение правительства Старого порядка",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "К 1790 году население Женевы достигло 27 000 человек.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Genève",
+   "source_title": "Histoire de Genève — Wikipédia (fr)",
+   "quote": "pour atteindre 27 000 habitants en 1790"
+  },
+  {
+   "n": 2,
+   "text_ru": "С 1534 по 1798 год Женева была независимой республикой — центром торговли, финансов, часового дела и книгоиздания.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Geneva",
+   "source_title": "Republic of Geneva — Wikipedia (en)",
+   "quote": "From its declaration of independence in 1534 until its annexation by revolutionary France in 1798, Geneva evolved into a prosperous hub of trade, finance, watchmaking, and publishing"
+  },
+  {
+   "n": 3,
+   "text_ru": "В экономике преобладало часовое дело со смежными ремёслами («Фабрика») — 32 % занятых.",
+   "source_url": "https://fr.wikipedia.org/wiki/Genève",
+   "source_title": "Genève — Wikipédia (fr)",
+   "quote": "L'économie genevoise est alors dominée — 32 % des actifs — par le secteur de l'horlogerie et ses métiers annexes regroupés sous le nom de « Fabrique »"
+  },
+  {
+   "n": 4,
+   "text_ru": "Революцию 1782 года подавили французские, сардинские и бернские войска: город сдался 2 июля 1782 года.",
+   "source_url": "https://fr.wikipedia.org/wiki/Genève",
+   "source_title": "Genève — Wikipédia (fr)",
+   "quote": "trois armées coalisées — française, sarde et bernoise — assiègent Genève qui capitule le 2 juillet 1782"
+  },
+  {
+   "n": 5,
+   "text_ru": "26 января 1789 года женевское правительство повысило цену на хлеб.",
+   "source_url": "https://fr.wikipedia.org/wiki/Genève",
+   "source_title": "Genève — Wikipédia (fr)",
+   "quote": "Le 26 janvier 1789, le gouvernement genevois augmente le prix du pain"
+  },
+  {
+   "n": 6,
+   "text_ru": "XVIII век — время процветания: Женева стала научным центром, а типографии пользовались значительной свободой.",
+   "source_url": "https://fr.wikipedia.org/wiki/Genève",
+   "source_title": "Wikipedia (fr): Genève",
+   "quote": "Le XVIIIe siècle est un siècle de grande prospérité et la ville devient un centre scientifique où l'imprimerie bénéficie d'une assez grande liberté."
+  },
+  {
+   "n": 7,
+   "text_ru": "8 апреля 1782 года власть патрициата была свергнута и революционеры объявили эдикт.",
+   "source_url": "https://fr.wikipedia.org/wiki/Genève",
+   "source_title": "Wikipedia (fr): Genève",
+   "quote": "Le 8 avril 1782, le pouvoir patricien est renversé et les révolutionnaires proclament l'édit"
+  },
+  {
+   "n": 8,
+   "text_ru": "Обладатели политических и гражданских прав оставались меньшинством — 27 % в 1781 году.",
+   "source_url": "https://fr.wikipedia.org/wiki/Genève",
+   "source_title": "Wikipedia (fr): Genève",
+   "quote": "qui restent minoritaires (27 % en 1781)"
+  },
+  {
+   "n": 9,
+   "text_ru": "В 1762 году Малый совет приговорил к сожжению перед ратушей две книги Руссо.",
+   "source_url": "https://fr.wikipedia.org/wiki/Genève",
+   "source_title": "Wikipedia (fr): Genève",
+   "quote": "le Petit Conseil condamne en 1762 deux ouvrages de Rousseau — Émile ou De l'éducation et Du contrat social — à être brûlés devant l'hôtel de ville"
+  },
+  {
+   "n": 10,
+   "text_ru": "Конец высокой конъюнктуры в 1785–1789 годах ударил по населению.",
+   "source_url": "https://fr.wikipedia.org/wiki/Genève",
+   "source_title": "Wikipedia (fr): Genève",
+   "quote": "La fin de la haute conjoncture économique entre 1785 et 1789, conséquence de la crise générale qui marque la période précédant la Révolution française, frappe la population"
+  },
+  {
+   "n": 11,
+   "text_ru": "В феврале 1781 года буржуа, граждане и натифы заняли город.",
+   "source_url": "https://fr.wikipedia.org/wiki/Genève",
+   "source_title": "Wikipedia (fr): Genève",
+   "quote": "Les bourgeois, les citoyens et les natifs finissent donc par occuper la ville en février 1781"
+  },
+  {
+   "n": 12,
+   "text_ru": "28 декабря 1792 года движение свергло правительство Старого порядка и провозгласило политическое равенство.",
+   "source_url": "https://fr.wikipedia.org/wiki/Genève",
+   "source_title": "Wikipedia (fr): Genève",
+   "quote": "un mouvement qui abat le gouvernement de l'Ancien Régime le 28 décembre et proclame l'égalité politique de toutes les catégories de la population"
+  },
+  {
+   "n": 13,
+   "text_ru": "После договоров 1749 и 1754 годов с Францией и Савойей Женева стала хозяйкой сельской территории.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Genève",
+   "source_title": "Wikipedia (fr): Histoire de Genève",
+   "quote": "Après les traités de 1749 et 1754 signés avec la France et la Savoie (devenue royaume de Sardaigne), Genève devient maîtresse de son territoire rural"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Женева",
+ "status": "proposal",
+ "why": "Нет сведений о гостиницах, почте и ценах (кроме хлеба). Население — на 1790 год."
+}

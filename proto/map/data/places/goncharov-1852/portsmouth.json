@@ -1,0 +1,171 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "portsmouth",
+ "year": 1852,
+ "lead": "Портсмут 1852 года — главный военный порт Британии: город-крепость на острове Портси, верфь, превращавшаяся в фабрику паровых кораблей, и железная дорога, пришедшая пять лет назад. Здесь «Паллада» в конце 1852 года готовилась в дальнее плавание.",
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Большая часть Портсмута лежит на острове Портси в проливе Солент, поэтому это единственный английский город, не стоящий главным образом на материке. К началу XIX века он был самым укреплённым городом мира и считался «величайшим военным портом мира». К 1859 году вокруг него построили кольцо сухопутных и морских фортов Пальмерстона — на случай вторжения с континента.",
+   "src": [
+    11,
+    1,
+    7
+   ]
+  },
+  {
+   "title": "Верфь и паровой флот",
+   "text": "Верфь переживала перестройку под пар: в 1843 году начали отвоёвывать землю у моря, чтобы устроить новый бассейн с большой фабрикой паровых машин. В 1852 году рядом с паровой фабрикой открыли Большую паровую кузницу с двумя паровыми молотами Несмита. К 1860 году деревянные военные корабли стали почти устаревшими; в 1860 году на воду спустили «Уорриор» — первый океанский броненосец. Ещё раньше верфь знала первую в мире конвейерную линию — Блок-Миллс, делавшую блоки для флота.",
+   "src": [
+    5,
+    3,
+    9,
+    8,
+    10
+   ]
+  },
+  {
+   "title": "Жизнь города",
+   "text": "Первая железная дорога пришла в Портсмут в 1847 году, а прямая линия до Лондона — только в 1859-м. В 1850 году начала выходить газета «Портсмут таймс энд нейвал газетт».",
+   "src": [
+    2,
+    6
+   ]
+  },
+  {
+   "title": "Власть",
+   "text": "Королевой была Виктория, правившая с 20 июня 1837 года до смерти в 1901 году.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1843",
+   "text": "Начато расширение верфи под паровую фабрику",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1847",
+   "text": "Железная дорога в Портсмут",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1850",
+   "text": "Начала выходить «Портсмут таймс»",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1852",
+   "text": "Открыта Большая паровая кузница",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1859",
+   "text": "Кольцо фортов Пальмерстона закончено",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1860",
+   "text": "Спущен броненосец «Уорриор»",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "К началу XIX века Портсмут был самым укреплённым городом мира и считался «величайшим военным портом мира».",
+   "source_url": "https://en.wikipedia.org/wiki/Portsmouth",
+   "source_title": "Portsmouth — Википедия (en)",
+   "quote": "By the early-19th century, Portsmouth was the most heavily fortified city in the world, and was considered \"the world's greatest naval port\" at the height of the British Empire throughout Pax Britannica."
+  },
+  {
+   "n": 2,
+   "text_ru": "Первую железную дорогу Портсмут получил в 1847 году, прямую линию до Лондона — в 1859-м.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Portsmouth",
+   "source_title": "History of Portsmouth — Википедия (en)",
+   "quote": "Portsmouth gained its first railway link in 1847, with a direct route to London arriving in 1859."
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1852 году на верфи рядом с паровой фабрикой открылась большая паровая кузница.",
+   "source_url": "https://en.wikipedia.org/wiki/HMNB_Portsmouth",
+   "source_title": "HMNB Portsmouth — Википедия (en)",
+   "quote": "in 1852 the Great Steam Smithery was opened alongside the Steam Factory"
+  },
+  {
+   "n": 4,
+   "text_ru": "Виктория была королевой Соединённого королевства с 20 июня 1837 года до смерти в 1901 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Queen_Victoria",
+   "source_title": "Queen Victoria — Википедия (en)",
+   "quote": "was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901."
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1843 году начали расширять верфь: новый бассейн с фабрикой паровых машин.",
+   "source_url": "https://en.wikipedia.org/wiki/HMNB_Portsmouth",
+   "source_title": "HMNB Portsmouth — Википедия (en)",
+   "quote": "Therefore, in 1843, work began in Portsmouth on further reclamation of land to the north of the then Dockyard to create a new 7-acre basin (known today as No 2 Basin) with a sizeable factory alongside for manufacturing marine steam engines."
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1850 году начала выходить газета «Портсмут таймс».",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Portsmouth",
+   "source_title": "History of Portsmouth — Википедия (en)",
+   "quote": "In 1850, the Portsmouth Times and Naval Gazette (often known simply as the Portsmouth Times) began publication."
+  },
+  {
+   "n": 7,
+   "text_ru": "К 1859 году вокруг Портсмута построено кольцо фортов Пальмерстона.",
+   "source_url": "https://en.wikipedia.org/wiki/Portsmouth",
+   "source_title": "Portsmouth — Википедия (en)",
+   "quote": "By 1859, a ring of defensive land and sea forts, known as the Palmerston Forts, had been built around Portsmouth in anticipation of an invasion from continental Europe."
+  },
+  {
+   "n": 8,
+   "text_ru": "«Уорриор» — первый океанский броненосец, построен в 1860 году.",
+   "source_url": "https://en.wikipedia.org/wiki/HMNB_Portsmouth",
+   "source_title": "HMNB Portsmouth — Википедия (en)",
+   "quote": "HMS Warrior (1860), the first ocean-going Ironclad (built at Blackwall on the River Thames in 1860 and now moored alongside the dockyard)."
+  },
+  {
+   "n": 9,
+   "text_ru": "К 1860 году деревянные военные корабли почти устарели.",
+   "source_url": "https://en.wikipedia.org/wiki/HMNB_Portsmouth",
+   "source_title": "HMNB Portsmouth — Википедия (en)",
+   "quote": "By 1860 wooden warships, vulnerable as they were to modern armaments, had been rendered largely obsolescent."
+  },
+  {
+   "n": 10,
+   "text_ru": "Первая в мире конвейерная линия — на Блок-Миллс, где делали блоки для флота.",
+   "source_url": "https://en.wikipedia.org/wiki/Portsmouth",
+   "source_title": "Portsmouth — Википедия (en)",
+   "quote": "The world's first mass production line was established at the naval base's Block Mills which produced pulley blocks for the Royal Navy."
+  },
+  {
+   "n": 11,
+   "text_ru": "Большая часть города лежит на острове Портси — единственный английский город не на материке.",
+   "source_url": "https://en.wikipedia.org/wiki/Portsmouth",
+   "source_title": "Portsmouth — Википедия (en)",
+   "quote": "Most of Portsmouth is located on Portsea Island off the south coast of England in the Solent, making Portsmouth the only city in England not located primarily on the mainland."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Портсмут",
+ "status": "proposal",
+ "why": "Население 1851 года (72 096) есть только в таблице, в тексте страницы не нашлось — не использовано. «Уорриор» и форты — позже визита (+8 и +7 лет, в пределах 15). Гостиниц, цен, порядка захода иностранных судов в источниках нет — раздел «Путешественнику» не составлен, хотя цитата Гончарова о дешёвой еде оставляет вопрос."
+}

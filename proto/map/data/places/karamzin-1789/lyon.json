@@ -1,0 +1,211 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "lyon",
+ "year": 1790,
+ "lead": "Лион 1790 года — крупный торговый и промышленный город, около 150 тысяч жителей, столица шёлка. Город тесен: в доме жили в среднем десять человек, а год за годом повторялись бунты ткачей. С января 1790 года Лион — главный город нового департамента Рона и Луара.",
+ "sections": [
+  {
+   "title": "Шёлк и город",
+   "text": "Главным богатством Лиона при абсолютной монархии была обработка шёлка. В XVIII веке город кипел изобретениями, направленными на повышение эффективности шёлковой промышленности — «Фабрики». Население достигало около 150 тысяч человек в 1788 году, а жилья не хватало: среднее число жителей в одном доме выросло с 2,2 в 1597 году до 10 в 1780-м. Зодчий Перраш в 1770-е годы задумал оздоровить юг квартала Эне, засыпав протоки и удлинив стрелку между Роной и Соной.",
+   "src": [
+    1,
+    6,
+    2,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Просвещение и перемены",
+   "text": "В 1765 году Лиону посвятили длинную хвалебную статью в «Энциклопедии» Дидро и Д'Аламбера. В 1783 году здесь испытали два крупных изобретения — пароход и монгольфьер. В 1780-е годы в городе вновь поселилась еврейская община.",
+   "src": [
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "title": "Волнения и революция",
+   "text": "Ткачи были недовольны: «восстание двух су» 7 августа 1786 года было сурово подавлено уже 10 августа. 1788 год был очень плохим по урожаю, цены росли и напряжение усиливалось. 29 июня 1789 года толпа напала на заставы, где собирали городские пошлины. Декретом от 13 января 1790 года Лион стал главным городом департамента Рона и Луара, а 7 февраля 1790 года ополчение буржуазных добровольцев сменила национальная гвардия. 9 сентября 1792 года агитаторы подняли толпу и убили около двенадцати человек.",
+   "src": [
+    7,
+    12,
+    4,
+    3,
+    5,
+    14
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "около 150 000 (1788)",
+   "src": [
+    2
+   ]
+  },
+  {
+   "label": "Жителей в одном доме",
+   "value": "около 10 (1780)",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1765",
+   "text": "Статья о Лионе в «Энциклопедии»",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "7 августа 1786",
+   "text": "Восстание двух су",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1788",
+   "text": "Плохой урожай, рост цен",
+   "src": [
+    12
+   ]
+  },
+  {
+   "date": "29 июня 1789",
+   "text": "Нападение толпы на заставы",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "13 января 1790",
+   "text": "Лион — центр департамента Рона и Луара",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "7 февраля 1790",
+   "text": "Национальная гвардия сменяет ополчение",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "9 сентября 1792",
+   "text": "«Лионские сентябрьские расправы»",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "При абсолютной монархии главным богатством Лиона была обработка шёлка.",
+   "source_url": "https://fr.wikipedia.org/wiki/Lyon",
+   "source_title": "Lyon — Wikipédia (fr)",
+   "quote": "Durant la monarchie absolue, Lyon reste une cité française moyenne, dont la principale richesse est le travail de la soie."
+  },
+  {
+   "n": 2,
+   "text_ru": "Население около 150 000 человек в 1788 году (к 1800 году упало до 100 000).",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+   "source_title": "Histoire de Lyon — Wikipédia (fr)",
+   "quote": "passant d'environ 150 000 à 100 000 entre 1788 et 1800"
+  },
+  {
+   "n": 3,
+   "text_ru": "Декретом от 13 января 1790 года Лион стал главным городом департамента Рона и Луара.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+   "source_title": "Histoire de Lyon — Wikipédia (fr)",
+   "quote": "par décret du 13 janvier 1790, fait de Lyon le chef-lieu du département de Rhône-et-Loire"
+  },
+  {
+   "n": 4,
+   "text_ru": "29 июня 1789 года толпа напала на заставы, где собирали городские пошлины.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+   "source_title": "Histoire de Lyon — Wikipédia (fr)",
+   "quote": "Le 29 juin 1789, à l'annonce de la fusion des trois ordres, une émeute prend d'assauts les octrois"
+  },
+  {
+   "n": 5,
+   "text_ru": "7 февраля 1790 года ополчение из буржуазных добровольцев было свергнуто и заменено национальной гвардией.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+   "source_title": "Histoire de Lyon — Wikipédia (fr)",
+   "quote": "le 7 février 1790, les milices de volontaires issues de la bourgeoisie, qui sont remplacées par la garde nationale"
+  },
+  {
+   "n": 6,
+   "text_ru": "В XVIII веке Лион полон изобретений, повышающих эффективность шёлковой промышленности — «Фабрики».",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+   "source_title": "Wikipedia (fr): Histoire de Lyon",
+   "quote": "Lyon est au XVIIIe siècle une ville foisonnante d'inventions destinées à améliorer l'efficacité de l'industrie de la soie, la Fabrique."
+  },
+  {
+   "n": 7,
+   "text_ru": "Восстание двух су 7 августа 1786 года было сурово подавлено уже 10 августа решением консулата.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+   "source_title": "Wikipedia (fr): Histoire de Lyon",
+   "quote": "la révolte des deux sous du 7 août 1786 est vigoureusement réprimée dès le 10 août par décision du consulat"
+  },
+  {
+   "n": 8,
+   "text_ru": "Среднее число жителей в одном доме выросло с 2,2 в 1597 году до 10 в 1780-м.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+   "source_title": "Wikipedia (fr): Histoire de Lyon",
+   "quote": "passe de 2,2 en 1597 à 10 en 1780"
+  },
+  {
+   "n": 9,
+   "text_ru": "В 1770-е годы Антуан Мишель Перраш задумал оздоровить юг Эне, засыпав протоки и удлинив стрелку.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+   "source_title": "Wikipedia (fr): Histoire de Lyon",
+   "quote": "Dans les années 1770, Antoine Michel Perrache met au point et lance le projet de rendre salubre le sud d'Ainay, en comblant les chenaux pour allonger la presqu'île."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1765 году «Энциклопедия» Дидро и Д'Аламбера посвятила Лиону длинную хвалебную статью.",
+   "source_url": "https://fr.wikipedia.org/wiki/Lyon",
+   "source_title": "Wikipedia (fr): Lyon",
+   "quote": "En 1765, Lyon fait l'objet d'un article long et élogieux dans l'Encyclopédie de Diderot et d'Alembert"
+  },
+  {
+   "n": 11,
+   "text_ru": "В 1783 году в Лионе испытали два крупных изобретения — пароход и монгольфьер.",
+   "source_url": "https://fr.wikipedia.org/wiki/Lyon",
+   "source_title": "Wikipedia (fr): Lyon",
+   "quote": "Le XVIIIe siècle lyonnais est marqué par deux inventions majeures qui furent testées chacune en 1783 : le bateau à vapeur et la montgolfière."
+  },
+  {
+   "n": 12,
+   "text_ru": "Очень плохой урожай 1788 года поднял цены и усилил напряжение.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+   "source_title": "Wikipedia (fr): Histoire de Lyon",
+   "quote": "une très mauvaise année agricole en 1788, faisant grimper les prix et exacerbant les tensions"
+  },
+  {
+   "n": 13,
+   "text_ru": "В 1780-е годы в городе вновь поселилась еврейская община.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+   "source_title": "Wikipedia (fr): Histoire de Lyon",
+   "quote": "une communauté juive se réinstalle en ville lors des années 1780"
+  },
+  {
+   "n": 14,
+   "text_ru": "9 сентября 1792 года агитаторы подняли толпу и убили около двенадцати человек.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Lyon",
+   "source_title": "Wikipedia (fr): Histoire de Lyon",
+   "quote": "Le 9 septembre 1792, des agitateurs soulèvent une foule et massacrent une douzaine de personnes"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Лион",
+ "status": "proposal",
+ "why": "Нет данных о гостиницах, почте и ценах для путешественника. Перраш назван по статье «Histoire de Lyon»: цитата говорит о замысле 1770-х годов, а не о завершённой работе."
+}

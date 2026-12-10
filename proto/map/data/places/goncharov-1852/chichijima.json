@@ -1,0 +1,187 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "chichijima",
+ "year": 1853,
+ "lead": "Остров Титидзима, на английских картах остров Пиль, в 1853 году — крохотная международная колония китобоев и моряков, не принадлежащая ни одной державе всерьёз: всего около тридцати человек живут у бухты Порт-Ллойд. В июне 1853 года сюда заходил американский коммодор Перри и объявил остров угольной станцией США.",
+ "sections": [
+  {
+   "title": "Необитаемый остров",
+   "text": "Острова Бонин долго стояли пустыми: испанцы, голландцы и японцы веками их не замечали. Первые достоверные сведения принесла голландская экспедиция 1639 года. В XIX веке сюда стали заходить китобои за водой и черепахами, а в 1827–1828 годах остров осмотрели англичане Бичи и русская экспедиция Литке. Потерпевшие бедствие моряки, подобранные Бичи, подсказали, что здесь удобно стоять китобоям: на острове есть родники.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Поселенцы",
+   "text": "Первое поселение основали в мае 1830 года люди, собравшиеся на Гавайях: итальянец Маццаро, англичане, американцы, датчанин и тринадцать гавайцев с Оаху. Потом лидерство перешло к американскому моряку Натаниэлю Сэвори. К 1853 году на острове жили 31 человек: четыре англичанина, четыре американца, один португалец, остальные — выходцы с Гавайев, Марианских, Каролинских островов и острова Кингсмилл, да дети, родившиеся на Бонине. Новые поселенцы приходили и на китобойных судах, как в 1846 году.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Власть и порядки",
+   "text": "Формально остров никому не принадлежал: британский консул, провожавший первых поселенцев, сразу вернулся на Гавайи, а следов того, что поселение числилось британским, не найдено. Всё изменилось 15 июня 1853 года, когда флагман Перри «Саскуэханна» на три дня встал в гавани по пути в Токийский залив. Перри объявил остров угольной станцией для паровых судов США, назначил Сэвори агентом военно-морского флота, учредил совет с ним во главе и «купил» у него 50 акров земли. Японцы объявят остров своим только в 1862 году.",
+   "src": [
+    7,
+    8,
+    9,
+    12
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "Через год, в 1854-м, остров посетил натуралист Уильям Стимпсон из американской экспедиции. В январе 1862 года сюда прибыли чиновники сёгуната и провозгласили японский суверенитет; жителям разрешили остаться, а власть Сэвори признали. Позже японцы стали большинством, и возник особый смешанный язык — бонинский английский.",
+   "src": [
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "31 (1853)",
+   "src": [
+    5
+   ]
+  },
+  {
+   "label": "Земли, «купленной» Перри",
+   "value": "50 акров",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1827–1828",
+   "text": "Остров осматривают Бичи и Литке.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1830",
+   "text": "Первое поселение из Гавайев.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1853",
+   "text": "Перри заходит в Порт-Ллойд и объявляет остров станцией США.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1854",
+   "text": "Визит натуралиста Стимпсона.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1862",
+   "text": "Провозглашён суверенитет Японии.",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Первое достоверное наблюдение острова — голландская экспедиция 1639 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Chichijima",
+   "source_title": "Chichijima — Wikipedia",
+   "quote": "The first certain sighting of Chichijima was by the failed 1639 Dutch expedition sent in search of the phantom Islands of Gold and Silver under Matthijs Quast and his lieutenant Abel Tasman."
+  },
+  {
+   "n": 2,
+   "text_ru": "Остров посещали Бичи (1827) и Китлиц с экспедицией Литке (1828).",
+   "source_url": "https://en.wikipedia.org/wiki/Chichijima",
+   "source_title": "Chichijima — Wikipedia",
+   "quote": "Frederick William Beechey's Pacific expedition on HMS Blossom in 1827, and Heinrich von Kittlitz in 1828 with the Russian Senjawin expedition, led by Captain Fyodor Petrovich Litke."
+  },
+  {
+   "n": 3,
+   "text_ru": "Спасённые Бичи моряки советовали использовать остров как станцию для китобоев из-за родников.",
+   "source_url": "https://en.wikipedia.org/wiki/Chichijima",
+   "source_title": "Chichijima — Wikipedia",
+   "quote": "Two shipwrecked sailors who were picked up by Beechey suggested that the island would make a good stopover station for whalers due to natural springs found on the island."
+  },
+  {
+   "n": 4,
+   "text_ru": "Первое поселение основано в мае 1830 года группой из Гавайев.",
+   "source_url": "https://en.wikipedia.org/wiki/Chichijima",
+   "source_title": "Chichijima — Wikipedia",
+   "quote": "The first settlement was established in May 1830, by a group formed in Hawaii (which was officially an independent kingdom at the time)."
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1853 году на острове Пиль было 31 жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/Bonin_Islands",
+   "source_title": "Bonin Islands — Wikipedia",
+   "quote": "In 1853 there were Peel Island 31 inhabitants, made up as follows; four English, four American, one Portuguese, the rest being natives from either the Sandwich, the Ladrones, the Caroline or Kingsmill islands, together with children born on the Bonins."
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1846 году новые поселенцы прибыли на китобойном судне «Говард».",
+   "source_url": "https://en.wikipedia.org/wiki/Bonin_Islands",
+   "source_title": "Bonin Islands — Wikipedia",
+   "quote": "Further settlers arrived in 1846 aboard the whaling ship Howard."
+  },
+  {
+   "n": 7,
+   "text_ru": "Нет свидетельств, что поселение было официально британской территорией; к 1840 году лидерство перешло к Сэвори.",
+   "source_url": "https://en.wikipedia.org/wiki/Chichijima",
+   "source_title": "Chichijima — Wikipedia",
+   "quote": "By 1840, following a power struggle between Mazzaro and Nathaniel Savory, a mariner from Massachusetts, de facto leadership of the settlers passed to Savory."
+  },
+  {
+   "n": 8,
+   "text_ru": "Перри 15 июня 1853 года бросил якорь на три дня, объявил остров станцией для угля, назначил Сэвори агентом и «купил» 50 акров.",
+   "source_url": "https://en.wikipedia.org/wiki/Chichijima",
+   "source_title": "Chichijima — Wikipedia",
+   "quote": "On behalf of the US government, Perry \"purchased\" 50 acres (200,000 m2) from Savory."
+  },
+  {
+   "n": 9,
+   "text_ru": "Перри заявил права США на остров как на угольную станцию для пароходов.",
+   "source_url": "https://en.wikipedia.org/wiki/Chichijima",
+   "source_title": "Chichijima — Wikipedia",
+   "quote": "Perry also laid claim to the island for the United States for a coaling station for steamships, appointing Nathaniel Savory as an official agent of the US Navy and formed a governing council with Savory as the leader."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1854 году остров посетил натуралист Уильям Стимпсон.",
+   "source_url": "https://en.wikipedia.org/wiki/Chichijima",
+   "source_title": "Chichijima — Wikipedia",
+   "quote": "In 1854, naturalist William Stimpson of the Rodgers-Ringgold North Pacific Exploring and Surveying Expedition visited."
+  },
+  {
+   "n": 11,
+   "text_ru": "17 января 1862 года на Титидзиме провозглашён японский суверенитет; прежние жители остались.",
+   "source_url": "https://en.wikipedia.org/wiki/Chichijima",
+   "source_title": "Chichijima — Wikipedia",
+   "quote": "The existing inhabitants were allowed to remain, and Savory's authority was acknowledged."
+  },
+  {
+   "n": 12,
+   "text_ru": "Нет свидетельств, что поселение официально объявляли британской территорией.",
+   "source_url": "https://en.wikipedia.org/wiki/Chichijima",
+   "source_title": "Chichijima — Wikipedia",
+   "quote": "no evidence has been found that the settlement was officially gazetted as an official UK territory."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Титидзима",
+ "status": "proposal",
+ "why": "Раздела «Путешественнику» нет — источников о ценах и условиях захода не нашёл."
+}

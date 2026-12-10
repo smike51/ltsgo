@@ -1,0 +1,149 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "calais",
+ "year": 1789,
+ "lead": "Кале в 1789 году — небольшой порт у самого узкого места пролива, откуда садятся на судно в Англию. Торговля его к тому времени ослабла, зато гостиница Дессена славилась на всю Европу.",
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Старая часть города, Кале-Нор, стоит на искусственном острове среди каналов и гаваней. На площади Оружия возвышается сторожевая башня XIII века: она служила маяком до 1848 года. Колокольню церкви Нотр-Дам использовали для съёмки: в 1784–1790 годах с неё наблюдали сигналы для англо-французской триангуляции, связавшей обсерватории Парижа и Гринвича. Для путешественника Кале прежде всего — ворота между двумя странами.",
+   "src": [
+    10,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Порт и дело",
+   "text": "Кале стоит у самого узкого места пролива и ближе всех французских городов к Англии. Но XVIII век был для порта тяжёлым: его дела понемногу уходили к вечному сопернику — Булони и к Дюнкерку.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Путешественнику того времени",
+   "text": "Самая известная гостиница — «Англетер», которую звали «у Дессена» по фамилии хозяев; её прославил роман Стерна «Сентиментальное путешествие» (1768), первые главы которого происходят именно здесь. С 1771 года работал и «Шарьо руаяль» почтмейстера Мёриса, из которого вырос парижский отель «Мёрис».",
+   "src": [
+    3,
+    8
+   ]
+  },
+  {
+   "title": "Что происходило",
+   "text": "Революция, начавшаяся в 1789 году, Кале почти не задела. В 1799 году взрыв порохового погреба повредил форт Рисбан. Губернатором города с 1756 года и до революции был герцог де Шарост, известный благотворительностью и работами по агрономии.",
+   "src": [
+    4,
+    5,
+    9
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1768",
+   "text": "Роман Стерна, действие которого начинается в Кале",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1771",
+   "text": "Основан «Шарьо руаяль» Мёриса",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1784–1790",
+   "text": "Англо-французская съёмка, наблюдения с колокольни Нотр-Дам",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1799",
+   "text": "Взрыв пороха в форте Рисбан",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Кале стоит у самого узкого места пролива и ближе всех французских городов к Англии.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "Calais overlooks the Strait of Dover, the narrowest point in the English Channel, which is only 34 km (21 mi) wide here, and is the closest French town to England."
+  },
+  {
+   "n": 2,
+   "text_ru": "В XVIII веке порт Кале был в упадке и уступал Булони и Дюнкерку.",
+   "source_url": "https://fr.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (fr)",
+   "quote": "Au XVIIIe siècle, le port de Calais est en difficulté et ses activités disparaissent peu à peu au profit de Boulogne, son éternel rival, et de Dunkerque"
+  },
+  {
+   "n": 3,
+   "text_ru": "Самая известная гостиница — «Англетер», которую звали по имени владельцев Дессенов; её прославил роман Стерна 1768 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "Its popularity increased after Laurence Sterne set the early chapters of his 1768 novel A Sentimental Journey through France and Italy there."
+  },
+  {
+   "n": 4,
+   "text_ru": "Революция конца XVIII века Кале не потревожила, казней не было.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "The French revolution at the end of the 18th century did not disturb Calais and no executions took place."
+  },
+  {
+   "n": 5,
+   "text_ru": "Форт Рисбан пострадал в 1799 году от взрыва порохового погреба.",
+   "source_url": "https://fr.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (fr)",
+   "quote": "En 1799, le fort Risban fut victime d’une explosion de son dépôt de poudre."
+  },
+  {
+   "n": 6,
+   "text_ru": "На площади Оружия стоит сторожевая башня XIII века; до 1848 года она служила маяком.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "In the centre of the old town is the Place d'Armes, in which stands the Tour du Guet, or watch-tower, a structure built in the 13th century, which was used as a lighthouse until 1848 when a new lighthouse was built by the port."
+  },
+  {
+   "n": 7,
+   "text_ru": "Колокольня Нотр-Дам была главной точкой наблюдения в англо-французской съёмке 1784–1790 годов.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "The tower was a main viewing point for the Anglo-French Survey (1784–1790) which linked the Paris Observatory with the Royal Greenwich Observatory using trigonometry."
+  },
+  {
+   "n": 8,
+   "text_ru": "Отель «Мёрис де Кале» основан в 1771 году как «Шарьо руаяль» почтмейстером Мёрисом.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "Hôtel Meurice de Calais is a hotel, established in 1771 as Le Chariot Royal by the French postmaster, Charles-Augustin Meurice, who would later establish the five-star Hôtel Meurice, one of Paris's most famous luxury hotels."
+  },
+  {
+   "n": 9,
+   "text_ru": "Герцог де Шарост был губернатором Кале с 1756 года до революции.",
+   "source_url": "https://fr.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (fr)",
+   "quote": "Armand Joseph de Béthune, duc de Chârost (1738-1800), ancien gouverneur de Calais de 1756 à la Révolution, il s'est rendu célèbre par ses actes de philanthropie et ses recherches en agronomie."
+  },
+  {
+   "n": 10,
+   "text_ru": "Старая часть города стоит на искусственном острове среди каналов и гаваней.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "The old part of the town, Calais-Nord, is on an artificial island surrounded by canals and harbours."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Кале",
+ "status": "proposal",
+ "why": "Расписание пакетботов, цены и порядок переправы в источниках не найдены. Карамзин в Кале пробыл недолго; прямых данных о городе 1789 года мало."
+}

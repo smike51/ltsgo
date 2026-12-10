@@ -1,0 +1,180 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "stotteritz",
+ "year": 1789,
+ "lead": "Штёттериц 1789 года — деревня примерно в семьсот жителей в Лейпцигском округе при двух рыцарских имениях. Многие жители жили выращиванием табака, а в нижнем имении строили барочный господский дом; год спустя его купил лейпцигский поэт Христиан Феликс Вейсе и превратил хозяйственный двор в приветливый летний дом с парком.",
+ "sections": [
+  {
+   "title": "Деревня при двух имениях",
+   "src": [
+    1,
+    2,
+    3,
+    11
+   ],
+   "text": "С начала XVI века в Штёттерице сложились два рыцарских имения — верхнее и нижнее, а крестьянских дворов здесь не было: развитие деревни определяли именно имения. В 1764 году село относилось к округу Лейпциг и подчинялось рыцарскому имению; в нём числилось 91 садовник и 46 домовладельцев-хаузлеров, а вместе с прочим населением — около 700 жителей. Прежние порядки разрушали и войны: в 1706 году, в Северную войну, в деревню вторглись шведские всадники."
+  },
+  {
+   "title": "Табак и труд",
+   "src": [
+    4,
+    5
+   ],
+   "text": "С 1765 по 1860 год табаководство было главным занятием многих жителей; его урожай в расцвет называли шутливо «Stänkeriko» и оценивали в 10 000 центнеров. Осенью дома были увешаны жёлтыми сохнущими табачными листьями. Другие штёттерицкие жители работали подёнщиками в Лейпциге."
+  },
+  {
+   "title": "Господский дом и поэты",
+   "src": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "В 1780–1790 годах в нижнем имении строили барочный господский дом. В 1785 году в Штёттерице останавливался Шиллер. В 1790 году нижнее имение купил Христиан Феликс Вейсе — сборщик налогов округа и автор «комических опер», хозяин лейпцигской сцены. Он заново обустроил усадьбу: разбил парк по английскому образцу, а хозяйственный двор превратился в приветливый летний дом с садом. Усадьба стала местом встреч поэтов; здесь бывали Гарве, Виланд, Тюммель и Жан Поль."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "около 700 (1764)",
+   "src": [
+    3
+   ]
+  },
+  {
+   "label": "Садовников и хаузлеров",
+   "value": "91 и 46 (1764)",
+   "src": [
+    3
+   ]
+  },
+  {
+   "label": "Урожай табака в расцвет",
+   "value": "10 000 центнеров",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1764",
+   "text": "Около 700 жителей, 91 садовник и 46 хаузлеров",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1765",
+   "text": "Начало эпохи табаководства (до 1860)",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1785",
+   "text": "В Штёттерице бывает Шиллер",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1780–1790",
+   "text": "Строится барочный господский дом нижнего имения",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1790",
+   "text": "Нижнее имение покупает Христиан Феликс Вейсе",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "С начала XVI века в Штёттерице сложились верхнее и нижнее рыцарские имения.",
+   "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "source_title": "Википедия (de): Stötteritz",
+   "quote": "Seit Anfang des 16. Jahrhunderts bildeten sich in Stötteritz ein, später zwei Rittergüter, das obere und das untere, heraus."
+  },
+  {
+   "n": 2,
+   "text_ru": "Развитие деревни определяли имения, поэтому образовались два относительно самостоятельных района.",
+   "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "source_title": "Википедия (de): Stötteritz",
+   "quote": "Da die Entwicklung Stötteritz' durch die Güter bestimmt war, entstanden zwei relativ selbständige Ortsteile."
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1764 году в деревне было 91 садовник, 46 хаузлеров и около 700 жителей.",
+   "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "source_title": "Википедия (de): Stötteritz",
+   "quote": "Es zählte 91 Gärtner und 46 Häusler, mit der sonstigen Bevölkerung um 700 Einwohner"
+  },
+  {
+   "n": 4,
+   "text_ru": "С 1765 по 1860 год табаководство было главным занятием многих жителей.",
+   "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "source_title": "Википедия (de): Stötteritz",
+   "quote": "Für viele Bewohner wurde der Tabakanbau u. a. am Schwarzacker in der Zeit von 1765 bis 1860 zum Haupterwerbszweig."
+  },
+  {
+   "n": 5,
+   "text_ru": "В расцвет урожай табака оценивали в 10 000 центнеров; осенью дома были увешаны сохнущими листьями; другие жители работали подёнщиками в Лейпциге.",
+   "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "source_title": "Википедия (de): Stötteritz",
+   "quote": "In der Blüte des Tabakanbaus wurde der Ertrag (scherzhaft „Stänkeriko“ genannt) mit 10.000 Zentnern angegeben. Die Häuser von Stötteritz waren im Herbst mit gelben trocknenden Tabakblättern behängt. Andere Stötteritzer arbeiteten als Tagelöhner in Leipzig."
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1780–1790 годах в нижнем имении строили барочный господский дом.",
+   "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "source_title": "Википедия (de): Stötteritz",
+   "quote": "1780–1790 wurde auf dem Gut unteren Teils das barocke Herrenhaus gebaut."
+  },
+  {
+   "n": 7,
+   "text_ru": "Шиллер в 1785 году останавливался в Штёттерице.",
+   "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "source_title": "Википедия (de): Stötteritz",
+   "quote": "Friedrich Schiller hielt sich 1785 in Stötteritz auf."
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1790 году нижнее имение купил Христиан Феликс Вейсе — поэт «комических опер» и сборщик налогов округа.",
+   "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "source_title": "Википедия (de): Stötteritz",
+   "quote": "1790 erwarb Christian Felix Weiße, Kreissteuereinnehmer und als Dichter von „Komischen Opern“ Beherrscher der Bühne in Leipzig, das untere Gut."
+  },
+  {
+   "n": 9,
+   "text_ru": "Хозяйственный двор превратился в приветливый летний дом с садом и парком.",
+   "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "source_title": "Википедия (de): Stötteritz",
+   "quote": "Das Antlitz des Gutshofes wandelte sich von einem Wirtschaftshof zu einem freundlichen Sommerhaus mit Garten und Park."
+  },
+  {
+   "n": 10,
+   "text_ru": "Усадьба была местом встреч поэтов: Гарве, Виланда, Тюммеля, Жан Поля.",
+   "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "source_title": "Википедия (de): Stötteritz",
+   "quote": "Das Gut war ein Treffpunkt zahlreicher Dichter (Christian Garve, Christoph Martin Wieland, Moritz August von Thümmel, Jean Paul)."
+  },
+  {
+   "n": 11,
+   "text_ru": "В 1706 году, в Северную войну, в деревню вторглись шведские всадники.",
+   "source_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+   "source_title": "Википедия (de): Stötteritz",
+   "quote": "Im Großen Nordischen Krieg fielen 1706 schwedische Reiter in Stötteritz ein."
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/St%C3%B6tteritz",
+ "status": "proposal",
+ "why": "Статья не уточняет, кому принадлежало нижнее имение в 1789 году (Вейсе купил его в 1790): визит Карамзина к нему в источнике не подтверждается. Сведения о населении относятся к 1764 году."
+}

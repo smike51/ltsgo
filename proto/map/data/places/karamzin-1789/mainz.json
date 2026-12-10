@@ -1,0 +1,211 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "mainz",
+ "year": 1789,
+ "lead": "В 1789 году Майнц — резиденция и крепость курфюрста-архиепископа Эрталя, университетский город примерно с тридцатью тысячами жителей. Просвещение пришло сюда ещё при предшественнике Эрталя, но сам курфюрст вскоре станет врагом революции. Спокойные годы кончаются быстро: в 1790-м — бунт ремесленников против студентов, в 1792-м — французы.",
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Город сжимали стены крепости на Рейне, поэтому он почти не рос: до конца крепостной эпохи в нём почти никогда не жило больше тридцати тысяч человек, а по таблице 1780 года — 32 482. Его украшали барочные постройки первой половины века; среди них — загородный дворец «Фаворит», возведённый в 1720 году и разрушенный в 1793-м. К тому времени, когда сюда приехал путешественник, всё это ещё стояло нетронутым.",
+   "src": [
+    8,
+    12,
+    5
+   ]
+  },
+  {
+   "title": "Власть и Просвещение",
+   "text": "Городом правил курфюрст и архиепископ Фридрих Карл Йозеф фон Эрталь, избранный в 1774 году. Окончательно идеи Просвещения вошли в город при его предшественнике Эмерихе Йозефе фон Брайдбахе (1763–1774), и после выборов нового курфюрста сначала боялись, что достижения будут отменены. Майнц при этом оставался резиденцией первого по рангу курфюрста империи.",
+   "src": [
+    1,
+    7,
+    13,
+    2
+   ]
+  },
+  {
+   "title": "Музыка и ремёсла",
+   "text": "К классической эпохе относится музыкальная жизнь города: Моцарт побывал здесь до 1790 года трижды. С 1770 года в Майнце работало музыкальное издательство «Шотт и сыновья», существующее и сегодня.",
+   "src": [
+    6,
+    11
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "В 1790 году ремесленники напали на студентов и на органы университета — это «восстание узлов». Эрталь, желая выглядеть контрреволюционером, принимал бежавших из Франции дворян. В июле 1792 года князья собрались на конгресс во «Фаворите» и решили подавить французскую революцию. Уже в октябре французы заняли Майнц без боя; по оценке, четверть или даже треть из примерно 25 000 жителей бежала из города.",
+   "src": [
+    3,
+    4,
+    9,
+    2,
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "32 482 (1780, по таблице)",
+   "src": [
+    5
+   ]
+  },
+  {
+   "label": "Жителей в 1792 году",
+   "value": "около 25 000 (оценка)",
+   "src": [
+    10
+   ]
+  },
+  {
+   "label": "Правитель",
+   "value": "курфюрст-архиепископ Эрталь (1774–1802)",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1763–1774",
+   "text": "Правление Эмериха Йозефа фон Брайдбаха: в Майнц входит Просвещение",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1770",
+   "text": "Основано музыкальное издательство Шотт",
+   "src": [
+    11
+   ]
+  },
+  {
+   "date": "1774",
+   "text": "Эрталь становится курфюрстом",
+   "src": [
+    1,
+    13
+   ]
+  },
+  {
+   "date": "1790",
+   "text": "«Восстание узлов»: ремесленники против студентов",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "июль 1792",
+   "text": "Конгресс князей во «Фаворите»",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "октябрь 1792",
+   "text": "Майнц сдаётся французам без боя",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Курфюрстом и архиепископом Майнцским в 1774–1802 годах был Фридрих Карл Йозеф фон Эрталь.",
+   "source_url": "https://de.wikipedia.org/wiki/Friedrich_Karl_Joseph_von_Erthal",
+   "source_title": "Wikipedia (de): Friedrich Karl Joseph von Erthal",
+   "quote": "war von 1774 bis 1802 der vorletzte Kurfürst und Erzbischof von Mainz sowie Fürstbischof von Worms."
+  },
+  {
+   "n": 2,
+   "text_ru": "Майнц — город-резиденция и крепость первого по рангу курфюрста империи; в октябре 1792 года сдался без боя.",
+   "source_url": "https://de.wikipedia.org/wiki/Friedrich_Karl_Joseph_von_Erthal",
+   "source_title": "Wikipedia (de): Friedrich Karl Joseph von Erthal",
+   "quote": "kapitulierte Mainz, Residenz- und Festungsstadt des ranghöchsten Kurfürsten des Reiches, kampflos."
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1790 году произошло «восстание узлов»: ремесленники напали на студентов и органы университета.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Mainz",
+   "quote": "1790 war es zum sogenannten Mainzer Knotenaufstand gekommen, bei dem aufgebrachte Handwerker Studenten und Organe der Universität angriffen."
+  },
+  {
+   "n": 4,
+   "text_ru": "Курфюрст Эрталь привлекал в город бежавших из Франции дворян.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Mainz",
+   "quote": "Kurfürst Erthal wollte sich als Gegenrevolutionär profilieren und zog so viele aus Frankreich geflohene Adelige an."
+  },
+  {
+   "n": 5,
+   "text_ru": "По таблице населения в 1780 году в Майнце числилось 32 482 жителя (строка таблицы: год и число).",
+   "source_url": "https://de.wikipedia.org/wiki/Einwohnerentwicklung_von_Mainz",
+   "source_title": "Wikipedia (de): Einwohnerentwicklung von Mainz",
+   "quote": "1780 32.482"
+  },
+  {
+   "n": 6,
+   "text_ru": "Моцарт трижды побывал в Майнце до 1790 года.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Mainz",
+   "quote": "Der musikalisch schon zur Klassik zählende Wolfgang Amadeus Mozart besuchte die Stadt bis 1790 drei Mal."
+  },
+  {
+   "n": 7,
+   "text_ru": "Окончательно Просвещение вошло в Майнц при курфюрсте Эмерихе Йозефе фон Брайдбахе (1763–1774).",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Mainz",
+   "quote": "Endgültigen Einzug erhielt die Aufklärung mit ihren Ideen unter Kurfürst Erzbischof Emmerich Joseph von Breidbach-Bürresheim (1763–1774)."
+  },
+  {
+   "n": 8,
+   "text_ru": "Среди барочных построек города — дворец «Фаворит» (1720, разрушен в 1793 году).",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Mainz",
+   "quote": "Die „Favorite“ (errichtet 1720, 1793 zerstört)"
+  },
+  {
+   "n": 9,
+   "text_ru": "В июле 1792 года князья собрались в майнцском «Фаворите» на конгресс.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Mainz",
+   "quote": "kamen die Fürsten im Juli 1792 in der Mainzer Favorite zum Fürstenkongress zusammen"
+  },
+  {
+   "n": 10,
+   "text_ru": "По оценкам, из примерно 25 000 жителей четверть или треть покинули город (осенью 1792 года).",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Mainz",
+   "quote": "Schätzungen gehen davon aus, dass von den ca. 25.000 Einwohnern ein Viertel oder sogar ein Drittel aus der Stadt flohen."
+  },
+  {
+   "n": 11,
+   "text_ru": "В 1770 году в Майнце основано музыкальное издательство «Шотт и сыновья».",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Mainz",
+   "quote": "Schott’s Söhne (heute: Schott Music) im Jahr 1770"
+  },
+  {
+   "n": 12,
+   "text_ru": "Пока существовала крепость, в городе почти никогда не жило больше 30 000 человек.",
+   "source_url": "https://de.wikipedia.org/wiki/Mainz",
+   "source_title": "Wikipedia (de): Mainz",
+   "quote": "Bis zum Ende der Festung hatte die Stadt fast nie mehr als 30.000 Einwohner."
+  },
+  {
+   "n": 13,
+   "text_ru": "После избрания Эрталя в 1774 году сначала опасались, что достижения Просвещения будут отменены.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Mainz",
+   "quote": "Nach der Wahl Friedrich Karl Josephs von Erthal 1774 war zunächst befürchtet worden, die Fortschritte der Aufklärung würden nun zurückgenommen."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Майнц",
+ "status": "proposal",
+ "why": "Сведений о гостиницах, почте и ценах Майнца 1789 года в прочитанных статьях нет, раздела для путешественника нет. Население 1780 года взято из таблицы, не на год визита."
+}

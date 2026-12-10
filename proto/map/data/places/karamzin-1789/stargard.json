@@ -1,0 +1,144 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "stargard",
+ "year": 1789,
+ "lead": "Штаргард 1789 года — небольшой прусский город в Задней Померании, бывшая столица области, которая так и не оправилась от потери этой роли в пользу Штеттина. В 1791 году в нём жили 5912 человек, из них 243 еврея.",
+ "sections": [
+  {
+   "title": "Бывшая столица Задней Померании",
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "text": "По Вестфальскому миру 1648 года, после пресечения померанского герцогского дома, Штаргард вместе с Задней Померанией отошёл к Бранденбургу и стал столицей области, но торговле сильно вредили шведские пошлины в устье Ины, впадающей в Одер. После присоединения Старой Передней Померании к Пруссии в 1720 году столичные функции перешли к Штеттину, и свободный выход к Одеру не смог возместить потерю."
+  },
+  {
+   "title": "Люди и торговля",
+   "src": [
+    4,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": "В 1791 году в городе было 5912 жителей, среди них 243 еврея: доля евреев — около четырёх процентов, втрое выше средней по городам Задней Померании. Около 1670 года в Штаргард переселились гугеноты из Франции, и город вышел за пределы средневекового ядра, получив предместья Фридриха Вильгельма, Луизы и Йобста. Ещё в 1363 году Штаргард вступил в Ганзу; торговали главным образом зерном."
+  },
+  {
+   "title": "Школа и память пожаров",
+   "src": [
+    8,
+    9
+   ],
+   "text": "С 1633 года в городе действовала протестантская учебная школа — Collegium Groeningianum. Большой пожар 1635 года разрушил обширные части города, сгорело и это училище; оно было отстроено при курфюрсте Фридрихе Вильгельме и вновь открыто в 1668 году."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "5912 (1791), в том числе 243 еврея",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Доля евреев",
+   "value": "около 4 % — втрое выше среднего по Задней Померании",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1720",
+   "text": "Столичные функции переходят к Штеттину",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1791",
+   "text": "В Штаргарде 5912 жителей",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "По Вестфальскому миру 1648 года Штаргард с Задней Померанией отошёл к Бранденбургу.",
+   "source_url": "https://de.wikipedia.org/wiki/Stargard",
+   "source_title": "Википедия (de): Stargard",
+   "quote": "Nach dem Aussterben des pommerschen Herzoghauses kam Stargard 1648 durch den Westfälischen Frieden mit Hinterpommern an Brandenburg."
+  },
+  {
+   "n": 2,
+   "text_ru": "Штаргард стал столицей Задней Померании, но торговле вредили шведские пошлины в устье Ины.",
+   "source_url": "https://de.wikipedia.org/wiki/Stargard",
+   "source_title": "Википедия (de): Stargard",
+   "quote": "Stargard wurde die Hauptstadt von Hinterpommern, hatte aber schwere Nachteile im Handel wegen der Zölle, die Schweden an der Mündung der Ihna in die Oder erhob."
+  },
+  {
+   "n": 3,
+   "text_ru": "После 1720 года столичные функции перешли к Штеттину, и потерю не возместил свободный выход к Одеру.",
+   "source_url": "https://de.wikipedia.org/wiki/Stargard",
+   "source_title": "Википедия (de): Stargard",
+   "quote": "Die Nachteile des Übergangs der Hauptstadtfunktion an Stettin nach der Annexion Altvorpommerns durch Preußen 1720 konnte durch den nunmehr freien Zugang zur Oder nicht ausgeglichen werden."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1791 году в Штаргарде жили 5912 человек, из них 243 еврея.",
+   "source_url": "https://de.wikipedia.org/wiki/Stargard",
+   "source_title": "Википедия (de): Stargard",
+   "quote": "Im Jahr 1791 lebten in Stargard 5912 Personen, darunter 243 Juden."
+  },
+  {
+   "n": 5,
+   "text_ru": "Доля евреев (около 4 %) втрое выше средней по городам Задней Померании.",
+   "source_url": "https://de.wikipedia.org/wiki/Stargard",
+   "source_title": "Википедия (de): Stargard",
+   "quote": "Damit lag der jüdische Bevölkerungsanteil in Stargard bei rund vier Prozent und war somit durchschnittlich drei Mal höher als in anderen Städten Hinterpommerns."
+  },
+  {
+   "n": 6,
+   "text_ru": "Около 1670 года в Штаргард переселились гугеноты из Франции.",
+   "source_url": "https://de.wikipedia.org/wiki/Stargard",
+   "source_title": "Википедия (de): Stargard",
+   "quote": "Um 1670 gab es eine Zuwanderung von Hugenotten aus Frankreich."
+  },
+  {
+   "n": 7,
+   "text_ru": "Штаргард с 1363 года в Ганзе; торговали главным образом зерном.",
+   "source_url": "https://de.wikipedia.org/wiki/Stargard",
+   "source_title": "Википедия (de): Stargard",
+   "quote": "Die Stadt, die sich zu einem bedeutenden Handelsplatz entwickelt hatte, war bereits 1363 der Hanse beigetreten. Gehandelt wurde hauptsächlich mit Getreide."
+  },
+  {
+   "n": 8,
+   "text_ru": "Collegium Groeningianum открыт в 1633 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Stargard",
+   "source_title": "Википедия (de): Stargard",
+   "quote": "1633 wurde die protestantische Lehranstalt Collegium Groeningianum eröffnet."
+  },
+  {
+   "n": 9,
+   "text_ru": "Большой пожар 1635 года разрушил части города, сгорело и Gröningsche Collegium.",
+   "source_url": "https://de.wikipedia.org/wiki/Stargard",
+   "source_title": "Википедия (de): Stargard",
+   "quote": "1635 wurden durch einen Großbrand weite Stadtteile zerstört. Auch das Gröningsche Collegium brannte ab."
+  },
+  {
+   "n": 10,
+   "text_ru": "Из-за роста населения возникли предместья Фридриха Вильгельма, Луизы и Йобста.",
+   "source_url": "https://de.wikipedia.org/wiki/Stargard",
+   "source_title": "Википедия (de): Stargard",
+   "quote": "Infolge des Bevölkerungszuwachses wuchs die Stadt über ihren mittelalterlichen Kern hinaus, und es entstanden die Friedrich-Wilhelm-, Luise- und Jobstvorstadt."
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/Stargard",
+ "status": "proposal",
+ "why": "Статья почти не описывает город именно 1789 года: даны события XVII века и число жителей 1791 года. Для путешественника (почтовая станция, трактиры, цены) сведений нет; фрагменты книги о почтмейстере и Лупове в статье не отражены."
+}

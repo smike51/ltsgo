@@ -1,0 +1,151 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "meiringen",
+ "year": 1789,
+ "lead": "Майринген 1789 года — главное селение долины Хасли, подвластной Берну. Это церковный, политический и торговый центр долины с ярмаркой и еженедельным рынком. Экономический подъём от туризма начнётся здесь только после 1880 года.",
+ "sections": [
+  {
+   "title": "Центр долины",
+   "text": "Майринген давно был церковным, политическим и хозяйственным центром долины Хасли. Берн получил долину в залог в 1334 году, а патронат над церковью перешёл от монастыря Зедорф к монастырю Интерлакен, затем в 1528 году, с Реформацией, — к городу Берну. Ярмарка существовала с 1417 года, еженедельный рынок — с 1490-го. Церковь Святого Михаила построена в 1684 году, колокольня стоит отдельно.",
+   "src": [
+    1,
+    2,
+    6,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Хозяйство",
+   "text": "Основой жизни оставалось скотоводство; домашние промыслы, прежде всего резьба по дереву, стали важны только в XIX веке. Сильный рост населения после 1800 года привёл к бедности и вынужденной эмиграции в Америку, а доходы от туризма пришли после 1880 года. Райхенбахский водопад — каскад из семи водопадов высотой около 300 метров — находится к югу от селения.",
+   "src": [
+    10,
+    9,
+    7,
+    5
+   ]
+  },
+  {
+   "title": "Люди",
+   "text": "Пастушок Петер им Баумгартен (1761–1799), попавший в число известных людей Майрингена, в 1776 году стал воспитанником Гёте.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Государство",
+   "value": "бернское подвластное владение с 1334 года",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1334",
+   "text": "Берн получает долину Хасли в залог",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1528",
+   "text": "Патронат над церковью переходит к Берну",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1684",
+   "text": "Построена церковь Святого Михаила",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1776",
+   "text": "Гёте берёт под опеку Петера им Баумгартена",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Майринген был церковным, политическим и хозяйственным центром долины Хасли.",
+   "source_url": "https://de.wikipedia.org/wiki/Meiringen",
+   "source_title": "Wikipedia (de): Meiringen",
+   "quote": "Meiringen war bereits zu dieser Zeit der kirchliche, politische und wirtschaftliche Mittelpunkt der Talschaft Hasli."
+  },
+  {
+   "n": 2,
+   "text_ru": "В 1334 году Берн получил долину в залог, и Хасли стала бернской подвластной землёй.",
+   "source_url": "https://de.wikipedia.org/wiki/Haslital",
+   "source_title": "Wikipedia (de): Haslital",
+   "quote": "Nach dem Verlust der Reichsfreiheit 1310 übernahm die Stadt Bern 1334 die Pfandschaft. Das Haslital wurde bernisches Untertanenland."
+  },
+  {
+   "n": 3,
+   "text_ru": "Ярмарка существовала с 1417 года, еженедельный рынок — с 1490 года.",
+   "source_url": "https://de.wikipedia.org/wiki/Meiringen",
+   "source_title": "Wikipedia (de): Meiringen",
+   "quote": "Ein Jahrmarkt bestand seit 1417, ein Wochenmarkt seit 1490."
+  },
+  {
+   "n": 4,
+   "text_ru": "Церковь Святого Михаила построена в 1684 году, колокольня стоит отдельно.",
+   "source_url": "https://de.wikipedia.org/wiki/Meiringen",
+   "source_title": "Wikipedia (de): Meiringen",
+   "quote": "Eine weitere Sehenswürdigkeit ist die Sankt-Michaels-Kirche aus dem Jahre 1684 mit achteckigem frei stehendem Glockenturm"
+  },
+  {
+   "n": 5,
+   "text_ru": "Райхенбахский водопад — каскад из семи водопадов высотой 300 метров к югу от Майрингена.",
+   "source_url": "https://de.wikipedia.org/wiki/Reichenbachfall",
+   "source_title": "Wikipedia (de): Reichenbachfall",
+   "quote": "ist eine 300 Meter hohe Kaskade von sieben Wasserfällen im Verlauf des Reichenbachs auf dem Gebiet der Gemeinde Schattenhalb südlich von Meiringen"
+  },
+  {
+   "n": 6,
+   "text_ru": "Патронат над церковью в 1234 году передан монастырю Зедорф, с 1272 года принадлежал Интерлакену, а в 1528 году перешёл к Берну.",
+   "source_url": "https://de.wikipedia.org/wiki/Meiringen",
+   "source_title": "Wikipedia (de): Meiringen",
+   "quote": "1234 wurde der Kirchensatz dem Kloster St. Lazarus in Seedorf geschenkt, ab 1272 lag er beim Kloster Interlaken, und 1528 fiel er mit der Reformation an die Stadt Bern."
+  },
+  {
+   "n": 7,
+   "text_ru": "Экономический подъём благодаря туризму начался после 1880 года.",
+   "source_url": "https://de.wikipedia.org/wiki/Meiringen",
+   "source_title": "Wikipedia (de): Meiringen",
+   "quote": "Der wirtschaftliche Aufschwung durch den Tourismus setzte nach 1880 ein."
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1776 году Гёте взял пастушка Петера им Баумгартена как воспитанника и приёмного сына.",
+   "source_url": "https://de.wikipedia.org/wiki/Meiringen",
+   "source_title": "Wikipedia (de): Meiringen",
+   "quote": "und dann 1776 von dessen Freund Johann Wolfgang von Goethe als Mündel und Ziehsohn aufgenommen"
+  },
+  {
+   "n": 9,
+   "text_ru": "После 1800 года сильный рост населения привёл к бедности и вынужденной эмиграции в Америку.",
+   "source_url": "https://de.wikipedia.org/wiki/Meiringen",
+   "source_title": "Wikipedia (de): Meiringen",
+   "quote": "Nach 1800 führte starkes Bevölkerungswachstum zu Armut und vermehrt erzwungener Auswanderung nach Amerika."
+  },
+  {
+   "n": 10,
+   "text_ru": "Помимо скотоводства, в XIX веке всё важнее становились домашние промыслы, особенно резьба по дереву.",
+   "source_url": "https://de.wikipedia.org/wiki/Meiringen",
+   "source_title": "Wikipedia (de): Meiringen",
+   "quote": "Neben der Viehwirtschaft begann im 19. Jahrhundert aber die Heimindustrie an Wichtigkeit zuzunehmen, speziell die Holzschnitzerei."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Майринген",
+ "status": "proposal",
+ "why": "Мало источников о 1789 годе: большая часть относится к более ранним или поздним векам. Нет данных о гостиницах и числе жителей. Принадлежность Петера им Баумгартена к Майрингену — по разделу «Persönlichkeiten» статьи, без проверки по первоисточнику."
+}

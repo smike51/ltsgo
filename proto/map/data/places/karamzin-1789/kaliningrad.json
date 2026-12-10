@@ -1,0 +1,190 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "kaliningrad",
+ "year": 1789,
+ "lead": "Кёнигсберг 1789 года — главный город Восточной Пруссии с титулом «королевской прусской главной и резиденц-столицы», город университета, в котором всю жизнь прожил философ Иммануил Кант. Всего тридцать лет назад его занимали русские войска, а теперь он был мирным торговым и учёным центром.",
+ "sections": [
+  {
+   "title": "Столица провинции",
+   "src": [
+    1,
+    2,
+    3,
+    14
+   ],
+   "text": "После первого раздела Польши в 1772 году, когда Поммерельн стал прусской Западной Пруссией, провинции стали различать как Западную и Восточную; главным городом второй был Кёнигсберг. Официально он назывался «Königlich Preußische Haupt- und Residenzstadt Königsberg», то есть королевским прусским главным городом и резиденцией. Население росло: после двух больших эпидемий чумы (1601–1602 и 1709–1711), каждая из которых унесла четверть жителей, к 1813 году город насчитывал 50 000 человек и входил в число крупнейших в немецкоязычном мире."
+  },
+  {
+   "title": "Русский эпизод",
+   "src": [
+    4,
+    5,
+    13
+   ],
+   "text": "В январе 1758 года, в Семилетнюю войну, Кёнигсберг заняли русские войска; генерал-губернатором в 1758–1760 годах был Николай Фридрих фон Корф. В 1762 году по Петербургскому миру Россия вернула королевство Фридриху Великому и освободила его жителей от присяги."
+  },
+  {
+   "title": "Город учёных и купцов",
+   "src": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "text": "Благодаря Канту здешний университет стал центром философии; сам Кант за свою жизнь никогда не покидал родной город надолго. Ещё в 1755 году в Кёнигсберге насчитывали 76 постоялых дворов, 20 церквей, 16 латинских школ, 1370 колодцев и 17 башенных часов. В городе действовала первая в Германии частная театральная труппа Аккермана (1753), в 1770 году освятили молитвенный дом меннонитов, а в 1783–1785 годах издавали «Ha-Meassef» — первый светский журнал на иврите. С 1780 года запретили хоронить в церквях."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "около 50 000 (1813)",
+   "src": [
+    3
+   ]
+  },
+  {
+   "label": "Постоялых дворов",
+   "value": "76 (1755)",
+   "src": [
+    7
+   ]
+  },
+  {
+   "label": "Колодцев",
+   "value": "1370 (1755)",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1772",
+   "text": "Первый раздел Польши: Поммерельн стал Западной Пруссией, Кёнигсберг — столицей Восточной",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1780",
+   "text": "Запрещены захоронения в церквях",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1783–1785",
+   "text": "В Кёнигсберге выходит журнал «Ha-Meassef»",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Провинции стали различать как Западную и Восточную Пруссию; главным городом Восточной был Кёнигсберг.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Seitdem unterschied man die Provinzen Westpreußen und Ostpreußen. Hauptstadt der Letzteren war Königsberg."
+  },
+  {
+   "n": 2,
+   "text_ru": "Официальное название города: «королевский прусский главный и резиденц-город Кёнигсберг».",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Die Amtsbezeichnung war nun Königlich Preußische Haupt- und Residenzstadt Königsberg."
+  },
+  {
+   "n": 3,
+   "text_ru": "К 1813 году в Кёнигсберге было около 50 000 жителей — он входил в число крупнейших городов немецкоязычного мира.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Bei zwei großen Pestepidemien starben 1601/1602 und von 1709 bis 1711 jeweils ein Viertel der Bewohner. Im Jahr 1813 zählte Königsberg mit 50.000 Einwohnern zu den größten Städten im deutschen Sprachraum"
+  },
+  {
+   "n": 4,
+   "text_ru": "В январе 1758 года, в Семилетнюю войну, Кёнигсберг заняли русские войска.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Während des Siebenjährigen Krieges eroberten im Januar 1758 russische Truppen Königsberg."
+  },
+  {
+   "n": 5,
+   "text_ru": "Русским генерал-губернатором в 1758–1760 годах был Николай Фридрих фон Корф.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Einer der russischen Generalgouverneure war von 1758 bis 1760 Nikolaus Friedrich von Korff."
+  },
+  {
+   "n": 6,
+   "text_ru": "Благодаря Канту университет Кёнигсберга стал центром философии.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Durch ihn wurde die Königsberger Universität zu einem Zentrum der Philosophie."
+  },
+  {
+   "n": 7,
+   "text_ru": "В 1755 году в городе было 76 постоялых дворов, 20 церквей, 16 латинских школ, 1370 колодцев и 17 башенных часов.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Im Jahre 1755 hatte die Stadt 76 Herbergen, 16 Armen- und Waisenhäuser, 20 Kirchen, 16 Lateinschulen, 5 Badstuben, 3 Schlachthäuser, 1370 Brunnen und 17 Turmuhren."
+  },
+  {
+   "n": 8,
+   "text_ru": "Первый в Германии частный театр основан в Кёнигсберге в 1753 году Конрадом Эрнстом Аккерманом.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Das erste private Theater Deutschlands wurde in Königsberg bereits 1753 von Konrad Ernst Ackermann gegründet."
+  },
+  {
+   "n": 9,
+   "text_ru": "Журнал «Ha-Meassef» выходил в Кёнигсберге в 1783–1785 годах.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Ha-Meassef, die erste säkulare Zeitschrift in hebräischer Sprache, erschien von 1783 bis 1785 in Königsberg."
+  },
+  {
+   "n": 10,
+   "text_ru": "С 1780 года запретили погребения в церквях.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "1780 wurden Beisetzungen in den Kirchen verboten."
+  },
+  {
+   "n": 11,
+   "text_ru": "Молитвенный дом меннонитов освящён в 1770 году.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Die Königsberger Mennonitenkirche (Bethaus) wurde 1770 eingeweiht."
+  },
+  {
+   "n": 12,
+   "text_ru": "Кант никогда не покидал родной город надолго.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Kant hat in seinem Leben seine Heimatstadt nie dauerhaft verlassen."
+  },
+  {
+   "n": 13,
+   "text_ru": "В 1762 году по Петербургскому миру Россия вернула Пруссии королевство и освободила жителей от присяги.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "1762 mit dem von ihm bewunderten preußischen König Friedrich dem Großen den Frieden von Sankt Petersburg, worin er das Königreich an Friedrich zurückgab und alle seine Bewohner von ihrem Eid befreite."
+  },
+  {
+   "n": 14,
+   "text_ru": "В 1772 году, после первого раздела Польши, Поммерельн стал прусской Западной Пруссией.",
+   "source_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+   "source_title": "Википедия (de): Königsberg (Preußen)",
+   "quote": "Als sich Friedrich 1772 an der ersten polnischen Teilung beteiligte, kam Pommerellen als Westpreußen an Preußen."
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/K%C3%B6nigsberg_(Preu%C3%9Fen)",
+ "status": "proposal",
+ "why": "Население на 1789 год: цитируемая строка таблицы (1781 — 54 368 человек) в текстовой выгрузке не нашлась, поэтому дан 1813 год (около 50 000). Подробностей о 1789 годе и о путешественнике (почта, цены, трактиры) в статье нет."
+}

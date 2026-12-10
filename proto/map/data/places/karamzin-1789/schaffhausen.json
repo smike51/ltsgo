@@ -1,0 +1,159 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "schaffhausen",
+ "year": 1789,
+ "lead": "Шаффхаузен 1789 года — маленькая республика на Рейне, где с 1411 года правили цехи, и полноправный член Швейцарского союза с 1501 года. Город известен мостом Грубенмана 1758 года и Рейнским водопадом по соседству; республике осталось недолго: в 1798 году её не станет.",
+ "sections": [
+  {
+   "title": "Цеховая республика",
+   "text": "Шаффхаузен стал двенадцатым полноправным членом Швейцарского союза 10 августа 1501 года и оставался городом-государством до 1798 года. С 1411 года политическое главенство принадлежало двенадцати цехам и обществам. К началу 1798 года город владел десятью сельскими фогтствами; под его властью было и село Нойхаузен-на-Рейнфале.",
+   "src": [
+    1,
+    2,
+    3,
+    4,
+    11
+   ]
+  },
+  {
+   "title": "Рейн, мост и торговля",
+   "text": "Из-за порогов и водопада водный путь от Боденского озера к Базелю прерывался, и товары возили по суше до места ниже водопада. Через Рейн в 1758 году построили мост по проекту аппенцельского мастера Ганса Ульриха Грубенмана; французы сожгли его в 1799 году.",
+   "src": [
+    8,
+    9,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Крепость",
+   "text": "Над городом на холме Эммерсберг в 1563–1585 годах возвели крепость Мунот в духе круглых бастионов Альбрехта Дюрера.",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Государство",
+   "value": "город-государство, 12 цехов и обществ у власти",
+   "src": [
+    3
+   ]
+  },
+  {
+   "label": "Фогтств во владении",
+   "value": "10 сельских (к началу 1798)",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1758",
+   "text": "Мост Грубенмана через Рейн",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1798",
+   "text": "Конец города-государства; осенью город занят французами",
+   "src": [
+    2,
+    7
+   ]
+  },
+  {
+   "date": "1799",
+   "text": "Мост сожжён французами",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "10 августа 1501 года город-государство Шаффхаузен стал двенадцатым полноправным членом Швейцарского союза.",
+   "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+   "source_title": "Wikipedia (de): Schaffhausen",
+   "quote": "Am 10. August 1501 wurde der Stadtstaat Schaffhausen als zwölfter Ort vollwertiges Mitglied im Bund der Eidgenossen."
+  },
+  {
+   "n": 2,
+   "text_ru": "До 1798 года Шаффхаузен был городом-государством.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_des_Kantons_Schaffhausen",
+   "source_title": "Wikipedia (de): Geschichte des Kantons Schaffhausen",
+   "quote": "Der heutige Kanton Schaffhausen war bis 1798 ein Stadtstaat"
+  },
+  {
+   "n": 3,
+   "text_ru": "12 цехов и обществ с 1411 года имели политическое главенство в городе.",
+   "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+   "source_title": "Wikipedia (de): Schaffhausen",
+   "quote": "Der Stadtstaat brach endgültig auseinander, und die 12 Zünfte und Gesellschaften verloren ihre seit 1411 bestehende politische Vormachtstellung."
+  },
+  {
+   "n": 4,
+   "text_ru": "К началу 1798 года город владел десятью сельскими фогтствами.",
+   "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+   "source_title": "Wikipedia (de): Schaffhausen",
+   "quote": "Anfangs 1798 herrschte die Stadt über die zehn folgenden Vogteien auf dem Lande:"
+  },
+  {
+   "n": 5,
+   "text_ru": "Мост через Рейн построен в 1758 году по проекту Ганса Ульриха Грубенмана (сожжён французами в 1799 году).",
+   "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+   "source_title": "Wikipedia (de): Schaffhausen",
+   "quote": "Um eine Verfolgung zu vereiteln, setzten die Franzosen die Grubenmann-Brücke in Brand. Diese war 1758 nach Plänen des Appenzeller Baumeisters Hans Ulrich Grubenmann errichtet worden."
+  },
+  {
+   "n": 6,
+   "text_ru": "Мост построен в 1758 году по проекту аппенцельского мастера Ганса Ульриха Грубенмана.",
+   "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+   "source_title": "Wikipedia (de): Schaffhausen",
+   "quote": "Diese war 1758 nach Plänen des Appenzeller Baumeisters Hans Ulrich Grubenmann errichtet worden."
+  },
+  {
+   "n": 7,
+   "text_ru": "Осенью 1798 года город и крепость Мунот заняли французы.",
+   "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+   "source_title": "Wikipedia (de): Schaffhausen",
+   "quote": "wurden die Stadt und der Munot von den Franzosen besetzt"
+  },
+  {
+   "n": 8,
+   "text_ru": "Брод, пороги и Рейнский водопад прерывали водный путь от Боденского озера к Базелю.",
+   "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+   "source_title": "Wikipedia (de): Schaffhausen",
+   "quote": "Diese Furt und die darauf folgenden Schnellen und der Rheinfall unterbrachen die Wasserstrasse vom Bodensee in Richtung Basel"
+  },
+  {
+   "n": 9,
+   "text_ru": "Товары перевозили по суше до места ниже водопада.",
+   "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+   "source_title": "Wikipedia (de): Schaffhausen",
+   "quote": "Die Waren wurden auf dem Landweg bis unterhalb des Rheinfalls transportiert."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1563–1585 годах на Эммерсберге построена крепость Мунот.",
+   "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+   "source_title": "Wikipedia (de): Schaffhausen",
+   "quote": "In den Jahren 1563 bis 1585 wurde auf dem Emmersberg im Stil von Albrecht Dürers Rondellbefestigung die Festung Munot erbaut."
+  },
+  {
+   "n": 11,
+   "text_ru": "Город получил власть над селами, в том числе над Нойхаузеном-на-Рейнфале.",
+   "source_url": "https://de.wikipedia.org/wiki/Schaffhausen",
+   "source_title": "Wikipedia (de): Schaffhausen",
+   "quote": "Die Stadt erhielt somit die Macht über die Dörfer Wilchingen, Osterfingen, Gächlingen, Trasadingen, Löhningen, Neuhausen am Rheinfall, Rüdlingen und Buchberg."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Шаффхаузен",
+ "status": "proposal",
+ "why": "Население 1789 года в статьях не найдено. Фраза о сухопутной перевозке — историческая, без даты. Дата передачи сёл Нойхаузена городу в источнике не указана."
+}

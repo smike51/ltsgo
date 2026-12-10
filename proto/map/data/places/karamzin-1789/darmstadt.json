@@ -1,0 +1,167 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "darmstadt",
+ "year": 1789,
+ "lead": "Дармштадт 1789 года — небольшая столица ландграфства Гессен-Дармштадт, оставшаяся без двора: ландграф Людвиг IX после 1772 года почти не бывал в городе и правил письменными указами из Пирмазенса. Лишь при его преемнике, в 1790 году, правительство вернулось в Дармштадт.",
+ "sections": [
+  {
+   "title": "Столица без двора",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "С 1567 года Дармштадт был главным городом и резиденцией ландграфства Гессен-Дармштадт. Людвиг IX, вступивший на престол в 1768 году, ввёл суровую экономию. Для Дармштадта его царствование стало временем реформ и политической незначительности: ландграф перенёс резиденцию в Пирмазенс, а после 1772 года в Дармштадте почти не бывал, правя письменными указами. Людвиг X в 1790 году принял власть и вновь перевёл правительство в Дармштадт."
+  },
+  {
+   "title": "«Большая ландграфиня»",
+   "src": [
+    5,
+    6
+   ],
+   "text": "Жена ландграфа, Каролина Гессен-Дармштадтская, в отличие от мужа часто жила в городе и стала источником первого культурного расцвета Дармштадта: с 1771 года она собрала «Круг чувствительных», куда входил молодой Гёте, назвавший её «Большой ландграфиней»."
+  },
+  {
+   "title": "Деньги и армия",
+   "src": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "text": "Людвиг IX вкладывал большую часть бюджета в армию: построенный в 1769 году плац-дом снесли уже в 1771 году, чтобы возвести больший. Зато он резко сократил придворные расходы, продал охотничьи замки предков и ограничил музыку и театр. Финансы страны были в тяжёлом состоянии ещё со времён Эрнста Людвига: к его смерти в 1739 году государственный долг превышал 4 миллиона гульденов. Положение самого города к концу XVIII века источник называет плачевным."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Государственный долг (1739)",
+   "value": "более 4 млн гульденов",
+   "src": [
+    9
+   ]
+  },
+  {
+   "label": "Резиденция Людвига IX",
+   "value": "Пирмазенс (после 1772 — почти постоянно)",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1768",
+   "text": "Людвиг IX вступает на престол",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1771",
+   "text": "Каролина основывает «Круг чувствительных»; снесён плац-дом 1769 года",
+   "src": [
+    5,
+    7
+   ]
+  },
+  {
+   "date": "1772",
+   "text": "Людвиг IX почти перестаёт бывать в Дармштадте",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1790",
+   "text": "Людвиг X возвращает правительство в Дармштадт",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Дармштадт с 1567 по 1945 год был главным городом и резиденцией Гессен-Дармштадта.",
+   "source_url": "https://de.wikipedia.org/wiki/Darmstadt",
+   "source_title": "Википедия (de): Darmstadt",
+   "quote": "Darmstadt war von 1567 bis 1945 Haupt- und Residenzstadt der Landgrafschaft Hessen-Darmstadt, des Großherzogtums Hessen und des Volksstaats Hessen."
+  },
+  {
+   "n": 2,
+   "text_ru": "Людвиг IX (с 1768) ввёл жёсткую экономию; его правление — время реформ и политической незначительности, так как резиденция была в Пирмазенсе.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+   "source_title": "Википедия (de): Geschichte der Stadt Darmstadt",
+   "quote": "Ludwig IX., der 1768 das Amt des Landgrafen antrat, verordnete dem Land einen rigorosen Sparkurs. Für Darmstadt war die Regierungszeit Ludwigs IX. eine Zeit der Reformen und der politischen Bedeutungslosigkeit, da Ludwig den Regierungssitz nach Pirmasens verlegte"
+  },
+  {
+   "n": 3,
+   "text_ru": "После 1772 года Людвиг IX почти не бывал в Дармштадте и правил письменными указами из Пирмазенса.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+   "source_title": "Википедия (de): Geschichte der Stadt Darmstadt",
+   "quote": "Darmstadt besuchte er nach 1772 kaum noch, sondern regierte mit schriftlichen Dekreten von Pirmasens aus."
+  },
+  {
+   "n": 4,
+   "text_ru": "Людвиг X в 1790 году вернул резиденцию правительства в Дармштадт.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+   "source_title": "Википедия (de): Geschichte der Stadt Darmstadt",
+   "quote": "Ludwig X. übernahm 1790 die Herrschaft und verlegte den Regierungssitz wieder nach Darmstadt."
+  },
+  {
+   "n": 5,
+   "text_ru": "С 1771 года Каролина собирала «Круг чувствительных», куда входил молодой Гёте; он назвал её «Большой ландграфиней».",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+   "source_title": "Википедия (de): Geschichte der Stadt Darmstadt",
+   "quote": "Sie scharte ab 1771 den sogenannten „Kreis der Empfindsamen“ um sich, dem unter anderem auch der junge Goethe angehörte. Dieser verlieh ihr den Ehrentitel Die große Landgräfin."
+  },
+  {
+   "n": 6,
+   "text_ru": "Каролина, в отличие от мужа, часто жила в Дармштадте и дала городу первый культурный расцвет.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+   "source_title": "Википедия (de): Geschichte der Stadt Darmstadt",
+   "quote": "Ludwigs Ehefrau, Karoline von Hessen-Darmstadt, die im Gegensatz zu ihrem Ehemann häufig in Darmstadt residierte, sorgte für die erste kulturelle Blüte Darmstadts."
+  },
+  {
+   "n": 7,
+   "text_ru": "Людвиг IX вкладывал большую часть бюджета в армию.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+   "source_title": "Википедия (de): Geschichte der Stadt Darmstadt",
+   "quote": "Der Landgraf investierte dagegen einen Großteil des Staatshaushalts in das Militär."
+  },
+  {
+   "n": 8,
+   "text_ru": "Он сократил двор, продал охотничьи замки предков и ограничил музыку и театр.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+   "source_title": "Википедия (de): Geschichte der Stadt Darmstadt",
+   "quote": "Im Gegenzug verringerte er die Hofhaltung massiv, verkaufte die Jagdschlösser seiner Vorfahren und schränkte den Musik- und Theaterbetrieb ein."
+  },
+  {
+   "n": 9,
+   "text_ru": "К смерти Эрнста Людвига в 1739 году долги государства превышали 4 млн гульденов.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+   "source_title": "Википедия (de): Geschichte der Stadt Darmstadt",
+   "quote": "Bei seinem Tod 1739 beliefen sich die Staatsschulden auf über 4 Millionen Gulden."
+  },
+  {
+   "n": 10,
+   "text_ru": "Плац-дом 1769 года снесли в 1771 году ради нового, большего.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+   "source_title": "Википедия (de): Geschichte der Stadt Darmstadt",
+   "quote": "ließ bspw. ein erst 1769 fertiggestelltes Exerzierhaus in Darmstadt 1771 wieder einreißen, um ein neues, noch größeres errichten zu lassen."
+  },
+  {
+   "n": 11,
+   "text_ru": "Источник описывает положение города в конце XVIII века как плачевное.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+   "source_title": "Википедия (de): Geschichte der Stadt Darmstadt",
+   "quote": "Die Lage der Stadt war am Ende des 18. Jahrhunderts desolat:"
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Darmstadt",
+ "status": "proposal",
+ "why": "Население Дармштадта (около 10 000 в 1772) стоит в таблице — цитатой не проверено, в страницу не включено. Список недостатков «desolat» в статье оборван двоеточием — детали не приведены. Для путешественника — ничего (постоялые дворы, цены, почта). Строка про долги относится к 1739 году, не к 1789."
+}

@@ -1,0 +1,151 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "worcester-south-africa",
+ "year": 1853,
+ "lead": "Вустер в 1853 году — молодой городок в долине реки Бриде, основанный в 1820 году и уже становившийся центром округа. К 1840 году здесь жило около тысячи трёхсот человек.",
+ "sections": [
+  {
+   "title": "Основание",
+   "text": "Лорд Чарльз Сомерсет в 1818 году поручил магистрату Фишеру из Тульбаха найти место для новой резиденции заместителя магистрата — внутренние земли колонии заселялись всё гуще. 28 февраля 1820 года, в официальный день основания Вустера, из 144 размеченных участков продали 89. Сомерсет назвал новый город в честь старшего брата, маркиза Вустера.",
+   "src": [
+    6,
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Рост городка",
+   "text": "К 1840 году было продано уже 132 из 144 первоначальных участков, а путешественник Джеймс Бэкхаус нашёл в растущем городке 1300 жителей. К 1830 году в округе возделывали 329 ферм, а к 1832-му Вустер становился пограничным городком: рыночную площадь использовали для продажи скота.",
+   "src": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "title": "Дороги и власть",
+   "text": "В 1819 году Африканский стрелковый полк начал строить дорогу через горы Франшхук, и Фишер отмечал, что место станет важнее, когда её достроят. В списке округов Капской колонии на 1850 год значился округ Тульбах/Вустер. Губернатором колонии в 1852–1853 годах был Джордж Кэткарт.",
+   "src": [
+    9,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "К 1850-м стало ясно, что нужно основать посёлок к западу от реки Бриде: в дождливый сезон разлившаяся река отрезала этот район от Вустера.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "около 1300 (1840)",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1818",
+   "text": "Сомерсет поручает найти место для нового центра",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1819",
+   "text": "Начато строительство дороги через Франшхук",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1820",
+   "text": "Официальное основание Вустера",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1840",
+   "text": "132 из 144 участков проданы; 1300 жителей",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Официальная дата основания Вустера — 28 февраля 1820 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Worcester,_South_Africa",
+   "source_title": "Worcester, South Africa — Википедия (en)",
+   "quote": "On 28 February 1820, the official date of the establishment of Worcester, 89 of the proclaimed 144 plots were sold."
+  },
+  {
+   "n": 2,
+   "text_ru": "Лорд Чарльз Сомерсет назвал город в честь старшего брата, маркиза Вустера; к 1840 году проданы 132 из 144 участков.",
+   "source_url": "https://en.wikipedia.org/wiki/Worcester,_South_Africa",
+   "source_title": "Worcester, South Africa — Википедия (en)",
+   "quote": "Lord Charles Somerset named the new town for his eldest brother, the Marquis of Worcester and by 1840, 132 of the original 144 plots were sold."
+  },
+  {
+   "n": 3,
+   "text_ru": "Путешественник Джеймс Бэкхаус в 1840 году нашёл в растущем городке 1300 жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/Worcester,_South_Africa",
+   "source_title": "Worcester, South Africa — Википедия (en)",
+   "quote": "An early visitor, James Backhouse found 1300 people living in the rising town in 1840."
+  },
+  {
+   "n": 4,
+   "text_ru": "В списке округов Капской колонии на 1850 год значится округ Тульбах/Вустер.",
+   "source_url": "https://en.wikipedia.org/wiki/Cape_Colony",
+   "source_title": "Cape Colony — Википедия (en)",
+   "quote": "Tulbagh/Worcester"
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+   "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
+   "source_title": "George Cathcart — Википедия (en)",
+   "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1818 году Сомерсет поручил магистрату Фишеру найти место для нового магистратского центра.",
+   "source_url": "https://en.wikipedia.org/wiki/Worcester,_Western_Cape",
+   "source_title": "Worcester, Western Cape — Википедия (en)",
+   "quote": "With the Cape Colony interior expanding with the settlement of an increasing number of European settlers, Lord Charles Somerset instructed Magistrate Fischer of Tulbagh, to find a location to establish a new deputy magisterial seat during 1818."
+  },
+  {
+   "n": 7,
+   "text_ru": "К 1830 году в округе возделывали 329 ферм; к 1832-му Вустер стал пограничным городком с рынком скота.",
+   "source_url": "https://en.wikipedia.org/wiki/Worcester,_Western_Cape",
+   "source_title": "Worcester, Western Cape — Википедия (en)",
+   "quote": "By 1830, 329 farms were cultivated in the district and by 1832 the town of Worcester was becoming a frontier town with the Market Square being used for stock sales."
+  },
+  {
+   "n": 8,
+   "text_ru": "К 1850-м нужен был посёлок к западу от реки Бриде: в дождь река отрезала этот район.",
+   "source_url": "https://en.wikipedia.org/wiki/Worcester,_Western_Cape",
+   "source_title": "Worcester, Western Cape — Википедия (en)",
+   "quote": "By the 1850s the necessity for the formation of a hamlet west of the Breede River had become clear; the ward was cut off from Worcester during the rainy season when the river burst it banks regularly."
+  },
+  {
+   "n": 9,
+   "text_ru": "Африканский стрелковый полк в 1819 году начал строить дорогу через горы Франшхук.",
+   "source_url": "https://en.wikipedia.org/wiki/Worcester,_Western_Cape",
+   "source_title": "Worcester, Western Cape — Википедия (en)",
+   "quote": "The African Rifles Regiment started construction of this road in 1819."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Вустер_(ЮАР)",
+ "status": "proposal",
+ "why": "Расстояния, гостиниц, цен и численности 1853 года нет. Дорога «через Франшхук» — по тексту источника связана с планами 1819 года; не доказано, что именно по ней шёл путь «Паллады»."
+}

@@ -1,0 +1,128 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "lauterbrunnen",
+ "year": 1789,
+ "lead": "Лаутербруннен 1789 года — горное селение в узкой долине между отвесными скалами, которой правили сначала монастырь Интерлакен, а с Реформации Берн. Главная его слава — водопад Штауббах: десятью годами раньше, в 1779-м, Гёте написал здесь «Песнь духов над водами».",
+ "sections": [
+  {
+   "title": "Долина и власть",
+   "text": "Долина Лаутербруннен подчинялась монастырю Интерлакен: экономически, судебно и церковно, как часть прихода Гстайг. С Реформации верховной властью во владениях монастыря стал Берн. С 1528 года Лаутербруннен — самостоятельный церковный приход.",
+   "src": [
+    1,
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Люди",
+   "text": "Жители долины в 1487–1488 годах без позволения монастыря построили собственную церковь. В 1669 году долину опустошила чума: за четыре месяца умерли 360 из 580 жителей.",
+   "src": [
+    6,
+    5
+   ]
+  },
+  {
+   "title": "Водопад и гости",
+   "text": "Штауббах — самый высокий свободно падающий водопад Швейцарии (297 метров). В 1779 году гостивший в доме пастора Гёте написал под впечатлением от него «Песнь духов над водами».",
+   "src": [
+    4,
+    3
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Высота Штауббаха",
+   "value": "297 м",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1528",
+   "text": "Лаутербруннен становится самостоятельным приходом",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1669",
+   "text": "Чума: 360 из 580 жителей долины",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1779",
+   "text": "Гёте в доме пастора, «Песнь духов над водами»",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Долина Лаутербруннен подчинялась монастырю Интерлакен.",
+   "source_url": "https://de.wikipedia.org/wiki/Lauterbrunnen",
+   "source_title": "Wikipedia (de): Lauterbrunnen",
+   "quote": "Das Lauterbrunnental unterstand wirtschaftlich, gerichtlich und als Teil der Pfarrei Gsteig bei Interlaken auch kirchlich der Klosterherrschaft."
+  },
+  {
+   "n": 2,
+   "text_ru": "С Реформации верховной властью во владениях монастыря Интерлакен стал Берн.",
+   "source_url": "https://de.wikipedia.org/wiki/Unterseen",
+   "source_title": "Wikipedia (de): Unterseen",
+   "quote": "Im Zuge der Reformation wurde Bern Obrigkeit im Herrschaftsbereich des Klosters Interlaken."
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1779 году Гёте, гостивший в доме пастора в Лаутербруннене, написал под впечатлением от Штауббаха «Песнь духов над водами».",
+   "source_url": "https://de.wikipedia.org/wiki/Lauterbrunnen",
+   "source_title": "Wikipedia (de): Lauterbrunnen",
+   "quote": "Der Staubbachfall inspirierte Johann Wolfgang von Goethe bei seiner zweiten Schweizer Reise 1779 zu seinem Gesang der Geister über den Wassern, den er als Gast im Pfarrhaus von Lauterbrunnen schrieb."
+  },
+  {
+   "n": 4,
+   "text_ru": "Штауббах высотой 297 метров — самый высокий свободно падающий водопад Швейцарии.",
+   "source_url": "https://de.wikipedia.org/wiki/Lauterbrunnen",
+   "source_title": "Wikipedia (de): Lauterbrunnen",
+   "quote": "Der Staubbachfall ist mit seinen 297 Metern der höchste frei fallende Wasserfall der Schweiz."
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1669 году в долине свирепствовала чума: за четыре месяца умерли 360 из 580 жителей.",
+   "source_url": "https://de.wikipedia.org/wiki/Lauterbrunnen",
+   "source_title": "Wikipedia (de): Lauterbrunnen",
+   "quote": "Im Jahre 1669 wütete die Pest im Lauterbrunnental. Beginnend von Wengen aus starben innerhalb von vier Monaten 360 der 580 Personen, die das Tal damals bewohnten."
+  },
+  {
+   "n": 6,
+   "text_ru": "Жители долины в 1487–1488 годах без разрешения монастыря построили собственную церковь.",
+   "source_url": "https://de.wikipedia.org/wiki/Lauterbrunnen",
+   "source_title": "Wikipedia (de): Lauterbrunnen",
+   "quote": "Die Talleute von Lauterbrunnen errichteten in den Jahren 1487 bis 1488 ohne klösterliche Erlaubnis eine eigene Kirche."
+  },
+  {
+   "n": 7,
+   "text_ru": "С 1528 года Лаутербруннен — самостоятельный церковный приход.",
+   "source_url": "https://de.wikipedia.org/wiki/Lauterbrunnen",
+   "source_title": "Wikipedia (de): Lauterbrunnen",
+   "quote": "Seit 1528 ist Lauterbrunnen eine eigenständige Kirchgemeinde"
+  },
+  {
+   "n": 8,
+   "text_ru": "Долина подчинялась монастырской власти хозяйственно, судебно и церковно (как часть прихода Гстайг).",
+   "source_url": "https://de.wikipedia.org/wiki/Lauterbrunnen",
+   "source_title": "Wikipedia (de): Lauterbrunnen",
+   "quote": "Das Lauterbrunnental unterstand wirtschaftlich, gerichtlich und als Teil der Pfarrei Gsteig bei Interlaken auch kirchlich der Klosterherrschaft."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Лаутербруннен",
+ "status": "proposal",
+ "why": "Мало источников: данных о численности жителей в 1789 году нет, нет сведений о том, как принимали путешественников. Чума 1669 года — за 120 лет до визита, приведена как историческая деталь."
+}

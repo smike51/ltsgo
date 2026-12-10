@@ -1,0 +1,150 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "spithead",
+ "year": 1852,
+ "lead": "Спитхед — рейд в проливе Солент у Портсмута, где с давних пор стоит военный флот и куда королева Виктория выезжала на смотры. В 1852 году здесь ещё не было ни одного из морских фортов, которые защищают его сегодня.",
+ "sections": [
+  {
+   "title": "Рейд",
+   "text": "Спитхед — восточная часть Солента, рейд у мыса Гилкикер в Хэмпшире. Он защищён от всех ветров, кроме юго-восточного, а с юго-запада его прикрывает остров Уайт. Это важная якорная стоянка флота и главный подход к гавани Портсмута и дальше к Саутгемптону.",
+   "src": [
+    1,
+    6,
+    2
+   ]
+  },
+  {
+   "title": "Смотры флота",
+   "text": "Смотр флота — британская традиция: монарх обычно проводит его на Спитхеде, потому что для этого нужна большая, укрытая и глубокая якорная стоянка. Королева Виктория провела за своё царствование 17 смотров — больше любого монарха; первый, «большой морской смотр», она провела вместе с принцем Альбертом в марте 1842 года.",
+   "src": [
+    3,
+    7,
+    11,
+    9
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "В 1853 году, через год после «Паллады», прошло два смотра: 15 июля — мобилизация флота ради Крымской войны, а 11 августа — полный смотр, впервые с винтовыми линейными кораблями. В марте 1854 года, опасаясь выхода русских кораблей из Балтики в Северное море, Адмиралтейство собрало здесь силы для сдерживания. Укреплений в Соленте тогда не было: форты начали строить только в 1865 году и закончили к 1880-му.",
+   "src": [
+    8,
+    10,
+    4
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1842",
+   "text": "Первый «большой морской смотр» Виктории",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1853",
+   "text": "Два смотра: мобилизация и полный смотр с винтовыми линкорами",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1854",
+   "text": "Адмиралтейство собирает силы против русских кораблей из Балтики",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1865–1880",
+   "text": "Строительство морских фортов Солента",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Спитхед — восточная часть пролива Солент и рейд для судов у мыса Гилкикер в Гэмпшире.",
+   "source_url": "https://en.wikipedia.org/wiki/Spithead",
+   "source_title": "Spithead — Википедия (en)",
+   "quote": "Spithead is an eastern area of the Solent and a roadstead for vessels off Gilkicker Point in Hampshire, England."
+  },
+  {
+   "n": 2,
+   "text_ru": "Спитхед и фарватер к северу от него — главный подход для судов к Портсмутской гавани.",
+   "source_url": "https://en.wikipedia.org/wiki/Spithead",
+   "source_title": "Spithead — Википедия (en)",
+   "quote": "Spithead and the channel to the north is the main approach for shipping to Portsmouth Harbour and onwards to Southampton."
+  },
+  {
+   "n": 3,
+   "text_ru": "Смотр флота — британская традиция: монарх обычно проводит его на Спитхеде.",
+   "source_url": "https://en.wikipedia.org/wiki/Spithead",
+   "source_title": "Spithead — Википедия (en)",
+   "quote": "The Fleet Review is a British tradition that usually takes place at Spithead, where the monarch reviews the massed Royal Navy."
+  },
+  {
+   "n": 4,
+   "text_ru": "Морские форты Солента начали строить только в 1865 году и закончили к 1880-му.",
+   "source_url": "https://en.wikipedia.org/wiki/Spithead",
+   "source_title": "Spithead — Википедия (en)",
+   "quote": "The forts were begun in 1865 under Lord Palmerston and completed by 1880."
+  },
+  {
+   "n": 5,
+   "text_ru": "Виктория была королевой Соединённого королевства с 20 июня 1837 года до смерти в 1901 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Queen_Victoria",
+   "source_title": "Queen Victoria — Википедия (en)",
+   "quote": "was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901."
+  },
+  {
+   "n": 6,
+   "text_ru": "Спитхед защищён от всех ветров, кроме юго-восточного; с юго-запада его закрывает остров Уайт.",
+   "source_url": "https://en.wikipedia.org/wiki/Spithead",
+   "source_title": "Spithead — Википедия (en)",
+   "quote": "It is protected from all winds except those from the southeast, with the Isle of Wight lying to the south-west."
+  },
+  {
+   "n": 7,
+   "text_ru": "Из-за нужды в большой, укрытой и глубокой якорной стоянке смотры флота обычно проходят в Соленте у Спитхеда.",
+   "source_url": "https://en.wikipedia.org/wiki/Fleet_review",
+   "source_title": "Fleet review — Википедия (en)",
+   "quote": "Because of the need for a natural large, sheltered and deep anchorage, UK fleet reviews have usually been held in the Solent off Spithead"
+  },
+  {
+   "n": 8,
+   "text_ru": "11 августа 1853 года — полный смотр, впервые с винтовыми линейными кораблями; 15 июля — мобилизация для Крымской войны.",
+   "source_url": "https://en.wikipedia.org/wiki/Fleet_review",
+   "source_title": "Fleet review — Википедия (en)",
+   "quote": "11 August 1853 – Two reviews that year, firstly on 15 July 1853, the fleet mobilisation for the Crimean War, and a full Review on 11 August including for the first time steam screw ships of the line."
+  },
+  {
+   "n": 9,
+   "text_ru": "Первый смотр Виктории — «большой морской смотр» марта 1842 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Fleet_review",
+   "source_title": "Fleet review — Википедия (en)",
+   "quote": "March 1842 – Her first, held by herself and Prince Albert as a \"Grand Naval Review.\""
+  },
+  {
+   "n": 10,
+   "text_ru": "В марте 1854 года Адмиралтейство собрало силы, чтобы сдержать русские корабли из Балтики.",
+   "source_url": "https://en.wikipedia.org/wiki/Fleet_review",
+   "source_title": "Fleet review — Википедия (en)",
+   "quote": "10 March 1854 – Wary of a Russian break out into the North Sea, due to the numbers of their ships in the Baltic Sea, the British Admiralty brought together a force to contain them."
+  },
+  {
+   "n": 11,
+   "text_ru": "За время царствования Виктории прошло 17 смотров — больше, чем у любого монарха.",
+   "source_url": "https://en.wikipedia.org/wiki/Fleet_review",
+   "source_title": "Fleet review — Википедия (en)",
+   "quote": "17 occurred during her reign, the most for any monarch."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Спитхед",
+ "status": "proposal",
+ "why": "Источников именно о Спитхеде 1852 года мало: нет данных о числе кораблей, ценах и порядках захода иностранных судов. Раздела «Путешественнику» нет."
+}

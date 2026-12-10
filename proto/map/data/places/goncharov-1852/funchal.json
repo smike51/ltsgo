@@ -1,0 +1,150 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "funchal",
+ "year": 1853,
+ "lead": "Фуншал — главный город Мадейры, выросший на вине и английских купцах. К приходу «Паллады» виноделие страдало от мучнистой росы, зато остров входил в моду как климатический курорт.",
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Город лежит в природном амфитеатре долины: пологие склоны поднимаются от берега до 1200 метров и защищали первых поселенцев. Статус города Фуншал получил в 1508 году от короля Мануэла I. Район Монте был летним убежищем для богатых — из-за мягкого климата.",
+   "src": [
+    9,
+    1,
+    10
+   ]
+  },
+  {
+   "title": "Вино и англичане",
+   "text": "Фуншал вырос на вине, и английские винные торговцы, переехавшие на остров, изменили хозяйство, облик и быт города. Англиканские службы в церкви Святой Троицы идут с 1822 года (первая запись о протестантской службе — 1774). Но в 1851 году на Мадейре обнаружили мучнистую росу, и три года производство резко падало; для города, живущего вином, это были тяжёлые годы.",
+   "src": [
+    2,
+    8,
+    3
+   ]
+  },
+  {
+   "title": "Приезжие и курорт",
+   "text": "Остров становился местом лечения: среди известных гостей — королева Аделаида, принц Александр Нидерландский (умерший в Фуншале в 1848 году), императрица Амелия Бразильская. Первый туристический путеводитель по Мадейре вышел в 1850 году и описывал историю, геологию, флору, фауну и обычаи острова. Всё это сделало Фуншал центром туризма и лечения. Королевой Португалии была Мария II, правившая в 1826–1828 и 1834–1853 годах.",
+   "src": [
+    6,
+    4,
+    7,
+    5
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1508",
+   "text": "Фуншал получает статус города",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1822",
+   "text": "Англиканские службы в церкви Святой Троицы",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1848",
+   "text": "В Фуншале умер принц Александр Нидерландский",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1850",
+   "text": "Первый путеводитель по Мадейре",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1851",
+   "text": "Мучнистая роса на виноградниках",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В 1508 году король Мануэл I дал Фуншалу статус города.",
+   "source_url": "https://en.wikipedia.org/wiki/Funchal",
+   "source_title": "Funchal — Википедия (en)",
+   "quote": "In 1508, it was elevated to the status of city by King Manuel I of Portugal"
+  },
+  {
+   "n": 2,
+   "text_ru": "Многие английские виноделы-коммерсанты переселились на остров и изменили его экономику, архитектуру и образ жизни.",
+   "source_url": "https://en.wikipedia.org/wiki/Funchal",
+   "source_title": "Funchal — Википедия (en)",
+   "quote": "Many commercial wine-makers from England moved to the island, changing the economy, architecture forms and lifestyle of the community."
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1851 году на Мадейре обнаружили мучнистую росу, и производство вина резко упало на три следующих года.",
+   "source_url": "https://en.wikipedia.org/wiki/Madeira_wine",
+   "source_title": "Madeira wine — Википедия (en)",
+   "quote": "First came the 1851 discovery of powdery mildew, which severely reduced production over the next three years."
+  },
+  {
+   "n": 4,
+   "text_ru": "Первый туристический путеводитель по Мадейре вышел в 1850 году.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Madeira",
+   "source_title": "History of Madeira — Википедия (en)",
+   "quote": "The first tourist guide of Madeira appeared in 1850 and focused on elements of history, geology, flora, fauna and customs of the island."
+  },
+  {
+   "n": 5,
+   "text_ru": "Мария II была королевой Португалии в 1826–1828 и 1834–1853 годах.",
+   "source_url": "https://en.wikipedia.org/wiki/Maria_II_of_Portugal",
+   "source_title": "Maria II of Portugal — Википедия (en)",
+   "quote": "was Queen of Portugal from 1826 to 1828, and again from 1834 to 1853."
+  },
+  {
+   "n": 6,
+   "text_ru": "Среди знаменитых гостей острова — королева Аделаида, принц Александр Нидерландский (умер в Фуншале в 1848 году), императрица Амелия Бразильская.",
+   "source_url": "https://en.wikipedia.org/wiki/Funchal",
+   "source_title": "Funchal — Википедия (en)",
+   "quote": "Among the notable visitors to the region were Queen Adelaide of the United Kingdom, Prince Alexander of the Netherlands (who died in Funchal in 1848), Empress Amélia of Brazil and Elisabeth, empress of Austria-Hungary."
+  },
+  {
+   "n": 7,
+   "text_ru": "Присутствие таких гостей сделало Фуншал центром туризма и лечения.",
+   "source_url": "https://en.wikipedia.org/wiki/Funchal",
+   "source_title": "Funchal — Википедия (en)",
+   "quote": "The presence of these notable visitors marked a period when Funchal became a center of tourism and therapeutic health."
+  },
+  {
+   "n": 8,
+   "text_ru": "Англиканские службы в церкви Святой Троицы идут с 1822 года; первая протестантская служба — 1774.",
+   "source_url": "https://en.wikipedia.org/wiki/Funchal",
+   "source_title": "Funchal — Википедия (en)",
+   "quote": "Anglican services have been held at Holy Trinity Church in Funchal (Rua do Quebra Costas) since 1822, although the first recorded Protestant service took place in 1774."
+  },
+  {
+   "n": 9,
+   "text_ru": "Фуншал лежит в природной долине-амфитеатре.",
+   "source_url": "https://en.wikipedia.org/wiki/Funchal",
+   "source_title": "Funchal — Википедия (en)",
+   "quote": "Funchal is located inside a natural amphitheatre-shaped valley, with gentle slopes beginning at the coast which rise to 1200 metres and provide a natural shelter for early settlers"
+  },
+  {
+   "n": 10,
+   "text_ru": "Монте был летним убежищем богатых из-за мягкого климата.",
+   "source_url": "https://en.wikipedia.org/wiki/Funchal",
+   "source_title": "Funchal — Википедия (en)",
+   "quote": "Monte – originally a summer refuge for the wealthy, due to its mild climate"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Фуншал",
+ "status": "proposal",
+ "why": "Населения Фуншала 1853 года, цен, гостиниц и порядка захода судов в источниках не найдено. Дат визитов Аделаиды и других гостей в источнике нет."
+}

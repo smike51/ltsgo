@@ -1,0 +1,129 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "bad-hersfeld",
+ "year": 1789,
+ "lead": "Херсфельд 1789 года — небольшой гессенский город на месте бывшего имперского аббатства, с 1648 года принадлежавшего ландграфам Гессен-Кассельским. Церковь и постройки аббатства сгорели в Семилетнюю войну и стояли в руинах. С 1763 года в городе выходила местная газета.",
+ "sections": [
+  {
+   "title": "Аббатство и город",
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "text": "Бенедиктинский монастырь в Херсфельде основал в 769 году архиепископ Люль, и вся ранняя история города связана с аббатством. Со времени Вормсского конкордата аббаты были имперскими князьями и могли строить собственную территорию. После 1606 года землями аббатства управляли администраторы из дома Гессен, а в 1648 году они были превращены в светское княжество Херсфельд и отданы ландграфам Гессен-Кассельским."
+  },
+  {
+   "title": "Руины и население",
+   "src": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": "В Семилетнюю войну, в 1761 году, дотла сгорели соборная церковь и монастырские здания; эти руины и сегодня считаются крупнейшими романскими церковными руинами Европы. Перед Тридцатилетней войной жителей в городе оценивали в 3300–3600; такого числа город достиг вновь только в середине XVIII века — после войны население росло медленно, а войны, эпидемии и голод то и дело его сокращали. С 1763 года в городе издаётся «Hersfelder Zeitung» (выходит и сегодня)."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "около 3300–3600 (оценка для начала XVII века; такого уровня город достиг вновь к середине XVIII века)",
+   "src": [
+    5
+   ]
+  },
+  {
+   "label": "Пожар аббатства",
+   "value": "1761",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1648",
+   "text": "Аббатство превращено в светское княжество и отдано Гессен-Касселю",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1761",
+   "text": "В Семилетнюю войну сгорели церковь и здания аббатства",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1763",
+   "text": "Начала выходить «Hersfelder Zeitung»",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Бенедиктинский монастырь в Херсфельде основан в 769 году архиепископом Люлем.",
+   "source_url": "https://de.wikipedia.org/wiki/Abtei_Hersfeld",
+   "source_title": "Википедия (de): Abtei Hersfeld",
+   "quote": "Im Jahre 769 gründete der Mainzer Bischof Lullus ein Benediktinerkloster in Hairulfisfeld"
+  },
+  {
+   "n": 2,
+   "text_ru": "Со времени Вормсского конкордата аббаты — имперские князья со своей территорией и голосом на рейхстагах.",
+   "source_url": "https://de.wikipedia.org/wiki/Abtei_Hersfeld",
+   "source_title": "Википедия (de): Abtei Hersfeld",
+   "quote": "Seit dem Wormser Konkordat gehörten die Äbte zu den Reichsfürsten und waren in der Lage, ein eigenes Territorium aufzubauen und verfügten über Sitz und Stimme auf den Reichstagen."
+  },
+  {
+   "n": 3,
+   "text_ru": "С 1606 года землями аббатства управляли администраторы из дома Гессен; в 1648 году они стали светским княжеством и отошли Гессен-Касселю.",
+   "source_url": "https://de.wikipedia.org/wiki/Abtei_Hersfeld",
+   "source_title": "Википедия (de): Abtei Hersfeld",
+   "quote": "Ab 1606 wurde das Stiftsterritorium von Administratoren aus dem Haus Hessen verwaltet, 1648 wurde es in das weltliche Fürstentum Hersfeld umgewandelt und den Landgrafen von Hessen-Kassel zugesprochen."
+  },
+  {
+   "n": 4,
+   "text_ru": "В Семилетнюю войну, в 1761 году, сгорели соборная церковь и монастырские здания.",
+   "source_url": "https://de.wikipedia.org/wiki/Bad_Hersfeld",
+   "source_title": "Википедия (de): Bad Hersfeld",
+   "quote": "Im Siebenjährigen Krieg 1761 brannten die Stiftskirche und die Klostergebäude nieder"
+  },
+  {
+   "n": 5,
+   "text_ru": "Перед Тридцатилетней войной в городе оценивали 3300–3600 жителей; этого числа город достиг вновь лишь к середине XVIII века.",
+   "source_url": "https://de.wikipedia.org/wiki/Bad_Hersfeld",
+   "source_title": "Википедия (de): Bad Hersfeld",
+   "quote": "Die gesamte Einwohnerzahl der Stadt wird in dieser Zeit auf 3300 bis 3600 geschätzt. Diese Einwohnerzahl erreichte die Stadt erst wieder in der Mitte des 18. Ja"
+  },
+  {
+   "n": 6,
+   "text_ru": "После Тридцатилетней войны население росло медленно, войны, эпидемии и голод его сокращали.",
+   "source_url": "https://de.wikipedia.org/wiki/Bad_Hersfeld",
+   "source_title": "Википедия (de): Bad Hersfeld",
+   "quote": "Nach dem Dreißigjährigen Krieg stieg die Einwohnerzahl nur langsam, durch zahlreiche Kriege, Seuchen und Hungersnöte ging sie immer wieder zurück."
+  },
+  {
+   "n": 7,
+   "text_ru": "«Hersfelder Zeitung» основана в 1763 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Bad_Hersfeld",
+   "source_title": "Википедия (de): Bad Hersfeld",
+   "quote": "Hier erscheint die Tageszeitung „Hersfelder Zeitung“ (gegründet 1763)"
+  },
+  {
+   "n": 8,
+   "text_ru": "Руины аббатской церкви — крупнейшие романские церковные руины Европы.",
+   "source_url": "https://de.wikipedia.org/wiki/Abtei_Hersfeld",
+   "source_title": "Википедия (de): Abtei Hersfeld",
+   "quote": "rößte romanische Kirchenruine Europas"
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/Bad_Hersfeld",
+ "status": "proposal",
+ "why": "Цитата о населении оборвана на «18. Ja…» из-за лимита длины в 300 знаков. Оценка 3300–3600 относится к времени до Тридцатилетней войны; статья лишь говорит, что к середине XVIII века город достиг такого же числа — это не данные на 1789 год. Нет сведений о трактирах, почте, ценах; книга Карамзина (трактир, рейнвейн) на странице не отражена."
+}

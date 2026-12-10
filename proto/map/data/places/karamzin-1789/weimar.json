@@ -1,0 +1,129 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "weimar",
+ "year": 1789,
+ "lead": "Веймар 1789 года — маленькая герцогская резиденция, ставшая при герцогине Анне Амалии и её сыне Карле Августе центром немецкой литературы: здесь жили Виланд, Гёте, Гердер. Старый городской замок сгорел в 1774 году, и на его месте возводили новый.",
+ "sections": [
+  {
+   "title": "Герцогский город",
+   "src": [
+    1,
+    2,
+    5
+   ],
+   "text": "В 1552 году герцог Иоганн Фридрих Великодушный сделал Веймар столицей герцогства Саксен-Веймар (позднее Саксен-Веймар-Эйзенах); главным городом и резиденцией государства он оставался до 1918 года. Герцог Карл Август считался терпимым и просвещённым правителем: он держал при дворе художников, но оставлял им свободу делать то, во что они верили."
+  },
+  {
+   "title": "Музы и книги",
+   "src": [
+    3,
+    4,
+    6
+   ],
+   "text": "В конце XVIII века при регентстве герцогини Анны Амалии и затем при её сыне Веймар стал местом «веймарской классики»: здесь жили Виланд, Гёте, Гердер, Шиллер и Фальк. Так возникла легенда о веймарском «дворе муз»; достоверно то, что Анна Амалия охотно окружала себя учёными людьми. Об этом свидетельствуют Виттумспалайс, замок Тифурт и «Тифуртский журнал». Маленькая резиденция стала оплотом мировой литературы, и в этом решающую роль сыграла библиотека герцогини Анны Амалии."
+  },
+  {
+   "title": "Огонь и перестройка",
+   "src": [
+    7,
+    8,
+    9
+   ],
+   "text": "Лежавшие в руинах после Семилетней войны дома заново строили из камней разобранных городских стен: при Анне Амалии старые укрепления снесли почти целиком, а башню у стены превратили в книгохранилище библиотеки. Загородный замок Фалькенбург, построенный в 1732 году, был разрушен в 1756 году. В 1774 году сгорел городской замок, и за этим последовало новое строительство."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Столица герцогства",
+   "value": "с 1552 года до 1918",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1756",
+   "text": "В Семилетнюю войну разрушен загородный замок Фалькенбург",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1774",
+   "text": "Пожар городского замка, начато строительство нового",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "С 1552 года Веймар — столица герцогства Саксен-Веймар (позднее Саксен-Веймар-Эйзенах) и резиденция до 1918 года.",
+   "source_url": "https://de.wikipedia.org/wiki/Weimar",
+   "source_title": "Википедия (de): Weimar",
+   "quote": "1552 machte Herzog Johann Friedrich der Großmütige Weimar zur Hauptstadt des Herzogtums Sachsen-Weimar (später Sachsen-Weimar-Eisenach). Sie blieb Haupt- und Residenzstadt dieses Staates bis 1918."
+  },
+  {
+   "n": 2,
+   "text_ru": "Герцог Карл Август считался терпимым и просвещённым.",
+   "source_url": "https://de.wikipedia.org/wiki/Weimar",
+   "source_title": "Википедия (de): Weimar",
+   "quote": "Herzog Carl August galt als tolerant und aufgeklärt"
+  },
+  {
+   "n": 3,
+   "text_ru": "Веймар при Анне Амалии и Карле Августе стал местом «веймарской классики»: Виланд, Гёте, Гердер, Шиллер, Фальк.",
+   "source_url": "https://de.wikipedia.org/wiki/Weimar",
+   "source_title": "Википедия (de): Weimar",
+   "quote": "Eine wichtige Rolle spielte die Stadt als Ort der Weimarer Klassik während der Regentschaft der Herzogin Anna Amalia und unter ihrem Sohn Herzog Carl August Ende des 18./Anfang des 19. Jahrhunderts durch die Anwesenheit Wielands, Goethes, Herders, Schillers und Falks sowie anderer wichtiger Persönli"
+  },
+  {
+   "n": 4,
+   "text_ru": "Анна Амалия любила окружать себя учёными; свидетельство — Виттумспалайс, замок Тифурт и «Тифуртский журнал».",
+   "source_url": "https://de.wikipedia.org/wiki/Weimar",
+   "source_title": "Википедия (de): Weimar",
+   "quote": "Wahr ist fraglos, dass Anna Amalia gern gelehrte Persönlichkeiten um sich hatte. Das Wittumspalais und das Schloss Tiefurt und das damit verbundene Tiefurter Journal legen hierfür Zeugnis ab."
+  },
+  {
+   "n": 5,
+   "text_ru": "Карл Август нанимал художников ко двору и оставлял им свободу творчества.",
+   "source_url": "https://de.wikipedia.org/wiki/Weimar",
+   "source_title": "Википедия (de): Weimar",
+   "quote": "Carl August seinerseits war zum einen bereit, an seinem Hof Künstler zu beschäftigen, zum anderen ließ er ihnen aber auch die Freiheiten, das zu verwirklichen, woran sie selbst glaubten."
+  },
+  {
+   "n": 6,
+   "text_ru": "Маленькая резиденция Веймар стала оплотом мировой литературы; решающая роль принадлежала библиотеке Анны Амалии.",
+   "source_url": "https://de.wikipedia.org/wiki/Weimar",
+   "source_title": "Википедия (de): Weimar",
+   "quote": "Allerdings wurde die kleine Residenzstadt Weimar zu einem Hort der Weltliteratur. Daran hatte die Herzogin-Anna-Amalia-Bibliothek einen entscheidenden Anteil."
+  },
+  {
+   "n": 7,
+   "text_ru": "Загородный замок Фалькенбург (1732) разрушен в Семилетнюю войну в 1756 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Weimar",
+   "source_title": "Википедия (de): Weimar",
+   "quote": "Das 1732 errichtete Lustschloss Falkenburg wurde bereits 1756 im Siebenjährigen Krieg zerstört."
+  },
+  {
+   "n": 8,
+   "text_ru": "При Анне Амалии старые городские стены снесли, из них строили дома взамен разрушенных войной; Штадттурм стал башней библиотеки.",
+   "source_url": "https://de.wikipedia.org/wiki/Weimar",
+   "source_title": "Википедия (de): Weimar",
+   "quote": "Unter Herzogin Anna Amalia wurde die alte Stadtbefestigung Weimars bis auf Reste abgebrochen. Zu denen zählen u. a. der Kasseturm und der Stadtturm. Letzterer wurde zum Magazinturm der Herzogin-Anna-Amalia-Bibliothek. Mit den niedergelegten Mauern wurden Häuser gebaut, die der Siebenjährige Krieg ze"
+  },
+  {
+   "n": 9,
+   "text_ru": "Пожар городского замка 1774 года: за ним последовал новый замок.",
+   "source_url": "https://de.wikipedia.org/wiki/Weimar",
+   "source_title": "Википедия (de): Weimar",
+   "quote": "Nicht erspart blieb auch der Schlossbrand des Weimarer Stadtschlosses von 1774, dem ein Neubau folgte."
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/Weimar",
+ "status": "proposal",
+ "why": "Население (около 6000 в 1779) стоит в таблице, цитатой не подтверждено — не включено. Нет сведений о постоялых дворах, почте, ценах. Статья не называет Карамзина; визит ко двору в источнике не отражён."
+}

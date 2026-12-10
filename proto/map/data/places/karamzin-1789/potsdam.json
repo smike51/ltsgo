@@ -1,0 +1,151 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "potsdam",
+ "year": 1789,
+ "lead": "Потсдам 1789 года — вторая резиденция прусских королей и крупный гарнизонный город, чей облик создал Фридрих Великий. При новом короле Фридрихе Вильгельме II здесь с 1787 года строили Мраморный дворец.",
+ "sections": [
+  {
+   "title": "Резиденция и гарнизон",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "Потсдам вырос как вторая резиденция рядом с Берлином: Великий курфюрст решил сделать его таковой. При «короле-солдате» Фридрихе Вильгельме I город стал важным гарнизонным пунктом, быстро вырос и получил новые кварталы барочного расширения; тогда же построили Гарнизонную церковь, церковь Св. Николая и церковь Св. Духа, а в Военном сиротском доме на Брайте штрассе кормили, учили и затем обучали ремеслу детей военнослужащих."
+  },
+  {
+   "title": "Город Фридриха Великого",
+   "src": [
+    5,
+    6,
+    7
+   ],
+   "text": "Его сын Фридрих II окончательно решил сделать Потсдам и по облику резиденцией: площади и улицы массово перестраивали, Старый рынок обновили целиком, а бюргерские дома получили новые барочные фасады. С 1745 года в парке строили летний замок Сансуси, позднее Новый дворец; городской замок и Лустгартен стали зимней резиденцией — главная заслуга здесь у архитектора Георга Венцеслауса фон Кнобельсдорфа."
+  },
+  {
+   "title": "Новый король",
+   "src": [
+    8,
+    9,
+    10
+   ],
+   "text": "В 1787–1792 годах Фридрих Вильгельм II строил в Потсдаме Мраморный дворец. Королевский театр (Königliches Schauspielhaus) начали строить с 1793 года. Заселение края шло с помощью Потсдамского эдикта о терпимости 1685 года."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Мраморный дворец",
+   "value": "строится в 1787–1792 годах",
+   "src": [
+    8
+   ]
+  },
+  {
+   "label": "Сансуси",
+   "value": "строится с 1745 года",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1745",
+   "text": "Начато строительство замка Сансуси",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1787–1792",
+   "text": "Строится Мраморный дворец",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1793",
+   "text": "Начато строительство Королевского театра",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Великий курфюрст решил сделать Потсдам второй резиденцией рядом с Берлином.",
+   "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+   "source_title": "Википедия (de): Potsdam",
+   "quote": "Er kaufte die einzelnen verpfändeten Stadtgebiete zusammen und entschloss sich, die Stadt zu seiner zweiten Residenz neben Berlin auszubauen."
+  },
+  {
+   "n": 2,
+   "text_ru": "При Фридрихе Вильгельме I Потсдам стал важным гарнизонным пунктом.",
+   "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+   "source_title": "Википедия (de): Potsdam",
+   "quote": "Unter dem Soldatenkönig Friedrich Wilhelm I. wurde die Stadt ein wichtiger Garnisonsstandort."
+  },
+  {
+   "n": 3,
+   "text_ru": "По приказу короля построены Гарнизонная церковь, церковь Св. Николая и церковь Св. Духа.",
+   "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+   "source_title": "Википедия (de): Potsdam",
+   "quote": "Weiter ordnete er den Bau der Garnisonkirche, der Kirche St. Nikolai und der Heilig-Geist-Kirche an, die fortan das Stadtbild prägten."
+  },
+  {
+   "n": 4,
+   "text_ru": "В Военном сиротском доме на Брайте штрассе кормили, учили и обучали детей военнослужащих.",
+   "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+   "source_title": "Википедия (de): Potsdam",
+   "quote": "Im neugeschaffenen Militärwaisenhaus in der Breiten Straße wurden Kinder Militärangehöriger verpflegt, unterrichtet und später ausgebildet."
+  },
+  {
+   "n": 5,
+   "text_ru": "Фридрих II решил окончательно превратить Потсдам в облик резиденции и перестроил улицы и площади.",
+   "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+   "source_title": "Википедия (de): Potsdam",
+   "quote": "Er entschied sich endgültig, Potsdam auch vom Stadtbild her zur Residenzstadt zu machen und veranlasste daraufhin massive Umbauten am Aussehen von Straßen und Plätzen."
+  },
+  {
+   "n": 6,
+   "text_ru": "С 1745 года строился Сансуси, позднее Новый дворец.",
+   "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+   "source_title": "Википедия (de): Potsdam",
+   "quote": "Ab 1745 entstand hier sein Sommersitz, das Schloss Sanssouci. Später folgte dann noch das Neue Palais."
+  },
+  {
+   "n": 7,
+   "text_ru": "Городской замок и Лустгартен стали зимней резиденцией; архитектор — Кнобельсдорф.",
+   "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+   "source_title": "Википедия (de): Potsdam",
+   "quote": "Das Stadtschloss und der Lustgarten in der Stadtmitte wurden zu seinem Wintersitz gestaltet, besonders hervorzuheben war hier die Leistung des Architekten Georg Wenzeslaus von Knobelsdorff."
+  },
+  {
+   "n": 8,
+   "text_ru": "Фридрих Вильгельм II в 1787–1792 годах построил Мраморный дворец.",
+   "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+   "source_title": "Википедия (de): Potsdam",
+   "quote": "ließ Friedrich Wilhelm II. in den Jahren 1787–1792 das Marmorpalais errichten"
+  },
+  {
+   "n": 9,
+   "text_ru": "С 1793 года строился Королевский театр.",
+   "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+   "source_title": "Википедия (de): Potsdam",
+   "quote": "Ab 1793 entstand das Königliche Schauspielhaus."
+  },
+  {
+   "n": 10,
+   "text_ru": "Потсдамский эдикт о терпимости 1685 года помог заселить край гугенотами.",
+   "source_url": "https://de.wikipedia.org/wiki/Potsdam",
+   "source_title": "Википедия (de): Potsdam",
+   "quote": "Erst mit Hilfe des Toleranzediktes von Potsdam im Jahr 1685 konnten aufgrund steigender Immigration die Landstriche neu bevölkert werden."
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/Potsdam",
+ "status": "proposal",
+ "why": "Число жителей на 1789 год и сведения для путешественника (гостиницы, почта, цены) в статье отсутствуют. Цена жилья из книги Карамзина здесь не подтверждается."
+}

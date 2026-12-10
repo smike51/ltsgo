@@ -1,0 +1,171 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "nagasaki-port",
+ "year": 1853,
+ "lead": "В 1853 году Нагасаки — единственный порт закрытой Японии, где ещё терпят иностранцев, да и то только голландцев и китайцев. Русский фрегат приходит сюда на рейд, как в дверь, которая открыта лишь на щёлку; через год-два она распахнётся.",
+ "sections": [
+  {
+   "title": "Закрытый порт",
+   "text": "Основанный португальцами, Нагасаки на несколько веков стал единственным портом, где Япония вела торговлю с европейцами — сначала с португальцами, потом с голландцами. Историки когда-то считали его единственным «окном в мир»; сегодня известно, что Япония торговала и через Рюкю, Корею и Россию, но в литературе и искусстве того времени Нагасаки оставался космополитическим портом, полным диковин с Запада. Городом управлял чиновник сёгуна — нагасакский бугё, и сам город считался сёгунским.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Дэдзима и китайцы",
+   "text": "Голландцы жили на искусственном островке Дэдзима, под строгой охраной. Немец Кемпфер писал, что их стерегут как преступников и заложников сёгуна. Именно через Дэдзиму в Японию шла «голландская наука» — рангаку: врачи и учёные изучали голландский язык, чтобы понять западную медицину и технику. Китайцы тоже были заперты в отдельном обнесённом стеной квартале по соседству, но надзор за ними был мягче; когда-то, как считается, до трети населения города могли составлять китайцы.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Власть и порядки",
+   "text": "После того как в 1808 году английский фрегат «Фаэтон» вошёл в гавань искать голландские суда, а местный чиновник не смог противиться требованиям экипажа и покончил с собой, власти ужесточили порядки: усилили береговую оборону, пригрозили смертью чужеземцам-нарушителям и начали готовить переводчиков с английского и русского. Поэтому приход иностранного фрегата в 1853 году был событием не обычным.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "В 1854 году конвенция в Канагаве открыла Японию шире, а в 1855 году сёгунат основал на входе в Дэдзиму морское учебное заведение с голландскими наставниками; его первым пароходом стал подаренный голландцами «Канко-мару». Голландцы в 1858 году заключили собственный договор, и Дэдзима потеряла статус единственной торговой фактории. В 1859 году Нагасаки стал открытым портом.",
+   "src": [
+    8,
+    9,
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Основание Нагасаки торговым портом",
+   "value": "1571",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1808",
+   "text": "Английский фрегат «Фаэтон» заходит в гавань Нагасаки.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1854",
+   "text": "Конвенция в Канагаве.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1855",
+   "text": "Основан Нагасакский морской учебный центр.",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1858",
+   "text": "Голландцы заключают собственный договор; Дэдзима теряет исключительный статус.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1859",
+   "text": "Нагасаки становится открытым портом.",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Основан португальцами; несколько веков был единственным портом торговли с португальцами и голландцами.",
+   "source_url": "https://en.wikipedia.org/wiki/Nagasaki",
+   "source_title": "Nagasaki — Wikipedia",
+   "quote": "Founded by the Portuguese, the port of Nagasaki became the sole port used for trade with the Portuguese and Dutch during the 16th through 19th centuries."
+  },
+  {
+   "n": 2,
+   "text_ru": "Нагасаки изображали как космополитичный порт, полный западных диковин.",
+   "source_url": "https://en.wikipedia.org/wiki/Nagasaki",
+   "source_title": "Nagasaki — Wikipedia",
+   "quote": "Nevertheless, Nagasaki was depicted in contemporary art and literature as a cosmopolitan port brimming with exotic curiosities from the Western world."
+  },
+  {
+   "n": 3,
+   "text_ru": "Город управлял бугё, назначаемый сёгунатом; город считался сёгунским.",
+   "source_url": "https://en.wikipedia.org/wiki/Nagasaki",
+   "source_title": "Nagasaki — Wikipedia",
+   "quote": "During the Edo period, the Tokugawa shogunate governed the city, appointing a hatamoto, the Nagasaki bugyō, as its chief administrator."
+  },
+  {
+   "n": 4,
+   "text_ru": "До середины XIX века голландцы были единственными западными людьми с доступом на японские рынки; Дэдзима дала толчок рангаку.",
+   "source_url": "https://en.wikipedia.org/wiki/Dejima",
+   "source_title": "Dejima — Wikipedia",
+   "quote": "Until the mid-19th century, the Dutch were the only Westerners with access to the Japanese markets."
+  },
+  {
+   "n": 5,
+   "text_ru": "Кемпфер: голландцев стерегут как преступников и заложников.",
+   "source_url": "https://en.wikipedia.org/wiki/Dejima",
+   "source_title": "Dejima — Wikipedia",
+   "quote": "They (the Japanese) are strictly and strongly guarded, from the inside and outside by various guards, treating us (the Dutch) not like honest men, but like criminals, traitors, spies, prisoners, or, to say the least, hostages of the Shogun."
+  },
+  {
+   "n": 6,
+   "text_ru": "Китайцы были заперты в обнесённом стеной квартале, за ними надзирали мягче, чем за голландцами.",
+   "source_url": "https://en.wikipedia.org/wiki/Nagasaki",
+   "source_title": "Nagasaki — Wikipedia",
+   "quote": "The Chinese traders at Nagasaki were confined to a walled compound (Tōjin yashiki) which was located in the same vicinity as Dejima island, and the activities of the Chinese, though less strictly controlled than the Dutch, were closely monitored by the Nagasaki bugyō."
+  },
+  {
+   "n": 7,
+   "text_ru": "После визита «Фаэтона» в 1808 году усилили оборону, пригрозили смертью чужеземцам и начали готовить переводчиков с английского и русского.",
+   "source_url": "https://en.wikipedia.org/wiki/Nagasaki",
+   "source_title": "Nagasaki — Wikipedia",
+   "quote": "Laws were passed in the wake of this incident strengthening coastal defenses, threatening death to intruding foreigners, and prompting the training of English and Russian translators."
+  },
+  {
+   "n": 8,
+   "text_ru": "Конвенция в Канагаве 1854 года; голландский договор 1858 года лишил Дэдзиму исключительного статуса.",
+   "source_url": "https://en.wikipedia.org/wiki/Dejima",
+   "source_title": "Dejima — Wikipedia",
+   "quote": "the Dutch negotiated their own treaty in 1858, which ended Dejima's status as exclusive trading post, greatly reducing its importance."
+  },
+  {
+   "n": 9,
+   "text_ru": "В 1855 году основан Нагасакский морской учебный центр; Нидерланды подарили первый японский пароход.",
+   "source_url": "https://en.wikipedia.org/wiki/Dejima",
+   "source_title": "Dejima — Wikipedia",
+   "quote": "The center was equipped with Japan's first steamship, the Kankō Maru, given by the government of the Netherlands the same year."
+  },
+  {
+   "n": 10,
+   "text_ru": "Нагасаки стал договорным портом в 1859 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Nagasaki",
+   "source_title": "Nagasaki — Wikipedia",
+   "quote": "Nagasaki became a treaty port in 1859 and modernization began in earnest in 1868."
+  },
+  {
+   "n": 11,
+   "text_ru": "В 1571 году порт Нагасаки открыт для торговли, первые португальские корабли.",
+   "source_url": "https://en.wikipedia.org/wiki/Dejima",
+   "source_title": "Dejima — Wikipedia",
+   "quote": "1571: Nagasaki Harbor is opened for trade, the first Portuguese ships enter."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Нагасаки",
+ "status": "proposal",
+ "why": "Источники только английская Википедия. Данных о населении и ценах 1853 года и о самом рейде (причалы, лоцманы) не нашёл; число жителей «до трети китайцев» относится к XVIII веку и в тексте оговорено словом «когда-то»."
+}

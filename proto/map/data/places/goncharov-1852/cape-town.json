@@ -1,0 +1,179 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "cape-town",
+ "year": 1853,
+ "lead": "Кейптаун 1853 года — столица британской Капской колонии, город с двадцатью тысячами жителей в 1840 году, недавно освободившихся рабов и колонией, которая вот-вот получит представительное правление. Голландцы, как отмечает Гончаров, недовольны английским владычеством.",
+ "sections": [
+  {
+   "title": "Положение",
+   "text": "Кап был голландским с 1652 по 1795 год и снова с 1803 по 1806-й. Британцы не раз вмешивались сюда в войнах с Францией: после победы при Блауберге в 1806 году они вернули гарнизон, а в 1814 году Кап окончательно перешёл от Голландии к Британии за крупную сумму. В те годы британцы видели в Капе ключ к своему господству в Индии.",
+   "src": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Власть",
+   "text": "Муниципалитет Кейптауна был создан в 1840 году. В 1853 году, в год захода «Паллады», Капская колония стала коронной колонией с представительным правлением. Губернатором в 1852–1853 годах был Джордж Кэткарт. Книга Гончарова отмечает именно этот спор: голландцы требовали для колонии законодательной власти независимо от Англии.",
+   "src": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Люди",
+   "text": "К рождению муниципалитета в 1840 году в городе жили 20 016 человек, из них 10 560 белых. Рабов, около 39 тысяч человек, освободили в 1834 году, как и во всей Британской империи. Законы о бродяжничестве и пропусках, введённые в 1809 году, отменили в 1829-м.",
+   "src": [
+    1,
+    2,
+    9
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "В 1836 году началось Великое переселение — Грейт-трек, одно из важнейших событий в истории Южной Африки.",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "20 016 (1840), из них 10 560 белых",
+   "src": [
+    1
+   ]
+  },
+  {
+   "label": "Освобождённых рабов",
+   "value": "около 39 000 (1834)",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1806",
+   "text": "Британцы побеждают голландцев при Блауберге",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1809",
+   "text": "Законы о бродяжничестве и пропусках",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1834",
+   "text": "Освобождение рабов",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1836",
+   "text": "Начало Великого трека",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1840",
+   "text": "Создан муниципалитет Кейптауна",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1853",
+   "text": "Представительное правление",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Муниципалитет Кейптауна создан в 1840 году; население тогда составляло 20 016 человек, из них 10 560 белых.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Cape_Town",
+   "source_title": "History of Cape Town — Википедия (en)",
+   "quote": "Further political development occurred in 1840 when the Cape Town Municipality was formed. At its inception, the population stood at 20,016, of which 10,560 were white."
+  },
+  {
+   "n": 2,
+   "text_ru": "Рабы — около 39 000 человек — были освобождены в 1834 году.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Cape_Town",
+   "source_title": "History of Cape Town — Википедия (en)",
+   "quote": "estimated to be around 39,000 in number – were emancipated in 1834."
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1853 году Капская колония стала коронной колонией с представительным правлением.",
+   "source_url": "https://en.wikipedia.org/wiki/Cape_Colony",
+   "source_title": "Cape Colony — Википедия (en)",
+   "quote": "In 1853, the Cape Colony became a British Crown colony with representative government."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+   "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
+   "source_title": "George Cathcart — Википедия (en)",
+   "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+  },
+  {
+   "n": 5,
+   "text_ru": "Кап был под голландской властью с 1652 по 1795 и снова с 1803 по 1806 год.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Cape_Town",
+   "source_title": "History of Cape Town — Википедия (en)",
+   "quote": "The Cape was under Dutch rule from 1652 to 1795 and again from 1803 to 1806."
+  },
+  {
+   "n": 6,
+   "text_ru": "Британия вернула гарнизон на Кап после победы при Блауберге в 1806 году.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Cape_Town",
+   "source_title": "History of Cape Town — Википедия (en)",
+   "quote": "Three years later, however, the war resumed and the British returned their garrison to the Cape after defeating Dutch forces at the Battle of Blaauwberg (1806)."
+  },
+  {
+   "n": 7,
+   "text_ru": "Кап окончательно отошёл от Голландии к Британии за крупную сумму.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Cape_Town",
+   "source_title": "History of Cape Town — Википедия (en)",
+   "quote": "The Cape was permanently taken from the Dutch by the British in return for a large sum of money."
+  },
+  {
+   "n": 8,
+   "text_ru": "Британцы считали контроль над Капом ключом к удержанию Индии.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Cape_Town",
+   "source_title": "History of Cape Town — Википедия (en)",
+   "quote": "In this period, the British saw the control of the Cape as key to their ability to maintain their command in India."
+  },
+  {
+   "n": 9,
+   "text_ru": "Законы о бродяжничестве и пропусках 1809 года отменены в 1829-м.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Cape_Town",
+   "source_title": "History of Cape Town — Википедия (en)",
+   "quote": "The vagrancy and pass laws of 1809 were repealed in 1829."
+  },
+  {
+   "n": 10,
+   "text_ru": "Великий трек начался в 1836 году.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Cape_Town",
+   "source_title": "History of Cape Town — Википедия (en)",
+   "quote": "One of the most momentous events in South African history, the Great Trek (Afrikaans: die Groot Trek), began in 1836."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Кейптаун",
+ "status": "proposal",
+ "why": "Данные о городе (рельеф, порт, дома, цены) в проверенных статьях о 1853 годе не найдены; население — на 1840 год. Утверждение про спор голландцев опирается на цитату из книги (в «book_quotes»), а не на Википедию — при ревью проверить. Факт 1 (карточка) «Capital Cape Town» убран — из инфобокса."
+}

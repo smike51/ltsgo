@@ -1,0 +1,151 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "praia",
+ "year": 1853,
+ "lead": "Прая 1853 года — маленькое поселение на плато, с 1770 года столица островов Зелёного Мыса. Городом она станет официально только в 1858-м; в середине века здесь жили полторы-две тысячи человек.",
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Прая раскинулась на плато (ахада) и в окружающих долинах. Положение на плато лучше защищало её от пиратов, чем старую столицу Рибейра-Гранде (Сидаде-Велья), и в этом было её преимущество. Первым поселением на острове была Рибейра-Гранде, а Прая постепенно вытеснила её и стала главным поселением архипелага.",
+   "src": [
+    9,
+    2,
+    8
+   ]
+  },
+  {
+   "title": "Порядки и власть",
+   "text": "В 1770 году Прая стала столицей Кабо-Верде; центр архипелага перенесли сюда после истощения источников воды в старой столице. Власть была португальской, на троне — королева Мария II. Статус города (cidade) Прая получила только в 1858 году, через пять лет после захода «Паллады».",
+   "src": [
+    1,
+    10,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Люди",
+   "text": "В середине XIX века население оценивали в 1500–2000 человек.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "Берега острова не раз подвергались нападениям: корсары, среди них Фрэнсис Дрейк в 1585 году и Жак Кассар в 1712-м, нападали на Рибейра-Гранде и на Праю. В 1781 году в гавани Праи прошёл морской бой между британским и французским флотами; Португалия была нейтральной.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "1500–2000 (середина XIX века)",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1770",
+   "text": "Прая становится столицей Кабо-Верде",
+   "src": [
+    1,
+    10
+   ]
+  },
+  {
+   "date": "1781",
+   "text": "Морское сражение в гавани Порту-Прая",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1858",
+   "text": "Прая официально получает статус города",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Прая постепенно вытеснила Сидаде-Велья, стала главным поселением Кабо-Верде и в 1770 году — столицей.",
+   "source_url": "https://en.wikipedia.org/wiki/Praia",
+   "source_title": "Praia — Википедия (en)",
+   "quote": "It gradually superseded Cidade Velha to become the most important settlement of Cape Verde, and became the capital of Cape Verde in 1770."
+  },
+  {
+   "n": 2,
+   "text_ru": "Положение на плато лучше защищало её от нападений пиратов.",
+   "source_url": "https://en.wikipedia.org/wiki/Praia",
+   "source_title": "Praia — Википедия (en)",
+   "quote": "Due to its strategic position on a plateau it had better protection against pirate attacks"
+  },
+  {
+   "n": 3,
+   "text_ru": "В середине XIX века население оценивалось в 1500–2000 человек.",
+   "source_url": "https://en.wikipedia.org/wiki/Praia",
+   "source_title": "Praia — Википедия (en)",
+   "quote": "As of the mid-19th century, the population was estimated at 1,500 to 2,000."
+  },
+  {
+   "n": 4,
+   "text_ru": "Официально городом (cidade) Прая стала в 1858 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Praia",
+   "source_title": "Praia — Википедия (en)",
+   "quote": "Praia officially became a city (cidade) in 1858, which secured its status as the capital of Cape Verde"
+  },
+  {
+   "n": 5,
+   "text_ru": "Мария II была королевой Португалии в 1826–1828 и 1834–1853 годах.",
+   "source_url": "https://en.wikipedia.org/wiki/Maria_II_of_Portugal",
+   "source_title": "Maria II of Portugal — Википедия (en)",
+   "quote": "was Queen of Portugal from 1826 to 1828, and again from 1834 to 1853."
+  },
+  {
+   "n": 6,
+   "text_ru": "Рибейра-Гранде (Сидаде-Велья) — первое поселение на острове.",
+   "source_url": "https://en.wikipedia.org/wiki/Praia",
+   "source_title": "Praia — Википедия (en)",
+   "quote": "The first settlement on the island was Ribeira Grande (Cidade Velha)."
+  },
+  {
+   "n": 7,
+   "text_ru": "Географически Прая — набор плато и окружающих долин.",
+   "source_url": "https://en.wikipedia.org/wiki/Praia",
+   "source_title": "Praia — Википедия (en)",
+   "quote": "Geographically, Praia may be described as a set of plateaus and their surrounding valleys."
+  },
+  {
+   "n": 8,
+   "text_ru": "Корсары нападали на Рибейра-Гранде и Праю, среди них Фрэнсис Дрейк (1585) и Жак Кассар (1712).",
+   "source_url": "https://en.wikipedia.org/wiki/Praia",
+   "source_title": "Praia — Википедия (en)",
+   "quote": "Between the end of the 16th century and the end of the 18th century, both Ribeira Grande and Praia was attacked by privateers several times, including Sir Francis Drake in 1585 and Jacques Cassard in 1712."
+  },
+  {
+   "n": 9,
+   "text_ru": "Морской бой при Порту-Прая 16 апреля 1781 года: Великобритания и Франция, Португалия нейтральна.",
+   "source_url": "https://en.wikipedia.org/wiki/Praia",
+   "source_title": "Praia — Википедия (en)",
+   "quote": "The naval battle of Porto Praya took place at Praia Harbour on 16 April 1781, as Portugal was neutral, it involved Great Britain and France and ended in a tactical draw and French strategic victory."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1770 году центр архипелага перенесён в Праю после истощения источников воды в Рибейра-Гранде.",
+   "source_url": "https://ru.wikipedia.org/wiki/Прая",
+   "source_title": "Прая — Википедия (ru)",
+   "quote": "После истощения источников воды в самом старом поселении на острове — Рибейра-Гранджи («Большой ручей»), в 1770 году административный центр архипелага был перенесён в Праю"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Прая",
+ "status": "proposal",
+ "why": "Русская статья о Прае называет её к 1858 году «пятнадцатитысячным городом» — это резко расходится с оценкой 1500–2000 в английской статье; я взял английскую, но число сомнительное. Цены, порт, жильё — в источниках не найдены."
+}

@@ -1,0 +1,151 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "dresden",
+ "year": 1789,
+ "lead": "Дрезден 1789 года — столица саксонских курфюрстов, город барокко, ещё хранивший следы Семилетней войны: в 1760 году пруссаки обстреливали его центр. Четыре года назад здесь Шиллер написал оду «К радости».",
+ "sections": [
+  {
+   "title": "Резиденция Веттинов",
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "text": "С разделом Лейпцига 1485 года Дрезден на века стал герцогской, затем курфюршеской и королевской резиденцией саксонских правителей. Благодаря переходу курфюршеского достоинства внутри дома Веттинов город сделался столицей важнейшей протестантской земли Священной Римской империи."
+  },
+  {
+   "title": "Барочный город и его войны",
+   "src": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": "Культурное значение, которым Дрезден славится и сегодня, он обрёл при Августе Сильном благодаря дрезденскому барокко и пышным придворным праздникам. Правобережный Альтендрезден сгорел дотла в 1685 году и был восстановлен как «Новый королевский город» к 1732 году. Но город был втянут почти во все большие европейские войны: в декабре 1745 года его впервые взяли пруссаки, в Семилетнюю войну прусский губернатор приказал частично сжечь город, а в 1760 году пруссаки безуспешно осаждали Дрезден и обстреливали центр."
+  },
+  {
+   "title": "Культура и политика конца 1780-х",
+   "src": [
+    9,
+    10
+   ],
+   "text": "В 1785 году Шиллер написал для застолья масонской ложи «Zu den drei Schwertern» стихотворение «К радости», позже положенное Бетховеном на музыку в Девятой симфонии. В 1791 году, под самым Дрезденом, в Пильнице подписали декларацию монархов с призывом разгромить Французскую революцию."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Восстановление Альтендрездена",
+   "value": "после пожара 1685 года, завершено в 1732",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1745",
+   "text": "Дрезден впервые взят пруссаками",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1760",
+   "text": "Прусская осада и обстрел центра",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1785",
+   "text": "Шиллер пишет в Дрездене оду «К радости»",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1791",
+   "text": "Пильницкая декларация близ Дрездена",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "После Лейпцигского раздела 1485 года Дрезден стал на века резиденцией саксонских правителей.",
+   "source_url": "https://de.wikipedia.org/wiki/Dresden",
+   "source_title": "Википедия (de): Dresden",
+   "quote": "wurde jedoch nach der Leipziger Teilung der wettinischen Länder 1485 für Jahrhunderte herzogliche Residenzstadt der sächsischen Herrscher"
+  },
+  {
+   "n": 2,
+   "text_ru": "Дрезден развился в курфюршескую, затем королевскую резиденцию.",
+   "source_url": "https://de.wikipedia.org/wiki/Dresden",
+   "source_title": "Википедия (de): Dresden",
+   "quote": "entwickelte sich zur kurfürstlichen, später königlichen Residenz"
+  },
+  {
+   "n": 3,
+   "text_ru": "После перехода курфюршеского достоинства внутри Веттинов Дрезден стал столицей важнейшей протестантской земли империи.",
+   "source_url": "https://de.wikipedia.org/wiki/Dresden",
+   "source_title": "Википедия (de): Dresden",
+   "quote": "Durch den Übergang der kurfürstlichen Würde innerhalb des Hauses Wettin (Wittenberger Kapitulation) wurde die Stadt zur Hauptstadt des wichtigsten protestantischen Landes innerhalb des Heiligen Römischen Reiches Deutscher Nation."
+  },
+  {
+   "n": 4,
+   "text_ru": "При Августе Сильном Дрезден обрёл культурное значение благодаря барокко и придворным праздникам.",
+   "source_url": "https://de.wikipedia.org/wiki/Dresden",
+   "source_title": "Википедия (de): Dresden",
+   "quote": "Unter August dem Starken errang Dresden durch den Dresdner Barock und den opulenten Hoffesten des Dresdner Hofes die kulturelle Bedeutung, die es bis in die Moderne hat."
+  },
+  {
+   "n": 5,
+   "text_ru": "В декабре 1745 года Дрезден впервые взят пруссаками.",
+   "source_url": "https://de.wikipedia.org/wiki/Dresden",
+   "source_title": "Википедия (de): Dresden",
+   "quote": "Im Dezember 1745 wurde die Stadt im Österreichischen Erbfolgekrieg zum ersten Mal durch Preußen erobert."
+  },
+  {
+   "n": 6,
+   "text_ru": "В Семилетнюю войну прусский губернатор приказал частично сжечь город.",
+   "source_url": "https://de.wikipedia.org/wiki/Dresden",
+   "source_title": "Википедия (de): Dresden",
+   "quote": "Als sich die österreichische Armee der Stadt näherte, rief der preußische Gouverneur zu Vergeltungsaktionen auf und ließ die Stadt teilweise abbrennen."
+  },
+  {
+   "n": 7,
+   "text_ru": "В 1760 году пруссаки безуспешно осаждали Дрезден и обстреливали центр.",
+   "source_url": "https://de.wikipedia.org/wiki/Dresden",
+   "source_title": "Википедия (de): Dresden",
+   "quote": "1760 belagerte Preußen Dresden erfolglos und beschoss dabei die Innenstadt."
+  },
+  {
+   "n": 8,
+   "text_ru": "Альтендрезден сгорел в 1685 году и восстановлен к 1732 году как «Новый королевский город».",
+   "source_url": "https://de.wikipedia.org/wiki/Dresden",
+   "source_title": "Википедия (de): Dresden",
+   "quote": "Im Jahr 1685 brannte Altendresden komplett ab. Es wurde hernach über mehrere Jahrzehnte wiederaufgebaut und 1732 als „Neue Königliche Stadt“ vollendet."
+  },
+  {
+   "n": 9,
+   "text_ru": "В 1785 году Шиллер написал в Дрездене оду «К радости» для масонской ложи.",
+   "source_url": "https://de.wikipedia.org/wiki/Dresden",
+   "source_title": "Википедия (de): Dresden",
+   "quote": "1785 schrieb Friedrich Schiller für die Tafel der Freimaurerloge „Zu den drei Schwertern“ in Dresden das Gedicht An die Freude."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1791 году в Пильнице подписана декларация, давшая начало вражде Германии и Франции.",
+   "source_url": "https://de.wikipedia.org/wiki/Dresden",
+   "source_title": "Википедия (de): Dresden",
+   "quote": "Im Frühjahr des Jahres 1791 wurde im nahe gelegenen Ort Pillnitz mit der Pillnitzer Deklaration ein Initial für die mehr als 150 Jahre währende Feindseligkeit zwischen Deutschland und Frankreich gelegt."
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/Dresden",
+ "status": "proposal",
+ "why": "Для 1789 года в статье нет данных о населении, постоялых дворах, цене проезда; нет и описаний галереи или дворцов того времени."
+}

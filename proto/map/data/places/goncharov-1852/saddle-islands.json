@@ -1,0 +1,148 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "saddle-islands",
+ "year": 1853,
+ "lead": "Седельные острова — россыпь скалистых островков у устья Янцзы, на подходе к Шанхаю; европейские моряки знали их как ориентир при входе в реку. Эти острова входят в архипелаг Чжоушань, у которого к 1853 году уже была долгая история европейской торговли и британской оккупации.",
+ "sections": [
+  {
+   "title": "Что это за острова",
+   "text": "Под «Седельными островами» англичане и американцы подразумевали группу, которая сегодня называется Шэнсы: она лежит к югу от устья Янцзы, к востоку от Ханчжоуского залива, в составе архипелага Чжоушань. В архипелаге 394 острова крупнее 500 квадратных метров, из них обитаемы лишь 18. Климат субтропический, а промыслом рыбы здесь занято множество рыбаков.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Давний путь иностранцев",
+   "text": "Чжоушань — старый торговый порт: после разгрома пиратов, державших здесь базы в XVI веке, он стал важным местом захода западных торговцев при ранних Цин. В 1760 году ограничение всей европейской торговли портом Гуанчжоу вынудило европейцев уйти. Лорд Макартни в 1793 году просил у императора Цяньлуна «небольшой неукреплённый остров близ Чжоушаня» для английских купцов, но получил отказ, как и по всем другим пунктам.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "Во время Первой опиумной войны, в июле 1840 года, англичане взяли Чжоушань, потом отдали, затем в октябре 1841 года взяли снова. Тогда Чжоушань считался известным портом, а Гонконг был ещё рыбацкой деревней. После Нанкинского договора англичане сохраняли Чжоушань как залог исполнения договора до 1846 года. Поэтому в 1853 году эти воды хорошо знали британские моряки, а русскому фрегату они служили приметой подхода к Шанхаю.",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Островов в архипелаге Шэнсы (крупнее 500 м²)",
+   "value": "394, обитаемы 18",
+   "src": [
+    1
+   ]
+  },
+  {
+   "label": "Британская оккупация Чжоушаня",
+   "value": "до 1846",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1760",
+   "text": "Европейская торговля ограничена Гуанчжоу.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1793",
+   "text": "Миссия Макартни просит остров у Чжоушаня; отказ.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1840",
+   "text": "Англичане берут Чжоушань.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1841",
+   "text": "Повторное взятие Чжоушаня.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1846",
+   "text": "Англичане уходят из Чжоушаня.",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Архипелаг Шэнсы входит в Чжоушань; к югу от устья Янцзы; 394 острова, обитаемы 18.",
+   "source_url": "https://en.wikipedia.org/wiki/Shengsi_Islands",
+   "source_title": "Shengsi Islands — Wikipedia",
+   "quote": "They comprise 394 islands, each with an area larger than 500 square metres (5,400 sq ft), but of which just 18 are inhabitable."
+  },
+  {
+   "n": 2,
+   "text_ru": "Седельные острова — одно из названий островов Шэнсы у Шанхая.",
+   "source_url": "https://en.wikipedia.org/wiki/Saddle_Islands",
+   "source_title": "Saddle Island (disambiguation) — Wikipedia",
+   "quote": "Saddle Islands, one of the name for Shengsi Islands off Shanghai"
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1760 году ограничение европейской торговли Гуанчжоу вынудило западных торговцев покинуть Чжоушань.",
+   "source_url": "https://en.wikipedia.org/wiki/Zhoushan",
+   "source_title": "Zhoushan — Wikipedia",
+   "quote": "The restriction of all European trade to the port of Guangzhou in 1760 forced Westerners to leave Zhoushan."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1793 году миссия Макартни просила остров вблизи Чжоушаня; император отказал.",
+   "source_url": "https://en.wikipedia.org/wiki/Zhoushan",
+   "source_title": "Zhoushan — Wikipedia",
+   "quote": "The Qianlong Emperor denied this request together with all the rest."
+  },
+  {
+   "n": 5,
+   "text_ru": "Англичане под командой Эллиота взяли Чжоушань 5–6 июля 1840 года и оставили в начале 1841-го в обмен на Гонконг.",
+   "source_url": "https://en.wikipedia.org/wiki/Zhoushan",
+   "source_title": "Zhoushan — Wikipedia",
+   "quote": "British forces under Captain Charles Elliot captured Zhoushan on July 5–6, 1840 during the First Opium War and evacuated it in early 1841"
+  },
+  {
+   "n": 6,
+   "text_ru": "Чжоушань был известным портом, а Гонконг — рыбацкой деревней; Поттинджер вновь взял Чжоушань 1 октября 1841 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Zhoushan",
+   "source_title": "Zhoushan — Wikipedia",
+   "quote": "His replacement Sir Henry Pottinger led a British fleet that recaptured Zhoushan on October 1, 1841."
+  },
+  {
+   "n": 7,
+   "text_ru": "Англичане держали остров как залог исполнения договора до 1846 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Zhoushan",
+   "source_title": "Zhoushan — Wikipedia",
+   "quote": "As a result, Britain no longer had any use for Zhoushan but it kept the island until 1846 as a guarantee for the treaty."
+  },
+  {
+   "n": 8,
+   "text_ru": "Чжоушань стал важным торговым портом после подавления пиратов, а при ранних Цин — частым местом захода западных купцов.",
+   "source_url": "https://en.wikipedia.org/wiki/Zhoushan",
+   "source_title": "Zhoushan — Wikipedia",
+   "quote": "After suppression of the pirates, Zhoushan became an important commercial port of entry."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Чжоушань",
+ "status": "proposal",
+ "why": "О самих Седельных островах 1853 года сведений в доступных источниках почти нет; страница построена на истории архипелага Чжоушань и Шэнсы. «Ориентир при входе в Янцзы» — вывод из положения островов, прямой цитаты нет. Население островов 1853 года не найдено."
+}

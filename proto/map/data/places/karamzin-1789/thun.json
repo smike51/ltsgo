@@ -1,0 +1,121 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "thun",
+ "year": 1789,
+ "lead": "Тун 1789 года — небольшой городок у выхода Ааре из Тунского озера, принадлежавший Берну с 1384 года. Над ним высится замок на Шлоссберге, где жили бернские шультгейсы; городок оставался лишь местным хозяйственным центром.",
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Город лежит у Ааре: на холме Шлоссберг стоят замок и городская церковь, ниже — нижний город, верхняя Хауптгассе и Бэлльиц. Центральную башню (донжон) нынешнего замка построили герцоги Церингены ещё до 1200 года.",
+   "src": [
+    6,
+    7,
+    5
+   ]
+  },
+  {
+   "title": "Власть",
+   "text": "С 1384 года Тун окончательно принадлежал Берну. В замке находились служебные и жилые помещения бернских шультгейсов. Город всегда оставался лишь региональным хозяйственным центром.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "В 1785 году основана городская библиотека. Через несколько лет после визита, в годы Гельветики, Тун станет главным городом кантона Оберланд (1798–1802).",
+   "src": [
+    4,
+    8
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Государство",
+   "value": "подвластный город республики Берн",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1785",
+   "text": "Основана городская библиотека",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1798–1802",
+   "text": "Тун — главный город кантона Оберланд",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В 1384 году Тун окончательно отошёл к Берну.",
+   "source_url": "https://de.wikipedia.org/wiki/Thun",
+   "source_title": "Wikipedia (de): Thun",
+   "quote": "seine Nachfahren mussten Thun 1384 zusammen mit Burgdorf endgültig an Bern abtreten."
+  },
+  {
+   "n": 2,
+   "text_ru": "В замке находились служебные и жилые помещения бернских шультгейсов.",
+   "source_url": "https://de.wikipedia.org/wiki/Schloss_Thun",
+   "source_title": "Wikipedia (de): Schloss Thun",
+   "quote": "In diesem im spätgotischen Stil erbauten Gebäude waren Amts- und Wohnräume der bernischen Schultheissen untergebracht."
+  },
+  {
+   "n": 3,
+   "text_ru": "Тун всегда оставался лишь региональным хозяйственным центром.",
+   "source_url": "https://de.wikipedia.org/wiki/Thun",
+   "source_title": "Wikipedia (de): Thun",
+   "quote": "Thun blieb aber stets nur ein regionales Wirtschaftszentrum."
+  },
+  {
+   "n": 4,
+   "text_ru": "Городская библиотека основана в 1785 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Thun",
+   "source_title": "Wikipedia (de): Thun",
+   "quote": "Die Stadtbibliothek wurde 1785 gegründet."
+  },
+  {
+   "n": 5,
+   "text_ru": "До 1200 года герцоги Церингены построили центральную часть (донжон) нынешнего замка.",
+   "source_url": "https://de.wikipedia.org/wiki/Thun",
+   "source_title": "Wikipedia (de): Thun",
+   "quote": "Vor 1200 bauten die Herzöge von Zähringen den zentralen Teil (Donjon) des heutigen Schlosses"
+  },
+  {
+   "n": 6,
+   "text_ru": "На Шлоссберге стоят замок и городская церковь.",
+   "source_url": "https://de.wikipedia.org/wiki/Thun",
+   "source_title": "Wikipedia (de): Thun",
+   "quote": "Auf dem Schlossberg stehen das Schloss und die Stadtkirche."
+  },
+  {
+   "n": 7,
+   "text_ru": "Центр города состоит из Шлоссберга, нижнего города, верхней Хауптгассе и Бэлльица.",
+   "source_url": "https://de.wikipedia.org/wiki/Thun",
+   "source_title": "Wikipedia (de): Thun",
+   "quote": "Die Innenstadt besteht aus dem Schlossberg, der Unterstadt, der oberen Hauptgasse und dem Bälliz."
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1798–1802 годах Тун был главным городом кантона Оберланд.",
+   "source_url": "https://de.wikipedia.org/wiki/Thun",
+   "source_title": "Wikipedia (de): Thun",
+   "quote": "war Thun Hauptstadt des von 1798 bis 1802 existierenden Kantons Oberland"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Тун",
+ "status": "proposal",
+ "why": "Источников очень мало: статья «Thun» почти не говорит о XVIII веке; населения и сведений для путешественника нет."
+}

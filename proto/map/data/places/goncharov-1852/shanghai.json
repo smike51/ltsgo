@@ -1,0 +1,185 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "shanghai",
+ "year": 1853,
+ "lead": "В 1853 году Шанхай — договорный порт, куда десять лет назад впустили англичан, а теперь и американцев с французами. Рядом с китайским городом выросли три иностранных поселения, а в самом городе в этом году хозяйничают повстанцы общества «Малых мечей»; чужеземные кварталы бой не тронул.",
+ "sections": [
+  {
+   "title": "Порт на реке",
+   "text": "Задолго до европейцев Шанхай был крупным торговым городом: его хлопок и шёлк в XVIII и начале XIX века доходили до Полинезии и Персии, а по рынку он начал соперничать с Сучжоу. В 1832 году Ост-Индская компания пыталась использовать Шанхай как торговый центр для чая, шёлка и опиума, но местные власти её отвергли. Нанкинский договор после победы Англии открыл для британских купцов пять портов, среди них Шанхай.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Три поселения",
+   "text": "Иностранцы жили в концессиях, где китайские законы на них не распространялись. Англичане получили своё поселение в 1845 году, американцы — в 1848-м в Хункоу, к северу от Сучжоуского ручья, а французы в 1849-м — к западу от старого китайского города. В 1846 году Питер Ричардс открыл отель Ричардса, первую западную гостиницу в Китае, позже ставшую «Астор-хаус». А в 1850 году вышла первая в городе газета на английском «Норт-Чайна геральд».",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Власть и порядки",
+   "text": "Китайский город оставался под китайской властью, но иностранные кварталы жили по собственным правилам. В 1854 году торговцы собрались и создали Муниципальный совет для ремонта дорог, вывоза мусора и сбора налогов по всем концессиям. В 1863-м американское и британское поселения слились в Международное, набережная которого стала знаменитым Бандом.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "Тайпинское восстание было самым большим из многих выступлений против непопулярной цинской власти. В 1853 году Шанхай заняло общество «Малых мечей» — ответвление триад, примкнувшее к повстанцам. Бои разорили окрестности, но иностранные поселения остались нетронутыми. Эти события и заставляли иностранцев объединяться ради собственной защиты и порядка.",
+   "src": [
+    8,
+    9
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Британская концессия",
+   "value": "с 1845",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Американская концессия",
+   "value": "с 1848",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Французская концессия",
+   "value": "с 1849",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1842",
+   "text": "Нанкинский договор открывает Шанхай британским купцам.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1845",
+   "text": "Британская концессия.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1846",
+   "text": "Отель Ричардса — первый западный отель в Китае.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1850",
+   "text": "Выходит «Норт-Чайна геральд».",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1853",
+   "text": "«Малые мечи» занимают китайский город.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1854",
+   "text": "Создан Шанхайский муниципальный совет.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1863",
+   "text": "Слияние британского и американского поселений.",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Хлопок и шёлк из Шанхая в XVIII–начале XIX века доходили до Полинезии и Персии.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Shanghai",
+   "source_title": "History of Shanghai — Wikipedia",
+   "quote": "In the 18th and early 19th centuries, exports of cotton and silk reached as far as Polynesia and Persia."
+  },
+  {
+   "n": 2,
+   "text_ru": "В 1832 году Ост-Индская компания исследовала Шанхай, но была отвергнута местными властями.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Shanghai",
+   "source_title": "History of Shanghai — Wikipedia",
+   "quote": "In 1832, the East India Company explored Shanghai and the Yangzi River as a potential trading center for tea, silk, and opium, but were rebuffed by local officials."
+  },
+  {
+   "n": 3,
+   "text_ru": "Нанкинский договор открыл пять портов для британских купцов, включая Шанхай; другие страны быстро получили то же право.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Shanghai",
+   "source_title": "History of Shanghai — Wikipedia",
+   "quote": "the Treaty of Nanjing, which concluded the war with a British victory, opened up five treaty ports in China to British merchants, including Shanghai."
+  },
+  {
+   "n": 4,
+   "text_ru": "Британская концессия — 1845, американская — 1848, французская — 1849.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Shanghai",
+   "source_title": "History of Shanghai — Wikipedia",
+   "quote": "The British established their concession in 1845, the Americans in 1848 in Hongkou, north of Suzhou Creek, and the French set up their concession in 1849 west of the old Chinese city and south of the British Concession."
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1846 году Питер Ричардс открыл первый западный отель в Китае; в 1850-м вышла первая англоязычная газета.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Shanghai",
+   "source_title": "History of Shanghai — Wikipedia",
+   "quote": "In 1846, Peter Richards founded Richards' Hotel, the first western hotel in China."
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1854 году западные коммерсанты образовали Муниципальный совет для дорог, мусора и налогов.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Shanghai",
+   "source_title": "History of Shanghai — Wikipedia",
+   "quote": "In 1854 a group of Western businessmen met and formed the Shanghai Municipal Council to organise road repairs, refuse clearance and tax collection across the concessions."
+  },
+  {
+   "n": 7,
+   "text_ru": "В 1863 году американская концессия вошла в британское поселение, образовав Международное; набережная стала Бандом.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Shanghai",
+   "source_title": "History of Shanghai — Wikipedia",
+   "quote": "Its waterfront became the internationally famous Bund."
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1853 году Шанхай занят «Обществом малых мечей» — ответвлением триад.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Shanghai",
+   "source_title": "History of Shanghai — Wikipedia",
+   "quote": "In 1853, Shanghai was occupied by a triad offshoot of the rebels called the Small Swords Society."
+  },
+  {
+   "n": 9,
+   "text_ru": "Бои разорили сельскую округу, но иностранные поселения остались целыми.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Shanghai",
+   "source_title": "History of Shanghai — Wikipedia",
+   "quote": "The fighting devastated much of the countryside but left the foreign settlements untouched."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Шанхай",
+ "status": "proposal",
+ "why": "Источник один — английская Википедия; населения и цен 1853 года нет, раздела «Путешественнику» нет. Взятие китайского города повстанцами в статье относится к 1853-му, но точный месяц (сентябрь) не указан — в тексте не назван."
+}

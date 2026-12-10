@@ -1,0 +1,205 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "strasbourg",
+ "year": 1789,
+ "lead": "Страсбург 1789 года — бывший вольный имперский город, с 1681 года принадлежавший Франции и всё ещё отделённый от неё таможенной границей. Около пятидесяти тысяч жителей, великий собор, дворец Роганов и университет; в июле, после падения Бастилии, горожане разгромили ратушу.",
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Город XVIII века обновляли: в 1766–1768 годах претор Гайо де Бельомбр по поручению магистрата провёл перестройку Страсбурга. Рядом с собором стоял дворец Роганов — резиденция семьи, державшей епископскую власть до 1790 года. Грандиозный план Жака-Франсуа Блонделя, составленный в 1765 году по заказу Людовика XV, из-за нехватки денег осуществили лишь частично: построили только здание Обетт на нынешней площади Клебера.",
+   "src": [
+    10,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Порядки и границы",
+   "text": "Эльзас был захвачен Францией в 1681 году, но до 1789 года оставался «иностранной провинцией»: таможенная граница шла по Вогезам, а с империей её не было. Евреям было запрещено входить в город с 1389 по 1789 год, поэтому они селились в окрестных общинах.",
+   "src": [
+    1,
+    3,
+    9
+   ]
+  },
+  {
+   "title": "Университет и гости",
+   "text": "Страсбургский университет был лютеранским. В 1765 году в Страсбург приехал после бегства из Швейцарии Жан-Жак Руссо, а в 1770–1771 годах здесь учился Гёте.",
+   "src": [
+    12,
+    11,
+    5
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "После взятия Бастилии население восстало: 21 июля 1789 года была разгромлена ратуша. В 1790 году церковное имущество конфисковали, и университет потерял большую часть доходов; город стал центром департамента Нижний Рейн. В апреле 1792 года здесь была сочинена «Марсельеза».",
+   "src": [
+    2,
+    12,
+    13,
+    14
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "49 943 (1789)",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Государство",
+   "value": "Королевство Франция с 1681 года",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1765",
+   "text": "Руссо приезжает в Страсбург; план Блонделя",
+   "src": [
+    11,
+    7
+   ]
+  },
+  {
+   "date": "1766–1768",
+   "text": "Обновление города при преторе Бельомбре",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "июль 1789",
+   "text": "Разгром ратуши",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1790",
+   "text": "Конфискация церковных имуществ; город становится центром департамента",
+   "src": [
+    12,
+    13
+   ]
+  },
+  {
+   "date": "апрель 1792",
+   "text": "Руже де Лиль сочиняет «Марсельезу»",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В сентябре 1681 года город был занят Францией.",
+   "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+   "source_title": "Wikipedia (de): Straßburg",
+   "quote": "Die Stadt mit Königshofen und Illkirch wurde mitten im Frieden im September 1681 durch Frankreich besetzt."
+  },
+  {
+   "n": 2,
+   "text_ru": "После взятия Бастилии жители Страсбурга восстали; 21 июля 1789 года разгромлена ратуша.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Strasbourg",
+   "source_title": "Wikipédia (fr): Histoire de Strasbourg",
+   "quote": "Lorsque le 14 juillet 1789 la Bastille tombe aux mains des révolutionnaires, la population strasbourgeoise se soulève. Le 21 juillet, l’hôtel de ville est saccagé."
+  },
+  {
+   "n": 3,
+   "text_ru": "До 1789 года Эльзас был отделён от остальной Франции таможенной границей вдоль Вогезов, а с империей таможенной границы не было.",
+   "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+   "source_title": "Wikipedia (de): Straßburg",
+   "quote": "durch eine entlang der Vogesen verlaufende Zollgrenze vom übrigen Frankreich getrennt, also zollrechtlich Ausland, während es keine Zollgrenze gegenüber dem Reich gab."
+  },
+  {
+   "n": 4,
+   "text_ru": "По таблице населения в 1789 году в Страсбурге числилось 49 943 жителя (строка таблицы: год и число).",
+   "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+   "source_title": "Wikipedia (de): Straßburg, таблица Bevölkerungsentwicklung",
+   "quote": "1789 49.943"
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1770–1771 годах в Страсбурге учился Гёте.",
+   "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+   "source_title": "Wikipedia (de): Straßburg",
+   "quote": "In den Jahren 1770/71 studierte Johann Wolfgang Goethe in Straßburg."
+  },
+  {
+   "n": 6,
+   "text_ru": "Семья Роганов сохраняла епископскую власть до 1790 года и построила знаменитый дворец Роганов.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Strasbourg",
+   "source_title": "Wikipedia (fr): Histoire de Strasbourg",
+   "quote": "La famille conservera le pouvoir épiscopal jusqu’en 1790 et fera construire le fameux palais des Rohan"
+  },
+  {
+   "n": 7,
+   "text_ru": "Честолюбивый градостроительный план Блонделя 1765 года был частично оставлен из-за нехватки средств.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Strasbourg",
+   "source_title": "Wikipedia (fr): Histoire de Strasbourg",
+   "quote": "l’ambitieux plan d’urbanisation dessiné par Jacques-François Blondel à la demande de Louis XV en 1765 sera partiellement abandonné, faute de moyens."
+  },
+  {
+   "n": 8,
+   "text_ru": "Из плана построена только Обетт на нынешней площади Клебера.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Strasbourg",
+   "source_title": "Wikipedia (fr): Histoire de Strasbourg",
+   "quote": "Seule l’Aubette est construite, sur l’actuelle place Kléber."
+  },
+  {
+   "n": 9,
+   "text_ru": "С 1389 по 1789 год евреям было запрещено входить в город.",
+   "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+   "source_title": "Wikipedia (de): Straßburg",
+   "quote": "Von 1389 bis 1789 war Juden das Betreten der Stadt verboten"
+  },
+  {
+   "n": 10,
+   "text_ru": "Претор Гайо де Бельомбр в 1766–1768 годах обновлял город по поручению магистрата.",
+   "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+   "source_title": "Wikipedia (de): Straßburg",
+   "quote": "Der Prätor François Marie Gayot de Bellombre organisierte im Auftrag des Magistrats von Straßburg von 1766 bis 1768 eine Erneuerung der Stadt."
+  },
+  {
+   "n": 11,
+   "text_ru": "Руссо приехал в Страсбург в 1765 году после бегства из Швейцарии.",
+   "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+   "source_title": "Wikipedia (de): Straßburg",
+   "quote": "Jean-Jacques Rousseau kam nach seiner Flucht aus der Schweiz 1765 nach Straßburg."
+  },
+  {
+   "n": 12,
+   "text_ru": "В 1790 году имущество духовенства конфисковано; лютеранский университет потерял большую часть доходов.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Strasbourg",
+   "source_title": "Wikipedia (fr): Histoire de Strasbourg",
+   "quote": "En 1790, les biens du clergé sont confisqués ; l'université, qui est luthérienne, perd ainsi la majeure partie de ses revenus."
+  },
+  {
+   "n": 13,
+   "text_ru": "В 1790 году Страсбург стал центром нового департамента Нижний Рейн.",
+   "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+   "source_title": "Wikipedia (de): Straßburg",
+   "quote": "1790 wurde Straßburg Sitz der Präfektur des neu gegründeten Département Bas-Rhin"
+  },
+  {
+   "n": 14,
+   "text_ru": "В апреле 1792 года в Страсбурге Руже де Лиль сочинил «Марсельезу».",
+   "source_url": "https://de.wikipedia.org/wiki/Straßburg",
+   "source_title": "Wikipedia (de): Straßburg",
+   "quote": "In Straßburg komponierte Claude Joseph Rouget de Lisle im April 1792 die Marseillaise."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Страсбург",
+ "status": "proposal",
+ "why": "Нет данных о гостиницах, почте, ценах. В пересказе дворец Роганов не датирован иначе как «до 1790»."
+}

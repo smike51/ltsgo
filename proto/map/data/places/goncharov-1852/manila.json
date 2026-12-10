@@ -1,0 +1,177 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "manila",
+ "year": 1854,
+ "lead": "В 1854 году Манила — столица испанских Филиппин и один из старейших европейских городов Дальнего Востока. Старый город внутри стен, Интрамурос, ещё хранит облик XVI века, но галеонная торговля с Мексикой давно закончилась, а эпоха быстрого роста, которой Испания будет гордиться, только начинается.",
+ "sections": [
+  {
+   "title": "Город в стенах",
+   "text": "Манилу испанцы основали в 1571 году на развалинах малайского поселения Майнила, и уже тогда она стала их главным опорным пунктом в Азии. В 1595 году Манилу объявили столицей Филиппин, и вокруг неё возник Интрамурос — «город внутри стен», спроектированный испанскими иезуитами для защиты от китайских пиратов и туземных восстаний. В стенах жили около двухсот семей и стоял небольшой гарнизон. Вход в город шёл через ворота; ещё до 1852 года на ночь поднимали подъёмные мосты и закрывали город, но после землетрясения того года их постановили держать открытыми день и ночь.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Чем жили",
+   "text": "Манила была перевалочным портом Дальнего Востока. С 1571 по 1815 год процветал галеонный путь Манила — Акапулько: через город шли товары, а нередко и рабы, собранные по всей Восточной и Южной Азии. Китайские торговцы, давно жившие здесь, были обложены ограничениями и данью, поэтому не раз поднимали восстания; чтобы обезопасить город, власти заперли китайцев в отдельном квартале Париан.",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Власть и порядки",
+   "text": "Филиппины входили в испанскую империю; генерал-губернатор, правивший из Манилы, долгое время подчинялся вице-королю в Мехико. После независимости Мексики в 1821 году потребовалось прямое управление из Испании. При нём банки, промышленность и образование процветали больше, чем за предыдущие два века. Резиденцией губернатора Интрамурос оставался с основания, в 1571-м, до 1865 года.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "Открытие Суэцкого канала в 1869 году позволило наладить прямую торговлю и связь с Испанией; строились мосты, дороги, железные дороги, расширялись порты — всё это стало символом быстрого развития. Манила оставалась традиционным центром образования и либеральных идей: в 1886 году роман Хосе Рисаля «Не прикасайся ко мне» дал начало движению, которое в конце века привело к революции.",
+   "src": [
+    6,
+    8
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Основание города",
+   "value": "1571",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Галеонная торговля",
+   "value": "1571–1815",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Семей испанцев в Интрамуросе и пригородах (XVI в.)",
+   "value": "1200",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1571",
+   "text": "Легаспи даёт Маниле статус города.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1815",
+   "text": "Конец галеонной торговли с Мексикой.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1821",
+   "text": "Независимость Мексики; прямое управление из Испании.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1852",
+   "text": "После землетрясения ворота Интрамуроса велено держать открытыми.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1865",
+   "text": "Конец эпохи губернатора-резидента в Интрамуросе.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1869",
+   "text": "Открытие Суэцкого канала.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1886",
+   "text": "Роман Рисаля «Не прикасайся ко мне».",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Интрамурос был построен испанскими иезуитами для защиты от китайских пиратов и туземных восстаний.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Manila",
+   "source_title": "History of Manila — Wikipedia",
+   "quote": "Intramuros, one of the oldest walled cities in the Far East, was constructed and designed by Spanish Jesuit missionaries to provide protection from invading Chinese pirates and native uprisings."
+  },
+  {
+   "n": 2,
+   "text_ru": "Ночью подъёмные мосты поднимали и город закрывали; в 1852 году после землетрясения ворота велено держать открытыми.",
+   "source_url": "https://en.wikipedia.org/wiki/Intramuros",
+   "source_title": "Intramuros — Wikipedia",
+   "quote": "It continued so until 1852, when, in consequence of the earthquake of that year, it was decreed that the gates should remain open night and day."
+  },
+  {
+   "n": 3,
+   "text_ru": "Интрамурос и пригороды вмещали 1200 испанских семей и 400 солдат.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Manila",
+   "source_title": "History of Manila — Wikipedia",
+   "quote": "The walled district of Intramuros, as well as the suburbs outside Intramuros, housed a total of 1200 Spanish families and garrisoned 400 Spanish soldiers."
+  },
+  {
+   "n": 4,
+   "text_ru": "Манила — колониальный перевалочный порт Дальнего Востока; галеонная торговля с Мексикой шла с 1571 по 1815 год.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Manila",
+   "source_title": "History of Manila — Wikipedia",
+   "quote": "The Manila-Acapulco Galleon trade route between the Philippines and Mexico flourished from 1571 until 1815."
+  },
+  {
+   "n": 5,
+   "text_ru": "Китайцев ограничивали в торговле и обязали платить дань; их заселили в отдельный квартал Париан.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Manila",
+   "source_title": "History of Manila — Wikipedia",
+   "quote": "the Spanish authorities confined the Chinese residents and merchants to a separate district called Parian de Alcaceria."
+  },
+  {
+   "n": 6,
+   "text_ru": "После независимости Мексики (1821) потребовалось прямое управление из Испании; банки, промышленность и образование расцвели.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Manila",
+   "source_title": "History of Manila — Wikipedia",
+   "quote": "Mexican Independence in 1821 necessitated direct rule from Spain."
+  },
+  {
+   "n": 7,
+   "text_ru": "Интрамурос был резиденцией генерал-губернатора с 1571 по 1865 год.",
+   "source_url": "https://en.wikipedia.org/wiki/Intramuros",
+   "source_title": "Intramuros — Wikipedia",
+   "quote": "housing the colony's governor-general from its founding in 1571 until 1865"
+  },
+  {
+   "n": 8,
+   "text_ru": "Манила — традиционный центр образования и либеральной мысли; в 1886 году вышел роман Рисаля.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Manila",
+   "source_title": "History of Manila — Wikipedia",
+   "quote": "Being the traditional seat of education and liberal thinking in the Philippines, Manila was a rich field for anticlerical propaganda."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Манила",
+ "status": "proposal",
+ "why": "Данных о населении Манилы 1854 года и о бытовых условиях для путешественника не нашлось. Цифра «1200 семей и 400 солдат» из статьи относится к колониальной эпохе в целом, а не к 1854 году — в тексте 1854 году не приписывается. Расцвет «при прямом управлении» в статье не привязан к конкретным годам."
+}

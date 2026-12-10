@@ -1,0 +1,191 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "gdansk",
+ "year": 1789,
+ "lead": "В 1789 году Данциг — вольная городская республика под верховной властью польской короны, но окружённая прусскими владениями и задыхающаяся от пошлин. Несколько лет назад торговля города рухнула, жители обеднели, а до прусской аннексии оставалось четыре года.",
+ "sections": [
+  {
+   "title": "Вольный город под польской короной",
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "text": "Данциг был вольной городской республикой под верховной властью польской короны с 1454 года; прусским он стал только в 1793-м. Его независимость в 1767 году поддержала Екатерина II, дав гарантию «прав и привилегий» города, а русские возражения помешали Пруссии захватить Данциг уже при первом разделе Польши в 1772 году. Но этот раздел сделал Пруссию хозяйкой побережья вокруг города."
+  },
+  {
+   "title": "Хозяйственная удавка",
+   "src": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "После раздела 1772 года Пруссия получила Нойфарвассер и Вестерплатте, то есть выход к Висле, и для города, плотно окружённого прусской землёй, это стало катастрофой. Пруссия установила пошлину со всех входящих и выходящих судов; Фридрих II, кроме того, обложил высокой пошлиной все грузы, плывшие по Висле к Данцигу, а в 1783–1784 годах ввёл настоящую блокаду, снятую по русскому посредничеству. Торговля и связанные с ней ремёсла пришли в упадок, город обеднел, а число жителей упало примерно до 36 000. Депутацию, отправленную в Берлин в августе 1786 года за смягчением нажима, ждал отказ."
+  },
+  {
+   "title": "Что было дальше",
+   "src": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": "Прусская попытка в 1788–1790 годах выменять Данциг и Торн у Речи Посполитой за военный союз провалилась. Но данцигские купцы всё больше считали присоединение к Пруссии неизбежным. В 1793 году город стал прусским: 7 мая Совет присягнул представителям короля, а самоуправление, которое Данциг сохранял веками, закончилось. Торговля после 1793 года быстро оправилась."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "около 36 000 (после блокады 1783–1784)",
+   "src": [
+    9
+   ]
+  },
+  {
+   "label": "Под польской верховной властью",
+   "value": "1454–1793",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1767",
+   "text": "Екатерина II гарантирует «права и привилегии» Данцига",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1772",
+   "text": "Первый раздел Польши; Пруссия контролирует устье Вислы, но Данциг остаётся вольным",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "date": "1783–1784",
+   "text": "Прусская блокада, снятая по русскому посредничеству",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1793",
+   "text": "Пруссия занимает Данциг; Совет присягает королю 7 мая",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Данциг был вольной городской республикой под верховной властью польской короны (1454–1793) и стал прусским в 1793 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Danzig",
+   "source_title": "Википедия (de): Danzig",
+   "quote": "war Danzig eine freie Stadtrepublik unter Oberhoheit der polnischen Krone (1454–1793), bis sie 1793 preußisch wurde"
+  },
+  {
+   "n": 2,
+   "text_ru": "В марте 1767 года Екатерина II дала гарантию «прав и привилегий» Данцига.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "Es gelang ihr auch, Katharina II. im März 1767 zu einer Garantieerklärung für die „Rechte und Privilegien“ Danzigs zu bewegen."
+  },
+  {
+   "n": 3,
+   "text_ru": "Русское возражение помешало передать Данциг Пруссии уже при первом разделе Польши в 1772 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "Vor allem der russische Einspruch verhinderte, dass Danzig bereits mit der ersten polnischen Teilung 1772 an Preußen fiel."
+  },
+  {
+   "n": 4,
+   "text_ru": "После раздела Пруссия контролировала Нойфарвассер и Вестерплатте.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "Mit der Teilung war das Preußen königlichen Anteils als Provinz Westpreußen im bisherigen „Königreich Preußen“ aufgegangen, wodurch der preußische Staat nun auch Neufahrwasser und die Westerplatte kontrollierte."
+  },
+  {
+   "n": 5,
+   "text_ru": "Для торговли города, окружённого прусской землёй, это стало катастрофой.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "Für den Handel der damit eng von preußischem Gebiet umgebenen Stadt war das eine Katastrophe."
+  },
+  {
+   "n": 6,
+   "text_ru": "Пруссия обложила пошлиной все входящие и выходящие суда вопреки протесту Данцига.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "Es erhob gegen den Einspruch Danzigs einen Zoll von allen ein- und auslaufenden Schiffen"
+  },
+  {
+   "n": 7,
+   "text_ru": "Фридрих II обложил высокой пошлиной грузы, шедшие вниз по Висле к Данцигу, у Фордона.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "Außerdem ließ Friedrich II. bei Fordon einen hohen Zoll auf alle Waren erheben, die weichselabwärts Richtung Danzig unterwegs waren."
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1783–1784 годах Пруссия ввела блокаду Данцига, снятую по русскому посредничеству.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "1783/84 verhängte der preußische König eine regelrechte Blockade gegen Danzig, die erst auf russische Vermittlung hin aufgehoben wurde."
+  },
+  {
+   "n": 9,
+   "text_ru": "Торговля и ремёсла пришли в упадок, город обеднел, население упало примерно до 36 000.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "In diesen Jahren kam es zu einem dramatischen Niedergang des Danziger Handels und des mit diesem verbundenen städtischen Gewerbes; die Stadt verarmte regelrecht. Die Einwohnerzahl ging auf etwa 36.000 zurück."
+  },
+  {
+   "n": 10,
+   "text_ru": "После смерти Фридриха II в августе 1786 года делегация Данцига безуспешно просила в Берлине смягчить давление.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "Nach dem Tod Friedrichs II. im August 1786 suchte eine Danziger Delegation ohne Erfolg in Berlin um eine Abmilderung des wirtschaftlichen Druckes nach."
+  },
+  {
+   "n": 11,
+   "text_ru": "В 1788–1790 годах Пруссия безуспешно пыталась обменять Данциг и Торн на военный союз с Польшей.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "Umgekehrt scheiterte Ende 1788/90 der preußische Versuch, die polnische Adelsrepublik gegen das Angebot einer militärischen Allianz zur Abtretung von Danzig (und Thorn) zu bewegen."
+  },
+  {
+   "n": 12,
+   "text_ru": "Данцигские купцы всё больше считали присоединение к Пруссии неизбежным.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "Insbesondere die Danziger Kaufleute sahen einen Anschluss der Stadt an Preußen jedoch nach und nach als unausweichlich an."
+  },
+  {
+   "n": 13,
+   "text_ru": "7 мая 1793 года Совет присягнул представителям прусского короля.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "Am 7. Mai 1793 huldigte der Rat den Vertretern des preußischen Königs."
+  },
+  {
+   "n": 14,
+   "text_ru": "С прусской аннексией закончилось вековое самоуправление Данцига.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+   "source_title": "Википедия (de): Geschichte der Stadt Danzig",
+   "quote": "Damit endete die jahrhundertelange, auch unter der polnischen Oberhoheit verteidigte Selbstregierung Danzigs."
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Danzig",
+ "status": "proposal",
+ "why": "Население: дано «около 36 000» после блокады (цифра из текста статьи); таблица (37 408 без военных, 1796) цитатой не подтверждена. Облик города, постоялые дворы, цены и порядки для путешественника в статьях не описаны."
+}

@@ -1,0 +1,194 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "london",
+ "year": 1852,
+ "lead": "Лондон 1852 года — крупнейший город мира и столица империи, только что проводивший Всемирную выставку в Хрустальном дворце. Осенью здесь хоронили герцога Веллингтона, и Гончаров застал это зрелище.",
+ "sections": [
+  {
+   "title": "Облик и размеры",
+   "text": "В XIX веке Лондон стал крупнейшим городом мира и столицей Британской империи. Территория города быстро росла вместе с населением: в 1851 году он занимал 122 квадратные мили, а к 1896-му — 693. Железные дороги соединили его со всей страной: в 1848 году открыли вокзал Ватерлоо, в 1850-м — Кингс-Кросс.",
+   "src": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "title": "Люди",
+   "text": "После Великого голода в Ирландии (1845–1849) в город хлынули ирландские беженцы: в 1853 году их оценивали в 200 тысяч, столько, что, будь это отдельный город, он был бы третьим по величине в Англии. В 1855 году для решения проблем роста города создали Столичный совет работ.",
+   "src": [
+    11,
+    13
+   ]
+  },
+  {
+   "title": "Порт и дела",
+   "text": "Столица империи притягивала торговлю. Пароходы росли, мелкие доки у города стали малы, и за островом Собак строили новые: Королевский Викторианский док открыли в 1855 году.",
+   "src": [
+    12
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "Всемирная выставка 1851 года в Хрустальном дворце привлекла посетителей со всего мира и показала Британию на вершине имперского могущества. 14 сентября 1852 года умер герцог Веллингтон; 18 ноября его похоронили в соборе Святого Павла — самые грандиозные похороны XIX века в Британии. Перед этим тело выставили в Челси: очередь простаивала до пяти с половиной часов. Бронзовая погребальная колесница была 8,2 метра длиной. В эти же дни из-за ливня и нагона воды в Темзе случилось рекордное наводнение, прозванное «потопом герцога Веллингтона».",
+   "src": [
+    3,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Лицензированных кэбов",
+   "value": "3593 (1852)",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Ирландцев в Лондоне",
+   "value": "около 200 000 (1853)",
+   "src": [
+    11
+   ]
+  },
+  {
+   "label": "Площадь города",
+   "value": "122 кв. мили (1851)",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1850",
+   "text": "Открыт вокзал Кингс-Кросс",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1851",
+   "text": "Всемирная выставка в Хрустальном дворце",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1852",
+   "text": "Умер Веллингтон (14 сентября); похороны 18 ноября",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1855",
+   "text": "Создан Столичный совет работ; открыт Королевский Викторианский док",
+   "src": [
+    12,
+    13
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В XIX веке Лондон превратился в крупнейший город мира и столицу Британской империи.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+   "source_title": "History of London — Википедия (en)",
+   "quote": "During the 19th century, London was transformed into the world's largest city and capital of the British Empire."
+  },
+  {
+   "n": 2,
+   "text_ru": "Территория Лондона росла: 122 кв. мили в 1851 году и 693 к 1896 году.",
+   "source_url": "https://en.wikipedia.org/wiki/19th-century_London",
+   "source_title": "19th-century London — Википедия (en)",
+   "quote": "With the population growing at an increasing rate, so too did the territory of London expand significantly: the city encompassed 122 square miles in 1851 and had grown to 693 square miles by 1896."
+  },
+  {
+   "n": 3,
+   "text_ru": "Одним из самых знаменитых событий Лондона XIX века была Всемирная выставка 1851 года в Хрустальном дворце.",
+   "source_url": "https://en.wikipedia.org/wiki/19th-century_London",
+   "source_title": "19th-century London — Википедия (en)",
+   "quote": "One of the most famous events of 19th-century London was the Great Exhibition of 1851. Held at The Crystal Palace, the fair attracted visitors from across the world and displayed Britain at the height of its imperial dominance."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1852 году в Лондоне было 3593 лицензированных кэба.",
+   "source_url": "https://en.wikipedia.org/wiki/19th-century_London",
+   "source_title": "19th-century London — Википедия (en)",
+   "quote": "There were 3,593 licensed cabs in London in 1852;"
+  },
+  {
+   "n": 5,
+   "text_ru": "Виктория была королевой Соединённого королевства с 20 июня 1837 года до смерти в 1901 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Queen_Victoria",
+   "source_title": "Queen Victoria — Википедия (en)",
+   "quote": "was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901."
+  },
+  {
+   "n": 6,
+   "text_ru": "Крупные вокзалы связали Лондон со всей Британией, среди них Ватерлоо (1848) и Кингс-Кросс (1850).",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+   "source_title": "History of London — Википедия (en)",
+   "quote": "the opening of great rail termini which eventually linked London to every corner of Great Britain, including Euston station (1837), Paddington station (1838), Fenchurch Street station (1841), Waterloo station (1848), King's Cross station (1850)"
+  },
+  {
+   "n": 7,
+   "text_ru": "Веллингтон умер 14 сентября 1852 года; похороны 18 ноября были самыми грандиозными в Британии XIX века.",
+   "source_url": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_the_Duke_of_Wellington",
+   "source_title": "Death and state funeral of the Duke of Wellington — Википедия (en)",
+   "quote": "His state funeral on 18 November at St Paul's Cathedral in London was the grandest of any in Britain during the 19th century."
+  },
+  {
+   "n": 8,
+   "text_ru": "Очередь к гробу в Челси стояла до пяти с половиной часов; за пять дней пришло почти полмиллиона человек.",
+   "source_url": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_the_Duke_of_Wellington",
+   "source_title": "Death and state funeral of the Duke of Wellington — Википедия (en)",
+   "quote": "The queue stretched back as far as Ebury Square near Victoria Station and entailed a wait of up to five and a half hours."
+  },
+  {
+   "n": 9,
+   "text_ru": "Огромная колесница, отлитая из бронзы, была 27 футов в длину.",
+   "source_url": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_the_Duke_of_Wellington",
+   "source_title": "Death and state funeral of the Duke of Wellington — Википедия (en)",
+   "quote": "The enormous carriage measured 27 feet (8.2 m) long, 11 feet (3.4 m) wide and 17 feet (5.2 m) tall, the main body of which was cast in 12 tons of solid bronze, said to have been sourced from French cannons captured at the Battle of Waterloo."
+  },
+  {
+   "n": 10,
+   "text_ru": "В день перевозки гроба шторм и нагон воды вызвали рекордное наводнение — «потоп герцога Веллингтона».",
+   "source_url": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_the_Duke_of_Wellington",
+   "source_title": "Death and state funeral of the Duke of Wellington — Википедия (en)",
+   "quote": "On the same day, heavy rain combined with a storm surge in the River Thames caused record flooding in parts of London, an event that became known as \"the Duke of Wellington's Flood\"."
+  },
+  {
+   "n": 11,
+   "text_ru": "В 1853 году ирландцев в Лондоне оценивали в 200 000 человек.",
+   "source_url": "https://en.wikipedia.org/wiki/19th-century_London",
+   "source_title": "19th-century London — Википедия (en)",
+   "quote": "In 1853 the number of Irish in London was estimated at 200,000, so large a population in itself that if it were a city it would have ranked as the third largest in England"
+  },
+  {
+   "n": 12,
+   "text_ru": "Новые доки за островом Собак: Королевский Викторианский (1855), Миллуолл (1868).",
+   "source_url": "https://en.wikipedia.org/wiki/19th-century_London",
+   "source_title": "19th-century London — Википедия (en)",
+   "quote": "In response, new commercial docks were built beyond the Isle of Dogs: the Royal Victoria Dock (1855), the Millwall Dock (1868), the Royal Albert Dock (1880), and finally, the Port of Tilbury (1886)"
+  },
+  {
+   "n": 13,
+   "text_ru": "В 1855 году создан Столичный совет работ.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+   "source_title": "History of London — Википедия (en)",
+   "quote": "In 1855, the Metropolitan Board of Works (MBW) was created to provide London with adequate infrastructure to cope with its growth."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Лондон",
+ "status": "proposal",
+ "why": "Население 1851 года (2,36 млн) есть только в таблице источника и не использовано; число жителей не дано. Раздела «Путешественнику» нет (кэбы — только число, цены и гостиницы не найдены)."
+}

@@ -1,0 +1,159 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "macon",
+ "year": 1789,
+ "lead": "Макон 1789 года — небольшой город на Соне примерно с двенадцатью тысячами жителей. В 1790 году его сделали главным городом нового департамента Сона и Луара, а в октябре того же года в нём родился Ламартин.",
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Ратуша была закончена в 1751 году; в 1748 году построили часовню Провидения. В 1761 году заложили больницу Отель-Дьё по проекту Мельхиора Мюне, ученика Суффло; её закончили и ввели в строй в 1770 году. При копке фундамента 1 марта 1764 года нашли «маконский клад» — 30 000 золотых монет и серебряные вещи.",
+   "src": [
+    3,
+    8,
+    6,
+    4,
+    7
+   ]
+  },
+  {
+   "title": "Границы и власть",
+   "text": "В 1773 году по королевским грамотам предместье Бар отделили от соседней коммуны Шарне-ле-Макон. В 1790 году Макон стал главным городом нового департамента Сона и Луара; в 1793 году в нём числилось 12 000 жителей.",
+   "src": [
+    10,
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "Депутатом от дворянства Маконне в Генеральных штатах 1789 года был Флоран-Александр-Мельхиор де Ла Бом. 21 октября 1790 года в Маконе родился поэт Альфонс де Ламартин.",
+   "src": [
+    9,
+    5
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "12 000 (1793, по таблице)",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1751",
+   "text": "Закончена ратуша",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1761–1770",
+   "text": "Строительство больницы Отель-Дьё",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1764",
+   "text": "Найден «маконский клад»",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1773",
+   "text": "Границы города расширены: предместье Бар",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1790",
+   "text": "Макон — центр департамента; родился Ламартин",
+   "src": [
+    1,
+    5
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В 1790 году Макон стал главным городом нового департамента Сона и Луара.",
+   "source_url": "https://fr.wikipedia.org/wiki/Mâcon",
+   "source_title": "Mâcon — Wikipédia (fr)",
+   "quote": "En 1790, la ville devint chef-lieu du département de Saône-et-Loire nouvellement créé."
+  },
+  {
+   "n": 2,
+   "text_ru": "Население в 1793 году — 12 000 человек (таблица исторического населения).",
+   "source_url": "https://en.wikipedia.org/wiki/Mâcon",
+   "source_title": "Mâcon — Wikipedia (en), таблица Historical population",
+   "quote": "1793 12,000"
+  },
+  {
+   "n": 3,
+   "text_ru": "Ратуша закончена в 1751 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Mâcon",
+   "source_title": "Mâcon — Wikipedia (en)",
+   "quote": "The Hôtel de Ville (town hall) was completed in 1751."
+  },
+  {
+   "n": 4,
+   "text_ru": "Больница Отель-Дьё построена в XVIII веке Мельхиором Мюне и его учителем Суффло.",
+   "source_url": "https://fr.wikipedia.org/wiki/Mâcon",
+   "source_title": "Mâcon — Wikipédia (fr)",
+   "quote": "L'Hôtel-Dieu construit au XVIIIe siècle par Melchior Munet et son maître Soufflot."
+  },
+  {
+   "n": 5,
+   "text_ru": "21 октября 1790 года в Маконе родился Альфонс де Ламартин.",
+   "source_url": "https://en.wikipedia.org/wiki/Mâcon",
+   "source_title": "Mâcon — Wikipedia (en)",
+   "quote": "On 21 October 1790, the matriarch of a prominent local family gave birth to a son who remains highly visible in his hometown, the Romantic poet and historian Alphonse de Lamartine."
+  },
+  {
+   "n": 6,
+   "text_ru": "Первый камень Отель-Дьё заложили 5 апреля 1761 года, здание закончили и ввели в строй в 1770-м.",
+   "source_url": "https://fr.wikipedia.org/wiki/Mâcon",
+   "source_title": "Wikipedia (fr): Mâcon",
+   "quote": "La première pierre fut posée le 5 avril 1761 et la construction du bâtiment fut achevée en 1770, année de son entrée en service."
+  },
+  {
+   "n": 7,
+   "text_ru": "При копке фундамента нашли «маконский клад» из 30 000 золотых монет.",
+   "source_url": "https://fr.wikipedia.org/wiki/Mâcon",
+   "source_title": "Wikipedia (fr): Mâcon",
+   "quote": "la découverte du « trésor de Mâcon », fait de 30 000 pièces de monnaie d'or"
+  },
+  {
+   "n": 8,
+   "text_ru": "Часовня Провидения построена в 1748 году по просьбе аббата Луи Агю.",
+   "source_url": "https://fr.wikipedia.org/wiki/Mâcon",
+   "source_title": "Wikipedia (fr): Mâcon",
+   "quote": "la chapelle de la Providence construite en 1748 à la demande de l'abbé Louis Agut"
+  },
+  {
+   "n": 9,
+   "text_ru": "Ла Бом был избран депутатом от дворянства Маконне в Генеральные штаты 1789 года.",
+   "source_url": "https://fr.wikipedia.org/wiki/Mâcon",
+   "source_title": "Wikipedia (fr): Mâcon",
+   "quote": "élu député de la noblesse du Mâconnais aux États généraux de 1789"
+  },
+  {
+   "n": 10,
+   "text_ru": "Королевскими грамотами от 5 сентября 1773 года предместье Бар вышло из коммуны Шарне-ле-Макон.",
+   "source_url": "https://fr.wikipedia.org/wiki/Mâcon",
+   "source_title": "Wikipedia (fr): Mâcon",
+   "quote": "Par des lettres patentes du Roi du 5 septembre 1773, le faubourg de la Barre quitte la commune de Charnay-lès-Mâcon"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Макон",
+ "status": "proposal",
+ "why": "Источников для 1789 года мало: статья «Mâcon» говорит о городе вскользь. Нет данных о гостиницах, почте, ценах. Население — на 1793 год. Предместье Бар отходит к Макону по грамоте 1773 года не обязательно целиком (в тексте — перемещение из Шарне)."
+}

@@ -1,0 +1,178 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "basel",
+ "year": 1789,
+ "lead": "Базель 1789 года — маленькая республика на Рейне, с 1501 года член Швейцарского союза, город старейшего в стране университета и книгопечатников. Полноправными гражданами была лишь около половины жителей, а в подвластных деревнях ещё держалось крепостное право: Большой совет отменит его только в декабре 1790 года под впечатлением от событий во Франции.",
+ "sections": [
+  {
+   "title": "Город-государство",
+   "text": "Базель вступил в Швейцарский союз 13 июля 1501 года, одиннадцатым по счёту, и оставался самостоятельным городом-государством до 1798 года. Университет, основанный в 1460 году, дал городу и его печатному делу большой подъём.",
+   "src": [
+    1,
+    2,
+    5,
+    8
+   ]
+  },
+  {
+   "title": "Граждане и подданные",
+   "text": "Права гражданства имели не все: в 1779 году — 51 процент жителей. В подвластных городу землях сохранялась личная зависимость крестьян; под влиянием Французской революции Большой совет отменил её 20 декабря 1790 года.",
+   "src": [
+    4,
+    3
+   ]
+  },
+  {
+   "title": "Торговля и знания",
+   "text": "В Базеле жили купеческие дома — например, торговый дом Иоганна Рудольфа Гейги, основанный в 1758 году. Здесь же в 1769 году для Предигерской церкви Иоганн Андреас Зильберман построил орган.",
+   "src": [
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Путешественнику того времени",
+   "text": "Для приезжих в городе были постоялые дворы. Гостиница «Три короля» у Среднего моста впервые упомянута в 1681 году как постоялый двор «Drei Könige», а самый старый трактир города — «Золотая звезда» — известен с 1346 года.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Полноправных граждан",
+   "value": "51 % жителей (1779)",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1758",
+   "text": "Основан торговый дом Гейги",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1769",
+   "text": "Орган Зильбермана в Предигерской церкви",
+   "src": [
+    11
+   ]
+  },
+  {
+   "date": "1779",
+   "text": "Права гражданства у 51 % жителей",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "20 декабря 1790",
+   "text": "Отмена крепостной зависимости в подвластных землях",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1795",
+   "text": "Базельский мир между Францией, Испанией и Пруссией",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1798",
+   "text": "Конец города-государства",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "13 июля 1501 года Базель вступил в Швейцарский союз одиннадцатым членом.",
+   "source_url": "https://de.wikipedia.org/wiki/Basel",
+   "source_title": "Wikipedia (de): Basel",
+   "quote": "wandte sich Basel der Eidgenossenschaft zu, der es am 13. Juli 1501 als elfter Ort beitrat."
+  },
+  {
+   "n": 2,
+   "text_ru": "Базель оставался городом-государством до 1798 года.",
+   "source_url": "https://de.wikipedia.org/wiki/Basel",
+   "source_title": "Wikipedia (de): Basel",
+   "quote": "Bis zum Ende des Stadtstaates 1798 konnten nur noch kleinere Erwerbungen gemacht werden."
+  },
+  {
+   "n": 3,
+   "text_ru": "20 декабря 1790 года Большой совет Базеля отменил крепостную зависимость в подвластных городу землях.",
+   "source_url": "https://de.wikipedia.org/wiki/Basel",
+   "source_title": "Wikipedia (de): Basel",
+   "quote": "Am 20. Dezember 1790 hob der Grosse Rat von Basel als Reaktion auf die Französische Revolution im städtischen Herrschaftsgebiet die Leibeigenschaft auf."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1779 году права гражданства имел 51 % жителей.",
+   "source_url": "https://de.wikipedia.org/wiki/Basel",
+   "source_title": "Wikipedia (de): Basel",
+   "quote": "der Einwohner das Bürgerrecht innegehalten hatten."
+  },
+  {
+   "n": 5,
+   "text_ru": "Университет в Базеле основан в 1460 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Basel",
+   "source_title": "Wikipedia (de): Basel",
+   "quote": "Die Gründung der Universität Basel im Jahr 1460 brachte der Stadt und auch dem Druckgewerbe und Verlagswesen grossen Aufschwung."
+  },
+  {
+   "n": 6,
+   "text_ru": "Гостиница «Три короля» — одна из старейших документированных гостиниц Европы, впервые упомянута в 1681 году как постоялый двор «Drei Könige».",
+   "source_url": "https://de.wikipedia.org/wiki/Basel",
+   "source_title": "Wikipedia (de): Basel",
+   "quote": "ist eines der ältesten verbrieften Hotels Europas (erste Erwähnung 1681 als Gasthof Drei Könige)"
+  },
+  {
+   "n": 7,
+   "text_ru": "Старейший трактир Базеля — «Золотая звезда» — впервые упомянут в документах в 1346 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Basel",
+   "source_title": "Wikipedia (de): Basel",
+   "quote": "Das älteste Wirtshaus von Basel ist der Gasthof zum Goldenen Sternen, der urkundlich 1346 das erste Mal erwähnt wurde"
+  },
+  {
+   "n": 8,
+   "text_ru": "Основание университета в 1460 году дало городу, его печатному делу и издательствам большой подъём.",
+   "source_url": "https://de.wikipedia.org/wiki/Basel",
+   "source_title": "Wikipedia (de): Basel",
+   "quote": "Die Gründung der Universität Basel im Jahr 1460 brachte der Stadt und auch dem Druckgewerbe und Verlagswesen grossen Aufschwung."
+  },
+  {
+   "n": 9,
+   "text_ru": "Базельский мир 1795 года прекратил войну Франции с Испанией и Пруссией.",
+   "source_url": "https://de.wikipedia.org/wiki/Basel",
+   "source_title": "Wikipedia (de): Basel",
+   "quote": "1795 beendete der Friede von Basel den Krieg zwischen Frankreich, Spanien und Preussen"
+  },
+  {
+   "n": 10,
+   "text_ru": "Торговый дом Иоганна Рудольфа Гейги основан в 1758 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Basel",
+   "source_title": "Wikipedia (de): Basel",
+   "quote": "Die Gründung des Handelshauses Johann Rudolf Geigy ist auf 1758 datiert"
+  },
+  {
+   "n": 11,
+   "text_ru": "В Предигерской церкви есть исторический орган Иоганна Андреаса Зильбермана 1769 года.",
+   "source_url": "https://de.wikipedia.org/wiki/Basel",
+   "source_title": "Wikipedia (de): Basel",
+   "quote": "die Predigerkirche (Johann Andreas Silbermann, 1769)"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Базель",
+ "status": "proposal",
+ "why": "Самих жителей в 1789 году в статьях нет. Про гостиницы известны только даты первых упоминаний (1681, 1346), а не их состояние в 1789 году. Статья «Geschichte der Stadt Basel» пуста, использована «Basel»."
+}

@@ -1,0 +1,159 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "dover",
+ "year": 1789,
+ "lead": "Дувр в 1789 году — старый порт, один из Пяти портов, с замком на высоком берегу, напротив французского берега. Почти десять тысяч жителей, а над городом идут работы по укреплению: Англия готовится к возможному вторжению.",
+ "sections": [
+  {
+   "title": "Облик и положение",
+   "text": "Дувр лежит в долине, по обе стороны которой поднимаются высоты. На восточной стоит замок, на западной — Вестерн-Хайтс; оба склона издавна приспособлены для защиты от вторжения. Город смотрит на Францию через самое узкое место пролива и считается бастионом против французов. Он входит в число Пяти портов.",
+   "src": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Укрепления",
+   "text": "Конец XVIII века принёс Дувру масштабную перестройку: замок перестраивали во время наполеоновских войн, на Вестерн-Хайтс уже в 1779 году, под угрозой вторжения, насыпали первые валы, а в начале 1780-х там начали строить большую бастионную цитадель. В 1803 году в скале под замком выкопали барачные туннели для гарнизона — Дувр становился гарнизонным городом.",
+   "src": [
+    7,
+    8,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Население",
+   "text": "К 1800 году, по сведениям Эдварда Хейстеда, в городе было почти десять тысяч жителей — в год перед первой общенациональной переписью.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "В 1784–1790 годах замок был одной из главных точек англо-французской съёмки: через пролив наблюдали сигнальные огни, чтобы связать обсерватории Парижа и Гринвича.",
+   "src": [
+    4,
+    9
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "почти 10 000 (1800)",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1779",
+   "text": "Первые земляные укрепления на Вестерн-Хайтс",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1784–1790",
+   "text": "Англо-французская съёмка с Дуврского замка",
+   "src": [
+    4,
+    9
+   ]
+  },
+  {
+   "date": "1803",
+   "text": "Первые войска в туннелях под замком",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Дувр смотрит на Францию через самое узкое место пролива.",
+   "source_url": "https://en.wikipedia.org/wiki/Dover",
+   "source_title": "Dover — Википедия (en)",
+   "quote": "It faces France across the Strait of Dover, the narrowest part of the English Channel at 33 kilometres (21 mi) from Cap Gris-Nez in France."
+  },
+  {
+   "n": 2,
+   "text_ru": "Дувр — один из Пяти портов.",
+   "source_url": "https://en.wikipedia.org/wiki/Dover",
+   "source_title": "Dover — Википедия (en)",
+   "quote": "It is one of the Cinque Ports."
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1800 году в городе было почти 10 000 жителей (по Эдварду Хейстеду).",
+   "source_url": "https://en.wikipedia.org/wiki/Dover",
+   "source_title": "Dover — Википедия (en)",
+   "quote": "In 1800, the year before Britain's first national census, Edward Hasted (1732–1812) reported that the town had a population of almost 10,000 people."
+  },
+  {
+   "n": 4,
+   "text_ru": "В англо-французской съёмке 1784–1790 годов через пролив наблюдали сигнальные огни на Дуврском замке.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "Cross-channel sightings were made of signal lights at Dover Castle and Fairlight, East Sussex."
+  },
+  {
+   "n": 5,
+   "text_ru": "Высоты по обе стороны долины — Вестерн-Хайтс и холм с замком — приспособлены для защиты от вторжения.",
+   "source_url": "https://en.wikipedia.org/wiki/Dover",
+   "source_title": "Dover — Википедия (en)",
+   "quote": "The higher land on either side of the valley – the Western Heights and the eastern high point on which Dover Castle stands – has been adapted to perform the function of protection against invaders."
+  },
+  {
+   "n": 6,
+   "text_ru": "Дувр служил бастионом против разных нападающих, в том числе французов в наполеоновские войны.",
+   "source_url": "https://en.wikipedia.org/wiki/Dover",
+   "source_title": "Dover — Википедия (en)",
+   "quote": "and has served as a bastion against various attackers: notably the French during the Napoleonic Wars and Germany during the Second World War."
+  },
+  {
+   "n": 7,
+   "text_ru": "В 1779 году на Вестерн-Хайтс насыпали земляные укрепления против планировавшегося вторжения; всерьёз их укрепили в 1804 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Dover_Western_Heights",
+   "source_title": "Dover Western Heights — Википедия (en)",
+   "quote": "First given earthworks in 1779 against the planned invasion that year, the high ground west of Dover was properly fortified in 1804 when Lieutenant-Colonel William Twiss was instructed to modernise the existing defences."
+  },
+  {
+   "n": 8,
+   "text_ru": "Цитадель на Вестерн-Хайтс начиналась как большой бастионный полевой форт начала 1780-х годов.",
+   "source_url": "https://en.wikipedia.org/wiki/Dover_Western_Heights",
+   "source_title": "Dover Western Heights — Википедия (en)",
+   "quote": "The Citadel began as a large bastioned fieldwork, constructed in the early 1780s and containing within its fortifications three loopholed guard houses."
+  },
+  {
+   "n": 9,
+   "text_ru": "Дуврский замок — ключевая точка наблюдения англо-французской съёмки 1784–1790 годов.",
+   "source_url": "https://en.wikipedia.org/wiki/Dover_Castle",
+   "source_title": "Dover Castle — Википедия (en)",
+   "quote": "Dover Castle was a crucial observation point for the cross-channel sightings of the Anglo-French Survey undertaken between 1784 and 1790, which used trigonometric calculations to link the Royal Greenwich Observatory with the Paris Observatory."
+  },
+  {
+   "n": 10,
+   "text_ru": "В конце XVIII века замок масштабно перестраивали.",
+   "source_url": "https://en.wikipedia.org/wiki/Dover_Castle",
+   "source_title": "Dover Castle — Википедия (en)",
+   "quote": "Massive rebuilding took place at the end of the 18th century during the Napoleonic Wars."
+  },
+  {
+   "n": 11,
+   "text_ru": "Казарменные туннели под скалой, первые войска — в 1803 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Dover_Castle",
+   "source_title": "Dover Castle — Википедия (en)",
+   "quote": "The solution adopted by Twiss and the Royal Engineers was to create a complex of barracks tunnels about 15 metres below the cliff-top, and the first troops were accommodated in 1803."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Дувр",
+ "status": "proposal",
+ "why": "О самом городе 1789 года источников мало (население — на 1800 год); данных о гостиницах, дороге на Лондон и ценах нет, раздела для путешественника нет. Укрепления Вестерн-Хайтс и туннели датируются 1779–1804 годами: часть событий позже визита, но в пределах ±15 лет."
+}

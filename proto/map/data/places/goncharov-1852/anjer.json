@@ -1,0 +1,142 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "anjer",
+ "year": 1853,
+ "lead": "Аньер (Анжер) в 1853 году — портовый городок на яванском берегу Зондского пролива, с которого начиналась Большая почтовая дорога через всю Яву. Того города больше нет: его смыло цунами после извержения Кракатау в 1883 году.",
+ "sections": [
+  {
+   "title": "Облик и положение",
+   "text": "Аньер — прибрежный город на берегу Зондского пролива; он лежит в 100 километрах к западу от Джакарты и в 15 километрах к югу от Мерака. В конце XVIII века это было значительное прибрежное поселение. В XIX веке он оставался заметным портом.",
+   "src": [
+    9,
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Дорога",
+   "text": "Отсюда начиналась Большая почтовая дорога, построенная голландцами в XIX веке: она шла примерно на 1000 километров до восточной оконечности Явы и соединяла Аньер с Панаруканом. Дорогу прокладывали в 1808–1811 годах при генерал-губернаторе Даендельсе, на принудительных работах, стоивших тысяч жизней. Она была военной дорогой, и строили её по приказу короля Людовика Бонапарта в годы наполеоновских войн.",
+   "src": [
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Власть",
+   "text": "Нидерландскую Ост-Индию в 1851–1856 годах возглавлял генерал-губернатор Альбертус Якобус Дюймар ван Твист.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "title": "Что было потом",
+   "text": "В 1883 году Аньер разрушила стофутовая (около 30 метров) цунами, вызванная извержением Кракатау. Через два года голландские власти построили маяк Чиконенг как памятник погибшим жителям.",
+   "src": [
+    2,
+    8
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1808–1811",
+   "text": "Строительство Большой почтовой дороги при Даендельсе",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1851–1856",
+   "text": "Дюймар ван Твист — генерал-губернатор",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1883",
+   "text": "Извержение Кракатау; город уничтожен цунами",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1885",
+   "text": "Маяк Чиконенг — памятник погибшим",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Аньер — значительный прибрежный город, обращённый к Зондскому проливу.",
+   "source_url": "https://en.wikipedia.org/wiki/Anyar,_Serang",
+   "source_title": "Anyar, Serang — Википедия (en)",
+   "quote": "A significant coastal town late 18th century, Anyer faces the Sunda Strait."
+  },
+  {
+   "n": 2,
+   "text_ru": "В XIX веке город был значительным портом, но его уничтожило 30-метровое цунами, вызванное извержением Кракатау в 1883 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Anyar,_Serang",
+   "source_title": "Anyar, Serang — Википедия (en)",
+   "quote": "The town was a considerable port in the 19th century but was destroyed by a 100-foot-high tsunami which was caused by the 1883 eruption of Krakatoa."
+  },
+  {
+   "n": 3,
+   "text_ru": "Отсюда начиналась Большая почтовая дорога, построенная голландцами в XIX веке, — около 1000 км до восточной оконечности Явы.",
+   "source_url": "https://en.wikipedia.org/wiki/Anyar,_Serang",
+   "source_title": "Anyar, Serang — Википедия (en)",
+   "quote": "It was also the starting point of the Great Post Road, built by the Dutch in the nineteenth century, which ran around 1,000 kilometers (620 mi) to the eastern tip of Java."
+  },
+  {
+   "n": 4,
+   "text_ru": "Альбертус Якобус Дюймар ван Твист был генерал-губернатором Нидерландской Ост-Индии в 1851–1856 годах.",
+   "source_url": "https://en.wikipedia.org/wiki/Albertus_Jacobus_Duymaer_van_Twist",
+   "source_title": "Albertus Jacobus Duymaer van Twist — Википедия (en)",
+   "quote": "was the Governor-General of the Dutch East Indies from 1851 to 1856."
+  },
+  {
+   "n": 5,
+   "text_ru": "Большая почтовая дорога тянется через всю Яву и соединяет Аньер с Панаруканом.",
+   "source_url": "https://en.wikipedia.org/wiki/Great_Post_Road",
+   "source_title": "Great Post Road — Википедия (en)",
+   "quote": "The Great Post Road (Indonesian: Jalan Raya Pos, Dutch: De Grote Postweg) is the name for the historical road that runs across Java and connects Anyer with Panarukan."
+  },
+  {
+   "n": 6,
+   "text_ru": "Дорогу строили в 1808–1811 годах при Даендельсе на принудительных работах, стоивших тысяч жизней.",
+   "source_url": "https://en.wikipedia.org/wiki/Great_Post_Road",
+   "source_title": "Great Post Road — Википедия (en)",
+   "quote": "It was built during the administration of Herman Willem Daendels (1808–1811), governor-general of the Dutch East Indies, using unpaid forced labour that cost thousands of lives."
+  },
+  {
+   "n": 7,
+   "text_ru": "Это была военная дорога, построенная по приказу короля Людовика Бонапарта в годы наполеоновских войн.",
+   "source_url": "https://en.wikipedia.org/wiki/Great_Post_Road",
+   "source_title": "Great Post Road — Википедия (en)",
+   "quote": "La Grande Route, as Daendels called it, was a military road built by the order of King Louis Bonaparte, who ruled the Kingdom of Holland during the Napoleonic Wars."
+  },
+  {
+   "n": 8,
+   "text_ru": "Маяк Чиконенг построен голландскими властями через два года после извержения как памятник погибшим.",
+   "source_url": "https://en.wikipedia.org/wiki/Anyer",
+   "source_title": "Anyer — Википедия (en)",
+   "quote": "The present settlement still houses the Cikoneng Lighthouse built by the Dutch government two years later as a memorial for the townspeople killed by the eruption."
+  },
+  {
+   "n": 9,
+   "text_ru": "Аньер лежит в 100 км к западу от Джакарты и в 15 км к югу от Мерака.",
+   "source_url": "https://en.wikipedia.org/wiki/Anyer",
+   "source_title": "Anyer — Википедия (en)",
+   "quote": "is a coastal town in Banten, formerly West Java, Indonesia, 82 miles (100 km) west of Jakarta and 15 kilometers (9 mi) south of Merak."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Аньер_(Индонезия)",
+ "status": "proposal",
+ "why": "О самом Аньере 1853 года (население, постоялые дворы, цены, торговля) в источниках почти ничего нет — страница в английской Википедии короткая. Высота волны в источнике — 100 футов."
+}

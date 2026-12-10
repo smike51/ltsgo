@@ -1,0 +1,105 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "port-hamilton",
+ "year": 1854,
+ "lead": "Комундо, на английских картах порт Гамильтон, — маленькая островная группа у южного берега Кореи: три острова образуют закрытую гавань. В 1854 году это место без города и порта, известное морякам по английской съёмке 1845 года; позже именно сюда будут приходить русские и англичане, ища угольную станцию.",
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Острова невелики — около 12 квадратных километров. Два больших, Содо на западе и Сунходо на востоке, вместе с маленьким островом в центре образуют гавань. Остров посередине позже назовут Обсерваторией — Годо. Лежат острова в проливе Чеджу, у южного берега Корейского полуострова, и сегодня входят в национальный парк.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "title": "Как острова попали на карты",
+   "text": "Своё английское имя гавань получила после съёмки 1845 года: британский офицер сэр Эдвард Белчер на судне «Саморанг» описал её и назвал в честь секретаря Адмиралтейства капитана Гамильтона. Это описание, вероятно, и пригодилось русским морякам: они знали про стратегическое значение острова. Вице-адмирал Путятин заходил сюда не раз и в 1857 году получил от местных жителей разрешение устроить угольный склад, но из-за задержек с поставкой угля от плана отказались.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Что происходило потом",
+   "text": "Остров стал предметом большой политики лишь в 1880-х, то есть через тридцать лет после визита фрегата. В 1884 году министр флота США призвал основать здесь станцию, а в апреле 1885 года три английских корабля заняли гавань, чтобы упредить русских. Англичане построили несколько зданий и укреплений и завезли фазанов, а в 1887-м ушли. Это сильно позже года визита «Паллады».",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Площадь островов",
+   "value": "12 км²",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1845",
+   "text": "Съёмка порта Белчером на «Самаранге».",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1857",
+   "text": "Путятин получает разрешение на угольный склад.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Комундо — малая группа островов в проливе Чеджу у южного берега Кореи, 12 км²; два крупных острова образуют гавань.",
+   "source_url": "https://en.wikipedia.org/wiki/Geomundo",
+   "source_title": "Geomundo — Wikipedia",
+   "quote": "There are three principal islands, the two larger ones, Sodo to the west (서도; 西島; Seodo) and Sunhodo to the east (동도; 東島; Dongdo) forming a harbor with the smaller island in the center."
+  },
+  {
+   "n": 2,
+   "text_ru": "Порт Гамильтон снят в 1845 году Белчером на «Самаранге» и назван в честь секретаря Адмиралтейства.",
+   "source_url": "https://en.wikipedia.org/wiki/Geomundo",
+   "source_title": "Geomundo — Wikipedia",
+   "quote": "Port Hamilton was surveyed in 1845 by British naval officer Sir Edward Belcher in HMS Samarang and was named after the then secretary of the Admiralty, Captain W. A. B. Hamilton"
+  },
+  {
+   "n": 3,
+   "text_ru": "Путятин бывал здесь несколько раз и в 1857 году получил разрешение на угольный склад, но от плана отказались.",
+   "source_url": "https://en.wikipedia.org/wiki/Geomundo",
+   "source_title": "Geomundo — Wikipedia",
+   "quote": "Russian Vice-Admiral Yevfimy Putyatin, who visited the islands several times and obtained permission from natives in 1857 to establish a coal depot, though due to delays in the delivery of the coal, the plan was abandoned."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1884 году министр флота США призвал основать здесь станцию, но ничего не было сделано.",
+   "source_url": "https://en.wikipedia.org/wiki/Geomundo",
+   "source_title": "Geomundo — Wikipedia",
+   "quote": "nothing was done."
+  },
+  {
+   "n": 5,
+   "text_ru": "В апреле 1885 года порт заняли три корабля британского флота.",
+   "source_url": "https://en.wikipedia.org/wiki/Geomundo",
+   "source_title": "Geomundo — Wikipedia",
+   "quote": "In April 1885, Port Hamilton was occupied by three ships of the British Royal Navy on orders from the Admiralty in what is known as the Port Hamilton Incident."
+  },
+  {
+   "n": 6,
+   "text_ru": "Англичане ушли 27 февраля 1887 года, разрушив базу.",
+   "source_url": "https://en.wikipedia.org/wiki/Geomundo",
+   "source_title": "Geomundo — Wikipedia",
+   "quote": "After the Russian threat had diminished the British demolished the base and left on 27 February 1887"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Комундо",
+ "status": "proposal",
+ "why": "Источников о самих островах в 1854 году нет (население, власть, быт не найдены) — страница короткая, из трёх разделов; события 1884–1887 годов выходят за ±15 лет и даны как продолжение. «Остров Годо — Обсерватория» названо по статье, но происхождение названия не проверялось."
+}

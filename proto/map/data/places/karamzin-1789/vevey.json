@@ -1,0 +1,121 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "vevey",
+ "year": 1789,
+ "lead": "Веве 1789 года — небольшой город на берегу Женевского озера в бернской земле Во; бернский фогт живёт здесь с 1733 года. Жизнь города держится на земледелии и виноградарстве, а путешественников сюда привлекает слава Руссо, чья «Новая Элоиза» разворачивается в этих окрестностях.",
+ "sections": [
+  {
+   "title": "Власть Берна",
+   "text": "Земля Во была завоёвана Бернской республикой в 1536 году. Сначала бернский фогт жил в замке Шильон, а с 1733 года — в самом Веве, в здании нынешнего музея. По обычаю Старого порядка городские власти и главных чиновников выбирали жребием, «баллотой».",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Чем жили",
+   "text": "В XVIII веке Веве ещё оставался городом, где преобладали земледелие и виноградарство. С XVIII века здесь начали делать шоколад — уже тогда зародилась швейцарская шоколадная слава города.",
+   "src": [
+    6,
+    5
+   ]
+  },
+  {
+   "title": "Руссо и путешественники",
+   "text": "Жан-Жак Руссо жил в Веве в 1731 году, останавливаясь в трактире «Ключ». Окрестности города — место действия его романа «Юлия, или Новая Элоиза».",
+   "src": [
+    7,
+    4
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Власть",
+   "value": "бернский фогт (в городе с 1733 года)",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1536",
+   "text": "Бернская республика завоёвывает Во",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1731",
+   "text": "Руссо живёт в Веве",
+   "src": [
+    4,
+    7
+   ]
+  },
+  {
+   "date": "1733",
+   "text": "Бернский фогт переезжает в Веве",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Земля Во завоёвана Бернской республикой в 1536 году.",
+   "source_url": "https://fr.wikipedia.org/wiki/Pays_de_Vaud",
+   "source_title": "Pays de Vaud — Wikipédia (fr)",
+   "quote": "Il est conquis par la république de Berne en 1536."
+  },
+  {
+   "n": 2,
+   "text_ru": "Бернский фогт сначала жил в Шильонском замке, а с 1733 года — в Веве, в здании нынешнего музея.",
+   "source_url": "https://fr.wikipedia.org/wiki/Vevey",
+   "source_title": "Vevey — Wikipédia (fr)",
+   "quote": "Le bailli bernois est logé dans un premier temps au château de Chillon, puis dès 1733 dans le bâtiment de l'actuel musée du Vieux-Vevey."
+  },
+  {
+   "n": 3,
+   "text_ru": "При Старом порядке городские власти и главных чиновников выбирали жребием («баллота»).",
+   "source_url": "https://fr.wikipedia.org/wiki/Vevey",
+   "source_title": "Vevey — Wikipédia (fr)",
+   "quote": "Sous l'Ancien Régime, les autorités de la ville et les principaux fonctionnaires étaient choisis par un tirage au sort dit ballotte"
+  },
+  {
+   "n": 4,
+   "text_ru": "Руссо жил в Веве в 1731 году; окрестности города — место действия его романа «Юлия, или Новая Элоиза».",
+   "source_url": "https://fr.wikipedia.org/wiki/Vevey",
+   "source_title": "Vevey — Wikipédia (fr)",
+   "quote": "Son roman Julie ou la Nouvelle Héloïse a pour cadre les environs de Vevey"
+  },
+  {
+   "n": 5,
+   "text_ru": "Веве — центр швейцарского шоколадного дела с XVIII века.",
+   "source_url": "https://en.wikipedia.org/wiki/Vevey",
+   "source_title": "Vevey — Wikipedia (en)",
+   "quote": "Vevey is a major center of the Swiss chocolate industry since the 18th century."
+  },
+  {
+   "n": 6,
+   "text_ru": "В XVIII веке в Веве по-прежнему преобладали земледелие и виноградарство.",
+   "source_url": "https://fr.wikipedia.org/wiki/Vevey",
+   "source_title": "Wikipedia (fr): Vevey",
+   "quote": "Au XVIIIe siècle, Vevey était encore dominée par l'agriculture et la viticulture."
+  },
+  {
+   "n": 7,
+   "text_ru": "Руссо в 1731 году жил в Веве в трактире «Ключ».",
+   "source_url": "https://fr.wikipedia.org/wiki/Vevey",
+   "source_title": "Wikipedia (fr): Vevey",
+   "quote": "Jean-Jacques Rousseau habita Vevey en 1731 à l'auberge de la Clef."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Веве",
+ "status": "proposal",
+ "why": "Источников мало: население Веве в 1789 году и цены не найдены. Фраза про «шоколадную славу» опирается на общую карточку (центр шоколадного дела с XVIII века), без датировки 1789 года. Прямых данных о потоке туристов в 1789 году нет."
+}

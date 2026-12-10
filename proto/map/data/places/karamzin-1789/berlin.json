@@ -1,0 +1,215 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "berlin",
+ "year": 1789,
+ "lead": "Берлин 1789 года — столица Пруссии, куда при новом короле Фридрихе Вильгельме II вернулись двор и правительство. Город строился и украшался, но оставался окружённым таможенной стеной, с неубранным мусором, песком на улицах и дурным запахом; Унтер-ден-Линден начали мостить лишь в этом самом году.",
+ "sections": [
+  {
+   "title": "Столица при новом короле",
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "text": "Вступление на престол Фридриха Вильгельма II в 1786 году стало для Берлина культурным переломом. Фридрих II правил и жил преимущественно в Потсдаме, теперь же двор и правительство перенесли обратно в Берлин. Город снова стал бесспорной столицей Пруссии, что привлекало художников, ремесленников и предпринимателей. При новом короле на сцене Национального театра разрешили современные пьесы — «Дон Карлоса» Шиллера, «Венецианского купца» и «Ифигению в Тавриде» Гёте."
+  },
+  {
+   "title": "Стена и ворота",
+   "src": [
+    4,
+    5,
+    6,
+    12
+   ],
+   "text": "Берлин всё ещё был обнесён кольцом стен: акцизная стена длиной 17 километров и высотой четыре метра охватывала всего 13 квадратных километров, и весь город можно было обойти по ней за четыре часа. Фридрих Вильгельм II велел заменить деревянные палисады огнестойкой кирпичной кладкой; работы завершились к 1802 году. Через четырнадцать городских ворот въезжали в город: они служили для контроля за проезжими и уплатой пошлин на товары, а также затрудняли дезертирство солдат. В апреле 1788 года король заказал новые Бранденбургские ворота."
+  },
+  {
+   "title": "Улицы, пыль и запах",
+   "src": [
+    7,
+    8,
+    9
+   ],
+   "text": "Городское хозяйство при Фридрихе Вильгельме II ещё делало первые шаги. Лишь в 1789 году начали мостить главную магистраль — Унтер-ден-Линден, где и сосредоточивалось основное движение: соседние улицы почти не годились для проезда из-за куч мусора. Содержимое частных выгребных ям и домашний скот внутри стены усиливали вонь, а песчаные улицы поднимали «тучи пыли»; отходы выливали в сточные канавы. Масляные фонари горели не везде и лишь до полуночи."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Длина акцизной стены (1793)",
+   "value": "17 км, высота 4 м",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Площадь города (1793)",
+   "value": "13 км²",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Городских ворот",
+   "value": "14",
+   "src": [
+    6
+   ]
+  },
+  {
+   "label": "Занятых в текстильном ремесле",
+   "value": "25 000 человек",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1786",
+   "text": "Фридрих Вильгельм II; двор и правительство возвращены в Берлин; достроен дворец Бельвю",
+   "src": [
+    1,
+    11
+   ]
+  },
+  {
+   "date": "1788",
+   "text": "Королевский заказ на новые Бранденбургские ворота",
+   "src": [
+    12
+   ]
+  },
+  {
+   "date": "1789",
+   "text": "Начали мостить Унтер-ден-Линден",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1789",
+   "text": "В Берлине с большим вниманием встретили начавшуюся Французскую революцию",
+   "src": [
+    14
+   ]
+  },
+  {
+   "date": "1792",
+   "text": "Приказ о мощёной дороге Берлин — Потсдам",
+   "src": [
+    13
+   ]
+  },
+  {
+   "date": "1793",
+   "text": "Забастовка ткачей",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Вступление на престол Фридриха Вильгельма II в 1786 году стало для Берлина культурным переломом.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Der Regierungsantritt König Friedrich Wilhelms II. im Jahr 1786 bedeutete für Berlin eine kulturelle Umbruchphase."
+  },
+  {
+   "n": 2,
+   "text_ru": "Двор и правительство вернулись из Потсдама в Берлин; город снова стал бесспорной столицей Пруссии и привлекал художников и предпринимателей.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Nachdem König Friedrich II. hauptsächlich von Potsdam aus regiert und residiert hatte, wurden Hof und Regierung unter Friedrich Wilhelm II. nun wieder nach Berlin verlegt. Die Stadt wurde wieder zur unbestrittenen Hauptstadt Preußens, was Künstler, Gewerbetreibende und Unternehmer anzog."
+  },
+  {
+   "n": 3,
+   "text_ru": "При новом короле на сцене Национального театра разрешили «Дон Карлоса», «Венецианского купца» и «Ифигению в Тавриде».",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Eine weitere kulturelle Revolution bestand darin, dass anders als unter Friedrich II. moderne Stücke wie Schillers Don Karlos, Shakespeares Kaufmann von Venedig und Goethes Iphigenie auf Tauris im Nationaltheater gespielt werden durften."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1793 году акцизная стена длиной 17 км и высотой 4 м охватывала всего 13 км²; город можно было обойти по ней за четыре часа.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Im Jahr 1793 umschloss eine 17 Kilometer lange und vier Meter hohe Akzisemauer das nur 13 Quadratkilometer große Berlin. In vier Stunden ließ sich die gesamte Großstadt entlang der Mauer umwandern."
+  },
+  {
+   "n": 5,
+   "text_ru": "Фридрих Вильгельм II заменил деревянные палисады кирпичной стеной; работы закончились к 1802 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Friedrich Wilhelm II. ließ die Holzpalisaden des Mauerrings durch feuersicheres Ziegelmauerwerk ersetzen. Bis 1802, also innerhalb von 15 Jahren, war der Bau abgeschlossen."
+  },
+  {
+   "n": 6,
+   "text_ru": "В город вели 14 ворот; они контролировали проезжих и пошлины и затрудняли дезертирство солдат.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Die Stadttore waren weiterhin notwendig, um einerseits den Reiseverkehr und den auf Waren zu entrichtenden Zoll zu kontrollieren und andererseits Soldaten die Desertion bzw. Flucht zu erschweren. Berlin konnte durch insgesamt 14 Stadttore betreten werden"
+  },
+  {
+   "n": 7,
+   "text_ru": "В 1789 году начали мостить Унтер-ден-Линден; соседние улицы были почти непроходимы из-за куч мусора.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Erst 1789 wurde damit begonnen, die Prachtstraße Unter den Linden zu pflastern. Hier konzentrierte sich der städtische Hauptverkehr, da die angrenzenden Gassen und Straßen wegen der Mist-, Sperrmüll- und Schutthaufen kaum passierbar waren."
+  },
+  {
+   "n": 8,
+   "text_ru": "Выгребные ямы и скот внутри стены усиливали вонь; песчаные улицы поднимали тучи пыли.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Private Abortgruben und die Viehhaltung innerhalb des Mauerrings trugen zum Gestank bei. Sandige Straßenböden wurden häufig von der Menschenmenge aufgewirbelt, sodass in zeitgenössischen Berichten immer wieder von „Staubwolken“ die Rede war."
+  },
+  {
+   "n": 9,
+   "text_ru": "Масляные фонари были не везде и горели лишь до полуночи.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Nur die wenigsten Stadtviertel wurden von Öllaternen beleuchtet. Aus Sparsamkeitsgründen reichte die Ölmenge nur dafür aus, die Lichter bis Mitternacht brennen zu lassen."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1790-е годы текстильный кризис сильно ударил по Берлину: в отрасли было занято 25 000 человек.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "In den 1790er Jahren kam es im Textilgewerbe europaweit zu einer Krise, von der Berlin besonders schwer betroffen war, da der Textilsektor mit 25.000 Personen den größten Berufszweig der Stadt bildete."
+  },
+  {
+   "n": 11,
+   "text_ru": "Дворец Бельвю достроен в 1786 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Das Schloss Bellevue wurde 1786 fertiggestellt."
+  },
+  {
+   "n": 12,
+   "text_ru": "В апреле 1788 года король заказал новые Бранденбургские ворота.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Im April 1788 gab Friedrich Wilhelm II. mit dem Neubau des Brandenburger Tors das heutige Wahrzeichen der Stadt in Auftrag."
+  },
+  {
+   "n": 13,
+   "text_ru": "18 апреля 1792 года приказано построить мощёную дорогу Берлин — Потсдам.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "Am 18. April 1792 ordnete Friedrich Wilhelm II. an, einen gepflasterte Hauptverkehrsweg zwischen den Residenzstädten Berlin und Potsdam anzulegen, die spätere Berlin-Potsdamer Chaussee."
+  },
+  {
+   "n": 14,
+   "text_ru": "Во Французской революции 1789 года просвещённая среда Берлина видела великое событие.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+   "source_title": "Википедия (de): Geschichte Berlins",
+   "quote": "In dem aufgeklärten Milieu Berlins fand die 1789 ausgebrochene Französische Revolution große Aufmerksamkeit."
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/Geschichte_Berlins",
+ "status": "proposal",
+ "why": "Число жителей на 1789 год в извлечённом тексте не найдено (в карточке — около 170 000 к 1800 году, цитата из статьи о Кёнигсберге). Цены, гостиницы и почта не описаны. Ряд данных (стена, число ворот) датирован 1793 годом — ближайший к визиту год в источнике."
+}

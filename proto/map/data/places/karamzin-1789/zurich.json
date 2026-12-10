@@ -1,0 +1,194 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "zurich",
+ "year": 1789,
+ "lead": "Цюрих 1789 года — богатая городская республика с примерно десятью тысячами жителей, председательствовавшая на швейцарском сейме и правившая обширными подвластными землями. Долгий мир с 1712 года принёс достаток, шёлк и хлопок обогащали семьи, а совет правил всё самовластнее. Грозные последствия этого проявятся в 1794 и 1798 годах.",
+ "sections": [
+  {
+   "title": "Республика",
+   "text": "Цюрих созывал союзный сейм и председательствовал на нём до самого конца Старой Швейцарии в 1798 году. Приобретённые в позднем Средневековье земли вокруг города были политически подчинены ему вплоть до 1798 года. Около 1800 года в старом городе жило примерно десять тысяч человек.",
+   "src": [
+    1,
+    12,
+    5
+   ]
+  },
+  {
+   "title": "Достаток",
+   "text": "Долгий мир между 1712 годом и крахом городской республики 1798 года заметно увеличил материальное благосостояние. Богатели городские семьи, занятые оптовой торговлей шёлком и хлопком. Население всего кантона выросло с 83 670 человек в 1634 году до 177 880 при последней переписи старого порядка, в 1792 году.",
+   "src": [
+    6,
+    2,
+    7
+   ]
+  },
+  {
+   "title": "Просвещённый город",
+   "text": "В 1762 году Гиртцель стал одним из основателей и первым председателем Гельветического общества. В 1771 году основана масонская ложа «Modestia cum Libertate», в 1780-м — «Цюрихская газета». Говорят, что Гёте в 1779 году, приехав в Цюрих, получил толчок вступить в масоны.",
+   "src": [
+    9,
+    8,
+    4,
+    11
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "Совет правил всё самовластнее: в 1777 году он заключил союз с Францией, не спросив граждан. После Французской революции сельская верхушка стала подавать совету прошения, но их отвергли: в 1794 году, когда был составлен «Штефнский меморандум», совет приказал арестовать и осудить вожаков движения.",
+   "src": [
+    3,
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "около 10 000 в старом городе (около 1800)",
+   "src": [
+    5
+   ]
+  },
+  {
+   "label": "Население кантона",
+   "value": "177 880 (1792)",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1762",
+   "text": "Основано Гельветическое общество",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1771",
+   "text": "Основана масонская ложа",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1777",
+   "text": "Совет заключает союз с Францией, не спросив граждан",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1779",
+   "text": "Визит Гёте в Цюрих",
+   "src": [
+    11
+   ]
+  },
+  {
+   "date": "1780",
+   "text": "Основана «Цюрихская газета»",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1794",
+   "text": "Арест вожаков движения Штефа",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Цюрих созывал союзный сейм и председательствовал на нём до 1798 года.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+   "quote": "Zürich berief die Tagsatzung ein und führte deren Vorsitz bis zum Ende der Alten Eidgenossenschaft 1798."
+  },
+  {
+   "n": 2,
+   "text_ru": "Городские семьи, занятые оптовой торговлей шёлком и хлопком, богатели благодаря торговым связям, устойчивому порядку и низким налогам.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+   "quote": "Insbesondere die städtischen Familien, die im Grosshandel mit Seide und Baumwolle tätig waren, profitierten von den weitreichenden Handelsbeziehungen, der stabilen politischen Ordnung und der tiefen Besteuerung."
+  },
+  {
+   "n": 3,
+   "text_ru": "Совет правил всё более самовластно; в 1777 году он заключил союз с Францией, не спросив общину горожан.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+   "quote": "Der Rat regierte danach immer selbstherrlicher und absolutistischer über die Bürger der Stadt hinweg. 1777 schloss er mit Frankreich ein Bündnis, ohne überhaupt die Bürgergemeinde zu befragen."
+  },
+  {
+   "n": 4,
+   "text_ru": "«Цюрихская газета» основана в 1780 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+   "quote": "Die 1780 gegründete «Zürcher Zeitung» besteht als «Neue Zürcher Zeitung» (seit 1821) bis heute."
+  },
+  {
+   "n": 5,
+   "text_ru": "Около 1800 года в старом городе жило примерно 10 тысяч человек.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+   "quote": "Die Altstadt beherbergte etwa um 1800 rund 10'000 Einwohner"
+  },
+  {
+   "n": 6,
+   "text_ru": "Долгий мир 1712–1798 годов заметно увеличил материальное благосостояние.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+   "quote": "Die lange Friedensperiode zwischen 1712 und dem Zusammenbruch der Stadtrepublik 1798 erhöhte den materiellen Wohlstand beträchtlich."
+  },
+  {
+   "n": 7,
+   "text_ru": "Население кантона выросло с 83 670 (1634) до 177 880 человек по переписи 1792 года.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+   "quote": "Auch die Kantonsbevölkerung wuchs stark von 83 670 (1634) Personen auf 177 880 Personen in der letzten Volkszählung im Ancien Regime 1792."
+  },
+  {
+   "n": 8,
+   "text_ru": "Цюрихская масонская ложа «Modestia cum Libertate» основана в 1771 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+   "quote": "Die 1771 gegründete Zürcher Freimaurerloge «Modestia cum Libertate» besteht ebenfalls heute noch"
+  },
+  {
+   "n": 9,
+   "text_ru": "Гиртцель в 1762 году был одним из основателей и первым председателем Гельветического общества.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+   "quote": "Hirzel war 1762 Mitbegründer und erster Vorsteher der Helvetischen Gesellschaft."
+  },
+  {
+   "n": 10,
+   "text_ru": "Когда в 1794 году был составлен «Штефнский меморандум», совет приказал арестовать и осудить вожаков.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+   "quote": "Als beispielsweise 1794 das sogenannte Stäfner Memorial verfasst wurde, liess der Rat die Führer der Bewegung verhaften und verurteilen"
+  },
+  {
+   "n": 11,
+   "text_ru": "Гёте, по преданию, получил в Цюрихе в 1779 году толчок вступить в масоны.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Zürich",
+   "source_title": "Wikipedia (de): Geschichte der Stadt Zürich",
+   "quote": "Goethe soll 1779 bei seinem Besuch in Zürich den Anstoss zum Beitritt zu den Freimaurern erhalten haben."
+  },
+  {
+   "n": 12,
+   "text_ru": "Земли вокруг города, приобретённые в позднем Средневековье, были политически подчинены Цюриху до 1798 года.",
+   "source_url": "https://de.wikipedia.org/wiki/Zürich",
+   "source_title": "Wikipedia (de): Zürich",
+   "quote": "Im Spätmittelalter erwarb und eroberte Zürich in seinem Umland bedeutende Territorien, die der Stadt bis 1798 politisch untergeordnet waren"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Цюрих",
+ "status": "proposal",
+ "why": "Нет сведений о гостиницах, почте, ценах. Население города (не кантона) дано только «около 1800 года». Гёте в масонстве — «по преданию» (soll)."
+}

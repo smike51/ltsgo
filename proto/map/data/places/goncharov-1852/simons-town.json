@@ -1,0 +1,120 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "simons-town",
+ "year": 1853,
+ "lead": "Саймонстаун в 1853 году — база британского Королевского флота в бухте Саймонс-Бей, где «Паллада» стояла у Капа. Маленькая гавань с домом губернатора, старой круглой башней и статусом порта со свободным складированием.",
+ "sections": [
+  {
+   "title": "База у мыса",
+   "text": "Больше двух веков Саймонстаун — военно-морская база и гавань, сначала британского Королевского флота. Британцы пришли сюда в конце 1795 — начале 1796 года, сразу после захвата голландской колонии на Кап, и построили круглую башню Мартелло, чтобы отражать возможные голландские или французские нападения. К 1843 году башню побелили, и она служила навигационным знаком для судов, входящих в Саймонс-Бей.",
+   "src": [
+    1,
+    5,
+    6,
+    3
+   ]
+  },
+  {
+   "title": "Порт и торговля",
+   "text": "В апреле 1832 года Саймонстаун объявлен портом со свободным складированием. Иногда его называют «свободным портом», но на деле это более узкая таможенная категория, чем настоящий свободный порт.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "title": "Власть и события",
+   "text": "В 1777 году губернатор Йоахим ван Племтенберг построил здесь Резиденцию (теперь в ней музей). В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+   "src": [
+    7,
+    4
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1777",
+   "text": "Строится Резиденция губернатора ван Племтенберга",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1795–1796",
+   "text": "Британцы строят башню Мартелло",
+   "src": [
+    5,
+    6
+   ]
+  },
+  {
+   "date": "1832",
+   "text": "Саймонстаун — порт со свободным складированием",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1843",
+   "text": "Башню Мартелло белят — навигационный знак",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Более двух столетий Саймонстаун — военно-морская база и гавань, сначала британского Королевского флота.",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "For more than two centuries, Simon's Town has been a naval base and harbour, first for the British Royal Navy and now the South African Navy."
+  },
+  {
+   "n": 2,
+   "text_ru": "В апреле 1832 года Саймонстаун объявлен портом со свободным складированием (free warehousing port).",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "it was in fact declared a free warehousing port in April 1832"
+  },
+  {
+   "n": 3,
+   "text_ru": "Башня Мартелло служила навигационным знаком для судов, входящих в Саймонс-Бей, и около 1843 года была побелена.",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "The Martello tower was used as a navigational beacon for ships entering Simon's Bay and was consequently white-washed in about 1843."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+   "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
+   "source_title": "George Cathcart — Википедия (en)",
+   "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+  },
+  {
+   "n": 5,
+   "text_ru": "Британцы построили круглую башню в конце 1795 — начале 1796 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "In the last weeks of 1795 or the first weeks of 1796, the British built a round tower on a site that today falls within the Naval Base."
+  },
+  {
+   "n": 6,
+   "text_ru": "Цель — защита от возможных нападений голландцев и французов после аннексии колонии.",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "Britain had just annexed the Dutch colony at the Cape of Good Hope and wanted to establish some defences to ward off possible Dutch or French attacks."
+  },
+  {
+   "n": 7,
+   "text_ru": "Резиденция построена губернатором ван Племтенбергом в 1777 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "Simon's Town Museum is a community museum established in 1977 and located in The Residency, a historical building erected by Governor Joachim van Plettenberg in 1777."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Саймонстаун",
+ "status": "proposal",
+ "why": "Источников о самом городке 1853 года мало: населения, гостиниц, цен нет."
+}

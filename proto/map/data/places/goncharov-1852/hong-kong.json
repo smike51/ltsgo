@@ -1,0 +1,194 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "hong-kong",
+ "year": 1853,
+ "lead": "К 1853 году Гонконг — молодая британская колония, которой всего десять лет: остров достался Англии после Первой опиумной войны, город Виктория только растёт, а в 1842 году здесь жило всего около семи с половиной тысяч человек. Колония живёт торговлей, в том числе опиумом, и ещё не оправдала ожиданий лондонских купцов.",
+ "sections": [
+  {
+   "title": "Как возник город",
+   "text": "Англичане заняли остров 25 января 1841 года и сначала использовали его как военную стоянку. После поражения Китая в Первой опиумной войне остров был уступлен Англии по Нанкинскому договору, подписанному 29 августа 1842 года, а в 1843 году стал коронной колонией. Тогда же поселение получило имя Виктория в честь королевы; в законах оно упоминается с 1845 года, а городской статус ему дали грамотой от 11 мая 1849 года. К тому времени на острове жило очень мало людей: к 1842 году — 7 450 человек.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Откуда деньги",
+   "text": "Колония выросла на торговле, где главным товаром был опиум. Британия покупала в Китае чай, шёлк и фарфор, а платить за них серебром не могла, и разницу покрывал опиум, выращенный в Индии. Именно запрет Пекином этого товара и привёл к войне. Договор в Нанкине не оправдал ожиданий торговцев: они ждали большого роста торговли и прибыли и требовали пересмотра условий, что в итоге привело к новой войне 1856–1860 годов.",
+   "src": [
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Власть и облик города",
+   "text": "Колонией управлял губернатор. Второй из них, сэр Джон Фрэнсис Дэвис, дал названия первым улицам города: на карте 1845 года их шестнадцать, и все они названы в честь видных лиц Британии и колонии. Это были улицы вокруг нынешнего района Сентрал и Мид-Левелс. Англичане и китайцы жили на острове рядом, но городом правили колониальные власти.",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "В октябре 1856 года китайские власти в Кантоне задержали судно «Эрроу», зарегистрированное в Гонконге под британским флагом; консул Гарри Паркс и губернатор Боуринг использовали этот случай, чтобы добиться пересмотра договора. После взятия фортов Таку и занятия Пекина в 1860 году Англия получила полуостров Коулун. Позже, в 1862 году, в колонии открылась первая газовая компания, а в 1865-м — банк «Гонконг и Шанхай», основа будущего финансового центра.",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей острова",
+   "value": "7 450 (1842)",
+   "src": [
+    3
+   ]
+  },
+  {
+   "label": "Улиц на карте города",
+   "value": "16 (1845)",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1841",
+   "text": "Англичане занимают остров.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1842",
+   "text": "Нанкинский договор: остров уступлен Англии.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1843",
+   "text": "Остров становится коронной колонией; город получает имя Виктория.",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "date": "1849",
+   "text": "Грамота даёт Виктории статус города.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1856",
+   "text": "Инцидент с судном «Эрроу».",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1860",
+   "text": "Англия получает Коулун.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1865",
+   "text": "Открыт банк «Гонконг и Шанхай».",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Англия заняла остров 25 января 1841 года, использовала как военную стоянку; по Нанкинскому договору 29 августа 1842 года остров был уступлен.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Hong_Kong",
+   "source_title": "History of Hong Kong — Wikipedia",
+   "quote": "Britain occupied the island of Hong Kong on 25 January 1841 and used it as a military staging point. China was defeated and was forced to cede Hong Kong in the Treaty of Nanking signed on 29 August 1842."
+  },
+  {
+   "n": 2,
+   "text_ru": "Колония установлена в 1843 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Colony_of_Hong_Kong",
+   "source_title": "Colony of Hong Kong — Wikipedia",
+   "quote": "It was established as a Crown colony in 1843."
+  },
+  {
+   "n": 3,
+   "text_ru": "Население острова в момент уступки — 7 450 человек.",
+   "source_url": "https://en.wikipedia.org/wiki/Hong_Kong_Island",
+   "source_title": "Hong Kong Island — Wikipedia",
+   "quote": "At the time, the island's population was only 7,450."
+  },
+  {
+   "n": 4,
+   "text_ru": "Название «Виктория» дано в 1843 году; в законах город упоминается с 1845 года; грамота о статусе города — 11 мая 1849 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Victoria_City,_Hong_Kong",
+   "source_title": "Victoria City, Hong Kong — Wikipedia",
+   "quote": "Letters patent that formally confers the city status and creates the City of Victoria was made on 11 May 1849."
+  },
+  {
+   "n": 5,
+   "text_ru": "Британия платила за китайские товары индийским опиумом.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Hong_Kong",
+   "source_title": "History of Hong Kong — Wikipedia",
+   "quote": "The counterbalance of trade came with exports to China of opium grown in India."
+  },
+  {
+   "n": 6,
+   "text_ru": "Нанкинский договор не оправдал британских ожиданий, что вело к давлению за его пересмотр.",
+   "source_url": "https://en.wikipedia.org/wiki/Colony_of_Hong_Kong",
+   "source_title": "Colony of Hong Kong — Wikipedia",
+   "quote": "The Treaty of Nanking failed to satisfy British expectations of a major expansion of trade and profit, which led to increasing pressure for a revision of the terms."
+  },
+  {
+   "n": 7,
+   "text_ru": "На карте 1845 года шестнадцать улиц, названных вторым губернатором Дэвисом в честь видных людей.",
+   "source_url": "https://en.wikipedia.org/wiki/Victoria_City,_Hong_Kong",
+   "source_title": "Victoria City, Hong Kong — Wikipedia",
+   "quote": "According to the 1845 map of Victoria City, 16 streets were initially named for the city."
+  },
+  {
+   "n": 8,
+   "text_ru": "Названия улиц окончательно утвердил второй губернатор сэр Джон Фрэнсис Дэвис.",
+   "source_url": "https://en.wikipedia.org/wiki/Victoria_City,_Hong_Kong",
+   "source_title": "Victoria City, Hong Kong — Wikipedia",
+   "quote": "These street names were finalised by the second governor of Hong Kong, Sir John Francis Davis."
+  },
+  {
+   "n": 9,
+   "text_ru": "В октябре 1856 года в Кантоне задержали судно «Эрроу», зарегистрированное в Гонконге.",
+   "source_url": "https://en.wikipedia.org/wiki/Colony_of_Hong_Kong",
+   "source_title": "Colony of Hong Kong — Wikipedia",
+   "quote": "In October 1856, Chinese authorities in Canton detained the Arrow, a Chinese-owned ship registered in Hong Kong to enjoy the protection of the British flag."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1860 году Англия заняла полуостров Коулун.",
+   "source_url": "https://en.wikipedia.org/wiki/Colony_of_Hong_Kong",
+   "source_title": "Colony of Hong Kong — Wikipedia",
+   "quote": "During the conflict, the British occupied the Kowloon Peninsula, where the flat land was valuable training and resting ground."
+  },
+  {
+   "n": 11,
+   "text_ru": "Первая газовая компания открылась в 1862 году, банк «Гонконг и Шанхай» — в 1865-м.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Hong_Kong",
+   "source_title": "History of Hong Kong — Wikipedia",
+   "quote": "The base of the future financial center was formed with the opening of The Hongkong and Shanghai Bank in 1865."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Гонконг",
+ "status": "proposal",
+ "why": "Раздела «Путешественнику» нет: цены, гостиницы и почту 1853 года в доступных статьях не нашёл; население именно 1853 года тоже не нашлось (только 1842)."
+}

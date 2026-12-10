@@ -1,0 +1,134 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "chalon-sur-saone",
+ "year": 1789,
+ "lead": "Шалон-на-Соне 1789 года — речной порт, обнесённый старыми стенами, с настоящими каменными набережными, построенными в этом веке. Город ждёт Центральный канал, который свяжет Сону с Луарой и угольным бассейном Крёзо; его закончат в 1792 году.",
+ "sections": [
+  {
+   "title": "Порт и дороги",
+   "text": "Город во всей своей истории выигрывал от важных путей сообщения. В XVIII веке для улучшения движения в порту построили настоящие каменные набережные.",
+   "src": [
+    5,
+    1
+   ]
+  },
+  {
+   "title": "Центральный канал",
+   "text": "Первый камень канала заложили в 1784 году, а закончили в 1792-м, несмотря на наводнение 1790 года и революцию. Канал дал Шалону новый экономический козырь: выход к Соне для бассейна Крёзо — Монсо-ле-Мин.",
+   "src": [
+    2,
+    8
+   ]
+  },
+  {
+   "title": "Облик",
+   "text": "В 1704 году город всё ещё был опоясан стенами, и считалось необходимым содержать в порядке подъёмные мосты ворот. Старый замок, называемый Шатле, перестроен в XIV веке, а в XVIII веке превращён в тюрьму и дворец правосудия. В 1769 году Эмилан Готе спроектировал театр: построен в 1776-м, фасад закончили в 1783 году.",
+   "src": [
+    6,
+    7,
+    3
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "8798 (1793)",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1704",
+   "text": "Город обнесён стенами, подъёмные мосты ворот",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1769–1783",
+   "text": "Проект, строительство и фасад театра",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1784",
+   "text": "Заложен первый камень Центрального канала",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1792",
+   "text": "Канал закончен",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В XVIII веке для порта построили настоящие набережные.",
+   "source_url": "https://fr.wikipedia.org/wiki/Chalon-sur-Saône",
+   "source_title": "Chalon-sur-Saône — Wikipédia (fr)",
+   "quote": "Pour améliorer le trafic du port de la ville, de véritables quais sont construits au XVIIIe siècle"
+  },
+  {
+   "n": 2,
+   "text_ru": "Первый камень Центрального канала заложили в 1784 году, работы закончили в 1792 году, несмотря на наводнение 1790 года и революцию.",
+   "source_url": "https://en.wikipedia.org/wiki/Canal_du_Centre_(France)",
+   "source_title": "Canal du Centre (France) — Wikipedia (en)",
+   "quote": "The first stone was laid in 1784 by Prince de Condé and despite the intervention of exceptional floods on the Loire in 1790, which totally wrecked a new port in Digoin, and the Revolution, the works were completed in 1792."
+  },
+  {
+   "n": 3,
+   "text_ru": "Театр спроектирован Эмиланом Готе в 1769 году, построен в 1776-м, фасад закончен в 1783-м.",
+   "source_url": "https://fr.wikipedia.org/wiki/Chalon-sur-Saône",
+   "source_title": "Chalon-sur-Saône — Wikipédia (fr)",
+   "quote": "Théâtre à l'italienne, dessiné par Émiland Gauthey en 1769, édifié en 1776, façade terminée en 1783."
+  },
+  {
+   "n": 4,
+   "text_ru": "Население в 1793 году — 8798 человек (таблица исторического населения).",
+   "source_url": "https://en.wikipedia.org/wiki/Chalon-sur-Saône",
+   "source_title": "Chalon-sur-Saône — Wikipedia (en), таблица Historical population",
+   "quote": "1793 8,798"
+  },
+  {
+   "n": 5,
+   "text_ru": "На протяжении всей истории город выигрывает от важных путей сообщения.",
+   "source_url": "https://fr.wikipedia.org/wiki/Chalon-sur-Saône",
+   "source_title": "Wikipedia (fr): Chalon-sur-Saône",
+   "quote": "Elle bénéficie, tout au long de son histoire, de ses importantes voies de communication."
+  },
+  {
+   "n": 6,
+   "text_ru": "Город по-прежнему опоясан стенами; в 1704 году сочли нужным держать в порядке подъёмные мосты ворот.",
+   "source_url": "https://fr.wikipedia.org/wiki/Chalon-sur-Saône",
+   "source_title": "Wikipedia (fr): Chalon-sur-Saône",
+   "quote": "la ville est toujours ceinturée de murailles et, en 1704, on estime qu'il est nécessaire de maintenir en bon état les pont-levis des portes"
+  },
+  {
+   "n": 7,
+   "text_ru": "Шатле перестроен в XIV веке, а в XVIII веке превращён в тюрьму и дворец правосудия.",
+   "source_url": "https://fr.wikipedia.org/wiki/Chalon-sur-Saône",
+   "source_title": "Wikipedia (fr): Chalon-sur-Saône",
+   "quote": "Plus souvent nommé le Châtelet, il fut rebâti au XIVe siècle et transformé en prison et en palais de justice au XVIIIe siècle."
+  },
+  {
+   "n": 8,
+   "text_ru": "Канал дал Шалону новый экономический козырь — выход к Соне для бассейна Крёзо — Монсо-ле-Мин.",
+   "source_url": "https://fr.wikipedia.org/wiki/Chalon-sur-Saône",
+   "source_title": "Wikipedia (fr): Chalon-sur-Saône",
+   "quote": "Ce canal apporta à Chalon-sur-Saône, un nouvel atout économique, grâce à l'accès à la Saône du bassin Le Creusot-Montceau-les-Mines."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Шалон-сюр-Сон",
+ "status": "proposal",
+ "why": "Мало источников: статья «Chalon-sur-Saône» о XVIII веке пишет коротко. Нет данных о гостиницах, почте и ценах. Население — на 1793 год. «Старый замок Шатле» назван в статье без привязки к конкретному месту; датировки перестройки в XVIII веке нет."
+}

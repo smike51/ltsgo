@@ -1,0 +1,179 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "mannheim",
+ "year": 1789,
+ "lead": "К 1789 году Мангейм — бывшая столица: в 1778 году курфюрст Карл Теодор уехал со двором в Мюнхен, а гигантский дворец и правильно спланированный город остались. Жителей становилось меньше (около 22 тысяч в 1786 году), но театр, академия и музыкальная школа сохраняли за городом славу культурного центра.",
+ "sections": [
+  {
+   "title": "Город двора",
+   "text": "В 1720 году курфюрст Карл Филипп перенёс двор из Гейдельберга в Мангейм и начал строить Мангеймский дворец; к 1760 году он был закончен вместе с церковью иезуитов. Напротив дворца в 1782–1788 годах поднялся ещё один дворец — Бретценхайм, который Карл Теодор подарил своей фаворитке и её детям.",
+   "src": [
+    6,
+    3
+   ]
+  },
+  {
+   "title": "Потеря двора",
+   "text": "В 1778 году Карл Теодор должен был перебраться в Мюнхен, чтобы вступить в баварское наследство. Из-за переезда население стало убывать: в 1786 году в Мангейме числилось 22 373 жителя.",
+   "src": [
+    1,
+    5
+   ]
+  },
+  {
+   "title": "Наука, музыка, театр",
+   "text": "Здесь действовала Курфюрстская академия наук, основанная в 1763 году; в 1776 году при дворе открылась частная музыкальная школа. В 1779 году основан Национальный театр, а 13 января 1782 года на его сцене впервые поставили «Разбойников» Шиллера. В 1776 году на доме коменданта города установили первый в Мангейме громоотвод.",
+   "src": [
+    8,
+    10,
+    9,
+    2,
+    7
+   ]
+  },
+  {
+   "title": "Что происходило в те годы",
+   "text": "В 1789 году идеи Французской революции нашли отклик в Курпфальце и в самом Мангейме.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "22 373 (1786, по таблице)",
+   "src": [
+    5
+   ]
+  },
+  {
+   "label": "Государство",
+   "value": "Курпфальц, при Карле Теодоре — в личной унии с Баварией",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1720",
+   "text": "Двор переезжает из Гейдельберга в Мангейм, начинается строительство дворца",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1763",
+   "text": "Основана Курфюрстская академия наук",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1776",
+   "text": "Первый громоотвод в городе; частная музыкальная школа при дворе",
+   "src": [
+    7,
+    10
+   ]
+  },
+  {
+   "date": "1778",
+   "text": "Курфюрст переносит резиденцию в Мюнхен",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1782",
+   "text": "Премьера «Разбойников» Шиллера",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1788",
+   "text": "Достроен дворец Бретценхайм",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В 1778 году Карл Теодор был вынужден перенести резиденцию в Мюнхен.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Mannheims",
+   "source_title": "Wikipedia (de): Geschichte Mannheims",
+   "quote": "Karl Theodor musste 1778 seine Residenz nach München verlegen, um von dort aus den nun Pfalzbayern genannten Staat zu regieren."
+  },
+  {
+   "n": 2,
+   "text_ru": "13 января 1782 года в мангеймском Национальном театре состоялась премьера «Разбойников» Шиллера.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Mannheims",
+   "source_title": "Wikipedia (de): Geschichte Mannheims",
+   "quote": "Am 13. Januar 1782 wurde mit Unterstützung Dalbergs das Drama Die Räuber von Friedrich Schiller im Mannheimer Nationaltheater uraufgeführt und machte das Theater überregional bekannt."
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1782–1788 годах построен дворец Бретценхайм напротив Мангеймского дворца.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Mannheims",
+   "source_title": "Wikipedia (de): Geschichte Mannheims",
+   "quote": "Von 1782 bis 1788 entstand nach Plänen von Verschaffelt auch das Palais Bretzenheim im Quadrat A2 gegenüber dem Mannheimer Schloss."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1789 году идеи Французской революции нашли отклик в Курпфальце и Мангейме.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_Mannheims",
+   "source_title": "Wikipedia (de): Geschichte Mannheims",
+   "quote": "Die Ideen der Französischen Revolution fanden 1789 auch in der Kurpfalz und in Mannheim Anklang, zahlreiche Zeitungen und Magazine berichteten über die Entwicklung in Frankreich."
+  },
+  {
+   "n": 5,
+   "text_ru": "По таблице населения в 1786 году в Мангейме числилось 22 373 жителя (строка таблицы: год и число); перенос резиденции вызвал убыль населения.",
+   "source_url": "https://de.wikipedia.org/wiki/Einwohnerentwicklung_von_Mannheim",
+   "source_title": "Wikipedia (de): Einwohnerentwicklung von Mannheim",
+   "quote": "1786 22.373"
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1720 году курфюрст Карл Филипп перенёс двор из Гейдельберга в Мангейм и начал строить дворец, законченный в 1760 году вместе с иезуитской церковью.",
+   "source_url": "https://de.wikipedia.org/wiki/Mannheim",
+   "source_title": "Wikipedia (de): Mannheim",
+   "quote": "1720 verlegte Kurfürst Carl Philipp seinen Hof von Heidelberg nach Mannheim und begann den Bau des Mannheimer Schlosses (1760 gemeinsam mit der Jesuitenkirche vollendet)."
+  },
+  {
+   "n": 7,
+   "text_ru": "В августе 1776 года первый дом Мангейма получил громоотвод.",
+   "source_url": "https://de.wikipedia.org/wiki/Mannheim",
+   "source_title": "Wikipedia (de): Mannheim",
+   "quote": "erhielt das erste Haus Mannheims einen Blitzableiter"
+  },
+  {
+   "n": 8,
+   "text_ru": "Курфюрстская академия наук основана в 1763 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Mannheim",
+   "source_title": "Wikipedia (de): Mannheim",
+   "quote": "Die Reiss-Engelhorn-Museen gehen zurück auf die 1763 gegründete Kurfürstliche Akademie der Wissenschaften."
+  },
+  {
+   "n": 9,
+   "text_ru": "Мангеймский Национальный театр основан в 1779 году Карлом Теодором.",
+   "source_url": "https://de.wikipedia.org/wiki/Mannheim",
+   "source_title": "Wikipedia (de): Mannheim",
+   "quote": "Das Nationaltheater Mannheim wurde 1779 von Kurfürsten Karl Theodor gegründet."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1776 году при дворе Карла Теодора основана частная музыкальная школа.",
+   "source_url": "https://de.wikipedia.org/wiki/Mannheim",
+   "source_title": "Wikipedia (de): Mannheim",
+   "quote": "einer 1776 gegründeten privaten Tonschule am Hofe Carl Theodors"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Мангейм",
+ "status": "proposal",
+ "why": "Нет сведений о гостиницах и ценах 1789 года. Статья «Geschichte der Stadt Mannheim» отдала пустой текст, использована общая статья «Mannheim»."
+}

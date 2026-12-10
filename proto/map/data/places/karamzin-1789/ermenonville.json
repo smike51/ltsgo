@@ -1,0 +1,173 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "ermenonville",
+ "year": 1790,
+ "lead": "Эрменонвиль в 1790 году — небольшая деревня к северо-востоку от Парижа и одновременно знаменитый пейзажный парк маркиза де Жирардена. Двенадцать лет назад здесь умер Руссо, и место стало паломничеством для читателей «Новой Элоизы».",
+ "sections": [
+  {
+   "title": "Облик: парк на месте болота",
+   "text": "Деревня лежит на краю лесов Валуа, в нескольких десятках километров от Парижа, а главное в ней — не улицы, а парк. Маркиз Рене де Жирарден получил имение в 1763 году и превратил болото в парк. Парк создавали между 1766 и 1775 годами вместе с ландшафтным мастером Жаном-Мари Морелем и художником Юбером Робером, и он считается первым английским парком на континенте. Образцом служил сад Лизоуз английского поэта Шенстона, а отдельные идеи взяты из романа Руссо «Юлия, или Новая Элоиза».",
+   "src": [
+    1,
+    6,
+    10
+   ]
+  },
+  {
+   "title": "Могила на Тополином острове",
+   "text": "Руссо провёл в Эрменонвиле последние шесть недель жизни и умер здесь в 1778 году. Его похоронили на Тополином острове посреди озера, а надгробие нарисовал Юбер Робер. Для читателя эпохи это был не просто памятник: парк стал литературным паломничеством, а на скалах вокруг были высечены стихи Руссо. Жирарден вкладывал в свой замысел рационализм и идеи физиократов, то есть веру в разумное устройство земли и хозяйства.",
+   "src": [
+    2,
+    3,
+    6,
+    9,
+    11
+   ]
+  },
+  {
+   "title": "Кто приезжал",
+   "text": "Слава могилы привлекала сюда знатных и известных гостей: среди приехавших названы королева Мария-Антуанетта, шведский король Густав III, Бенджамин Франклин, позже Робеспьер, Мирабо, Дантон, Сен-Жюст, Демулен и, уже первым консулом, Бонапарт. Карамзин, побывавший в Эрменонвиле в 1790 году, пришёл в этот ряд читателей, для которых Руссо был больше, чем автор книг.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "title": "Что было дальше",
+   "text": "Революция не прошла мимо места: на время коммуну переименовали в «Жан-Жак Руссо», а в 1794 году декрет велел перенести прах философа в Пантеон. Первая перепись, по которой известно число жителей, прошла в 1793 году: в коммуне насчитали 477 человек. Так что в 1790 году это была деревня в несколько сотен жителей при знаменитом поместье.",
+   "src": [
+    4,
+    5,
+    8
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "477 (перепись 1793 года, первая известная)",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1761",
+   "text": "Роман Руссо «Юлия, или Новая Элоиза» — вдохновение для парка",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1763",
+   "text": "Жирарден наследует имение",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1766–1775",
+   "text": "Создание парка",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1778",
+   "text": "Смерть Руссо в Эрменонвиле",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1794",
+   "text": "Декрет о переносе праха в Пантеон",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Рене-Луи де Жирарден унаследовал имение в 1763 году и устроил парк на месте болота.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Son gendre René-Louis de Girardin en hérite en 1763. Il aménage le parc, qui n'était qu'un marais"
+  },
+  {
+   "n": 2,
+   "text_ru": "Руссо провёл здесь последние шесть недель жизни и умер в 1778 году.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Il doit son nom au célèbre philosophe Jean-Jacques Rousseau qui y séjourne les six dernières semaines de sa vie et y meurt en 1778."
+  },
+  {
+   "n": 3,
+   "text_ru": "Гробница Руссо по рисунку Юбера Робера стоит на Тополином острове посреди озера.",
+   "source_url": "https://en.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (en)",
+   "quote": "Rousseau's tomb was designed by the painter Hubert Robert, and sits on the Isle of Poplars in its lake."
+  },
+  {
+   "n": 4,
+   "text_ru": "Парк стал местом литературного паломничества; прах Руссо перенесён в Пантеон по декрету 1794 года.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "En 1794, un décret impose le transfert des cendres de Rousseau au Panthéon."
+  },
+  {
+   "n": 5,
+   "text_ru": "По переписи 1793 года в коммуне 477 жителей (первая графа таблицы «Évolution de la population»; переписи известны с 1793 года).",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "L'évolution du nombre d'habitants est connue à travers les recensements de la population effectués dans la commune depuis 1793."
+  },
+  {
+   "n": 6,
+   "text_ru": "Парк создан в 1766–1775 годах как первый английский парк на континенте; Эрменонвиль стал местом литературного паломничества.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Le parc devient alors un lieu de pèlerinage littéraire, faisant oublier l'importance historique du parc en tant que premier parc à l'anglaise sur le continent, créé entre 1766 et 1775 environ par le marquis René de Girardin"
+  },
+  {
+   "n": 7,
+   "text_ru": "Знатные гости: Мария-Антуанетта, Густав III, Франклин, Робеспьер, Мирабо, Дантон и другие.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "La présence de Rousseau à Ermenonville attirera des touristes tels que la reine Marie-Antoinette, le roi de Suède Gustave III, Benjamin Franklin, Robespierre, Mirabeau, Danton, Saint-Just, Camille Desmoulins et enfin Napoléon Bonaparte, alors premier consul."
+  },
+  {
+   "n": 8,
+   "text_ru": "Во время Революции коммуну временно переименовали в «Жан-Жак Руссо».",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Pendant la Révolution, la commune d'Ermenonville est temporairement renommée « Jean-Jacques-Rousseau »."
+  },
+  {
+   "n": 9,
+   "text_ru": "Замысел Жирардена проникнут рационализмом и физиократией.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Le message de Girardin est empreint du rationalisme et de la physiocratie."
+  },
+  {
+   "n": 10,
+   "text_ru": "Образец — парк Лизоуз Шенстона, часть идей — из «Новой Элоизы» (1761).",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Il s'inspire notamment du parc de Leasowes de l'écrivain William Shenstone, tout en puisant certaines idées de la Nouvelle Héloïse, roman de Rousseau paru en 1761."
+  },
+  {
+   "n": 11,
+   "text_ru": "На скалах вокруг высечено множество стихов Руссо.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Nombreux sont les vers de Rousseau gravés sur les rochers des alentours."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Эрменонвиль",
+ "status": "proposal",
+ "why": "Поселения 1790 года как такового в источниках нет: население — только перепись 1793 года; дорога, постоялые дворы и цены в источниках не найдены, поэтому раздела для путешественника нет. Что Карамзин видел именно у могилы, из этих источников не следует."
+}

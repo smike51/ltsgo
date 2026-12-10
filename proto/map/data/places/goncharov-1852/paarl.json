@@ -1,0 +1,118 @@
+{
+ "book": "goncharov-pallada",
+ "journey": "goncharov-1852",
+ "key": "paarl",
+ "year": 1853,
+ "lead": "Паарл в 1853 году — сельский край в долине реки Берг, где с конца XVII века сажают виноград и фрукты. Название — от скалы, «жемчужной горы», а первых ферм здесь раздали ещё при голландцах.",
+ "sections": [
+  {
+   "title": "Облик и имя",
+   "text": "Над долиной поднимается гранитная скала. В 1657 году казначей голландского поселения Абрахам Габбема увидел, как после дождя она блестит на солнце, и назвал её «Алмазная и Жемчужная гора»; из этого имени и выросло слово Паарл. Первые колониальные фермы здесь выделили в 1687 году «вольным бюргерам» по решению губернатора Симона ван дер Стела.",
+   "src": [
+    5,
+    1
+   ]
+  },
+  {
+   "title": "Поселенцы и хозяйство",
+   "text": "На следующий год в район приехали французские гугеноты и стали селиться на фермах. Плодородная почва и средиземноморский климат давали хорошие условия для земледелия: поселенцы разбили сады, огороды и прежде всего виноградники. Так началась долгая история Паарла как одного из главных винных и фруктовых краёв Южной Африки.",
+   "src": [
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "title": "Прежние жители",
+   "text": "Приход европейцев вызвал конфликт с народом койкой: земля и вода стали предметом спора. Койкойцы потерпели поражение в местной войне и были ещё и ослаблены европейскими болезнями; те, кто уцелел, ушли вглубь страны или стали работниками на фермах поселенцев.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "title": "Власть",
+   "text": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1657",
+   "text": "Габбема называет скалу «Алмазная и Жемчужная гора»",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1687",
+   "text": "Первые фермы вольным бюргерам",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1688",
+   "text": "Приезд гугенотов",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В 1687 году губернатор Симон ван дер Стел дал «вольным бюргерам» права на первые колониальные фермы в этих местах.",
+   "source_url": "https://en.wikipedia.org/wiki/Paarl",
+   "source_title": "Paarl — Википедия (en)",
+   "quote": "In 1687, Governor Simon van der Stel gave the title to the first colonial farms in the area to \"free burghers\"."
+  },
+  {
+   "n": 2,
+   "text_ru": "На следующий год в Западный Кап прибыли французские гугеноты и стали селиться на здешних фермах.",
+   "source_url": "https://en.wikipedia.org/wiki/Paarl",
+   "source_title": "Paarl — Википедия (en)",
+   "quote": "The following year, the French Huguenots arrived in the Western Cape and began to settle on farms in the area."
+  },
+  {
+   "n": 3,
+   "text_ru": "Поселенцы разбили сады, огороды и виноградники; так началась история Паарла как крупного винного и фруктового района.",
+   "source_url": "https://en.wikipedia.org/wiki/Paarl",
+   "source_title": "Paarl — Википедия (en)",
+   "quote": "Thus began Paarl's long and continuing history as a major wine- and fruit-producing area of South Africa."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1852–1853 годах губернатором Капской колонии был Джордж Кэткарт.",
+   "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
+   "source_title": "George Cathcart — Википедия (en)",
+   "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1657 году Габбема назвал блестящую скалу «Алмазная и Жемчужная гора», отсюда название Паарл.",
+   "source_url": "https://en.wikipedia.org/wiki/Paarl",
+   "source_title": "Paarl — Википедия (en)",
+   "quote": "In 1657, in search of new trading relationships inland, Abraham Gabemma saw a giant granite rock glistening in the sun after a rainstorm and named it \"de Diamondt en de Peerlberg\" (Diamond and Pearl Mountain), from which Paarl is derived."
+  },
+  {
+   "n": 6,
+   "text_ru": "Плодородная почва и средиземноморский климат создали условия для земледелия.",
+   "source_url": "https://en.wikipedia.org/wiki/Paarl",
+   "source_title": "Paarl — Википедия (en)",
+   "quote": "The fertile soil and the Mediterranean-like climate of this region provided perfect conditions for farming."
+  },
+  {
+   "n": 7,
+   "text_ru": "Койкойцы были побеждены в местной войне и ослаблены европейскими болезнями.",
+   "source_url": "https://en.wikipedia.org/wiki/Paarl",
+   "source_title": "Paarl — Википедия (en)",
+   "quote": "The Khoi peoples were defeated in local war and were further decimated by European diseases."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Парл",
+ "status": "proposal",
+ "why": "Мало источников: о самом Паарле середины XIX века (население, дома, церкви, гостиницы) в проверенных статьях данных нет, раздел для путешественника не составлен. Слово «койкой» — мой русский вариант для Khoikhoi/Khoi, в источнике иначе."
+}

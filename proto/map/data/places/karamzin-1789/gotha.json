@@ -1,0 +1,188 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "gotha",
+ "year": 1789,
+ "lead": "Гота 1789 года — столица герцогства Саксен-Гота-Альтенбург и город наук и искусств. Герцог Эрнст II строил на свои средства современную обсерваторию (на Зеебергской горе она заработала в 1790 году), а в 1785 году здесь основали географическое издательство Юстуса Пертеса.",
+ "sections": [
+  {
+   "title": "Резиденция учёного герцога",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "Гота была резиденцией герцогства Саксен-Гота-Альтенбург с 1640 по 1825 год. Герцоги создали образцовое в управлении, хозяйстве и финансах государство: ввели обязательное обучение мальчиков и девочек, начали собирать естественно-научные коллекции. Придворный театр, встроенный в бальный зал замка, как первая сцена с постоянной труппой долго влиял на развитие немецкого театра. При Эрнсте II срыли укрепления замка и разбили парк по английскому образцу."
+  },
+  {
+   "title": "Звёзды герцога Эрнста",
+   "src": [
+    5,
+    6,
+    7,
+    8,
+    11,
+    12
+   ],
+   "text": "Эрнст II на собственные деньги строил современную обсерваторию; по завещанию она должна была остаться его единственным памятником. Сначала он устроил небольшую обсерваторию на замке Фриденштайн с хорошими инструментами, а в июне 1786 года пригласил астронома Франца Ксавера фон Цаха: так началась «астрономическая эпоха» Готы. В 1790 году вступила в строй Зеебергская обсерватория, ставшая образцом для других; наблюдения герцога и Цаха публиковались в «Таблицах движения Солнца» и «Каталоге звёзд» 1792 года."
+  },
+  {
+   "title": "Наука, ремёсла, печать",
+   "src": [
+    9,
+    10
+   ],
+   "text": "Интересы герцогов создали Готе славу города естественных наук и искусств. Фарфор здесь делали уже с 1757 года, так что мануфактура — одна из старейших в Европе. В 1785 году основано географическое издательство Юстуса Пертеса, в котором с 1785 по 1944 год выходил «Готский альманах»."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Резиденция герцогства",
+   "value": "1640–1825",
+   "src": [
+    1
+   ]
+  },
+  {
+   "label": "Зеебергская обсерватория",
+   "value": "в строю с 1790 года",
+   "src": [
+    7
+   ]
+  },
+  {
+   "label": "Фарфоровая мануфактура",
+   "value": "с 1757 года",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1757",
+   "text": "В Готе начали делать фарфор",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1785",
+   "text": "Основано издательство Юстуса Пертеса",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1786",
+   "text": "В Готу приезжает астроном Ф. К. фон Цах",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1790",
+   "text": "Вступила в строй обсерватория на Зееберге",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1792",
+   "text": "Опубликованы «Таблицы Солнца» и «Каталог звёзд»",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Гота — резиденция герцогства Саксен-Гота-Альтенбург с 1640 по 1825 год.",
+   "source_url": "https://de.wikipedia.org/wiki/Gotha",
+   "source_title": "Википедия (de): Gotha",
+   "quote": "Gotha war von 1640 bis 1825 Residenzstadt des Herzogtums Sachsen-Gotha-Altenburg"
+  },
+  {
+   "n": 2,
+   "text_ru": "Герцоги создали образцовое государство: ввели обязательное школьное обучение для мальчиков и девочек, начали научные коллекции.",
+   "source_url": "https://de.wikipedia.org/wiki/Gotha",
+   "source_title": "Википедия (de): Gotha",
+   "quote": "Die Herzöge von Sachsen-Gotha schufen einen in Verwaltung, Wirtschaft und Finanzen vorbildlichen Staat. Die Schulpflicht für Mädchen und Knaben und der Gothaer Schulmethodus des Pädagogen Andreas Reyher als erste Schulordnung wurden eingeführt, naturwissenschaftliche Sammlungen begonnen."
+  },
+  {
+   "n": 3,
+   "text_ru": "Придворный театр в бальном зале замка был первой сценой с постоянной труппой и повлиял на немецкий театр.",
+   "source_url": "https://de.wikipedia.org/wiki/Gotha",
+   "source_title": "Википедия (de): Gotha",
+   "quote": "Das Hoftheater (Ekhof-Theater zu Ehren seines Mitbegründers Conrad Ekhof) wurde in einen Ballsaal des Schlosses eingebaut und beeinflusste als erste Bühne mit festem Ensemble noch lange die Entwicklung des deutschen Theaters."
+  },
+  {
+   "n": 4,
+   "text_ru": "При Эрнсте II срыли укрепления замка и разбили парк по английскому образцу.",
+   "source_url": "https://de.wikipedia.org/wiki/Gotha",
+   "source_title": "Википедия (de): Gotha",
+   "quote": "Unter Ernst II. von Sachsen-Gotha-Altenburg wurde die Schlossbefestigung aufgehoben. Ein Park nach englischem Vorbild entstand."
+  },
+  {
+   "n": 5,
+   "text_ru": "Герцог на собственные средства строил современную обсерваторию; по завещанию — его единственный памятник.",
+   "source_url": "https://de.wikipedia.org/wiki/Gotha",
+   "source_title": "Википедия (de): Gotha",
+   "quote": "Der Herzog finanzierte aus Privatmitteln eine moderne Sternwarte, die nach testamentarischem Wunsch als sein einziges Denkmal erhalten werden sollte."
+  },
+  {
+   "n": 6,
+   "text_ru": "В июне 1786 года в Готу приехал астроном Франц Ксавер фон Цах; началась «астрономическая эпоха» города.",
+   "source_url": "https://de.wikipedia.org/wiki/Sternwarte_Gotha",
+   "source_title": "Википедия (de): Sternwarte Gotha",
+   "quote": "Zach traf im Juni 1786 in Gotha ein und wurde als Offizier (Major) und Hofastronom übernommen. Von nun an begann Gothas astronomische Epoche."
+  },
+  {
+   "n": 7,
+   "text_ru": "В 1790 году вступила в строй Зеебергская обсерватория.",
+   "source_url": "https://de.wikipedia.org/wiki/Sternwarte_Gotha",
+   "source_title": "Википедия (de): Sternwarte Gotha",
+   "quote": "1790 wurde die Seeberg-Sternwarte auf dem Kleinen Seeberg in Betrieb genommen."
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1792 году опубликованы «Таблицы движения Солнца» и «Каталог звёзд».",
+   "source_url": "https://de.wikipedia.org/wiki/Sternwarte_Gotha",
+   "source_title": "Википедия (de): Sternwarte Gotha",
+   "quote": "Die Ergebnisse wurden dann als Sonnentafel Tabulae Motuum Solis und als Sternkatalog Catalogus Novus 1792 veröffentlicht."
+  },
+  {
+   "n": 9,
+   "text_ru": "Фарфоровая мануфактура Готы с 1757 года — одна из старейших в Европе.",
+   "source_url": "https://de.wikipedia.org/wiki/Gotha",
+   "source_title": "Википедия (de): Gotha",
+   "quote": "Bereits 1757 wurde in Gotha Porzellan hergestellt, die Porzellanmanufaktur gehörte somit zu den ältesten Europas."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1785 году основано издательство Юстуса Пертеса; в нём выходил «Готский альманах».",
+   "source_url": "https://de.wikipedia.org/wiki/Gotha",
+   "source_title": "Википедия (de): Gotha",
+   "quote": "1785 wurde der geographische Verlag Justus Perthes gegründet, in dem von 1785 bis 1944 der Gothaer Adelskalender (Der Gotha) erschien."
+  },
+  {
+   "n": 11,
+   "text_ru": "Зеебергская обсерватория считалась образцом для других; была оснащена новейшими, в основном английскими, инструментами.",
+   "source_url": "https://de.wikipedia.org/wiki/Sternwarte_Gotha",
+   "source_title": "Википедия (de): Sternwarte Gotha",
+   "quote": "Mit den modernsten – meist englischen – Instrumenten ausgerüstet, galt sie als Musterbau weiterer Observatorien, wie zum Beispiel der Sternwarte Göttingen."
+  },
+  {
+   "n": 12,
+   "text_ru": "Эрнст II устроил на замке Фриденштайн небольшую обсерваторию.",
+   "source_url": "https://de.wikipedia.org/wiki/Sternwarte_Gotha",
+   "source_title": "Википедия (de): Sternwarte Gotha",
+   "quote": "ließ sich Ernst II. auf Schloss Friedenstein ein kleines Observatorium errichten."
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/Gotha",
+ "status": "proposal",
+ "why": "Население Готы на 1789 год, постоялые дворы, почта и цены в статьях не найдены. Записей Карамзина о Готе во входных данных нет, поэтому страница не сверялась с книгой."
+}

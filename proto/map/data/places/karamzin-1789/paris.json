@@ -1,0 +1,188 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "paris",
+ "year": 1790,
+ "lead": "Париж 1790 года — столица во время революции, город примерно в 600 тысяч жителей, окружённый стеной откупщиков, которая служит не обороне, а сбору пошлин. Недавно взята Бастилия, мэром выбран астроном Байи, королевская семья живёт в Париже, а Национальное собрание заседает в Манеже.",
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "С 1640 по 1789 год население Парижа выросло с 400 до 600 тысяч человек. В 1785 году стена откупщиков окружала примерно первые одиннадцать нынешних округов: она строилась не для обороны, а для сбора пошлин на заставах. В 1786 году закрыли приходские кладбища и перенесли кости в старые подземные каменоломни за южными заставами.",
+   "src": [
+    1,
+    6,
+    10
+   ]
+  },
+  {
+   "title": "Чем жили и что видел гость",
+   "text": "Кафе в садах Пале-Руаяля стали особенно популярны в течение XVIII века — это были первые «кофейные террасы» Парижа. Уже в 1789 году в городе насчитывалась сотня ресторанов, где обедало приличное общество, сосредоточенных вокруг Пале-Руаяля.",
+   "src": [
+    9,
+    8
+   ]
+  },
+  {
+   "title": "Революция",
+   "text": "14 июля 1789 года в Париже, там, где улица Сент-Антуан выходит к нынешней площади Бастилии, была взята Бастилия — символ абсолютизма. 15 июля Коммуна избрала мэром астронома Байи. 5–6 октября толпа парижан привела королевскую семью и правительство из Версаля в Париж; Национальное собрание стало заседать в Манеже возле Тюильри. С мая 1790 года конфискованные монастыри кордельеров и якобинцев стали центрами клубов. Праздник Федерации 14 июля 1790 года прошёл на Марсовом поле, которое тогда было далеко за городом. Через два года, 10 августа 1792-го, толпа осадила дворец Тюильри.",
+   "src": [
+    7,
+    2,
+    3,
+    4,
+    11,
+    5,
+    12
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей",
+   "value": "около 600 000 (1789)",
+   "src": [
+    1
+   ]
+  },
+  {
+   "label": "Мэр",
+   "value": "астроном Байи (с 15 июля 1789)",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1785",
+   "text": "Стена откупщиков окружает город",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1786",
+   "text": "Закрыты приходские кладбища",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "14 июля 1789",
+   "text": "Взятие Бастилии",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "5–6 октября 1789",
+   "text": "Королевскую семью приводят в Париж",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "14 июля 1790",
+   "text": "Праздник Федерации на Марсовом поле",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "10 августа 1792",
+   "text": "Осада дворца Тюильри",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "С 1640 по 1789 год население Парижа выросло с 400 до 600 тысяч.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Paris",
+   "source_title": "History of Paris — Wikipedia (en)",
+   "quote": "Between 1640 and 1789, Paris grew in population from 400,000 to 600,000."
+  },
+  {
+   "n": 2,
+   "text_ru": "После взятия Бастилии первая независимая Коммуна 15 июля 1789 года избрала мэром астронома Байи.",
+   "source_url": "https://en.wikipedia.org/wiki/Paris",
+   "source_title": "Paris — Wikipedia (en)",
+   "quote": "The first independent Paris Commune, or city council, met in the Hôtel de Ville and elected a Mayor, the astronomer Jean Sylvain Bailly, on 15 July."
+  },
+  {
+   "n": 3,
+   "text_ru": "5–6 октября 1789 года толпа парижан привела королевскую семью и правительство из Версаля в Париж.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Paris",
+   "source_title": "History of Paris — Wikipedia (en)",
+   "quote": "On 5 October 1789, a large crowd of Parisians marched to Versailles and, the following day, brought the royal family and government back to Paris, virtually as prisoners."
+  },
+  {
+   "n": 4,
+   "text_ru": "Национальное собрание стало заседать в Манеже возле дворца Тюильри.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Paris",
+   "source_title": "History of Paris — Wikipedia (en)",
+   "quote": "The new government of France, the National Assembly, began to meet in the Salle du Manège near the Tuileries Palace."
+  },
+  {
+   "n": 5,
+   "text_ru": "Праздник Федерации 1790 года прошёл на Марсовом поле, которое тогда было далеко за городом.",
+   "source_url": "https://en.wikipedia.org/wiki/Fête_de_la_Fédération",
+   "source_title": "Fête de la Fédération — Wikipedia (en)",
+   "quote": "The event took place on the Champ de Mars, which was at the time far outside Paris."
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1785 году стена откупщиков окружала примерно первые одиннадцать нынешних округов и не имела военного значения.",
+   "source_url": "https://fr.wikipedia.org/wiki/Paris",
+   "source_title": "Wikipedia (fr): Paris",
+   "quote": "l'enceinte des Fermiers généraux entoure approximativement les onze premiers arrondissements actuels et n'a pas de vocation militaire"
+  },
+  {
+   "n": 7,
+   "text_ru": "14 июля 1789 года была взята Бастилия — символ абсолютизма.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Paris",
+   "source_title": "Wikipedia (fr): Histoire de Paris",
+   "quote": "se déroule la prise de la Bastille le 14 juillet 1789, symbole de l'absolutisme et du despotisme"
+  },
+  {
+   "n": 8,
+   "text_ru": "Уже в 1789 году в Париже около сотни ресторанов для приличного общества вокруг Пале-Руаяля.",
+   "source_url": "https://fr.wikipedia.org/wiki/Paris",
+   "source_title": "Wikipedia (fr): Paris",
+   "quote": "Dès 1789, on compte à Paris une centaine de restaurants fréquentés par la bonne société, regroupés autour du Palais-Royal."
+  },
+  {
+   "n": 9,
+   "text_ru": "Кафе в садах Пале-Руаяля стали особенно популярны в XVIII веке.",
+   "source_url": "https://fr.wikipedia.org/wiki/Paris",
+   "source_title": "Wikipedia (fr): Paris",
+   "quote": "Les cafés dans les jardins du Palais-Royal sont devenus particulièrement populaires au cours du XVIIIe siècle"
+  },
+  {
+   "n": 10,
+   "text_ru": "Кости из приходских кладбищ, закрытых в 1786 году, перенесли в старые подземные каменоломни.",
+   "source_url": "https://fr.wikipedia.org/wiki/Paris",
+   "source_title": "Wikipedia (fr): Paris",
+   "quote": "Tous les ossements contenus dans les cimetières paroissiaux supprimés en 1786 ont été transférés dans d'anciennes carrières souterraines"
+  },
+  {
+   "n": 11,
+   "text_ru": "Монастыри кордельеров и якобинцев заняты после продажи национальных имуществ с мая 1790 года.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Paris",
+   "source_title": "Wikipedia (fr): Histoire de Paris",
+   "quote": "Le couvent des Cordeliers et le couvent des Jacobins, occupés après la mise en vente des biens nationaux à partir de mai 1790"
+  },
+  {
+   "n": 12,
+   "text_ru": "10 августа 1792 года толпа осадила дворец Тюильри.",
+   "source_url": "https://fr.wikipedia.org/wiki/Histoire_de_Paris",
+   "source_title": "Wikipedia (fr): Histoire de Paris",
+   "quote": "Lors de la journée du 10 août 1792, la foule assiège le Palais des Tuileries"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Париж",
+ "status": "proposal",
+ "why": "Нет данных о ценах, почте и гостиницах. Население указано на 1789 год, не на 1790."
+}

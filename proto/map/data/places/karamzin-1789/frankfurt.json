@@ -1,0 +1,173 @@
+{
+ "book": "karamzin-letters",
+ "journey": "karamzin-1789",
+ "key": "frankfurt",
+ "year": 1789,
+ "lead": "Франкфурт 1789 года — вольный имперский город, место выбора и коронации императоров Священной Римской империи. Следующие коронации — Леопольда II и Франца II — состоялись здесь в 1790 и 1792 годах; в городе, по оценке середины века, жило около 32 тысяч человек, а евреи по-прежнему жили в гетто на Юденгассе.",
+ "sections": [
+  {
+   "title": "Город императорских коронаций",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "Франкфурт с 1372 года, с приобретением должности шультхайса, обладал полным суверенитетом имперского города, а с 1562 года здесь проходили императорские коронации — последняя, Франца II из дома Габсбургов, состоялась в 1792 году. Для горожан коронации Леопольда II в 1790 году и два года спустя Франца II были главными событиями, полными торжественного размаха. В 1742 году город почти на три года стал резиденцией императора Карла VII."
+  },
+  {
+   "title": "Люди и вера",
+   "src": [
+    5,
+    6,
+    7
+   ],
+   "text": "Историк города Генрих Фёлькер оценивал население середины XVIII века примерно в 32 000 жителей, из них от 2000 до 3000 евреев, от 7500 до 8000 католиков и реформатов, остальные — лютеране. Публичное реформатское богослужение было запрещено, и поэтому первые реформатские церкви во Франкфурте появились только в 1787 году. Еврейская улица, Юденгассе, — гетто, где обязаны были жить евреи, — существовала  до 1796 года фактически и до 1811 года юридически."
+  },
+  {
+   "title": "Просвещение и театр",
+   "src": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "text": "С 1722 года во Франкфурте выходил первый в Германии «интеллигенцблатт» — «Frag- und Anzeigungsnachrichten», а политически заинтересованные читали «Frankfurter Mercurius». Здесь родился Гёте (1749), в 1763 году играли Моцарт с сестрой, а в 1784 году в Комедиенхаусе впервые поставили «Коварство и любовь» Шиллера. Трёхдневный городской пожар 1719 года уничтожил более 400 домов."
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей (середина XVIII века)",
+   "value": "около 32 000 (из них 2000–3000 евреев)",
+   "src": [
+    5
+   ]
+  },
+  {
+   "label": "Пожар 1719 года",
+   "value": "более 400 домов",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1784",
+   "text": "В Комедиенхаусе поставлено «Коварство и любовь» Шиллера",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1787",
+   "text": "Первые реформатские церкви во Франкфурте",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1790",
+   "text": "Коронация Леопольда II",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1792",
+   "text": "Коронация Франца II — последняя во Франкфурте",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1796",
+   "text": "Фактически закончилось гетто на Юденгассе",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "С приобретением должности шультхайса в 1372 году Франкфурт получил полный суверенитет имперского города.",
+   "source_url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
+   "source_title": "Википедия (de): Frankfurt am Main",
+   "quote": "Mit dem Erwerb des Schultheißenamt erreichte Frankfurt 1372 die volle Souveränität als Reichsstadt."
+  },
+  {
+   "n": 2,
+   "text_ru": "С 1562 года во Франкфурте проходили императорские коронации; последняя — Франца II в 1792 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
+   "source_title": "Википедия (de): Frankfurt am Main",
+   "quote": "Ab 1562 fanden die Kaiserkrönungen in Frankfurt statt, zuletzt 1792 die des Habsburgers Franz II."
+  },
+  {
+   "n": 3,
+   "text_ru": "Коронации Леопольда II (1790) и Франца II (1792) были выдающимися событиями.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+   "source_title": "Википедия (de): Geschichte von Frankfurt am Main",
+   "quote": "Auch die Krönungen von Leopold II. 1790 und zwei Jahre später von Franz II. waren herausragende Ereignisse"
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1742 году Франкфурт почти на три года стал резиденцией императора.",
+   "source_url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
+   "source_title": "Википедия (de): Frankfurt am Main",
+   "quote": "1742 wurde Frankfurt gar für fast drei Jahre Residenzstadt."
+  },
+  {
+   "n": 5,
+   "text_ru": "Около середины XVIII века во Франкфурте жило около 32 000 человек, в том числе 2000–3000 евреев.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+   "source_title": "Википедия (de): Geschichte von Frankfurt am Main",
+   "quote": "Der Frankfurter Stadthistoriker Heinrich Voelcker bezifferte die Bevölkerung um die Mitte des 18. Jahrhunderts auf etwa 32 000 Einwohner, darunter 2000 bis 3000 Juden, 7500 bis 8000 Katholiken und Reformierte und der Rest Lutheraner."
+  },
+  {
+   "n": 6,
+   "text_ru": "Публичное реформатское богослужение было запрещено; первые реформатские церкви — лишь в 1787 году.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+   "source_title": "Википедия (de): Geschichte von Frankfurt am Main",
+   "quote": "Öffentlicher reformierter Gottesdienst wurde verboten und deswegen entstanden erste reformierte Gotteshäuser in Frankfurt erst im Jahr 1787."
+  },
+  {
+   "n": 7,
+   "text_ru": "Юденгассе существовала фактически до 1796 года, юридически до 1811.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+   "source_title": "Википедия (de): Geschichte von Frankfurt am Main",
+   "quote": "Die Frankfurter Judengasse blieb de facto bis 1796, de jure bis 1811, bestehen."
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1784 году в Комедиенхаусе впервые поставили «Коварство и любовь» Шиллера.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+   "source_title": "Википедия (de): Geschichte von Frankfurt am Main",
+   "quote": "1784 wurde Schillers Kabale und Liebe im Comoedienhaus uraufgeführt."
+  },
+  {
+   "n": 9,
+   "text_ru": "Пожар 1719 года уничтожил более 400 домов.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+   "source_title": "Википедия (de): Geschichte von Frankfurt am Main",
+   "quote": "ein drei Tage währender Stadtbrand zerstörte 1719 mehr als 400 Häuser"
+  },
+  {
+   "n": 10,
+   "text_ru": "С 1722 года выходил первый в Германии «Intelligenzblatt»; политически заинтересованные читали «Mercurius».",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+   "source_title": "Википедия (de): Geschichte von Frankfurt am Main",
+   "quote": "Die Bürger informierten sich in den  Frankfurter Frag- und Anzeigungsnachrichten, das ab 1722 als erstes deutsches Intelligenzblatt erschien, politisch Interessierte lasen eher den Frankfurter Mercurius."
+  },
+  {
+   "n": 11,
+   "text_ru": "Гёте родился в 1749 году; в 1763 году во Франкфурте играли Моцарт и его сестра.",
+   "source_url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+   "source_title": "Википедия (de): Geschichte von Frankfurt am Main",
+   "quote": "1749 wurde Goethe geboren; 1763 spielten Mozart und „Nannerl“ an vier Abenden in einem Saal am Liebfrauenberg"
+  }
+ ],
+ "wiki_url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+ "status": "proposal",
+ "why": "Население даётся по оценке «середины XVIII века», на 1789 год точной цифры нет. Нет сведений для путешественника."
+}
