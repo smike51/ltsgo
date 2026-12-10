@@ -705,5 +705,387 @@
   "commons": [
    "pressure ridge sea ice"
   ]
+ },
+ {
+  "id": "sea-legs",
+  "title": "Морские ноги",
+  "wiki": [
+   "Морская болезнь"
+  ],
+  "stems": [
+   "морск\\w* ног"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "frigate",
+  "title": "Фрегат",
+  "wiki": [
+   "Фрегат"
+  ],
+  "stems": [
+   "фрегат"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "anchor",
+  "title": "Отдать якорь",
+  "wiki": [
+   "Якорь"
+  ],
+  "stems": [
+   "якор"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "equator",
+  "title": "Переход экватора",
+  "wiki": [
+   "Праздник Нептуна",
+   "Церемония пересечения экватора"
+  ],
+  "stems": [
+   "экватор|через линию|Нептун"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "tropics",
+  "title": "Тропики",
+  "wiki": [
+   "Тропик"
+  ],
+  "stems": [
+   "тропик"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "latlon",
+  "title": "Широта и долгота",
+  "wiki": [
+   "Географические координаты"
+  ],
+  "stems": [
+   "широт|долгот"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "swell",
+  "title": "Зыбь",
+  "wiki": [
+   "Зыбь"
+  ],
+  "stems": [
+   "(^|[^а-яё])зыб(ь|и|ью|ей|ям|ях|ями)\\b"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "breakers",
+  "title": "Буруны",
+  "wiki": [
+   "Бурун"
+  ],
+  "stems": [
+   "бурун"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "tide",
+  "title": "Прилив и отлив",
+  "wiki": [
+   "Приливы и отливы"
+  ],
+  "stems": [
+   "(^|[^а-яё])(прилив|отлив)(?!ает|ают|ал)"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "fordewind",
+  "title": "Фордевинд",
+  "wiki": [
+   "Фордевинд"
+  ],
+  "stems": [
+   "фордевинд"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "masts",
+  "title": "Фок, грот, бизань",
+  "wiki": [
+   "Мачта"
+  ],
+  "stems": [
+   "фок-|грот-|бизан|хлопань\\w* грота"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "navigator",
+  "title": "Штурман",
+  "wiki": [
+   "Штурман"
+  ],
+  "stems": [
+   "штурман"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "boatswain",
+  "title": "Боцман",
+  "wiki": [
+   "Боцман"
+  ],
+  "stems": [
+   "боцман"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "orderly",
+  "title": "Вестовой",
+  "wiki": [
+   "Вестовой"
+  ],
+  "stems": [
+   "вестов(ой|ого|ому|ым)\\b|в вестовые|вестовые бегали"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "midshipman",
+  "title": "Мичман",
+  "wiki": [
+   "Мичман"
+  ],
+  "stems": [
+   "мичман"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "chronometer",
+  "title": "Хронометр",
+  "wiki": [
+   "Морской хронометр",
+   "Хронометр"
+  ],
+  "stems": [
+   "хронометр"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "sazhen",
+  "title": "Сажень",
+  "wiki": [
+   "Сажень"
+  ],
+  "stems": [
+   "(^|[^а-яё])сажен"
+  ],
+  "journeys": [
+   "goncharov-1852",
+   "karamzin-1789"
+  ]
+ },
+ {
+  "id": "charka",
+  "title": "Чарка",
+  "wiki": [
+   "Чарка"
+  ],
+  "stems": [
+   "чарк"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "monsoon",
+  "title": "Муссон",
+  "wiki": [
+   "Муссон"
+  ],
+  "stems": [
+   "муссон"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "hurricane",
+  "title": "Ураган",
+  "wiki": [
+   "Тропический циклон"
+  ],
+  "stems": [
+   "ураган"
+  ],
+  "journeys": [
+   "goncharov-1852"
+  ]
+ },
+ {
+  "id": "tavern",
+  "title": "Трактир",
+  "wiki": [
+   "Трактир"
+  ],
+  "stems": [
+   "трактир"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ]
+ },
+ {
+  "id": "korchma",
+  "title": "Корчма",
+  "wiki": [
+   "Корчма"
+  ],
+  "stems": [
+   "корчм"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ]
+ },
+ {
+  "id": "postmaster",
+  "title": "Почтмейстер",
+  "wiki": [
+   "Почтмейстер"
+  ],
+  "stems": [
+   "почтмейстер"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ]
+ },
+ {
+  "id": "livre",
+  "title": "Ливр",
+  "wiki": [
+   "Французский ливр",
+   "Ливр"
+  ],
+  "stems": [
+   "\\bливр"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ]
+ },
+ {
+  "id": "shilling",
+  "title": "Шиллинг и пенс",
+  "wiki": [
+   "Шиллинг (Великобритания)",
+   "Шиллинг"
+  ],
+  "stems": [
+   "шиллинг|\\bпенс"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ]
+ },
+ {
+  "id": "ecu",
+  "title": "Экю",
+  "wiki": [
+   "Экю"
+  ],
+  "stems": [
+   "\\bэкю\\b"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ]
+ },
+ {
+  "id": "coffeehouse",
+  "title": "Кофейня",
+  "wiki": [
+   "Кофейня"
+  ],
+  "stems": [
+   "кофейн(ый|ые|ых|ом|ыми) дом|кофейн(я|е|ю|и|ях)\\b"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ]
+ },
+ {
+  "id": "glacier",
+  "title": "Ледник",
+  "wiki": [
+   "Ледник"
+  ],
+  "stems": [
+   "(^|[^а-яё])ледник|глетш"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ]
+ },
+ {
+  "id": "fiacre",
+  "title": "Фиакр",
+  "wiki": [
+   "Фиакр"
+  ],
+  "stems": [
+   "фиакр"
+  ],
+  "journeys": [
+   "karamzin-1789"
+  ]
  }
 ]
