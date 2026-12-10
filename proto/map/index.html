@@ -6,7 +6,7 @@
 <title>LTSGO · карта путешествия (прототип)</title>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=41">
+<link rel="stylesheet" href="style.css?v=42">
 </head>
 <body>
 <div id="map" aria-label="Карта путешествия"></div>
@@ -61,6 +61,7 @@
   <p class="src">Границы: historical-basemaps (A. Ourednik, GPL-3.0), <span id="b-borders"></span>. Рельеф: Terrarium (AWS Open Data). Суша, реки: Natural Earth (PD). Маршрут, цитаты, люди: kb/staging — предложения, не утверждены.</p>
 </aside>
 
+<aside class="arrive" id="arrive" hidden aria-live="polite"></aside>
 <section class="stage" id="stage" hidden aria-label="Подробно">
   <div class="stage-bar"><span class="eyebrow" id="stage-kind"></span>
     <button class="ghost" id="stage-close" type="button" title="Вернуться к карте (Esc)">✕ К карте</button></div>
@@ -97,6 +98,6 @@
 </div>
 
 <script src="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.js"></script>
-<script src="app.js?v=42"></script>
+<script src="app.js?v=43"></script>
 </body>
 </html>

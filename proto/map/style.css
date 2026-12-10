@@ -332,3 +332,24 @@ a.home{color:var(--ink);font-weight:600}
 .pg.place .hero{display:block}
 .pg.place .hero figure{margin:0 0 12px}
 .pg.place .hero figure img{width:100%;max-height:380px;object-fit:contain;background:#1B2530;border:0}
+
+/* the card of a stop while travelling: over the map, as tall as its text */
+.arrive{position:fixed;right:18px;top:18px;width:min(380px,calc(100vw - 36px));max-height:calc(100vh - 130px);overflow:auto;z-index:30;
+  background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 34px rgba(27,37,48,.28);padding:14px 16px 0}
+.arrive[hidden]{display:none}
+.arrive .x{position:absolute;right:6px;top:6px;background:none;border:0;font-size:1rem;color:var(--muted);cursor:pointer}
+.arrive h3{font:400 1.45rem/1.15 var(--f-display);margin:4px 0 2px}
+.arrive .now{display:block;color:var(--muted);font-size:.78rem}
+.arrive img{width:100%;max-height:210px;object-fit:cover;display:block;margin:10px 0 2px;cursor:zoom-in;border:1px solid var(--line)}
+.arrive .cap{display:block;color:var(--muted);font-size:.7rem}
+.arrive p{font-size:.9rem;line-height:1.45;margin:8px 0}
+.arrive q{display:block;quotes:none;font:italic 400 .95rem/1.4 var(--f-display);margin:8px 0;padding-left:10px;border-left:2px solid var(--gold)}
+.arrive .talk{display:block;background:none;border:0;padding:4px 0;font:500 .85rem var(--f-body);color:var(--ink);text-decoration:underline;cursor:pointer}
+.arrive .pt{margin:10px 0}.arrive .pt small{display:block;color:var(--muted);font-size:.75rem}
+.arrive .nm{background:none;border:0;padding:0;font:400 1.1rem var(--f-display);color:var(--ink);cursor:pointer;text-align:left}
+.arrive .nav{display:flex;gap:8px;justify-content:flex-end;position:sticky;bottom:0;background:var(--card);padding:10px 0 12px;margin-top:6px}
+.arrive .nav button{font:500 .82rem var(--f-body);background:none;border:1px solid var(--line);padding:6px 12px;cursor:pointer;color:var(--ink)}
+.arrive .nav .go{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.arrive .bar{position:sticky;bottom:0;display:block;height:3px;background:var(--gold);transform-origin:left;animation:arrbar linear forwards;margin:0 -16px}
+@keyframes arrbar{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.arrive .bar{animation:none}}

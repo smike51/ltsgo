@@ -590,7 +590,7 @@ const withRefs = (t, src) => { const p = paras(t); if (p.length) p[p.length - 1]
 const dash = t => String(t || '').replace(/ -- /g, ' — ');
 
 function openStage(kind, node) {
-  stopPlay();
+  stopPlay(); closeArrive();
   $('stage-kind').textContent = kind; $('stage-body').replaceChildren(node); $('stage-body').scrollTop = 0;
   $('stage').hidden = false; st.stageStop = st.cur;
   if ($('story').classList.contains('collapsed') && innerWidth >= 760) togglePanel(true);
@@ -1026,7 +1026,15 @@ function tick(ts) {
   const dur = seg ? 2.4 + Math.min(6.5, 2.6 * Math.log10(1 + seg.km / 40)) + (st.j.stops[i + 1]?.on_way?.length ? 5 : 0) : 1;  // time to glance at the text of the way
   if (st.hold > 0) { st.hold -= dt; followCam(false); requestAnimationFrame(tick); return; } // linger at a stop
   let t = st.t + dt / dur * (0.3 + 1.4 * Math.sin(Math.PI * f));
-  if (Math.floor(t) > i) { t = i + 1; st.hold = 1.5; }
+  if (Math.floor(t) > i) {  // arrived: a city stops the traveller and opens its card; points on the way show what happened there
+    t = i + 1; setT(t, true);
+    if (st.until === t) { stopPlay(); return; }
+    const h = arriveAt(i + 1);
+    if (h < 0) return;
+    st.hold = h;
+    if (st.t >= st.j.stops.length - 1) { stopPlay(); return; }
+    requestAnimationFrame(tick); return;
+  }
   const hit = seg && legEvents(i + 1).find(e => e.f > f + 1e-6 && e.f <= t - i);
   if (hit) {  // an event of the way: stop here until the reader presses on
     setT(i + hit.f, true); st.playing = false; $('play').setAttribute('aria-pressed', 'false'); showEvent(hit, true); return;
@@ -1035,14 +1043,72 @@ function tick(ts) {
   if (st.t >= st.j.stops.length - 1 || st.until === st.t) { stopPlay(); return; }
   requestAnimationFrame(tick);
 }
+const tooShort = x => !(x.quotes?.length || x.city || x.people?.length);
+function arriveAt(j) {  // -1: playback paused with a card; else seconds to linger
+  const n = st.j.stops.length, s = st.j.stops[j];
+  if (st.passUntil != null && j <= st.passUntil) { if (j >= st.passUntil) st.passUntil = null; return 0.5; }  // inside a merged run of points
+  if (s.kind === 'stay' || j === n - 1) { pausePlay(); setTimeout(() => showArrive(j, j), 600); return -1; }
+  let e = j; while (e + 1 < n - 1 && st.j.stops[e + 1].kind !== 'stay') e++;  // similar points on the way go into one window
+  st.passUntil = e > j ? e : null;
+  if (st.j.stops.slice(j, e + 1).every(tooShort)) return 0.8;
+  pausePlay(); setTimeout(() => showArrive(j, e), 400); return -1;
+}
+function pausePlay() {
+  st.playing = false; meEl.classList.remove('moving');
+  $('play').textContent = '▶ Дальше'; $('play').setAttribute('aria-pressed', 'false');
+}
+function closeArrive() { clearTimeout(st.autoT); st.autoT = null; $('arrive').hidden = true; $('arrive').replaceChildren(); }
+function showArrive(j, e) {  // a card over the map, as tall as its text, unfolding smoothly
+  if (st.playing || st.t !== j) return;
+  const box = $('arrive'), stay = j === e && (st.j.stops[j].kind === 'stay' || j === st.j.stops.length - 1);
+  box.replaceChildren();
+  const cut = (t, k) => { t = dash(t); return t.length > k ? t.slice(0, t.lastIndexOf(' ', k - 10)) + '…' : t; };
+  const close = el('button', {type: 'button', class: 'x', title: 'Закрыть'}, '✕'); close.onclick = closeArrive; box.append(close);
+  let text = 0;
+  if (stay) {
+    const s = st.j.stops[j], c = s.city, hm = s.media.find(m => m.era !== 'now') || s.media[0];
+    box.append(el('span', {class: 'eyebrow'}, ['Остановка', s.date_in_text].filter(Boolean).join(' · ')));
+    box.append(el('h3', {}, s.name_then || s.name));
+    if (s.name_then && s.name_then !== s.name) box.append(el('small', {class: 'now'}, `сегодня ${s.name}`));
+    if (hm) { const g = el('img', {src: hm.src, alt: hm.title || ''}); g.onerror = () => g.remove(); g.onclick = () => { closeArrive(); showPlace(j); }; box.append(g, el('small', {class: 'cap'}, [hm.title, hm.year].filter(Boolean).join(', '))); }
+    if (c?.summary_ru) { box.append(el('p', {}, c.summary_ru)); text += c.summary_ru.length; }
+    if (s.quotes?.[0]) { box.append(el('q', {}, cut(s.quotes[0], 260))); text += 200; }
+    (st.about?.talks || []).forEach((t, k) => { if (t.stop_i !== j) return; const b = el('button', {type: 'button', class: 'talk'}, `${t.title} →`); b.onclick = () => { closeArrive(); showTalk(k, () => showPlace(j)); }; box.append(b); });
+    const nav = el('div', {class: 'nav'}), more = el('button', {type: 'button'}, 'Всё о месте'), go = el('button', {type: 'button', class: 'go'}, 'Дальше ▶');
+    more.onclick = () => { closeArrive(); showPlace(j); }; go.onclick = () => startPlay();
+    nav.append(more, go); box.append(nav);
+  } else {
+    const run = st.j.stops.slice(j, e + 1).map((s, k) => [s, j + k]).filter(([s]) => !tooShort(s));
+    box.append(el('span', {class: 'eyebrow'}, run.length > 1 ? `В пути · ${run.length} места` : 'В пути'));
+    run.forEach(([s, k]) => {
+      const d = el('div', {class: 'pt'}), h = el('button', {type: 'button', class: 'nm'}, s.name_then || s.name);
+      h.onclick = () => { closeArrive(); showPlace(k); };
+      d.append(h);
+      if (s.city?.kind_then) d.append(el('small', {}, s.city.kind_then));
+      const q = s.quotes?.[0] || '';
+      if (q) { d.append(el('q', {}, cut(q, run.length > 2 ? 180 : 300))); text += Math.min(q.length, 300); }
+      box.append(d);
+    });
+    const nav = el('div', {class: 'nav'}), go = el('button', {type: 'button', class: 'go'}, 'Дальше ▶'), bar = el('i', {class: 'bar'});
+    go.onclick = () => startPlay(); nav.append(go); box.append(nav, bar);
+    const ms = Math.min(16000, 3500 + text * 38) / Math.sqrt(st.speed);  // time to read, then the journey goes on by itself
+    bar.style.animationDuration = ms + 'ms';
+    st.autoT = setTimeout(() => { if (!$('arrive').hidden) startPlay(); }, ms);
+    $('play').textContent = '❚❚ Стоп';
+  }
+  box.hidden = false;
+  box.animate([{opacity: 0, transform: 'translateY(14px) scale(.97)', clipPath: 'inset(0 0 100% 0 round 6px)'},
+               {opacity: 1, transform: 'none', clipPath: 'inset(0 0 0 0 round 6px)'}], {duration: 650, easing: 'cubic-bezier(.2,.7,.2,1)'});
+}
 function startPlay() {
-  if (st.t >= st.j.stops.length - 1) setT(0, false);
-  closeStage();  // the map takes the screen while travelling
+  if (st.t >= st.j.stops.length - 1) { setT(0, false); st.passUntil = null; }
+  closeStage(); closeArrive();  // the map takes the screen while travelling
   st.playing = true; st.last = 0; st.hold = 0; legPopup?.remove(); evPopup?.remove();
   $('play').textContent = '❚❚ Стоп'; $('play').setAttribute('aria-pressed', 'true');
   requestAnimationFrame(tick);
 }
 function stopPlay() {
+  if (st.autoT) { clearTimeout(st.autoT); st.autoT = null; }
   st.playing = false; st.until = null;
   $('play').textContent = '▶ Вперёд'; meEl.classList.remove('moving'); $('play').setAttribute('aria-pressed', 'false');
 }
@@ -1104,7 +1170,7 @@ $('share').onclick = async () => {
   catch { prompt('Ссылка на остановку:', location.href); }
   setTimeout(() => { b.textContent = 'Ссылка'; }, 1500);
 };
-$('play').onclick = () => st.playing ? stopPlay() : startPlay();
+$('play').onclick = () => st.playing || st.autoT ? stopPlay() : startPlay();
 $('prev').onclick = () => { stopPlay(); setT(Math.ceil(st.t - 1e-6) - 1, false); };
 $('next').onclick = () => { stopPlay(); setT(Math.floor(st.t + 1e-6) + 1, false); };
 $('pos').oninput = e => { stopPlay(); setT(e.target.value / 100, false); };
