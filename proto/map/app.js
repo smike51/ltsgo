@@ -249,6 +249,9 @@ async function openJourney(key, stopIdx = 0) {
   $('b-title').textContent = j.title_ru;
   $('b-by').textContent = `${j.author_ru} · ${j.years}`;
   $('b-docs').hidden = !(st.docs?.[j.journey || key]?.docs || []).length;
+  st.about = null; $('b-about').hidden = true;
+  fetch(`data/about/${j.journey || key}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null)
+    .then(a => { if (a && st.j === j) { st.about = a; $('b-about').hidden = false; } });
   $('b-borders').textContent = `карта ${j.borders.replace('world_', '')} г.` + (j.borders === 'world_1815' ? ' (ближайшая к 1852)' : '');
 
   // carry forward known dates so undated stops show "after <last date>"
@@ -718,6 +721,34 @@ function showDocList() {
   });
   box.append(list); openStage('Документы', box); st.stageStop = null;
 }
+function showAbout() {  // title page of the book: the book, the journey, the author, the crew
+  const a = st.about; if (!a) return;
+  const box = el('div', {class: 'pg about'}), au = st.people?.[a.author_key];
+  const pick = k => { const pr = st.people?.[k]; if (pr) showPerson({key: pr.key, name: pr.name}); };
+  const stops = st.j.stops.map((s, k) => [s, k]).filter(([s, k]) => s.arrived || k === 0)
+    .map(([s, k]) => `<a href="#" data-stop="${k}">${esc(s.name)}</a>`).join(' → ');
+  const im = a.image;
+  box.innerHTML = `<div class="hero">
+    ${im ? `<figure><img src="${esc(commonsImg(im.url, 480))}" alt="${esc(im.title)}">
+      <figcaption>${esc([im.title, im.license].filter(Boolean).join(' · '))} · <a href="${esc(im.url)}" target="_blank" rel="noopener">источник</a></figcaption></figure>` : '<span></span>'}
+    <div><h1>${esc(a.title)}</h1><p class="sub">${esc(a.subtitle || '')}</p><p class="lead">${esc(a.lead)}</p>
+      <dl>${(a.facts || []).map(([t, v]) => `<dt>${esc(t)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div></div>
+    ${au ? `<h3>Автор</h3><div class="people crew"><button type="button" class="has" data-key="${esc(au.key)}">${au.portrait ? `<img class="ph" src="${esc(commonsImg(au.portrait, 160))}" alt="">` : '<span class="ph">Г</span>'}<b>${esc(au.name)}</b><small>${esc([au.years, 'автор книги, своя страница'].filter(Boolean).join(' · '))}</small></button></div>` : ''}
+    ${(a.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}
+      ${x.quote ? `<blockquote>«${esc(x.quote.text.replace(/^«|»$/g, ''))}»<cite>${esc(x.quote.from || '')}</cite></blockquote>` : ''}
+      ${x.stops ? `<p class="route">${stops}</p>` : ''}`).join('')}
+    ${(a.crew || []).length ? `<h3>Команда и спутники</h3>${a.crew_note ? `<p>${esc(a.crew_note)}</p>` : ''}
+      ${a.crew.map(g => `<h4>${esc(g.group)}</h4><div class="people crew">${g.people.map(([k, role]) => {
+        const pr = st.people?.[k], nm = pr?.name || k;
+        return `<button type="button" class="${pr ? 'has' : ''}" data-key="${esc(k)}">${pr?.portrait ? `<img class="ph" src="${esc(commonsImg(pr.portrait, 120))}" alt="" loading="lazy">` : `<span class="ph">${esc(nm.split(' ').pop()[0] || '?')}</span>`}<b>${esc(nm)}</b><small>${esc([role, pr?.years].filter(Boolean).join(' · '))}</small></button>`;
+      }).join('')}</div>`).join('')}` : ''}
+    ${a.status === 'proposal' ? '<p class="sub">Текст страницы — предложение редактору, человеком ещё не проверен.</p>' : ''}
+    <details><summary>Источники (${(a.sources || []).length})</summary><ol class="srcs">${(a.sources || []).map(s =>
+      `<li id="src-${+s.n}" value="${+s.n}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a> <cite>${esc(s.lang || '')}</cite></li>`).join('')}</ol></details>`;
+  box.querySelectorAll('button[data-key]').forEach(b => { b.onclick = () => pick(b.dataset.key); });
+  box.querySelectorAll('a[data-stop]').forEach(x => { x.onclick = ev => { ev.preventDefault(); closeStage(); stopPlay(); setT(+x.dataset.stop, false); }; });
+  openStage('О книге', box); st.stageStop = null;
+}
 async function showDoc(id, p) {
   const keep = p == null && st.stageStop == null, box = el('div', {class: 'pg doc'});
   box.innerHTML = '<p class="sub">Загрузка…</p>'; openStage('Документ', box); if (keep) st.stageStop = null;
@@ -742,6 +773,7 @@ async function showDoc(id, p) {
   if (p != null) box.querySelector(`#dp-${p}`)?.scrollIntoView({block: 'center'});
 }
 $('b-docs').onclick = showDocList;
+$('b-about').onclick = showAbout;
 
 /* ---------- text waypoints ---------- */
 const ll = (v, pos, neg) => `${Math.abs(v).toFixed(1).replace('.0', '')}° ${v >= 0 ? pos : neg}`;
