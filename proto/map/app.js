@@ -310,7 +310,10 @@ function setT(t, fromPlay) {
   map.getSource('now').setData(partial.length > 1
     ? {type: 'Feature', properties: {}, geometry: {type: 'LineString', coordinates: partial}}
     : {type: 'FeatureCollection', features: []});
-  setMe(me, (st.segs[i] || st.segs[i - 1])?.tr, west);
+  // on the way: the leg's transport; standing at a stop: how he came there, and on foot in a town reached by land
+  let tr = (f > 0.001 && i < n ? st.segs[i] : st.segs[i - 1] || st.segs[i])?.tr;
+  if (!(f > 0.001) && st.j.stops[i].kind === 'stay' && tr && tr !== 'water') tr = 'foot';
+  setMe(me, tr, west);
   const way = f > 0.02 && i < n ? i + 1 : null;  // between stops the panel tells what the book says about the way
   if (way !== st.way) renderLeg(way);
   if (fromPlay) followCam(false);
