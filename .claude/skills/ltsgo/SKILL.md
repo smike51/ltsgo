@@ -185,7 +185,8 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   Страница Гончарова — профиль `goncharov` (портрет — его кадр из группового снимка Левицкого 1856, PD, копия `data/people/img/goncharov.jpg`).
 
 ## Как проверить и выложить
-Рецепт построения карты по книге — global skill `book-route-map` (источники -> точки -> участки суши/моря/реки -> люди -> города эпохи);
+Новая книга целиком (все слои и как они сшиты: текст и § -> путь -> люди -> места -> титульная и беседы -> документы -> дневники
+-> старые карты -> словарь -> события -> газеты -> выкладка) — global skill `book-route-map` (`~/.claude/skills/book-route-map`), идти по нему по порядку;
 устройство базы и сайта — `kb-site-builder`. Не копировать их сюда, ссылаться.
 1. Пересборка данных карты: `python -P -X utf8 tools/build_proto_data.py` (`-P`, не `-I`: searoute в user site).
    Геоданные Natural Earth сами качаются в `kb/staging/_shared/geo/` (gitignore).
