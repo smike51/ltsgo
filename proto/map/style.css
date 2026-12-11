@@ -382,3 +382,52 @@ a.home{color:var(--ink);font-weight:600}
 #s-avv .avv .gon{display:block;font-size:.8rem;color:#555;margin-top:3px}
 #s-avv details summary{cursor:pointer;font-size:.85rem;margin:4px 0 8px}
 #s-avv .src{display:block;font-size:.75rem;color:#777;margin-top:6px}
+
+/* event cards */
+.pg.event .links{font-size:.82rem;color:#555;margin:-4px 0 12px}
+.pg.event .tbl{overflow-x:auto}
+.pg.event table{border-collapse:collapse;font-size:.85rem;margin:6px 0 14px;min-width:520px}
+.pg.event th,.pg.event td{border:1px solid #ddd3c0;padding:5px 7px;vertical-align:top;text-align:left}
+.pg.event tr:first-child th{background:#f3ecdf}
+.pg.event ol.tl{padding-left:1.2em}
+.pg.event ol.tl li{margin:0 0 6px}
+.pg.event blockquote span{display:block;font-size:.8rem;color:#555;font-style:normal;margin-top:3px}
+.scenes button.ev{border-left:3px solid #b5462f}
+#ev-bar{position:fixed;left:50%;top:12px;transform:translateX(-50%);z-index:30;background:#fffdf8;border:1px solid #b5462f;
+  border-radius:6px;padding:6px 10px;display:flex;gap:10px;align-items:center;font-size:.85rem;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+#ev-bar button{font:inherit;cursor:pointer;background:none;border:1px solid #ccc;border-radius:4px;padding:2px 8px}
+#ev-bar .leg{border-bottom:3px dashed;padding:0 2px}
+
+/* the place card and the event cards on top of the stop panel */
+.topcards{margin:8px 0 12px}
+.placecard{display:block;width:100%;text-align:left;cursor:pointer;background:#fbf5e8;border:1px solid #c9a96a;border-left:5px solid #8a6d3b;
+  border-radius:6px;padding:9px 12px;font:inherit;color:inherit;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.placecard:hover{background:#f6ecd6}
+.placecard .eyebrow{display:block;margin:0 0 2px}
+.placecard b{display:block;font-size:1.05rem}
+.placecard small{display:block;color:#555;margin:2px 0 4px}
+.placecard .go{font-size:.85rem;color:#8a3b1d;font-weight:600}
+.evtop{margin-top:8px}
+.evtop:empty{display:none}
+.placecard{display:flex;gap:10px;align-items:flex-start}
+.placecard .ph{width:84px;height:64px;object-fit:cover;border-radius:4px;flex:none;border:1px solid #d8c8a6}
+.placecard .tx{flex:1;min-width:0}
+.pg.place h3.warnh{color:#8a2d1d}
+.pg.place h3.part{border-top:1px solid #ddd3c0;padding-top:10px;margin-top:18px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#777}
+
+/* stop marks under the route slider, with a tooltip */
+.scrub .trk{position:relative;flex:1;min-width:0;display:flex;align-items:center}
+.scrub .trk input{flex:1;position:relative;z-index:1}
+#ticks{position:absolute;left:0;right:0;top:50%;height:0;z-index:2;pointer-events:none}
+#ticks .tick{position:absolute;top:5px;width:2px;height:6px;margin-left:-1px;background:#8a7a5a;pointer-events:auto;cursor:pointer}
+#ticks .tick.big{top:4px;width:6px;height:10px;margin-left:-3px;border-radius:2px;background:#6b4f1d}
+#ticks .tick:hover{background:var(--gold,#b8860b);transform:scaleY(1.4)}
+#tick-tip{position:absolute;bottom:26px;transform:translateX(-50%);background:#fffdf8;border:1px solid #c9a96a;border-radius:5px;
+  padding:4px 8px;white-space:nowrap;font-size:.8rem;box-shadow:0 2px 6px rgba(0,0,0,.18);z-index:5;pointer-events:none}
+#tick-tip b{display:block;font-weight:600}
+#tick-tip small{color:#666}
+@media (max-width:760px){.scrub .trk{order:-1;flex-basis:100%}}
+.pg.event .nohero h1{font-size:1.9rem;line-height:1.15}
+.pg.event .nohero dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px}
+#ev-bar{flex-wrap:wrap;max-width:min(92vw,760px)}
+#ev-bar>b,#ev-bar .leg,#ev-bar button{white-space:nowrap}

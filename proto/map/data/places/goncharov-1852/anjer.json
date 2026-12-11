@@ -134,9 +134,103 @@
    "source_url": "https://en.wikipedia.org/wiki/Anyer",
    "source_title": "Anyer — Википедия (en)",
    "quote": "is a coastal town in Banten, formerly West Java, Indonesia, 82 miles (100 km) west of Jakarta and 15 kilometers (9 mi) south of Merak."
+  },
+  {
+   "n": 101,
+   "text_ru": "В XIX веке город был значительным портом, но его уничтожило 30-метровое цунами, вызванное извержением Кракатау в 1883 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Anyar,_Serang",
+   "source_title": "Anyar, Serang — Википедия (en)",
+   "quote": "The town was a considerable port in the 19th century but was destroyed by a 100-foot-high tsunami which was caused by the 1883 eruption of Krakatoa."
+  },
+  {
+   "n": 102,
+   "text_ru": "Аньер лежит в 100 км к западу от Джакарты и в 15 км к югу от Мерака.",
+   "source_url": "https://en.wikipedia.org/wiki/Anyer",
+   "source_title": "Anyer — Википедия (en)",
+   "quote": "is a coastal town in Banten, formerly West Java, Indonesia, 82 miles (100 km) west of Jakarta and 15 kilometers (9 mi) south of Merak."
+  },
+  {
+   "n": 103,
+   "text_ru": "Отсюда начиналась Большая почтовая дорога, построенная голландцами в XIX веке, — около 1000 км до восточной оконечности Явы.",
+   "source_url": "https://en.wikipedia.org/wiki/Anyar,_Serang",
+   "source_title": "Anyar, Serang — Википедия (en)",
+   "quote": "It was also the starting point of the Great Post Road, built by the Dutch in the nineteenth century, which ran around 1,000 kilometers (620 mi) to the eastern tip of Java."
+  },
+  {
+   "n": 104,
+   "text_ru": "Дорогу строили в 1808–1811 годах при Даендельсе на принудительных работах, стоивших тысяч жизней.",
+   "source_url": "https://en.wikipedia.org/wiki/Great_Post_Road",
+   "source_title": "Great Post Road — Википедия (en)",
+   "quote": "It was built during the administration of Herman Willem Daendels (1808–1811), governor-general of the Dutch East Indies, using unpaid forced labour that cost thousands of lives."
+  },
+  {
+   "n": 105,
+   "text_ru": "Альбертус Якобус Дюймар ван Твист был генерал-губернатором Нидерландской Ост-Индии в 1851–1856 годах.",
+   "source_url": "https://en.wikipedia.org/wiki/Albertus_Jacobus_Duymaer_van_Twist",
+   "source_title": "Albertus Jacobus Duymaer van Twist — Википедия (en)",
+   "quote": "was the Governor-General of the Dutch East Indies from 1851 to 1856."
+  },
+  {
+   "n": 106,
+   "text_ru": "На рейде у Анжера фрегат окружили малайцы и индийцы в лодках.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 6.37",
+   "quote": "Между тем нас окружило множество малайцев и индийцев."
+  },
+  {
+   "n": 107,
+   "text_ru": "К фрегату у Анжера съехалось множество малайцев и индийцев на лодках: они кричали, предлагая обезьян, кораллы, раковины, ананасы, бананы, черепах, попугаев.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 6.37",
+   "quote": "Все они кричали, показывая один -- обезьяну, другой -- корзинку с кораллами и раковинами"
+  },
+  {
+   "n": 108,
+   "text_ru": "В деревне у Анжера Гончаров впервые увидел китайцев — детей с полуобритой головой и старух с огромным пучком волос.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 6.65",
+   "quote": "видели в первый раз китайцев"
+  },
+  {
+   "n": 109,
+   "text_ru": "Маяк Чиконенг построен голландскими властями через два года после извержения как памятник погибшим.",
+   "source_url": "https://en.wikipedia.org/wiki/Anyer",
+   "source_title": "Anyer — Википедия (en)",
+   "quote": "The present settlement still houses the Cikoneng Lighthouse built by the Dutch government two years later as a memorial for the townspeople killed by the eruption."
   }
  ],
  "wiki_url": "https://ru.wikipedia.org/wiki/Аньер_(Индонезия)",
  "status": "proposal",
- "why": "О самом Аньере 1853 года (население, постоялые дворы, цены, торговля) в источниках почти ничего нет — страница в английской Википедии короткая. Высота волны в источнике — 100 футов."
+ "why": "О самом Аньере 1853 года (население, постоялые дворы, цены, торговля) в источниках почти ничего нет — страница в английской Википедии короткая. Высота волны в источнике — 100 футов. | Лицо места: Опасностей в 1853 году (малярия, жара, власти) не найдено; «трое европейцев» — слова самой книги (запись в заметке стопа), в факты не вынесены; «нынешний Аньер отстроен заново» — слова заметки стопа, не отдельный источник.",
+ "famous": {
+  "text": "Аньер (Анжер) в XIX веке был заметным портом на берегу Зондского пролива, в ста километрах к западу от Джакарты. Отсюда начиналась Большая почтовая дорога — около тысячи километров до восточной оконечности Явы; её построили голландцы в 1808–1811 годах при генерал-губернаторе Даендельсе на принудительных работах, стоивших тысяч жизней. В 1853 году Нидерландской Ост-Индией правил Дюймар ван Твист. Того города больше нет: в 1883 году его смыло цунами после извержения Кракатау.",
+  "src": [
+   101,
+   102,
+   103,
+   104,
+   105
+  ]
+ },
+ "interest": {
+  "text": "К «Палладе» на рейде съехалось множество малайцев и индийцев на лодках: они кричали, предлагая обезьян, коралловые корзинки, раковины, ананасы, бананы, черепах и попугаев. В деревне Гончаров впервые увидел китайцев — детей с наполовину обритой головой и старух с огромными пучками волос; европейцев в Анжере было всего трое.",
+  "src": [
+   106,
+   107,
+   108
+  ]
+ },
+ "today": {
+  "text": "Через два года после цунами 1883 года голландские власти построили маяк Чиконенг как памятник погибшим жителям; нынешний Аньер отстроен заново.",
+  "src": [
+   109,
+   101
+  ]
+ },
+ "why_here": {
+  "text": "Фрегат встал на рейде у Анжера по пути через Зондский пролив; Гончаров съехал на берег, увидел деревню и китайцев, а на другое утро фрегат ушёл.",
+  "para": "§ 6.65",
+  "quote": "видели в первый раз китайцев"
+ },
+ "tagline": "Порт на Зондском проливе, откуда шла Большая почтовая дорога Явы"
 }

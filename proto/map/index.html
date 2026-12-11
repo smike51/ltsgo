@@ -6,7 +6,7 @@
 <title>LTSGO · карта путешествия (прототип)</title>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=46">
+<link rel="stylesheet" href="style.css?v=52">
 </head>
 <body>
 <div id="map" aria-label="Карта путешествия"></div>
@@ -30,8 +30,8 @@
       <span class="chip" id="s-status">—</span>
       <span id="s-tr">—</span>
     </div>
+    <div class="topcards" id="s-top"><button type="button" class="placecard" id="s-place" hidden></button><div class="scenes evtop" id="s-ev"></div></div>
     <figure class="heroimg" id="s-hero" hidden></figure>
-    <button type="button" class="ghost alldocs placebtn" id="s-place" hidden>Всё о месте</button>
     <div class="letter" id="s-letter"></div>
     <div class="cols">
       <div class="col">
@@ -74,7 +74,7 @@
   <button id="prev" type="button" aria-label="Предыдущая остановка">←</button>
   <button id="next" type="button" aria-label="Следующая остановка">→</button>
   <select id="speed" aria-label="Скорость"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
-  <input id="pos" type="range" min="0" max="100" value="0" aria-label="Положение на маршруте">
+  <div class="trk"><input id="pos" type="range" min="0" max="100" value="0" aria-label="Положение на маршруте"><div id="ticks" aria-hidden="true"></div><div id="tick-tip" hidden></div></div>
   <span class="mono" id="pos-lbl">—</span>
   <button id="list-btn" type="button" aria-expanded="false" aria-controls="list" title="Список остановок (L)">☰ Остановки</button>
   <button id="fit" type="button" title="Показать весь маршрут (F)">Весь путь</button>
@@ -99,6 +99,6 @@
 </div>
 
 <script src="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.js"></script>
-<script src="app.js?v=52"></script>
+<script src="app.js?v=60"></script>
 </body>
 </html>

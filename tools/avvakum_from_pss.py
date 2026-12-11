@@ -97,7 +97,7 @@ def main():
                 if hit:
                     # several hits: the one nearest after the previous note (notes go in the order of the book)
                     hit.sort(key=lambda h: (last is not None and h < last, h))
-                    n['para'] = f'{hit[0][0]}.{hit[0][1]}'
+                    n['para'] = f'{hit[0][0]}.{hit[0][1] + 1}'
                     last = hit[0]
                     break
             if n['para']:

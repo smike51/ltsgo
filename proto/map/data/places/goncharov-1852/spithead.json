@@ -142,9 +142,111 @@
    "source_url": "https://en.wikipedia.org/wiki/Fleet_review",
    "source_title": "Fleet review — Википедия (en)",
    "quote": "17 occurred during her reign, the most for any monarch."
+  },
+  {
+   "n": 101,
+   "text_ru": "Спитхед — восточная часть пролива Солент и рейд для судов у мыса Гилкикер в Гэмпшире.",
+   "source_url": "https://en.wikipedia.org/wiki/Spithead",
+   "source_title": "Spithead — Википедия (en)",
+   "quote": "Spithead is an eastern area of the Solent and a roadstead for vessels off Gilkicker Point in Hampshire, England."
+  },
+  {
+   "n": 102,
+   "text_ru": "Спитхед и фарватер к северу от него — главный подход для судов к Портсмутской гавани.",
+   "source_url": "https://en.wikipedia.org/wiki/Spithead",
+   "source_title": "Spithead — Википедия (en)",
+   "quote": "Spithead and the channel to the north is the main approach for shipping to Portsmouth Harbour and onwards to Southampton."
+  },
+  {
+   "n": 103,
+   "text_ru": "Спитхед защищён от всех ветров, кроме юго-восточного; с юго-запада его закрывает остров Уайт.",
+   "source_url": "https://en.wikipedia.org/wiki/Spithead",
+   "source_title": "Spithead — Википедия (en)",
+   "quote": "It is protected from all winds except those from the southeast, with the Isle of Wight lying to the south-west."
+  },
+  {
+   "n": 104,
+   "text_ru": "Смотр флота — британская традиция: монарх обычно проводит его на Спитхеде.",
+   "source_url": "https://en.wikipedia.org/wiki/Spithead",
+   "source_title": "Spithead — Википедия (en)",
+   "quote": "The Fleet Review is a British tradition that usually takes place at Spithead, where the monarch reviews the massed Royal Navy."
+  },
+  {
+   "n": 105,
+   "text_ru": "Первый смотр Виктории — «большой морской смотр» марта 1842 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Fleet_review",
+   "source_title": "Fleet review — Википедия (en)",
+   "quote": "March 1842 – Her first, held by herself and Prince Albert as a \"Grand Naval Review.\""
+  },
+  {
+   "n": 106,
+   "text_ru": "За время царствования Виктории прошло 17 смотров — больше, чем у любого монарха.",
+   "source_url": "https://en.wikipedia.org/wiki/Fleet_review",
+   "source_title": "Fleet review — Википедия (en)",
+   "quote": "17 occurred during her reign, the most for any monarch."
+  },
+  {
+   "n": 107,
+   "text_ru": "К Портсмуту рассчитывали прийти 20–21 октября, но противный ветер десять дней не пускал «Палладу» в Ла-Манш.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 2.46",
+   "quote": "Задул постоянный противный ветер и десять дней не пускал войти в Английский канал"
+  },
+  {
+   "n": 108,
+   "text_ru": "Морские форты Солента начали строить только в 1865 году и закончили к 1880-му.",
+   "source_url": "https://en.wikipedia.org/wiki/Spithead",
+   "source_title": "Spithead — Википедия (en)",
+   "quote": "The forts were begun in 1865 under Lord Palmerston and completed by 1880."
+  },
+  {
+   "n": 109,
+   "text_ru": "Гончаров с Спитхедского рейда: берег в трёх верстах, низкая портсмутская стена, песчаная мель, позади зелёный Уайт и сотня кораблей на рейде.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 2.94",
+   "quote": "сзади нас зеленеет Вайт"
+  },
+  {
+   "n": 110,
+   "text_ru": "11 августа 1853 года — полный смотр, впервые с винтовыми линейными кораблями; 15 июля — мобилизация для Крымской войны.",
+   "source_url": "https://en.wikipedia.org/wiki/Fleet_review",
+   "source_title": "Fleet review — Википедия (en)",
+   "quote": "11 August 1853 – Two reviews that year, firstly on 15 July 1853, the fleet mobilisation for the Crimean War, and a full Review on 11 August including for the first time steam screw ships of the line."
   }
  ],
  "wiki_url": "https://ru.wikipedia.org/wiki/Спитхед",
  "status": "proposal",
- "why": "Источников именно о Спитхеде 1852 года мало: нет данных о числе кораблей, ценах и порядках захода иностранных судов. Раздела «Путешественнику» нет."
+ "why": "Источников именно о Спитхеде 1852 года мало: нет данных о числе кораблей, ценах и порядках захода иностранных судов. Раздела «Путешественнику» нет. | Лицо места: Дата прихода в книге не указана (30 октября — по ру-вики, другие источники называют ноябрь); «сегодня» не набрано (форты построены позже 1852 года).",
+ "famous": {
+  "text": "Спитхед — восточная часть пролива Солент, якорная стоянка у мыса Гилкикер, главный подход к Портсмутской гавани. Рейд защищён от всех ветров, кроме юго-восточного, а с юго-запада его прикрывает остров Уайт. Монархи традиционно проводят здесь смотры флота: Виктория за своё царствование провела 17 смотров, первый — в марте 1842 года.",
+  "src": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106
+  ]
+ },
+ "danger": {
+  "text": "Подход к Спитхеду стоил «Палладе» нервов: противный ветер десять дней не пускал её в Ла-Манш, хотя до Портсмута оставалось триста миль, и пришлось беречь свежие припасы. Сам рейд безопасен для якорной стоянки, кроме юго-восточного ветра. Укреплений в Соленте в 1852 году ещё не было: форты начали строить в 1865-м.",
+  "src": [
+   107,
+   103,
+   108
+  ]
+ },
+ "interest": {
+  "text": "С якорной стоянки Гончаров видел берег в трёх верстах, низкую портсмутскую стену, песчаную мель, зелёный остров Уайт позади и сотню кораблей, разбросанных по неизмеримому рейду. Через год здесь прошли два смотра флота, а в 1853-м — впервые с винтовыми линейными кораблями.",
+  "src": [
+   109,
+   110
+  ]
+ },
+ "why_here": {
+  "text": "После десяти дней борьбы с ветром «Паллада» вошла в канал и ночью бросила якорь на Спитхедском рейде, перед Портсмутом.",
+  "para": "§ 2.54",
+  "quote": "Ночью мы бросили якорь на Спитгедском рейде, между островом Байтом и крепостными стенами Портсмута."
+ },
+ "tagline": "Рейд флота у Портсмута, где королевы проводят смотры"
 }

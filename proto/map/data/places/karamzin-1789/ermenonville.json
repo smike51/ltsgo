@@ -165,9 +165,119 @@
    "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
    "source_title": "Ermenonville — Википедия (fr)",
    "quote": "Nombreux sont les vers de Rousseau gravés sur les rochers des alentours."
+  },
+  {
+   "n": 101,
+   "text_ru": "Рене-Луи де Жирарден унаследовал имение в 1763 году и устроил парк на месте болота.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Son gendre René-Louis de Girardin en hérite en 1763. Il aménage le parc, qui n'était qu'un marais"
+  },
+  {
+   "n": 102,
+   "text_ru": "Руссо провёл здесь последние шесть недель жизни и умер в 1778 году.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Il doit son nom au célèbre philosophe Jean-Jacques Rousseau qui y séjourne les six dernières semaines de sa vie et y meurt en 1778."
+  },
+  {
+   "n": 103,
+   "text_ru": "Гробница Руссо по рисунку Юбера Робера стоит на Тополином острове посреди озера.",
+   "source_url": "https://en.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (en)",
+   "quote": "Rousseau's tomb was designed by the painter Hubert Robert, and sits on the Isle of Poplars in its lake."
+  },
+  {
+   "n": 104,
+   "text_ru": "Парк стал местом литературного паломничества; прах Руссо перенесён в Пантеон по декрету 1794 года.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "En 1794, un décret impose le transfert des cendres de Rousseau au Panthéon."
+  },
+  {
+   "n": 105,
+   "text_ru": "По переписи 1793 года в коммуне 477 жителей (первая графа таблицы «Évolution de la population»; переписи известны с 1793 года).",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "L'évolution du nombre d'habitants est connue à travers les recensements de la population effectués dans la commune depuis 1793."
+  },
+  {
+   "n": 106,
+   "text_ru": "Парк создан в 1766–1775 годах как первый английский парк на континенте; Эрменонвиль стал местом литературного паломничества.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Le parc devient alors un lieu de pèlerinage littéraire, faisant oublier l'importance historique du parc en tant que premier parc à l'anglaise sur le continent, créé entre 1766 et 1775 environ par le marquis René de Girardin"
+  },
+  {
+   "n": 107,
+   "text_ru": "Образец — парк Лизоуз Шенстона, часть идей — из «Новой Элоизы» (1761).",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Il s'inspire notamment du parc de Leasowes de l'écrivain William Shenstone, tout en puisant certaines idées de la Nouvelle Héloïse, roman de Rousseau paru en 1761."
+  },
+  {
+   "n": 108,
+   "text_ru": "На скалах вокруг высечено множество стихов Руссо.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "Nombreux sont les vers de Rousseau gravés sur les rochers des alentours."
+  },
+  {
+   "n": 109,
+   "text_ru": "Знатные гости: Мария-Антуанетта, Густав III, Франклин, Робеспьер, Мирабо, Дантон и другие.",
+   "source_url": "https://fr.wikipedia.org/wiki/Ermenonville",
+   "source_title": "Ermenonville — Википедия (fr)",
+   "quote": "La présence de Rousseau à Ermenonville attirera des touristes tels que la reine Marie-Antoinette, le roi de Suède Gustave III, Benjamin Franklin, Robespierre, Mirabeau, Danton, Saint-Just, Camille Desmoulins et enfin Napoléon Bonaparte, alors premier consul."
+  },
+  {
+   "n": 110,
+   "text_ru": "Карамзин: прежде Эрменонвиль был дикой пустыней среди леса, болот и песков, пока богатый человек не обратил его в английский сад.",
+   "source_url": "",
+   "source_title": "Карамзин, «Письма русского путешественника», § 106.2",
+   "quote": "Эрменонвиль был прежде затемняем дремучим лесом, окружен болотами, глубокими и бесплодными песками"
+  },
+  {
+   "n": 111,
+   "text_ru": "По Карамзину, Руссо переехал в Эрменонвиль 20 мая 1778 года и умер 2 июля.",
+   "source_url": "",
+   "source_title": "Карамзин, «Письма русского путешественника», § 106.65",
+   "quote": "Руссо переехал в Эрменонвиль 20 мая 1778, а умер 2 июля"
   }
  ],
  "wiki_url": "https://ru.wikipedia.org/wiki/Эрменонвиль",
  "status": "proposal",
- "why": "Поселения 1790 года как такового в источниках нет: население — только перепись 1793 года; дорога, постоялые дворы и цены в источниках не найдены, поэтому раздела для путешественника нет. Что Карамзин видел именно у могилы, из этих источников не следует."
+ "why": "Поселения 1790 года как такового в источниках нет: население — только перепись 1793 года; дорога, постоялые дворы и цены в источниках не найдены, поэтому раздела для путешественника нет. Что Карамзин видел именно у могилы, из этих источников не следует. | Лицо места: Опасностей и цен для путешественника в 1790 году в найденных источниках нет; «сегодня» опирается только на описание гробницы в Википедии (fr), без проверки по свежим источникам.",
+ "famous": {
+  "text": "Эрменонвиль в 1790 году — деревня в несколько сотен жителей (в 1793-м насчитали 477), знаменитая на всю Европу парком маркиза де Жирардена. Маркиз получил имение в 1763 году и превратил болото в парк: его создавали в 1766–1775 годах, и он считается первым английским парком на континенте; образцом был сад поэта Шенстона, а часть замыслов взята из «Новой Элоизы» Руссо. Здесь Руссо провёл последние шесть недель жизни и умер в 1778 году, его похоронили на Тополином острове посреди озера. Прах перенесли в Пантеон только по декрету 1794 года.",
+  "src": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107
+  ]
+ },
+ "interest": {
+  "text": "Для читателя эпохи парк был местом литературного паломничества: на скалах вокруг высечены стихи Руссо, а среди гостей называют Марию-Антуанетту, шведского короля Густава III, Франклина, позже Мирабо и Дантона. Карамзин описывает, как дикая лесная пустыня стала «прелестным английским садом, живописными ландшафтами», и напоминает, что Руссо жил здесь совсем недолго — с 20 мая по 2 июля 1778 года.",
+  "src": [
+   108,
+   109,
+   110,
+   111
+  ]
+ },
+ "today": {
+  "text": "Гробница Руссо, по рисунку Юбера Робера, стоит на Тополином острове посреди озера парка.",
+  "src": [
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Карамзин приехал из Парижа (около 30 вёрст) поклониться могиле Руссо: по его словам, сюда спешат «добрые странники».",
+  "para": "§ 106.1",
+  "quote": "Туда спешат добрые странники видеть места, освященные невидимым присутствием гения"
+ },
+ "tagline": "Парк-паломничество: здесь умер и был похоронен Руссо"
 }

@@ -135,9 +135,105 @@
    "source_url": "https://en.wikipedia.org/wiki/Windsor,_Berkshire",
    "source_title": "Windsor, Berkshire — Википедия (en)",
    "quote": "The extended building was renamed Upper lodge, but owing to George III's ill health, part of the royal apartments in the castle were refurbished in 1804 for his use."
+  },
+  {
+   "n": 101,
+   "text_ru": "В 1778 году королевские приезды в Виндзор возобновились, но не в замок, который был в упадке.",
+   "source_url": "https://en.wikipedia.org/wiki/Windsor,_Berkshire",
+   "source_title": "Windsor, Berkshire — Википедия (en)",
+   "quote": "In 1778, royal visits to Windsor resumed, although not to the castle as this was in a state of decay."
+  },
+  {
+   "n": 102,
+   "text_ru": "Георг III поселился в Верхней ложе (позже — Королевина ложа) и начал долгое обновление замка и парков.",
+   "source_url": "https://en.wikipedia.org/wiki/Windsor_Castle",
+   "source_title": "Windsor Castle — Википедия (en)",
+   "quote": "Instead, George had to move into the Upper Lodge, later called the Queen's Lodge, and started the long process of renovating the castle and the surrounding parks."
+  },
+  {
+   "n": 103,
+   "text_ru": "Поначалу в замке было очень непринуждённо: местные дети играли во дворах, а королевскую семью часто видели на прогулках.",
+   "source_url": "https://en.wikipedia.org/wiki/Windsor_Castle",
+   "source_title": "Windsor Castle — Википедия (en)",
+   "quote": "Initially the atmosphere at the castle remained very informal, with local children playing games inside the Upper and Lower Wards, and the royal family frequently seen as they walked around the grounds."
+  },
+  {
+   "n": 104,
+   "text_ru": "В 1788 году король впервые заболел во время обеда в Виндзорском замке.",
+   "source_url": "https://en.wikipedia.org/wiki/Windsor_Castle",
+   "source_title": "Windsor Castle — Википедия (en)",
+   "quote": "In 1788 the king first became ill during a dinner at Windsor Castle"
+  },
+  {
+   "n": 105,
+   "text_ru": "Виндзорский замок — самая западная точка англо-французской съёмки 1784–1790 годов.",
+   "source_url": "https://en.wikipedia.org/wiki/Windsor,_Berkshire",
+   "source_title": "Windsor, Berkshire — Википедия (en)",
+   "quote": "Windsor Castle was the westernmost sighting-point for the Anglo-French Survey (1784–1790), which measured the precise distance between the Royal Greenwich Observatory and the Paris Observatory by trigonometry."
+  },
+  {
+   "n": 106,
+   "text_ru": "Появление двора дало толчок строительству: возведены две армейские казармы.",
+   "source_url": "https://en.wikipedia.org/wiki/Windsor,_Berkshire",
+   "source_title": "Windsor, Berkshire — Википедия (en)",
+   "quote": "This started a period of new development in Windsor, with the building of two army barracks."
+  },
+  {
+   "n": 107,
+   "text_ru": "В 1793 году мэр Уильям Томас построил Хэдли-хаус на Шит-стрит.",
+   "source_url": "https://en.wikipedia.org/wiki/Windsor,_Berkshire",
+   "source_title": "Windsor, Berkshire — Википедия (en)",
+   "quote": "A number of fine houses were built in this period, including Hadleigh House on Sheet Street, which was built in 1793 by the then mayor of Windsor, William Thomas."
+  },
+  {
+   "n": 108,
+   "text_ru": "Итон-колледж стоит в полумиле от замка через Темзу.",
+   "source_url": "https://en.wikipedia.org/wiki/Windsor_Castle",
+   "source_title": "Windsor Castle — Википедия (en)",
+   "quote": "Eton College is located about half a mile from the castle, across the River Thames, reflecting the fact that it was a royal foundation of Henry VI."
+  },
+  {
+   "n": 109,
+   "text_ru": "Карамзин о Виндзорском парке: леса, лужайки, аллеи, зеркальные каналы — всё есть.",
+   "source_url": "",
+   "source_title": "Карамзин, «Письма русского путешественника», § 121.6",
+   "quote": "Мрачные леса, прекрасные лесочки, поля, луга, бесконечные аллеи, зеркальные каналы, реки и речки -- все есть в Виндзорском парке"
+  },
+  {
+   "n": 110,
+   "text_ru": "О Виндзорском дворце Карамзин пишет, что он стоит на высоком месте, подъём почти незаметен, а вид прекрасен.",
+   "source_url": "",
+   "source_title": "Карамзин, «Письма русского путешественника», § 121.60",
+   "quote": "Он стоит на высоком месте; всход нечувствителен, а вид прекрасен"
   }
  ],
  "wiki_url": "https://ru.wikipedia.org/wiki/Виндзор",
  "status": "proposal",
- "why": "Населения Виндзора 1790 года в источниках нет; о гостиницах, дороге из Лондона и ценах данных нет. Карамзин в тексте Виндзор описывает кратко."
+ "why": "Населения Виндзора 1790 года в источниках нет; о гостиницах, дороге из Лондона и ценах данных нет. Карамзин в тексте Виндзор описывает кратко. | Лицо места: Опасностей для путешественника не найдено; «сегодня» не набрано; про скачки в справочниках ничего нет — только из Карамзина.",
+ "famous": {
+  "text": "Виндзор — королевская резиденция на Темзе: с 1778 года Георг III снова жил здесь, но не в обветшавшем замке, а в расширенном им домике королевы Анны — Верхней (позже Королевиной) ложе, откуда начал долгое обновление замка и парков. Поначалу всё было непринуждённо: местные дети играли во дворах замка, а королевскую семью часто видели на прогулках. В 1788 году король впервые заболел за обедом в замке. Замок был и самой западной точкой англо-французской съёмки 1784–1790 годов.",
+  "src": [
+   101,
+   102,
+   103,
+   104,
+   105
+  ]
+ },
+ "interest": {
+  "text": "Для горожан двор был источником строек: в городе появились две армейские казармы, а в 1793 году мэр Уильям Томас построил Хэдли-хаус. Карамзин ходил по Виндзорскому парку — «мрачные леса, прекрасные лесочки, поля, луга, бесконечные аллеи, зеркальные каналы» — и осмотрел дворец на высоком месте с прекрасным видом; недалеко стоит Итонский колледж, в полумиле от замка через Темзу.",
+  "src": [
+   106,
+   107,
+   108,
+   109,
+   110
+  ]
+ },
+ "why_here": {
+  "text": "Земляки Карамзина непременно хотели посмотреть знаменитые скачки близ Виндзора; компания поехала в карете, опоздала на скачки, а затем осмотрела парк и дворец.",
+  "para": "§ 121.1",
+  "quote": "Земляки мои непременно хотели видеть славную скачку близ Виндзора"
+ },
+ "tagline": "Королевский замок на Темзе и парк, куда ездили на скачки"
 }

@@ -252,6 +252,8 @@ async function openJourney(key, stopIdx = 0, title = false) {  // title: open th
   st.about = null; $('b-about').hidden = true; st.places = new Set();
   fetch(`data/places/${j.journey || key}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : []).catch(() => [])
     .then(ks => { if (st.j === j) { st.places = new Set(ks); if (st.cur >= 0) renderStop(st.cur); } });
+  st.placeTags = {}; fetch(`data/places/${j.journey || key}.tags.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+    .then(t => { if (st.j === j) { st.placeTags = t; if (st.cur >= 0) renderStop(st.cur); } });
   fetch(`data/about/${j.journey || key}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null)
     .then(a => { if (a && st.j === j) { st.about = a; $('b-about').hidden = false; if (st.cur >= 0) renderStop(st.cur); if (title) showAbout(); } });
   $('b-borders').textContent = `карта ${j.borders.replace('world_', '')} г.` + (j.borders === 'world_1815' ? ' (ближайшая к 1852)' : '');
@@ -278,7 +280,7 @@ async function openJourney(key, stopIdx = 0, title = false) {  // title: open th
     feats.push({type: 'Feature', properties: {idx: i, tr: b.transport}, geometry: {type: 'LineString', coordinates: coords.slice(m0)}});
   }
   map.getSource('route').setData({type: 'FeatureCollection', features: feats});
-  $('pos').max = (j.stops.length - 1) * 100;
+  $('pos').max = (j.stops.length - 1) * 100; drawTicks(j);
   loadBorders(j.borders);
 
   fitAll();
@@ -554,9 +556,17 @@ function renderStop(i) {
     fig.append(a, cap); md.append(fig);
   });
 
-  const pb = $('s-place'); pb.hidden = false;
-  pb.textContent = st.places?.has(s.key) ? `${s.name_then || s.name} в ${s.city?.year || (s.arrived || '').slice(0, 4) || 'те'} году: всё о месте →` : 'Всё о месте: факты, изображения, люди →';
+  const pb = $('s-place'); pb.hidden = false; pb.replaceChildren();  // the place card comes first: the page of the place in that year
+  const yr = s.city?.year || (s.arrived || '').slice(0, 4);
+  const ph = s.media.find(m => m.era !== 'now') || s.media[0], txt = el('div', {class: 'tx'});
+  txt.append(el('span', {class: 'eyebrow'}, 'Место'), el('b', {}, `${s.name_then || s.name}${yr ? ` в ${yr} году` : ''}`),
+    el('small', {}, st.placeTags?.[s.key] || s.city?.kind_then || s.city?.summary_ru?.split('. ')[0] || 'факты, изображения, люди'),
+    el('span', {class: 'go'}, 'Чем знаменито, чем опасно, что смотреть →'));
+  if (ph) { const g = el('img', {class: 'ph', src: ph.src, alt: '', loading: 'lazy'}); g.onerror = () => g.remove(); pb.append(g); }
+  pb.append(txt);
   pb.onclick = () => showPlace(i);
+  const ev = $('s-ev'); ev.replaceChildren();  // the great events this stop belongs to, right under the place
+  evList().filter(e => e.stops.includes(i)).forEach(e => ev.append(evButton(e, `${e.period || ''} · событие эпохи →`)));
   const ct = $('s-city'), c = s.city; ct.replaceChildren(); ct.hidden = !c;
   if (c) {  // the place in the year of the journey (agents' proposals, every fact with a source and a quote)
     const eh = el('span', {class: 'eyebrow'}, `Место в ${c.year} году `);
@@ -668,6 +678,8 @@ function personExtras(box, key, p) {  // what else we hold on this person: every
       box.append(ul);
     }
   }
+  const evs = evList().filter(e => e.people.some(same));
+  if (evs.length) { box.append(el('h3', {}, 'События эпохи')); const l = el('div', {class: 'scenes docs'}); evs.forEach(e => l.append(evButton(e))); box.append(l); }
   const ms = [];
   st.j.stops.forEach((s, i) => s.people.filter(y => same(y.key) && y.quote).forEach(y => ms.push({i, stop: s.name, text: y.quote, para: y.para, surface: y.surface})));
   const seen = new Set(ms.map(m => m.para));
@@ -757,6 +769,11 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
         <p class="sub">${esc([s.name_then && s.name_then !== s.name ? `сегодня ${s.name}` : '', s.date_in_text ? `в книге: ${s.date_in_text}` : ''].filter(Boolean).join(' · '))}</p>
         ${p?.lead || c?.summary_ru ? `<p class="lead">${esc(p?.lead || c.summary_ru)}</p>` : ''}
         ${nums.length ? `<dl>${nums.map(([v, k, raw]) => `<dt>${esc(k)}</dt><dd>${raw ? v : esc(v)}</dd>`).join('')}</dl>` : ''}</div></div>
+    ${p?.why_here ? `<h3>Зачем путешественник здесь</h3>${paras(p.why_here.text).join('')}${p.why_here.quote ? `<blockquote>«${esc(dash(p.why_here.quote).replace(/^«|»$/g, ''))}»<cite>${esc(p.why_here.para || '')}</cite></blockquote>` : ''}` : ''}
+    ${p?.famous ? `<h3>Чем знаменито</h3>${withRefs(p.famous.text, p.famous.src)}` : ''}
+    ${p?.danger ? `<h3 class="warnh">Чем было опасно</h3>${withRefs(p.danger.text, p.danger.src)}` : ''}
+    ${p?.interest ? `<h3>Что было интересно путешественнику</h3>${withRefs(p.interest.text, p.interest.src)}` : ''}
+    ${(p?.sections || []).length && (p.famous || p.why_here) ? '<h3 class="part">История места</h3>' : ''}
     ${(p?.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}`).join('')}
     ${!p && c ? `<p class="sub">Подробная страница этого места ещё собирается; ниже — короткая карточка и всё, что у нас есть.</p>` : ''}
     ${(p?.timeline || []).length ? `<h3>Годы вокруг визита</h3><ul class="tl">${p.timeline.map(x => `<li><b>${esc(x.date)}</b> ${esc(x.text)}${refs(x.src)}</li>`).join('')}</ul>` : ''}
@@ -764,11 +781,12 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
     ${(s.quotes || []).length ? `<h3>Что написал путешественник</h3>${s.quotes.slice(0, 6).map(q => `<blockquote>«${esc(dash(q))}»</blockquote>`).join('')}` : ''}
     ${talks.length ? `<h3>Разговор здесь</h3><div class="scenes docs talks">${talks.map(([t, k]) => `<button type="button" data-talk="${k}"><b>${esc(t.title || t.name)}</b><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
     ${ppl.length ? `<h3>Кто здесь</h3><div class="people crew">${ppl.map(x => { const pr = st.people?.[x.key]; return `<button type="button" class="${pr ? 'has' : ''}" data-key="${esc(x.key)}">${pr?.portrait ? `<img class="ph" src="${esc(commonsImg(pr.portrait, 120))}" alt="" loading="lazy">` : `<span class="ph">${esc((x.name || '?').split(' ').pop()[0] || '?')}</span>`}<b>${esc(x.name)}</b></button>`; }).join('')}</div>` : ''}
-    ${(s.now || []).length ? `<h3>Сегодня</h3>${s.now.map(f => `<p>${esc(f.value)} <a href="${esc(f.source_url)}" target="_blank" rel="noopener">${esc(f.source_title || 'источник')}</a></p>`).join('')}` : ''}
+    ${p?.today ? `<h3>Сегодня</h3>${withRefs(p.today.text, p.today.src)}` : ''}
+    ${(s.now || []).length ? `${p?.today ? '' : '<h3>Сегодня</h3>'}${s.now.map(f => `<p>${esc(f.value)} <a href="${esc(f.source_url)}" target="_blank" rel="noopener">${esc(f.source_title || 'источник')}</a></p>`).join('')}` : ''}
     <p>${[p?.wiki_url || c?.wiki_url].filter(Boolean).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">Статья в Википедии</a>`).join('')}</p>
     <p class="sub">Собрано по открытым источникам, у каждого факта — источник и цитата; редактор ещё не утвердил.</p>
     <details><summary>Источники (${facts.length})</summary><ol class="srcs">${facts.map(f =>
-      `<li id="src-${+f.n}" value="${+f.n}">${esc(f.text_ru)} <a href="${esc(f.source_url)}" target="_blank" rel="noopener" title="${esc(f.quote || '')}">${esc(f.source_title || 'источник')}</a></li>`).join('')}</ol></details>`;
+      `<li id="src-${+f.n}" value="${+f.n}">${esc(f.text_ru)} ${f.source_url ? `<a href="${esc(f.source_url)}" target="_blank" rel="noopener" title="${esc(f.quote || '')}">${esc(f.source_title || 'источник')}</a>` : `<cite title="${esc(f.quote || '')}">${esc(f.source_title || 'текст книги')}</cite>`}</li>`).join('')}</ol></details>`;
   box.querySelectorAll('.gal figure').forEach(f => { f.onclick = () => showImage(i, +f.dataset.k); });
   box.querySelector('.hero img')?.addEventListener('click', () => showImage(i, hk < 0 ? 0 : hk));
   box.querySelectorAll('button[data-talk]').forEach(b => { b.onclick = () => showTalk(+b.dataset.talk, () => showPlace(i)); });
@@ -888,6 +906,89 @@ function showScene(x) {
   openStage('Карта стоянки · ' + x.title, el('iframe', {src: x.src, title: x.title, loading: 'lazy'}));
 }
 
+/* ---------- event cards: cross-cutting articles on the great events around the journey ---------- */
+const evList = () => st.events?.[st.j?.journey || st.key]?.events || [];
+function evButton(e, sub) {
+  const b = el('button', {type: 'button', class: 'ev'});
+  b.append(el('b', {}, e.title), el('small', {}, sub || [e.period, 'событие эпохи'].filter(Boolean).join(' · ')));
+  b.onclick = () => showEvCard(e.id); return b;
+}
+async function showEvCard(id) {
+  const box = el('div', {class: 'pg event'});
+  box.innerHTML = '<p class="sub">Загрузка…</p>'; openStage('Событие', box); st.stageStop = null;
+  const e = await fetch(`data/events/${id}.json`, {cache: 'no-cache'}).then(r => r.json()).catch(() => null);
+  if (!e || $('stage').hidden) return;
+  const sn = k => e.stop_names?.[k] || st.j.stops[k]?.name || '';
+  const stopA = k => `<a href="#" data-stop="${+k}">${esc(sn(k))}</a>`;
+  const pers = k => { const pr = st.people?.[k]; return pr ? `<a href="#" data-person="${esc(k)}">${esc(pr.name)}</a>` : ''; };
+  const docA = d => { const c = docCard(d); return c ? `<a href="#" data-doc="${esc(d)}">${esc(c.short)}</a>` : ''; };
+  const links = x => { const a = [
+      (x.stops || []).length ? 'Места: ' + x.stops.map(stopA).join(', ') : '',
+      (x.people || []).map(pers).filter(Boolean).join(', ').replace(/^(.+)$/, 'Люди: $1'),
+      (x.docs || []).map(docA).filter(Boolean).join(', ').replace(/^(.+)$/, 'Документы: $1'),
+      (x.book_paras || []).length ? 'В книге: ' + x.book_paras.map(esc).join(', ') : ''].filter(Boolean);
+    return a.length ? `<p class="links">${a.join(' · ')}</p>` : ''; };
+  const im = e.image, cmp = e.compare;
+  box.innerHTML = `<div class="${im?.url ? 'hero' : 'nohero'}">
+    ${im?.url ? `<figure><img src="${esc(commonsImg(im.url, 640))}" alt="${esc(im.title || '')}">
+      <figcaption>${esc([im.title, im.author, im.license].filter(Boolean).join(' · '))} · <a href="${esc(im.url)}" target="_blank" rel="noopener">источник</a></figcaption></figure>` : ''}
+    <div><h1>${esc(e.title)}</h1><p class="sub">${esc(e.period || '')}</p><p class="lead">${esc(e.lead || '')}</p>
+      <dl>${(e.facts || []).map(([t, v]) => `<dt>${esc(t)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+      ${(e.route || []).length ? '<p><button type="button" class="ghost" data-route>Показать путь на карте →</button></p>' : ''}</div></div>
+    ${(e.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}${links(x)}`).join('')}
+    ${cmp?.rows?.length ? `<h3>Сравнение</h3><div class="tbl"><table><tr><th></th>${cmp.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr>
+      ${cmp.rows.map(r => `<tr><th>${esc(r[0])}</th>${r.slice(1).map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>` : ''}
+    ${(e.timeline || []).length ? `<h3>Хронология</h3><ol class="tl">${e.timeline.map(t => `<li><b>${esc(t.date_text || t.date || '')}</b> ${esc(t.text)}${refs(t.src)}${t.stop != null ? ` · ${stopA(t.stop)}` : ''}</li>`).join('')}</ol>` : ''}
+    ${(e.book_quotes || []).length ? `<h3>В книге</h3>${e.book_quotes.map(q => `<blockquote>«${esc(dash(q.text).replace(/^«|»$/g, ''))}»<cite>${esc(q.para || '')}</cite>${q.why ? `<span>${esc(q.why)}</span>` : ''}</blockquote>`).join('')}` : ''}
+    ${(e.route || []).length ? `<h3>Путь</h3><ol class="tl">${e.route.map(r => `<li><b>${esc(r.name)}</b>${r.date_text ? ` — ${esc(r.date_text)}` : ''}${r.note ? `. ${esc(r.note)}` : ''}</li>`).join('')}</ol>` : ''}
+    ${(e.related || []).filter(r => evList().some(x => x.id === r)).length ? '<h3>Связанные события</h3><div class="scenes docs rel"></div>' : ''}
+    ${e.status === 'proposal' ? '<p class="sub">Карточка — предложение редактору, человеком ещё не проверена.</p>' : ''}
+    <details><summary>Источники (${(e.sources || []).length})</summary><ol class="srcs">${(e.sources || []).map(s =>
+      `<li id="src-${+s.n}" value="${+s.n}">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)} <cite>${esc(s.lang || '')}</cite></li>`).join('')}</ol></details>`;
+  const rel = box.querySelector('.rel');
+  if (rel) (e.related || []).forEach(r => { const x = evList().find(y => y.id === r); if (x) rel.append(evButton(x)); });
+  box.querySelectorAll('a[data-stop]').forEach(x => { x.onclick = ev => { ev.preventDefault(); closeStage(); stopPlay(); setT(+x.dataset.stop, false); }; });
+  box.querySelectorAll('a[data-person]').forEach(x => { x.onclick = ev => { ev.preventDefault(); const pr = st.people[x.dataset.person]; showPerson({key: pr.key, name: pr.name}); }; });
+  box.querySelectorAll('a[data-doc]').forEach(x => { x.onclick = ev => { ev.preventDefault(); showDoc(x.dataset.doc); }; });
+  const rb = box.querySelector('[data-route]'); if (rb) rb.onclick = () => showEventRoute(e);
+}
+function showEventRoute(e) {  // another ship's path over the map: dashed line, points with names; a button takes it away
+  closeStage(); stopPlay(); hideEventRoute();
+  const rs = e.route.filter(r => isFinite(+r.lat) && isFinite(+r.lon)), legs = [...new Set(rs.map(r => r.leg || ''))];
+  const pts = [], lines = [];
+  legs.forEach(lg => {  // one line per leg (the ship, then each party of the crew going home)
+    const c = rs.filter(r => (r.leg || '') === lg).map(r => [+r.lon, +r.lat]);
+    for (let k = 1; k < c.length; k++) {  // keep the line continuous across the 180° meridian
+      while (c[k][0] - c[k - 1][0] > 180) c[k][0] -= 360;
+      while (c[k][0] - c[k - 1][0] < -180) c[k][0] += 360;
+    }
+    lines.push({type: 'Feature', geometry: {type: 'LineString', coordinates: c}, properties: {leg: lg, n: legs.indexOf(lg)}});
+    rs.filter(r => (r.leg || '') === lg).forEach((r, k) => pts.push({type: 'Feature', geometry: {type: 'Point', coordinates: c[k]}, properties: {name: r.name, n: legs.indexOf(lg)}}));
+  });
+  const COL = ['#b5462f', '#2f6db5', '#3b8a3b', '#8a3b8a', '#a07a1d'];
+  map.addSource('ev-route', {type: 'geojson', data: {type: 'FeatureCollection', features: [...lines, ...pts]}});
+  map.addLayer({id: 'ev-line', type: 'line', source: 'ev-route', filter: ['==', '$type', 'LineString'],
+    paint: {'line-color': ['match', ['get', 'n'], 0, COL[0], 1, COL[1], 2, COL[2], 3, COL[3], COL[4]], 'line-width': 3, 'line-dasharray': [2, 1.5]}});
+  map.addLayer({id: 'ev-pt', type: 'circle', source: 'ev-route', filter: ['==', '$type', 'Point'],
+    paint: {'circle-radius': 5, 'circle-color': '#fff', 'circle-stroke-color': ['match', ['get', 'n'], 0, COL[0], 1, COL[1], 2, COL[2], 3, COL[3], COL[4]], 'circle-stroke-width': 2}});
+  map.addLayer({id: 'ev-lbl', type: 'symbol', source: 'ev-route', filter: ['==', '$type', 'Point'],
+    layout: {'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.1], 'text-anchor': 'top'},
+    paint: {'text-color': '#6b2416', 'text-halo-color': '#fff', 'text-halo-width': 1.5}});
+  const b = new maplibregl.LngLatBounds(); pts.forEach(p => b.extend(p.geometry.coordinates));
+  map.fitBounds(b, {padding: 60, maxZoom: 5});
+  const bar = el('div', {id: 'ev-bar'});
+  const back = el('button', {type: 'button'}, `← ${e.short || e.title}`), off = el('button', {type: 'button'}, 'Убрать путь ✕');
+  back.onclick = () => showEvCard(e.id); off.onclick = hideEventRoute;
+  bar.append(el('b', {}, e.route_title || 'Путь на карте'));
+  if (legs.length > 1) legs.forEach((lg, k) => { const t = el('span', {class: 'leg'}, (e.route_legs || {})[lg] || lg); t.style.borderColor = COL[Math.min(k, 4)]; bar.append(t); });
+  bar.append(back, off); document.body.append(bar);
+}
+function hideEventRoute() {
+  for (const l of ['ev-lbl', 'ev-pt', 'ev-line']) if (map.getLayer(l)) map.removeLayer(l);
+  if (map.getSource('ev-route')) map.removeSource('ev-route');
+  $('ev-bar')?.remove();
+}
+
 /* ---------- documents of the expedition: reports and letters of participants, full text + link to the original ---------- */
 const docCard = id => (st.docs?.[st.j?.journey || st.key]?.docs || []).find(d => d.id === id);
 function showDocList() {
@@ -921,6 +1022,7 @@ function showAbout() {  // title page of the book: the book, the journey, the au
     ${(a.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}
       ${x.quote ? `<blockquote>«${esc(x.quote.text.replace(/^«|»$/g, ''))}»<cite>${esc(x.quote.from || '')}</cite></blockquote>` : ''}
       ${x.stops ? `<p class="route">${stops}</p>` : ''}`).join('')}
+    ${evList().length ? '<h3>События эпохи</h3><p>Что происходило вокруг путешествия: большие события, без которых книгу не понять.</p><div class="scenes docs evs"></div>' : ''}
     ${(a.talks || []).length ? `<h3>Беседы</h3><p>О чём путешественник говорил с людьми в пути — со знаменитыми и с простыми: их слова дословно из книги и что эти разговоры значат сегодня.</p>
       <div class="scenes docs talks">${a.talks.map((t, k) => `<button type="button" data-talk="${k}"><b>${esc(t.title || t.name)}</b><small>${esc(t.place)}</small><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
     ${(a.crew || []).length ? `<h3>${esc(a.crew_title || 'Команда и спутники')}</h3>${a.crew_note ? `<p>${esc(a.crew_note)}</p>` : ''}
@@ -936,6 +1038,7 @@ function showAbout() {  // title page of the book: the book, the journey, the au
   box.querySelectorAll('button[data-key]').forEach(b => { b.onclick = () => pick(b.dataset.key); });
   box.querySelectorAll('a[data-stop]').forEach(x => { x.onclick = ev => { ev.preventDefault(); closeStage(); stopPlay(); setT(+x.dataset.stop, false); }; });
   box.querySelectorAll('button[data-talk]').forEach(b => { b.onclick = () => showTalk(+b.dataset.talk); });
+  const evs = box.querySelector('.evs'); if (evs) evList().forEach(e => evs.append(evButton(e)));
   openStage('О книге', box); st.stageStop = null;
 }
 const talksOf = key => (st.about?.talks || []).map((t, k) => [t, k]).filter(([t]) => t.person_key && (t.person_key === key || st.people?.[t.person_key]?.key === key));
@@ -1297,6 +1400,20 @@ $('share').onclick = async () => {
 $('play').onclick = () => st.playing || st.autoT ? stopPlay() : startPlay();
 $('prev').onclick = () => { stopPlay(); setT(Math.ceil(st.t - 1e-6) - 1, false); };
 $('next').onclick = () => { stopPlay(); setT(Math.floor(st.t + 1e-6) + 1, false); };
+function drawTicks(j) {  // a mark per stop under the slider: big for a stay, small for a waypoint; hover — name and date, click — go there
+  const box = $('ticks'), tip = $('tick-tip'), n = j.stops.length - 1;
+  box.replaceChildren();
+  j.stops.forEach((s, i) => {
+    const t = el('span', {class: 'tick' + (s.kind === 'stay' || i === 0 || i === n ? ' big' : '')});
+    t.style.left = `calc(8px + (100% - 16px) * ${n ? i / n : 0})`;
+    const d = (s.arrived || '').length === 10 ? (ymd(s.arrived) || []).join(' ') : (s.arrived || '');
+    t.onmouseenter = () => { tip.replaceChildren(el('b', {}, `${i + 1}. ${s.name_then || s.name}`), d ? el('small', {}, d) : '');
+      tip.hidden = false; tip.style.left = t.style.left; };
+    t.onmouseleave = () => { tip.hidden = true; };
+    t.onclick = () => { tip.hidden = true; stopPlay(); setT(i, false); };
+    box.append(t);
+  });
+}
 $('pos').oninput = e => { stopPlay(); setT(e.target.value / 100, false); };
 addEventListener('keydown', e => {
   const tg = e.target.tagName;
@@ -1340,6 +1457,8 @@ map.once('style.load', async () => {
   st.oldmaps = await fetch('data/oldmaps.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   st.avv = await fetch('data/avvakum.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   st.docs = await fetch('data/docs.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
+  st.events = {};
+  for (const x of st.index) st.events[x.journey] = await fetch(`data/events/${x.journey}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
   const [hk, hs] = decodeURIComponent(location.hash.slice(1)).split('/');
   // the book comes from the link (#journey/stop), else from the address (/<slug>/), else the first one
   const slug = location.pathname.split('/').filter(Boolean).pop();

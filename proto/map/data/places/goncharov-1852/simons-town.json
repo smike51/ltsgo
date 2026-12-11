@@ -112,9 +112,118 @@
    "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
    "source_title": "Simon's Town — Википедия (en)",
    "quote": "Simon's Town Museum is a community museum established in 1977 and located in The Residency, a historical building erected by Governor Joachim van Plettenberg in 1777."
+  },
+  {
+   "n": 101,
+   "text_ru": "Более двух столетий Саймонстаун — военно-морская база и гавань, сначала британского Королевского флота.",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "For more than two centuries, Simon's Town has been a naval base and harbour, first for the British Royal Navy and now the South African Navy."
+  },
+  {
+   "n": 102,
+   "text_ru": "Британцы построили круглую башню в конце 1795 — начале 1796 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "In the last weeks of 1795 or the first weeks of 1796, the British built a round tower on a site that today falls within the Naval Base."
+  },
+  {
+   "n": 103,
+   "text_ru": "Цель — защита от возможных нападений голландцев и французов после аннексии колонии.",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "Britain had just annexed the Dutch colony at the Cape of Good Hope and wanted to establish some defences to ward off possible Dutch or French attacks."
+  },
+  {
+   "n": 104,
+   "text_ru": "Башня Мартелло служила навигационным знаком для судов, входящих в Саймонс-Бей, и около 1843 года была побелена.",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "The Martello tower was used as a navigational beacon for ships entering Simon's Bay and was consequently white-washed in about 1843."
+  },
+  {
+   "n": 105,
+   "text_ru": "В апреле 1832 года Саймонстаун объявлен портом со свободным складированием (free warehousing port).",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "it was in fact declared a free warehousing port in April 1832"
+  },
+  {
+   "n": 106,
+   "text_ru": "Резиденция построена губернатором ван Племтенбергом в 1777 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Simon's_Town",
+   "source_title": "Simon's Town — Википедия (en)",
+   "quote": "Simon's Town Museum is a community museum established in 1977 and located in The Residency, a historical building erected by Governor Joachim van Plettenberg in 1777."
+  },
+  {
+   "n": 107,
+   "text_ru": "Гончаров о Саймонсбее: уголок бухты Фальсбей, в который надо входить умеючи, иначе наскочишь на камни — «римские» или «Ноев ковчег».",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 5.7",
+   "quote": "В нее надо войти умеючи, а то как раз стукнешься о каменья"
+  },
+  {
+   "n": 108,
+   "text_ru": "На Саймонсбее англичанин предупредил, чтобы не ели выловленную на фрегате рыбу: она ядовита, от неё умирают за пять-десять минут.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 5.12",
+   "quote": "от нее умирают через пять, десять минут"
+  },
+  {
+   "n": 109,
+   "text_ru": "На пристани к офицерам подошёл старик и по-русски сказал «здравия желаю»: русский, взятый в плен французами в 1814 году.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 5.10",
+   "quote": "Здравия желаю, ваше благородие"
+  },
+  {
+   "n": 110,
+   "text_ru": "В Саймонстауне офицеры зашли в гостиницу Fountain hotel — голландский дом с навесом-балконом, чистыми комнатами и лакированными полами.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 5.17",
+   "quote": "дом голландской постройки, с навесом в виде балкона, с чисто убранными комнатами"
+  },
+  {
+   "n": 111,
+   "text_ru": "От Саймонсбея до Капштата 24 английские мили (36 вёрст), дорога шоссейная и невесёлая, часть пути — по берегу.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 5.21",
+   "quote": "От Саймонсбея до Капштата всего 24 английских мили, или 36 верст."
   }
  ],
  "wiki_url": "https://ru.wikipedia.org/wiki/Саймонстаун",
  "status": "proposal",
- "why": "Источников о самом городке 1853 года мало: населения, гостиниц, цен нет."
+ "why": "Источников о самом городке 1853 года мало: населения, гостиниц, цен нет. | Лицо места: Дата прихода в источниках расходится (10 или 24 марта); цены и условия стоянки не найдены; про фрегатный ремонт — из заметки стопа, не из этих источников.",
+ "famous": {
+  "text": "Саймонстаун лежит в заливе Фолс-Бей и более двух веков служил военно-морской базой и гаванью, сначала британского Королевского флота. Британцы пришли сюда в конце 1795 — начале 1796 года, сразу после захвата голландской колонии, и построили круглую башню Мартелло для защиты от голландцев и французов; около 1843 года её побелили, и она служила навигационным знаком для судов, входящих в бухту. С апреля 1832 года Саймонстаун — порт со свободным складированием. В 1777 году голландский губернатор ван Племтенберг построил здесь Резиденцию.",
+  "src": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106
+  ]
+ },
+ "danger": {
+  "text": "По Гончарову, в Саймонсбей надо входить «умеючи»: иначе наскочишь на камни, которые зовутся «римскими», или на «Ноев ковчег». На фрегате выловили толстую мягкую рыбу без чешуи — приехавший англичанин поспешно предупредил, что она ядовита и от неё умирают за пять-десять минут.",
+  "src": [
+   107,
+   108
+  ]
+ },
+ "interest": {
+  "text": "Спутники Гончарова ездили на берег и в Капштат; на пристани старик-русский, взятый в плен французами в 1814 году, поздоровался с офицерами по-русски. В Саймонстауне была гостиница Fountain hotel — голландский дом с навесом-балконом и лакированными полами; в Капштат вела 24-мильная дорога (36 вёрст).",
+  "src": [
+   109,
+   110,
+   111
+  ]
+ },
+ "why_here": {
+  "text": "«Паллада» пришла в Фальсбей на ремонт и пробыла на Саймонсбее больше месяца; Гончаров ходил по палубе и глядел на холмы, пока товарищи съезжали на берег.",
+  "para": "§ 5.10",
+  "quote": "Спутники мои беспрестанно съезжали на берег, некоторые уехали в Капштат"
+ },
+ "tagline": "База британского флота в бухте Саймонс-Бей, у мыса Доброй Надежды"
 }

@@ -141,9 +141,112 @@
    "source_url": "https://en.wikipedia.org/wiki/Calais",
    "source_title": "Calais — Википедия (en)",
    "quote": "The old part of the town, Calais-Nord, is on an artificial island surrounded by canals and harbours."
+  },
+  {
+   "n": 101,
+   "text_ru": "Кале стоит у самого узкого места пролива и ближе всех французских городов к Англии.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "Calais overlooks the Strait of Dover, the narrowest point in the English Channel, which is only 34 km (21 mi) wide here, and is the closest French town to England."
+  },
+  {
+   "n": 102,
+   "text_ru": "В XVIII веке порт Кале был в упадке и уступал Булони и Дюнкерку.",
+   "source_url": "https://fr.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (fr)",
+   "quote": "Au XVIIIe siècle, le port de Calais est en difficulté et ses activités disparaissent peu à peu au profit de Boulogne, son éternel rival, et de Dunkerque"
+  },
+  {
+   "n": 103,
+   "text_ru": "Самая известная гостиница — «Англетер», которую звали по имени владельцев Дессенов; её прославил роман Стерна 1768 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "Its popularity increased after Laurence Sterne set the early chapters of his 1768 novel A Sentimental Journey through France and Italy there."
+  },
+  {
+   "n": 104,
+   "text_ru": "Население в 1793 году — 6549 человек (таблица исторического населения).",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Wikipedia (en), таблица Historical population",
+   "quote": "1793 6,549"
+  },
+  {
+   "n": 105,
+   "text_ru": "Революция конца XVIII века Кале не потревожила, казней не было.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "The French revolution at the end of the 18th century did not disturb Calais and no executions took place."
+  },
+  {
+   "n": 106,
+   "text_ru": "Старая часть города стоит на искусственном острове среди каналов и гаваней.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "The old part of the town, Calais-Nord, is on an artificial island surrounded by canals and harbours."
+  },
+  {
+   "n": 107,
+   "text_ru": "На площади Оружия стоит сторожевая башня XIII века; до 1848 года она служила маяком.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "In the centre of the old town is the Place d'Armes, in which stands the Tour du Guet, or watch-tower, a structure built in the 13th century, which was used as a lighthouse until 1848 when a new lighthouse was built by the port."
+  },
+  {
+   "n": 108,
+   "text_ru": "Колокольня Нотр-Дам была главной точкой наблюдения в англо-французской съёмке 1784–1790 годов.",
+   "source_url": "https://en.wikipedia.org/wiki/Calais",
+   "source_title": "Calais — Википедия (en)",
+   "quote": "The tower was a main viewing point for the Anglo-French Survey (1784–1790) which linked the Paris Observatory with the Royal Greenwich Observatory using trigonometry."
+  },
+  {
+   "n": 109,
+   "text_ru": "На ужине в Кале Карамзин ел рыбу и свежих морских раков; за столом сидело около сорока человек, среди них англичане, возвращавшиеся через канал.",
+   "source_url": "",
+   "source_title": "Карамзин, «Письма русского путешественника», § 110.14",
+   "quote": "За ужином ели мы прекрасную рыбу и свежих морских раков"
+  },
+  {
+   "n": 110,
+   "text_ru": "Карамзин о Кале: город невелик, но многолюден, англичане — не меньше шестой части жителей, роскошь видна только в трактирах, воздух сырой и солёный.",
+   "source_url": "",
+   "source_title": "Карамзин, «Письма русского путешественника», § 110.13",
+   "quote": "Город невелик, но чрезвычайно многолюден"
   }
  ],
  "wiki_url": "https://ru.wikipedia.org/wiki/Кале",
  "status": "proposal",
- "why": "Расписание пакетботов, цены и порядок переправы в источниках не найдены. Карамзин в Кале пробыл недолго; прямых данных о городе 1789 года мало."
+ "why": "Расписание пакетботов, цены и порядок переправы в источниках не найдены. Карамзин в Кале пробыл недолго; прямых данных о городе 1789 года мало. | Лицо места: Опасностей в Кале в источниках нет (Революция города почти не затронула); цен и расписания пакетботов не найдено.",
+ "famous": {
+  "text": "Кале стоит у самого узкого места пролива и ближе всех французских городов к Англии, поэтому через него переправлялись в Англию. Порт в XVIII веке был в упадке и уступал Булони и Дюнкерку; в 1793 году в городе было 6549 жителей. Самой знаменитой гостиницей была «Англетер» Дессена, которую прославил роман Стерна «Сентиментальное путешествие» (1768). Революция начала 1789 года город почти не затронула.",
+  "src": [
+   101,
+   102,
+   103,
+   104,
+   105
+  ]
+ },
+ "interest": {
+  "text": "Старая часть, Кале-Нор, стоит на искусственном острове среди каналов; на площади Оружия — сторожевая башня XIII века, служившая маяком до 1848 года, а с колокольни Нотр-Дам в 1784–1790 годах наблюдали сигналы англо-французской съёмки. Путешественников ждали гостиница Дессена и, по Карамзину, ужин с рыбой и свежими морскими раками за общим столом на сорок человек; в Кале Карамзину показалось «печально и бедно», кроме трактиров.",
+  "src": [
+   106,
+   107,
+   108,
+   103,
+   109,
+   110
+  ]
+ },
+ "today": {
+  "text": "На площади Оружия стоит сторожевая башня XIII века, до 1848 года служившая маяком.",
+  "src": [
+   107
+  ]
+ },
+ "why_here": {
+  "text": "Карамзин провёл в Кале ночь перед отплытием на пакетботе; пока ждал отхода судна, бродил по городу, а в трактире о Дессене и Стерне его расспрашивал словоохотливый француз.",
+  "para": "§ 111.1",
+  "quote": "пакетбот наш не отвалит от берега прежде одиннадцати часов"
+ },
+ "tagline": "Ворота в Англию: порт у самого узкого места пролива и гостиница Дессена"
 }

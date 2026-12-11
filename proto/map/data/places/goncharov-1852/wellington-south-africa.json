@@ -120,9 +120,81 @@
    "source_url": "https://en.wikipedia.org/wiki/George_Cathcart",
    "source_title": "George Cathcart — Википедия (en)",
    "quote": "In 1852 to 1853, as Governor of the Cape of Good Hope,"
+  },
+  {
+   "n": 101,
+   "text_ru": "Местность называли Валь-дю-Шаррон, или Вагенмакерсваллей (Долина каретников), с конца XVII века, когда здесь поселились французские гугеноты.",
+   "source_url": "https://en.wikipedia.org/wiki/Wellington,_South_Africa",
+   "source_title": "Wellington, South Africa — Википедия (en)",
+   "quote": "the area became known as Val du Charron or Wagenmakersvallei (Valley of the Wagonmaker) toward the end of the seventeenth century when the French Huguenots settled there."
+  },
+  {
+   "n": 102,
+   "text_ru": "После официального основания города в 1840 году его назвали Веллингтоном в честь герцога Веллингтона.",
+   "source_url": "https://en.wikipedia.org/wiki/Wellington,_South_Africa",
+   "source_title": "Wellington, South Africa — Википедия (en)",
+   "quote": "After the formal establishment of the town in 1840, the name was changed to Wellington in honour of the Arthur Wellesley, 1st Duke of Wellington"
+  },
+  {
+   "n": 103,
+   "text_ru": "Городок стоит у подножия одного из старейших перевалов Южной Африки — Бейнсклофа, построенного Эндрю Геддесом Бейном.",
+   "source_url": "https://en.wikipedia.org/wiki/Wellington,_Western_Cape",
+   "source_title": "Wellington, Western Cape — Википедия (en)",
+   "quote": "The town is at the base of one of the oldest mountain passes in South Africa, Bain's Kloof Pass, built by master road-builder Andrew Geddes Bain."
+  },
+  {
+   "n": 104,
+   "text_ru": "Бейн закончил Бейнсклоф близ Веллингтона в 1853 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Andrew_Geddes_Bain",
+   "source_title": "Andrew Geddes Bain — Википедия (en)",
+   "quote": "Appointed Engineering Inspector by the Cape Roads Board in 1845 he began construction at Michell's Pass near Ceres in 1848, subsequently followed on completion by Bain's Kloof Pass near Wellington in 1853."
+  },
+  {
+   "n": 105,
+   "text_ru": "Гончаров о Веллингтоне: примерно сотня голландских мазанок среди кустов, дубов, огородов и виноградников; больше всего чёрных.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 5.190",
+   "quote": "Это местечко построено в яме, тесно, бедно и неправильно."
+  },
+  {
+   "n": 106,
+   "text_ru": "В 1853 году Бейн встретился с Гончаровым, плывшим в Японию на «Палладе».",
+   "source_url": "https://en.wikipedia.org/wiki/Andrew_Geddes_Bain",
+   "source_title": "Andrew Geddes Bain — Википедия (en)",
+   "quote": "During 1853 he met with Russian novelist I. A. Goncharov, while the latter was conducting a journey to Japan on frigate Pallada."
+  },
+  {
+   "n": 107,
+   "text_ru": "С перевала (2000 футов над морем) была видна вся паарльская долина, Веллингтон лежал «как будто у ног».",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 5.205",
+   "quote": "вся паарльская долина лежала перед нами"
   }
  ],
  "wiki_url": "https://ru.wikipedia.org/wiki/Веллингтон_(ЮАР)",
  "status": "proposal",
- "why": "Население, дома, гостиницы и цены Веллингтона 1853 года в источниках не найдены. Гончаров, по самой книге, видел местность на пути в глубь колонии; прямой связи между его осмотром города и перевалом в источниках нет — только факт встречи с Бейном в 1853 году."
+ "why": "Население, дома, гостиницы и цены Веллингтона 1853 года в источниках не найдены. Гончаров, по самой книге, видел местность на пути в глубь колонии; прямой связи между его осмотром города и перевалом в источниках нет — только факт встречи с Бейном в 1853 году. | Лицо места: Опасности не найдены. Ночлег в Веллингтоне — по книге (хозяин «поставил весь дом вверх дном», всё подано дурно), в факты не включён отдельно.",
+ "famous": {
+  "text": "Долину звали Лимьет («пограничная»), а к концу XVII века, когда здесь поселились французские гугеноты, — Валь-дю-Шаррон, или Вагенмакерсваллей («Долина каретников»). После официального основания в 1840 году город назвали Веллингтоном в честь победителя Наполеона. Рядом проходил перевал Бейнсклоф — один из старейших горных проездов Южной Африки: его построил дорожник Эндрю Геддес Бейн и закончил в 1853 году.",
+  "src": [
+   101,
+   102,
+   103,
+   104
+  ]
+ },
+ "interest": {
+  "text": "Гончаров увидел «построенное в яме, тесно, бедно и неправильно» местечко: сотня голландских мазанок среди дубов, огородов и виноградников, больше всего чёрных. В 1853 году Бейн встретился здесь с Гончаровым. Гончаров с товарищами навестил Бейна и его четырёх дочерей, а с перевала (около 2000 футов) видел всю паарльскую долину у ног.",
+  "src": [
+   105,
+   106,
+   107
+  ]
+ },
+ "why_here": {
+  "text": "Путешественники ехали через Веллингтон, чтобы пересечь горы по только что построенному шоссе Бена; ночевали в местной гостинице.",
+  "para": "§ 5.202",
+  "quote": "Тут уже начиналось создание Бена -- шоссе."
+ },
+ "tagline": "Молодой городок у подножия перевала Бейнсклоф, названный в честь Веллингтона"
 }

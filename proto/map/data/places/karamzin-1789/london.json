@@ -158,9 +158,119 @@
    "source_url": "https://en.wikipedia.org/wiki/History_of_London",
    "source_title": "History of London — Википедия (en)",
    "quote": "In 1798, Frankfurt banker Nathan Mayer Rothschild arrived in London and set up a banking house in the city, with a large sum of money given to him by his father, Amschel Mayer Rothschild."
+  },
+  {
+   "n": 101,
+   "text_ru": "К 1800 году население достигло 1 миллиона.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+   "source_title": "History of London — Википедия (en)",
+   "quote": "Its population expanded from 1 million in 1800 to 6.7 million a century later."
+  },
+  {
+   "n": 102,
+   "text_ru": "Новые кварталы на западе, мосты и рост порта вниз по реке в георгианское время.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+   "source_title": "History of London — Википедия (en)",
+   "quote": "New districts such as Mayfair were built for the rich in the West End, new bridges over the Thames encouraged an acceleration of development in South London and in the East End, the Port of London expanded downstream from the city."
+  },
+  {
+   "n": 103,
+   "text_ru": "В 1780 году Лондон потряс мятеж лорда Гордона.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+   "source_title": "History of London — Википедия (en)",
+   "quote": "In 1780, London was rocked by the Gordon Riots, an uprising by Protestants against Roman Catholic emancipation led by Lord George Gordon."
+  },
+  {
+   "n": 104,
+   "text_ru": "Лондон обогнал Париж по населению около 1700 года.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Paris",
+   "source_title": "History of Paris — Wikipedia (en)",
+   "quote": "London passed it in population in about 1700"
+  },
+  {
+   "n": 105,
+   "text_ru": "Кофейни стали местом споров, а Флит-стрит — центром прессы.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+   "source_title": "History of London — Википедия (en)",
+   "quote": "A phenomenon of the era was the coffeehouse, which became a popular place to debate ideas. Growing literacy and the development of the printing press meant that news became widely available. Fleet Street became the centre of the embryonic national press during the century."
+  },
+  {
+   "n": 106,
+   "text_ru": "Боу-стритские бегуны, жестокие наказания, публичные казни.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+   "source_title": "History of London — Википедия (en)",
+   "quote": "The Bow Street Runners were established in 1750 as a professional police force. Penalties for crime were harsh, with the death penalty being applied for fairly minor crimes. Public hangings were common in London, and were popular public events."
+  },
+  {
+   "n": 107,
+   "text_ru": "В мятеже Гордона пострадали католические церкви и дома, погибло 285 мятежников.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+   "source_title": "History of London — Википедия (en)",
+   "quote": "Severe damage was caused to Catholic churches and homes, and 285 rioters were killed."
+  },
+  {
+   "n": 108,
+   "text_ru": "Карамзин о Темзе: бесчисленные мачты, «первая пристань в свете, средоточие всемирной торговли».",
+   "source_url": "",
+   "source_title": "Карамзин, «Письма русского путешественника», § 114.10",
+   "quote": "Вот первая пристань в свете, средоточие всемирной торговли!"
+  },
+  {
+   "n": 109,
+   "text_ru": "От Дувра до Лондона Карамзин не увидел ни одного признака бедности: людно, деятельно, порядок, довольство.",
+   "source_url": "",
+   "source_title": "Карамзин, «Письма русского путешественника», § 114.4",
+   "quote": "Ни один предмет от Дувра до Лондона не напомнил мне о бедности человеческой"
+  },
+  {
+   "n": 110,
+   "text_ru": "Георг III приобрёл Букингем-хаус в 1762 году.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+   "source_title": "History of London — Википедия (en)",
+   "quote": "In 1762, King George III acquired Buckingham Palace (then called Buckingham House) from the Duke of Buckingham."
+  },
+  {
+   "n": 111,
+   "text_ru": "До 1750 года Лондонский мост был единственной переправой, затем открылся Вестминстерский.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_London",
+   "source_title": "History of London — Википедия (en)",
+   "quote": "Up until 1750, London Bridge was the only crossing over the Thames, but in that year Westminster Bridge was opened and, for the first time in history, London Bridge, in a sense, had a rival."
   }
  ],
  "wiki_url": "https://ru.wikipedia.org/wiki/Лондон",
  "status": "proposal",
- "why": "Цифра населения — на 1800 год, не на 1790. Раздела «Путешественнику того времени» нет: о гостиницах, ценах и почте XVIII века в проверенных источниках данных не нашлось. Сведения о Ротшильде (1798) — вне года визита, но в пределах ±15 лет."
+ "why": "Цифра населения — на 1800 год, не на 1790. Раздела «Путешественнику того времени» нет: о гостиницах, ценах и почте XVIII века в проверенных источниках данных не нашлось. Сведения о Ротшильде (1798) — вне года визита, но в пределах ±15 лет. | Лицо места: Цены, гостиницы и «сегодня» для Лондона не набраны; цифра 1 млн — на 1800 год, а не на 1790-й; Ротшильд (1798) позже визита Карамзина.",
+ "famous": {
+  "text": "Лондон XVIII века быстро рос и к 1800 году достиг миллиона жителей, обогнав Париж ещё около 1700 года. Георгианское время принесло новые кварталы на западе вроде Мейфэра, новые мосты и порт, растянувшийся вниз по Темзе. Знаменитыми были кофейни, где спорили об идеях, и Флит-стрит — центр зарождавшейся национальной прессы. За десять лет до приезда Карамзина, в 1780 году, город потрясли мятежи лорда Гордона.",
+  "src": [
+   101,
+   102,
+   103,
+   104,
+   105
+  ]
+ },
+ "danger": {
+  "text": "Город страдал от преступности: профессиональная полиция «боу-стритских бегунов» существовала с 1750 года, наказания были жестокими, смертной казнью грозили даже за мелкие кражи, а публичные казни были народным зрелищем. Мятеж Гордона 1780 года, в котором пострадали католические церкви и дома и погибло 285 мятежников, был ещё свежей памятью.",
+  "src": [
+   106,
+   107
+  ]
+ },
+ "interest": {
+  "text": "Для приезжего это была «первая пристань в свете»: Карамзин видел на Темзе бесчисленные мачты, а по дороге от Дувра — оживлённые тракты с каретами, трактирами и довольством. Из достопримечательностей в справочниках названы Букингем-хаус (его Георг III купил в 1762 году), Вестминстерский мост (открыт после 1750 года, до этого единственной переправой был Лондонский мост), кофейни и банки — в 1798 году Ротшильд основал здесь банковский дом.",
+  "src": [
+   108,
+   109,
+   110,
+   111,
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Карамзин приехал сюда из Дувра на четырёхместной карете; он увидел Лондон за пять вёрст в густом тумане, с куполом собора Св. Павла над крышами.",
+  "para": "§ 114.9",
+  "quote": "Верст за пять увидели мы Лондон в густом тумане"
+ },
+ "tagline": "Крупнейший город Европы: порт, кофейни, пресса и миллион жителей"
 }

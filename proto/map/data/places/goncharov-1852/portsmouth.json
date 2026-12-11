@@ -163,9 +163,110 @@
    "source_url": "https://en.wikipedia.org/wiki/Portsmouth",
    "source_title": "Portsmouth — Википедия (en)",
    "quote": "Most of Portsmouth is located on Portsea Island off the south coast of England in the Solent, making Portsmouth the only city in England not located primarily on the mainland."
+  },
+  {
+   "n": 101,
+   "text_ru": "К началу XIX века Портсмут был самым укреплённым городом мира и считался «величайшим военным портом мира».",
+   "source_url": "https://en.wikipedia.org/wiki/Portsmouth",
+   "source_title": "Portsmouth — Википедия (en)",
+   "quote": "By the early-19th century, Portsmouth was the most heavily fortified city in the world, and was considered \"the world's greatest naval port\" at the height of the British Empire throughout Pax Britannica."
+  },
+  {
+   "n": 102,
+   "text_ru": "Большая часть города лежит на острове Портси — единственный английский город не на материке.",
+   "source_url": "https://en.wikipedia.org/wiki/Portsmouth",
+   "source_title": "Portsmouth — Википедия (en)",
+   "quote": "Most of Portsmouth is located on Portsea Island off the south coast of England in the Solent, making Portsmouth the only city in England not located primarily on the mainland."
+  },
+  {
+   "n": 103,
+   "text_ru": "По переписи 1851 года в Портсмуте 12 825 домов и 72 096 жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Portsmouth",
+   "source_title": "History of Portsmouth — Wikipedia (таблица Population change)",
+   "quote": "1851 12,825 72,096 1851 census"
+  },
+  {
+   "n": 104,
+   "text_ru": "Первую железную дорогу Портсмут получил в 1847 году, прямую линию до Лондона — в 1859-м.",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Portsmouth",
+   "source_title": "History of Portsmouth — Википедия (en)",
+   "quote": "Portsmouth gained its first railway link in 1847, with a direct route to London arriving in 1859."
+  },
+  {
+   "n": 105,
+   "text_ru": "В 1852 году на верфи рядом с паровой фабрикой открылась большая паровая кузница.",
+   "source_url": "https://en.wikipedia.org/wiki/HMNB_Portsmouth",
+   "source_title": "HMNB Portsmouth — Википедия (en)",
+   "quote": "in 1852 the Great Steam Smithery was opened alongside the Steam Factory"
+  },
+  {
+   "n": 106,
+   "text_ru": "Гончаров видел в Портсмутском адмиралтействе, как готовый корабль разрезали пополам и вставили паровую машину.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 2.38",
+   "quote": "При нас в Портсмутском адмиралтействе розняли уже совсем готовый корабль пополам и вставили паровую машину"
+  },
+  {
+   "n": 107,
+   "text_ru": "Первая в мире конвейерная линия — на Блок-Миллс, где делали блоки для флота.",
+   "source_url": "https://en.wikipedia.org/wiki/Portsmouth",
+   "source_title": "Portsmouth — Википедия (en)",
+   "quote": "The world's first mass production line was established at the naval base's Block Mills which produced pulley blocks for the Royal Navy."
+  },
+  {
+   "n": 108,
+   "text_ru": "Офицеры жили на «Кемпердоуне» — старом английском стопушечном корабле, в многочисленных каютах; утром их будил пушечный выстрел.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 2.99",
+   "quote": "Мы мирно жили еще с неделю, по возвращении из Лондона в Портсмут, на \"Кемпердоуне\", большим обществом"
+  },
+  {
+   "n": 109,
+   "text_ru": "Гончаров об английской кухне: мясо и рыба отличного качества, подаются просто, с овощами, «тяжеловато, грубовато», но очень хорошо и дёшево; пудинг приходилось заказывать заранее.",
+   "source_url": "",
+   "source_title": "Гончаров, «Фрегат „Паллада“», § 2.80",
+   "quote": "Тяжеловато, грубовато, а впрочем, очень хорошо и дешево"
+  },
+  {
+   "n": 110,
+   "text_ru": "К 1859 году вокруг Портсмута построено кольцо фортов Пальмерстона.",
+   "source_url": "https://en.wikipedia.org/wiki/Portsmouth",
+   "source_title": "Portsmouth — Википедия (en)",
+   "quote": "By 1859, a ring of defensive land and sea forts, known as the Palmerston Forts, had been built around Portsmouth in anticipation of an invasion from continental Europe."
   }
  ],
  "wiki_url": "https://ru.wikipedia.org/wiki/Портсмут",
  "status": "proposal",
- "why": "Население 1851 года (72 096) есть только в таблице, в тексте страницы не нашлось — не использовано. «Уорриор» и форты — позже визита (+8 и +7 лет, в пределах 15). Гостиниц, цен, порядка захода иностранных судов в источниках нет — раздел «Путешественнику» не составлен, хотя цитата Гончарова о дешёвой еде оставляет вопрос."
+ "why": "Население 1851 года (72 096) есть только в таблице, в тексте страницы не нашлось — не использовано. «Уорриор» и форты — позже визита (+8 и +7 лет, в пределах 15). Гостиниц, цен, порядка захода иностранных судов в источниках нет — раздел «Путешественнику» не составлен, хотя цитата Гончарова о дешёвой еде оставляет вопрос. | Лицо места: Опасностей не найдено; сведения о «сегодня» ограничены Википедией — сохранность фортов не проверена.",
+ "famous": {
+  "text": "Портсмут — главный военный порт Британии, к началу XIX века самый укреплённый город мира, «величайший военный порт мира». Большая часть города лежит на острове Портси, поэтому это единственный английский город, не стоящий главным образом на материке. По переписи 1851 года в нём жили 72 096 человек; железная дорога пришла в 1847 году, прямая линия до Лондона — только в 1859-м. Верфь перестраивалась под пар: в 1852 году рядом с паровой фабрикой открылась Большая паровая кузница.",
+  "src": [
+   101,
+   102,
+   103,
+   104,
+   105
+  ]
+ },
+ "interest": {
+  "text": "Гончаров видел, как в Портсмутском адмиралтействе готовый корабль разрезали пополам и вставили паровую машину, а ещё раньше верфь знала Блок-Миллс — первую в мире конвейерную линию. Команда жила на «Кемпердоуне», старом стопушечном корабле, офицеры разъехались. Кухню Гончаров нашёл «тяжеловатой, грубоватой», но хорошей и дешёвой; пломпудинг надо было заказывать заранее.",
+  "src": [
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "today": {
+  "text": "Вокруг города сохранилось кольцо фортов Пальмерстона, построенных к 1859 году.",
+  "src": [
+   110
+  ]
+ },
+ "why_here": {
+  "text": "«Паллада» пришла на ремонт: через день фрегат ввели в док, команду перевели на «Кемпердоун», а сам Гончаров уехал в Лондон.",
+  "para": "§ 2.66",
+  "quote": "Через день, по приходе в Портсмут, фрегат втянули в гавань и ввели в док"
+ },
+ "tagline": "Самый укреплённый город мира: главная верфь Королевского флота"
 }
