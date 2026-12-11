@@ -143,6 +143,38 @@ def enrich(root=ROOT):
                 nc += 1
             s["media"] = media.get(s.get("wikidata") or "name:" + s["name"], [])[:6]
             nm += bool(s["media"])
+        # 4. a stop with no quotes of its own got the first quotes of its chapter (the schooner "Vostok" at Amga):
+        #    take instead the sentences of that chapter which name the place, nearest after its date line
+        seen = {}
+        for s in D["stops"]:
+            for q in s.get("quotes") or []:
+                seen[q] = seen.get(q, 0) + 1
+        nfix = 0
+        for s in D["stops"]:
+            qs = s.get("quotes") or []
+            words = [w for n in (s.get("name"), s.get("name_then")) if n for w in re.findall(r"[А-Яа-яЁёA-Za-z'-]{3,}", n)
+                     if w.lower() not in ("река", "остров", "острова", "станция", "слобода", "залив", "бухта", "мыс", "рейд", "порт", "гавань", "город", "замок")]
+            if not words:
+                continue
+            pat = re.compile(r"\b(" + "|".join(re.escape(w.lower().replace("ё", "е")[:max(3, len(w) - 2)]) for w in words) + r")\w{0,4}\b")
+            own = [q for q in qs if pat.search(q.lower().replace("ё", "е"))]
+            if own or not qs or seen.get(qs[0], 0) < 2:
+                continue
+            body = raw.get(s.get("passage"), "")
+            sents = [x.strip() for p in body.split("\n\n") for x in re.split(r"(?<=[.!?])\s+(?=[А-ЯA-Z\"«])", " ".join(p.split()))]
+            start = 0
+            if s.get("date_in_text"):
+                k = " ".join(body.split()).find(" ".join(s["date_in_text"].split()))
+                if k >= 0:
+                    acc = 0
+                    for start, x in enumerate(sents):
+                        acc = " ".join(body.split()).find(x, acc)
+                        if acc >= k:
+                            break
+            hits = [x for x in sents[start:] + sents[:start] if pat.search(x.lower().replace("ё", "е")) and 50 < len(x) < 600 and x.count(" -- ") < 3]
+            s["quotes"] = hits[:2]
+            nfix += 1
+        print(jkey, "stops given their own sentences instead of the chapter's first quotes:", nfix)
         # legs made of several transports (London -> Portsmouth by rail, then the frigate): kb/staging/<book>/route/leg_parts.json
         lp_path = f"{ROOT}/kb/staging/{book}/route/leg_parts.json"
         LP = json.load(open(lp_path, encoding="utf-8")) if os.path.exists(lp_path) else {}

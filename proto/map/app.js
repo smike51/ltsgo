@@ -267,6 +267,10 @@ async function openJourney(key, stopIdx = 0, title = false) {  // title: open th
   stopPlay();
   const j = await fetch(`data/${key}.json`, {cache: 'no-cache'}).then(r => r.json());
   st.j = j; st.cur = -1; st.jkey = key; st.ev = {};
+  // pictures of the expedition's ships (schooner "Vostok"…) also at the stops whose quotes name the ship
+  const ships = (st.gloss || []).filter(t => t.scene && /^scene:ship-/.test(t.id) && (!t.journeys || t.journeys.includes(key)));
+  j.stops.forEach(s => ships.forEach(t => { if (t.re.test((s.quotes || []).join(' ')))
+    t.images.forEach(m => { if (!s.media.some(x => x.page === m.page)) s.media.push({...m, era: 'then', note: t.title}); }); }));
   j.year = +((j.years || '').match(/\d{3,4}/) || [1850])[0];
   loadCities(j.year);
   $('b-title').textContent = j.title_ru;
