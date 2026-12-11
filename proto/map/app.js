@@ -782,15 +782,21 @@ function showImage(i, k) {
 }
 
 /* ---------- old printed maps: a scanned sheet tied to coordinates, the stop and the road drawn on it ---------- */
-const stopIdx = key => st.j.stops.findIndex(s => s.key === key);
+const stopIdx = key => typeof key === "number" ? key : st.j.stops.findIndex(s => s.key === key);  // a key, or the index when a key repeats
 function oldMapsAt(i) {
-  return (st.oldmaps?.[st.j?.journey || st.key] || []).filter(m => { const a = stopIdx(m.from_stop), b = stopIdx(m.to_stop); return a >= 0 && i >= a && i <= (b < 0 ? 1e9 : b); });
+  const s = st.j?.stops?.[i]; if (!s) return [];
+  return (st.oldmaps?.[st.j.journey || st.key] || []).filter(m => {
+    const a = stopIdx(m.from_stop), b = stopIdx(m.to_stop); if (a < 0 || i < a || i > (b < 0 ? 1e9 : b)) return false;
+    const [x, y] = omXY(m, s.lon, s.lat); return x > m.w * 0.02 && x < m.w * 0.98 && y > m.h * 0.02 && y < m.h * 0.98;  // the stop is on the sheet
+  });
 }
-function omXY(m, lon, lat) {  // lon/lat -> pixel of the web copy: polynomial plus the residuals of the control towns
-  const f = m.fit, u = lon - f.c[0], v = lat - f.c[1], t = [1, u, v, u * u, u * v, v * v];
+const omUV = (m, lon, lat) => [m.fit.wrap != null && lon < m.fit.wrap ? lon + 360 : lon,
+  m.fit.proj === 'merc' ? Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)) * 180 / Math.PI : lat];
+function omXY(m, lon0, lat0) {  // lon/lat -> pixel of the web copy: polynomial plus the residuals of the control towns
+  const f = m.fit, [lon, lat] = omUV(m, lon0, lat0), u = lon - f.c[0], v = lat - f.c[1], t = [1, u, v, u * u, u * v, v * v];
   let x = t.reduce((a, q, k) => a + q * f.x[k], 0), y = t.reduce((a, q, k) => a + q * f.y[k], 0), sw = 0, sx = 0, sy = 0;
   for (const [lo, la, dx, dy] of f.r) {
-    const d2 = ((lon - lo) * Math.cos(lat * Math.PI / 180)) ** 2 + (lat - la) ** 2;
+    const d2 = ((lon - lo) * Math.cos(lat0 * Math.PI / 180)) ** 2 + (lat - la) ** 2;
     if (d2 < 1e-8) return [x + dx, y + dy];
     const w = 1 / (d2 * d2); sw += w; sx += w * dx; sy += w * dy;
   }
@@ -805,10 +811,15 @@ function showOldMap(m, i) {
   const NS = 'http://www.w3.org/2000/svg', svg = document.createElementNS(NS, 'svg');
   svg.setAttribute('viewBox', `0 0 ${m.w} ${m.h}`);
   const mk = (tag, at) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); svg.append(e); return e; };
-  const line = (from, to, cls) => {
-    const pts = [];
-    for (let k = from + 1; k <= to; k++) (st.segs[k - 1]?.coords || []).forEach(c => pts.push(omXY(m, c[0], c[1]).map(v => v.toFixed(1)).join(',')));
-    if (pts.length) mk('polyline', {points: pts.join(' '), class: cls});
+  const line = (from, to, cls) => {  // a new piece where the road crosses the seam of the sheet
+    let pts = [], prev = null;
+    const flush = () => { if (pts.length > 1) mk('polyline', {points: pts.join(' '), class: cls}); pts = []; };
+    for (let k = from + 1; k <= to; k++) (st.segs[k - 1]?.coords || []).forEach(c => {
+      const p = omXY(m, c[0], c[1]);
+      if (prev && Math.abs(p[0] - prev[0]) > m.w / 2) flush();
+      pts.push(p.map(v => v.toFixed(1)).join(',')); prev = p;
+    });
+    flush();
   };
   line(a, b, 'road'); line(a, i, 'done');
   for (let k = a; k <= b; k++) {
@@ -1172,7 +1183,7 @@ function showArrive(j, e) {  // a card over the map, as tall as its text, unfold
     if (c?.summary_ru) { box.append(el('p', {}, c.summary_ru)); text += c.summary_ru.length; }
     if (s.quotes?.[0]) { box.append(el('q', {}, cut(s.quotes[0], 260))); text += 200; }
     (st.about?.talks || []).forEach((t, k) => { if (t.stop_i !== j) return; const b = el('button', {type: 'button', class: 'talk'}, `${t.title} →`); b.onclick = () => { closeArrive(); showTalk(k, () => showPlace(j)); }; box.append(b); });
-    oldMapsAt(j).filter(m => m.intro_stop === s.key).forEach(m => {  // before a long land road: the old map of it
+    oldMapsAt(j).filter(m => m.intro_stop === s.key || m.intro_stop === j).forEach(m => {  // before a long land road: the old map of it
       const b = el('button', {type: 'button', class: 'talk'}, `Дальше по суше: ${m.short} →`); b.onclick = () => { closeArrive(); showOldMap(m, j); }; box.append(b); });
     const nav = el('div', {class: 'nav'}), more = el('button', {type: 'button'}, 'Всё о месте'), go = el('button', {type: 'button', class: 'go'}, 'Дальше ▶');
     more.onclick = () => { closeArrive(); showPlace(j); }; go.onclick = () => startPlay();

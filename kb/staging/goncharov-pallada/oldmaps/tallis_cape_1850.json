@@ -1,0 +1,101 @@
+{
+ "id": "tallis_cape_1850",
+ "journey": "goncharov-1852",
+ "title": "Cape Colony",
+ "short": "Капская колония на карте 1850 года",
+ "year": 1850,
+ "author": "John Tallis & Co. (The London Printing and Publishing Company); карту начертил и гравировал J. Rapkin, виды — H. Warren и E. Bond",
+ "license": "общественное достояние",
+ "source": "Викисклад — 1850 Tallis Map of the Cape Colony",
+ "source_url": "https://commons.wikimedia.org/wiki/File:1850_Tallis_Map_of_the_Cape_Colony.png",
+ "page_url": "https://commons.wikimedia.org/wiki/File:1850_Tallis_Map_of_the_Cape_Colony.png",
+ "img": "img/oldmaps/tallis_cape_1850.jpg",
+ "original": "kb/staging/_shared/oldmaps/tallis_cape_1850.png",
+ "orig_size": [
+  1988,
+  1590
+ ],
+ "note": "Британская Капская колония за три года до Гончарова: Капстад, Стелленбос, Паарл, Вустер — тот самый круг, который он объехал в марте 1853 года. По углам — виды Кейптауна, Грейамстауна и устья Книсны.",
+ "from_stop": "simons-town",
+ "to_stop": "worcester-south-africa",
+ "intro_stop": "simons-town",
+ "gcp": [
+  [
+   "Кейптаун",
+   18.42,
+   -33.92,
+   457,
+   1228
+  ],
+  [
+   "Констанция",
+   18.43,
+   -34.03,
+   455,
+   1252
+  ],
+  [
+   "Стелленбос",
+   18.86,
+   -33.93,
+   490.8,
+   1219.5
+  ],
+  [
+   "Паарл",
+   18.97,
+   -33.73,
+   540.5,
+   1191.8
+  ],
+  [
+   "Вустер",
+   19.45,
+   -33.65,
+   621.3,
+   1179.5
+  ],
+  [
+   "Каледон",
+   19.43,
+   -34.23,
+   629.5,
+   1273
+  ],
+  [
+   "Свеллендам",
+   20.44,
+   -34.02,
+   748,
+   1235.8
+  ],
+  [
+   "Кланвильям",
+   18.89,
+   -32.18,
+   508,
+   850.5
+  ],
+  [
+   "Бофорт-Уэст",
+   22.58,
+   -32.35,
+   1144.3,
+   926.8
+  ],
+  [
+   "Грааф-Рейнет",
+   24.53,
+   -32.25,
+   1455.5,
+   921.8
+  ],
+  [
+   "Колсберг",
+   25.1,
+   -30.72,
+   1572,
+   626.3
+  ]
+ ]
+}

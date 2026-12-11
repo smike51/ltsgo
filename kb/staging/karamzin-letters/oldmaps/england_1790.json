@@ -1,0 +1,178 @@
+{
+ "id": "england_1790",
+ "journey": "karamzin-1789",
+ "title": "The Roads of Great Britain by William Faden, Geographer to the King, 1790, 2nd Edition (Itineraire de la Grande Bretagne)",
+ "license": "общественное достояние",
+ "source": "Викисклад — 1790 Faden Map of the Roads of Great Britain or England - Geographicus - England-faden-1790.jpg",
+ "source_url": "https://commons.wikimedia.org/wiki/File:1790_Faden_Map_of_the_Roads_of_Great_Britain_or_England_-_Geographicus_-_England-faden-1790.jpg",
+ "page_url": "https://commons.wikimedia.org/wiki/File:1790_Faden_Map_of_the_Roads_of_Great_Britain_or_England_-_Geographicus_-_England-faden-1790.jpg",
+ "img": "img/oldmaps/england_1790.jpg",
+ "original": "https://commons.wikimedia.org/wiki/File:1790_Faden_Map_of_the_Roads_of_Great_Britain_or_England_-_Geographicus_-_England-faden-1790.jpg",
+ "orig_size": [
+  4000,
+  5003
+ ],
+ "gcp": [
+  [
+   "Dover",
+   1.3118,
+   51.1279,
+   3624,
+   3936
+  ],
+  [
+   "Calais",
+   1.857,
+   50.9513,
+   3814,
+   4034
+  ],
+  [
+   "Canterbury",
+   1.08,
+   51.2802,
+   3508,
+   3786
+  ],
+  [
+   "London (City, north end of London Bridge)",
+   -0.09,
+   51.51,
+   3002,
+   3682
+  ],
+  [
+   "Portsmouth",
+   -1.09,
+   50.796,
+   2582,
+   4176
+  ],
+  [
+   "Gosport",
+   -1.13,
+   50.795,
+   2556,
+   4171
+  ],
+  [
+   "Cambridge",
+   0.1218,
+   52.2053,
+   3049,
+   3192
+  ],
+  [
+   "Oxford",
+   -1.2577,
+   51.752,
+   2480,
+   3558
+  ],
+  [
+   "Bristol",
+   -2.5879,
+   51.4545,
+   1809,
+   3754
+  ],
+  [
+   "Bath",
+   -2.36,
+   51.3811,
+   1910,
+   3796
+  ],
+  [
+   "Exeter",
+   -3.5339,
+   50.7184,
+   1490,
+   4220
+  ],
+  [
+   "Plymouth",
+   -4.143,
+   50.3714,
+   1184,
+   4488
+  ],
+  [
+   "Falmouth",
+   -5.07,
+   50.153,
+   669,
+   4610
+  ],
+  [
+   "Penzance",
+   -5.537,
+   50.118,
+   397,
+   4626
+  ],
+  [
+   "Birmingham",
+   -1.8904,
+   52.4862,
+   2174,
+   3057
+  ],
+  [
+   "Manchester",
+   -2.2426,
+   53.4808,
+   1945,
+   2387
+  ],
+  [
+   "Liverpool",
+   -2.9916,
+   53.4084,
+   1647,
+   2422
+  ],
+  [
+   "York",
+   -1.0815,
+   53.959,
+   2523,
+   2020
+  ],
+  [
+   "Hull",
+   -0.3367,
+   53.7457,
+   2823,
+   2189
+  ],
+  [
+   "Newcastle",
+   -1.6178,
+   54.9783,
+   2311,
+   1368
+  ],
+  [
+   "Norwich",
+   1.2974,
+   52.6309,
+   3515,
+   2852
+  ],
+  [
+   "Ipswich",
+   1.1555,
+   52.0567,
+   3487,
+   3256
+  ]
+ ],
+ "short": "Дороги Англии на карте 1790 года",
+ "year": 1790,
+ "author": "William Faden, географ короля, Лондон (2-е издание)",
+ "note": "Дорожная карта Великобритании Фадена 1790 года: Дувр, Кентербери, Рочестер, Лондон — путь Карамзина от Ла-Манша к столице.",
+ "from_stop": 90,
+ "to_stop": 95,
+ "intro_stop": "dover"
+}

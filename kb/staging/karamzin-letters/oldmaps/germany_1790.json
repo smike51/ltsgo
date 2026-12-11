@@ -1,0 +1,192 @@
+{
+ "id": "germany_1790",
+ "journey": "karamzin-1789",
+ "title": "Map of the Empire of Germany, including all the states comprehended under that name, with the Kingdom of Prussia, &c. By L. Delarochette",
+ "license": "общественное достояние",
+ "source": "Викисклад — Map of the Empire of Germany (Delarochette, 1790).jpg",
+ "source_url": "https://commons.wikimedia.org/wiki/File:Map_of_the_Empire_of_Germany_(Delarochette,_1790).jpg",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Map_of_the_Empire_of_Germany_(Delarochette,_1790).jpg",
+ "img": "img/oldmaps/germany_1790.jpg",
+ "original": "https://commons.wikimedia.org/wiki/File:Map_of_the_Empire_of_Germany_(Delarochette,_1790).jpg",
+ "orig_size": [
+  9900,
+  8366
+ ],
+ "gcp": [
+  [
+   "Memel",
+   21.1443,
+   55.7033,
+   8297,
+   422
+  ],
+  [
+   "Tilsit",
+   21.8887,
+   55.0864,
+   8557,
+   833
+  ],
+  [
+   "Konigsberg",
+   20.4522,
+   54.7104,
+   8033,
+   1228
+  ],
+  [
+   "Elbing",
+   19.4045,
+   54.1561,
+   7427,
+   1674
+  ],
+  [
+   "Marienburg",
+   19.0283,
+   54.0393,
+   7287,
+   1773
+  ],
+  [
+   "Danzig",
+   18.6466,
+   54.352,
+   7096,
+   1556
+  ],
+  [
+   "Stolp",
+   17.0285,
+   54.4642,
+   6492,
+   1616
+  ],
+  [
+   "Koslin",
+   16.1722,
+   54.1944,
+   6155,
+   1796
+  ],
+  [
+   "Stargard",
+   15.05,
+   53.3364,
+   5677,
+   2390
+  ],
+  [
+   "Berlin",
+   13.405,
+   52.52,
+   5010,
+   2976
+  ],
+  [
+   "Leipzig",
+   12.3731,
+   51.3397,
+   4566,
+   3808
+  ],
+  [
+   "Dresden",
+   13.7373,
+   51.0504,
+   5125,
+   4026
+  ],
+  [
+   "Meissen",
+   13.474,
+   51.1642,
+   5009,
+   3965
+  ],
+  [
+   "Magdeburg",
+   11.6276,
+   52.1205,
+   4226,
+   3175
+  ],
+  [
+   "Erfurt",
+   11.0299,
+   50.9848,
+   3900,
+   4065
+  ],
+  [
+   "Weimar",
+   11.3235,
+   50.9795,
+   4060,
+   4045
+  ],
+  [
+   "Gotha",
+   10.7015,
+   50.9482,
+   3740,
+   4074
+  ],
+  [
+   "Eisenach",
+   10.3159,
+   50.9747,
+   3592,
+   4032
+  ],
+  [
+   "Prague",
+   14.4378,
+   50.0755,
+   5450,
+   4741
+  ],
+  [
+   "Frankfurt",
+   8.6821,
+   50.1109,
+   2720,
+   4653
+  ],
+  [
+   "Mainz",
+   8.2473,
+   49.9929,
+   2496,
+   4700
+  ],
+  [
+   "Darmstadt",
+   8.6512,
+   49.8728,
+   2706,
+   4852
+  ],
+  [
+   "Strasbourg",
+   7.7521,
+   48.5734,
+   2312,
+   5720
+  ],
+  [
+   "Munich",
+   11.582,
+   48.1351,
+   4054,
+   6145
+  ]
+ ],
+ "short": "Германия на карте 1790 года",
+ "year": 1790,
+ "author": "Louis Stanislas d'Arcy Delarochette, Лондон",
+ "note": "Священная Римская империя и Прусское королевство на большой английской карте 1790 года: Мемель, Кёнигсберг, Данциг, Берлин, Дрезден, Лейпциг, Веймар, Франкфурт, Майнц — вся немецкая дорога Карамзина. Цветные границы — сотни княжеств и вольных городов, через которые он ехал.",
+ "from_stop": 9,
+ "to_stop": 44,
+ "intro_stop": "klaipeda"
+}

@@ -1,0 +1,201 @@
+{
+ "id": "world_1852",
+ "journey": "goncharov-1852",
+ "title": "Colton's Map of the World on Mercator's Projection (Published by J.H. Colton & Co, 172 William St. New York, 1855; printed for J. & H. Miller, Columbus, Ohio; entered 1852)",
+ "license": "общественное достояние",
+ "source": "Викисклад — 1852 Colton's Map of the World on Mercator's Projection ( Pocket Map ) - Geographicus - World-colton-1852.jpg",
+ "source_url": "https://commons.wikimedia.org/wiki/File:1852_Colton%27s_Map_of_the_World_on_Mercator%27s_Projection_(_Pocket_Map_)_-_Geographicus_-_World-colton-1852.jpg",
+ "page_url": "https://commons.wikimedia.org/wiki/File:1852_Colton%27s_Map_of_the_World_on_Mercator%27s_Projection_(_Pocket_Map_)_-_Geographicus_-_World-colton-1852.jpg",
+ "img": "img/oldmaps/world_1852.jpg",
+ "original": "https://commons.wikimedia.org/wiki/File:1852_Colton%27s_Map_of_the_World_on_Mercator%27s_Projection_(_Pocket_Map_)_-_Geographicus_-_World-colton-1852.jpg",
+ "orig_size": [
+  6000,
+  4322
+ ],
+ "gcp": [
+  [
+   "grid 0E 0N",
+   0,
+   0,
+   4712,
+   2514.5
+  ],
+  [
+   "grid 0E 10S",
+   0,
+   -10,
+   4712,
+   2663
+  ],
+  [
+   "grid 20W 0N",
+   -20,
+   0,
+   4426,
+   2512
+  ],
+  [
+   "grid 20W 40N",
+   -20,
+   40,
+   4429,
+   1868
+  ],
+  [
+   "grid 20W 40S",
+   -20,
+   -40,
+   4423,
+   3159
+  ],
+  [
+   "Cape Town",
+   18.42,
+   -33.92,
+   4975,
+   3040
+  ],
+  [
+   "St Petersburg",
+   30.31,
+   59.94,
+   5154,
+   1408
+  ],
+  [
+   "Moscow",
+   37.62,
+   55.75,
+   5254,
+   1520
+  ],
+  [
+   "Peking",
+   116.4,
+   39.9,
+   1260,
+   1852
+  ],
+  [
+   "Bangkok",
+   100.5,
+   13.75,
+   1039,
+   2294
+  ],
+  [
+   "Saigon",
+   106.7,
+   10.78,
+   1136,
+   2337
+  ],
+  [
+   "Shanghai",
+   121.47,
+   31.23,
+   1315,
+   2008
+  ],
+  [
+   "Manila",
+   120.98,
+   14.6,
+   1318,
+   2276
+  ],
+  [
+   "Yakutsk",
+   129.73,
+   62.03,
+   1431,
+   1327
+  ],
+  [
+   "Irkutsk",
+   104.28,
+   52.28,
+   1084,
+   1586
+  ],
+  [
+   "Sydney",
+   151.21,
+   -33.87,
+   1743,
+   3033
+  ],
+  [
+   "New York",
+   -74.0,
+   40.71,
+   3652,
+   1852
+  ],
+  [
+   "Washington",
+   -77.04,
+   38.9,
+   3607,
+   1888
+  ],
+  [
+   "Boston",
+   -71.06,
+   42.36,
+   3700,
+   1819
+  ],
+  [
+   "Rio de Janeiro",
+   -43.17,
+   -22.9,
+   4096,
+   2854
+  ],
+  [
+   "Paris",
+   2.35,
+   48.86,
+   4748,
+   1681
+  ],
+  [
+   "Amsterdam",
+   4.9,
+   52.37,
+   4782,
+   1611
+  ],
+  [
+   "Berlin",
+   13.4,
+   52.52,
+   4906,
+   1597
+  ],
+  [
+   "Munich",
+   11.58,
+   48.14,
+   4883,
+   1707
+  ],
+  [
+   "London",
+   -0.13,
+   51.51,
+   4716,
+   1623
+  ]
+ ],
+ "short": "Мир на карте 1852 года",
+ "year": 1852,
+ "author": "J. H. Colton & Co., Нью-Йорк (издание для J. & H. Miller, Колумбус)",
+ "proj": "merc",
+ "wrap": 60,
+ "note": "Карта мира в проекции Меркатора, изданная в Нью-Йорке в год отплытия «Паллады». Тихий океан в середине, Европа и Африка справа, Азия слева — поэтому путь фрегата через Индийский океан уходит за правый край и появляется у левого.",
+ "from_stop": 0,
+ "to_stop": 52,
+ "intro_stop": "kronstadt"
+}
