@@ -187,12 +187,35 @@ const ICON = {
     <path d="M7 10l-3 8 5 1z"/>`),
   rail: SVG(46, 30, `<path d="M4 8h20v14H4zM24 12h14l4 10H24zM30 3h4v9h-4z"/><g fill="#FBFAF4" stroke-width="1.8"><circle cx="10" cy="24" r="4.5"/><circle cx="22" cy="24" r="4.5"/><circle cx="35" cy="24" r="4.5"/></g>`),
 };
+// animated markers (img/markers/*.svg, tools/build_markers.py): side view facing east (mirrored for west),
+// -s coming at the reader (heading south), -n going away (north); SMIL runs only while the traveller moves
+const MARK = {water: 'frigate', carriage: 'carriage', horse: 'rider', sledge: 'sledge', foot: 'walker', rail: 'train'};
+const MARK_NS = new Set(['frigate', 'carriage', 'sledge', 'rider', 'walker']);
+const MARK_SVG = {};
+const markLoad = f => MARK_SVG[f] ??= fetch('img/markers/' + f + '.svg?v=1').then(r => r.ok ? r.text() : '').catch(() => '');
+Object.values(MARK).forEach(markLoad);
 const meEl = document.createElement('div'); meEl.className = 'me';
 const meMk = new maplibregl.Marker({element: meEl, anchor: 'bottom', offset: [0, 4]}).setLngLat([0, 0]).addTo(map);
-function setMe(pos, tr, west) {
+function setMe(pos, tr, west, ns) {
   meMk.setLngLat(pos);
-  if (meEl.dataset.tr !== tr) { meEl.dataset.tr = tr; meEl.innerHTML = ICON[tr] || ICON.carriage; meEl.title = TR_RU[tr] || ''; }
-  meEl.classList.toggle('west', !!west); meEl.classList.toggle('moving', !!st.playing);  // animation only on the move
+  const f = MARK[tr] || 'carriage', key = (ns && MARK_NS.has(f) ? f + '-' + ns : f);
+  if (meEl.dataset.key !== key) {
+    meEl.dataset.key = key; meEl.dataset.tr = tr; meEl.title = TR_RU[tr] || '';
+    if (!meEl.firstChild || meEl.dataset.tr0 !== tr) { meEl.dataset.tr0 = tr; meEl.classList.remove('anim'); meEl.innerHTML = ICON[tr] || ICON.carriage; }
+    markLoad(key).then(txt => {
+      if (!txt || meEl.dataset.key !== key) return;
+      meEl.innerHTML = txt; meEl.classList.add('anim');
+      const s = meEl.querySelector('svg'), vb = s.viewBox.baseVal, k = innerWidth < 700 ? .56 : .66;
+      s.setAttribute('width', Math.round(vb.width * k)); s.setAttribute('height', Math.round(vb.height * k));
+      markPlay();
+    });
+  }
+  meEl.classList.toggle('west', !!west && !ns); meEl.classList.toggle('moving', !!st.playing);  // animation only on the move
+  markPlay();
+}
+function markPlay() {
+  const s = meEl.classList.contains('anim') && meEl.querySelector('svg');
+  if (s) st.playing && !reduceMotion ? s.unpauseAnimations() : s.pauseAnimations();
 }
 
 /* ---------- data loading ---------- */
@@ -309,10 +332,10 @@ function setT(t, fromPlay) {
   const i = Math.floor(st.t + 1e-6), f = st.t - i;
   $('pos').value = Math.round(st.t * 100);
 
-  let me = [st.j.stops[i].lon, st.j.stops[i].lat], partial = [], west = st.west;
+  let me = [st.j.stops[i].lon, st.j.stops[i].lat], partial = [], west = st.west, ns = null;
   if (f > 0.001 && i < n) {
     const a = along(st.segs[i], f);
-    me = a.p; if (a.west != null) west = a.west; partial = [...st.segs[i].coords.slice(0, a.k), me];
+    me = a.p; if (a.west != null) west = a.west; ns = a.ns; partial = [...st.segs[i].coords.slice(0, a.k), me];
   } else if (i < n) west = along(st.segs[i], 0.03).west ?? west;
   st.west = west; st.me = me;
   map.getSource('now').setData(partial.length > 1
@@ -322,7 +345,7 @@ function setT(t, fromPlay) {
   let tr = (f > 0.001 && i < n ? st.segs[i] : st.segs[i - 1] || st.segs[i])?.tr;
   if (f > 0.001 && i < n) { const p = (st.segs[i].parts || []).find(p => f <= p.f); if (p) tr = p.tr; }
   if (!(f > 0.001) && st.j.stops[i].kind === 'stay' && tr && tr !== 'water') tr = 'foot';
-  setMe(me, tr, west);
+  setMe(me, tr, west, ns);
   const way = f > 0.02 && i < n ? i + 1 : null;  // between stops the panel tells what the book says about the way
   if (way !== st.way) renderLeg(way);
   if (fromPlay) followCam(false);
@@ -385,8 +408,11 @@ function along(seg, f) {  // the point at the share f of the leg's length, and w
   const c = seg.coords, cum = seg.cum, d = f * seg.km;
   let k = 1; while (k < cum.length - 1 && cum[k] < d) k++;
   const r = Math.max(0, Math.min(1, (d - cum[k - 1]) / (cum[k] - cum[k - 1] || 1))), p0 = c[k - 1], p1 = c[k];
+  const a = c[Math.max(k - 6, 0)], b = c[Math.min(k + 6, c.length - 1)];
+  const dx = (b[0] - a[0]) * Math.cos(p0[1] * Math.PI / 180), dy = b[1] - a[1];  // north/south when the way runs within ~30° of the meridian
   return {k, p: [p0[0] + (p1[0] - p0[0]) * r, p0[1] + (p1[1] - p0[1]) * r],
-          west: (dx => Math.abs(dx) < 0.02 ? null : dx < 0)(c[Math.min(k + 6, c.length - 1)][0] - c[Math.max(k - 6, 0)][0])};
+          west: (dx => Math.abs(dx) < 0.02 ? null : dx < 0)(b[0] - a[0]),
+          ns: Math.abs(dy) > 1.7 * Math.abs(dx) && Math.abs(dy) > 0.02 ? (dy > 0 ? 'n' : 's') : null};
 }
 function followCam(snap) {  // while playing the camera glides after the traveller instead of jumping from stop to stop
   if (!$('l-follow').checked || !st.me) return;
@@ -1278,7 +1304,7 @@ function arriveAt(j) {  // -1: playback paused with a card; else seconds to ling
   pausePlay(); setTimeout(() => showArrive(j, e), 400); return -1;
 }
 function pausePlay() {
-  st.playing = false; meEl.classList.remove('moving');
+  st.playing = false; meEl.classList.remove('moving'); markPlay();
   $('play').textContent = '▶ Дальше'; $('play').setAttribute('aria-pressed', 'false');
 }
 function closeArrive() { clearTimeout(st.autoT); st.autoT = null; $('arrive').hidden = true; $('arrive').replaceChildren(); }
@@ -1337,7 +1363,7 @@ function startPlay() {
 function stopPlay() {
   if (st.autoT) { clearTimeout(st.autoT); st.autoT = null; }
   st.playing = false; st.until = null;
-  $('play').textContent = '▶ Вперёд'; meEl.classList.remove('moving'); $('play').setAttribute('aria-pressed', 'false');
+  $('play').textContent = '▶ Вперёд'; meEl.classList.remove('moving'); markPlay(); $('play').setAttribute('aria-pressed', 'false');
 }
 
 /* ---------- stop list ---------- */

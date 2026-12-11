@@ -192,6 +192,11 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   Задание `crawl/TASK-place-profile.md` -> `crawl/out/place-profiles/*.jsonl` (факты с n ≥ 101) -> `tools/build_places.py`.
 - **Шкала маршрута:** отметки стоянок под ползунком (`drawTicks`), крупные — города, подсказка с названием и датой, клик — переход.
 - Номера абзацев `§ глава.абзац` везде считаются с 1 (блок `body.split('\n\n')`, индекс + 1).
+- **Анимированные маркеры (11.12, на сайте, app.js v61):** путешественник — рисованные SVG со SMIL-анимацией
+  (`tools/build_markers.py` -> `proto/map/img/markers/*.svg`; фрегат, пароход, карета, кибитка, всадник, пешеход, поезд;
+  у пяти ещё виды `-s` на зрителя и `-n` со спины). `MARK` в app.js выбирает файл по транспорту, `along().ns` — вид по
+  направлению; анимация только при «Вперёд» (`markPlay`). GIF-копии 64 px — `tools/markers_gif.py` (headless Edge через
+  `tools/markers_shot.mjs`). Демо — `img/markers/demo.html`; сервисы и рецепт — `research/markers.md`. Пароход в данных не используется.
 - **Лендинг (10.12, на сайте):** основной язык русский (текст в разметке, `<html lang="ru">`), английский — перевод `T.en` в `landing.js`,
   кнопка EN; на английском Карамзин не назван.
   Страница Гончарова — профиль `goncharov` (портрет — его кадр из группового снимка Левицкого 1856, PD, копия `data/people/img/goncharov.jpg`).

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>LTSGO — маркеры путешественника</title>
+<style>
+  body{margin:0;font:14px/1.4 Georgia,serif;color:#1B2530;background:#EDE6D3}
+  header{padding:14px 20px 4px}
+  h1{font-size:20px;margin:0 0 4px}
+  .bar{padding:4px 20px 10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  button{font:inherit;padding:4px 12px;border:1px solid #1B2530;background:#F8F4E8;border-radius:4px;cursor:pointer}
+  button[aria-pressed=true]{background:#1B2530;color:#F8F4E8}
+  .map{position:relative;margin:0 20px 20px;border:1px solid #B9AE92;border-radius:6px;overflow:hidden;
+    background:
+      radial-gradient(ellipse 34% 60% at 8% 70%, #C9DCE0 60%, transparent 61%),
+      radial-gradient(ellipse 30% 45% at 96% 20%, #C9DCE0 60%, transparent 61%),
+      repeating-linear-gradient(0deg, transparent 0 39px, rgba(90,80,60,.13) 39px 40px),
+      repeating-linear-gradient(90deg, transparent 0 39px, rgba(90,80,60,.13) 39px 40px),
+      #EFE7CF}
+  .map svg.route{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  table{position:relative;border-collapse:collapse;margin:10px auto}
+  th,td{padding:6px 14px;text-align:center;vertical-align:bottom}
+  th{font-weight:normal;font-size:12px;color:#5d5643}
+  td.name{text-align:left;font-size:13px;vertical-align:middle;white-space:nowrap}
+  .me{display:inline-flex;align-items:flex-end;justify-content:center;line-height:0;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+  .me svg{display:block;max-width:100%;max-height:100%;width:auto;height:auto}
+  .me.west svg{transform:scaleX(-1)}
+  .gif img{display:block}
+  .note{margin:0 20px 20px;font-size:13px;color:#4b4535;max-width:900px}
+</style>
+</head>
+<body>
+<header><h1>Маркеры путешественника — черновой набор</h1>
+<div>Рисованный SVG с анимацией (SMIL), прозрачный фон, цикл без конца. Смотрит на восток, на запад — зеркально; при движении на север — вид со спины, на юг — спереди.</div></header>
+<div class="bar">
+  <button id="play" aria-pressed="true">В пути (анимация)</button>
+  <button id="stop" aria-pressed="false">На стоянке (пауза)</button>
+  <button id="flip" aria-pressed="false">Ехать на запад</button>
+</div>
+<div class="map">
+  <svg class="route" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M2 92 C20 70 30 85 45 60 S70 30 98 12" fill="none" stroke="#B23A30" stroke-width=".5" stroke-dasharray="1.6 1.2" vector-effect="non-scaling-stroke" style="stroke-width:3px"/></svg>
+  <table id="t"><thead><tr><th></th><th>48 px</th><th>64 px</th><th>96 px</th><th>↓ на зрителя<br>64 px</th><th>↑ от зрителя<br>64 px</th><th>GIF 64 px</th></tr></thead><tbody></tbody></table>
+</div>
+<p class="note">На карте сайта маркер будет вставлен как встроенный SVG (как сейчас), чтобы ставить анимацию на паузу на стоянке
+(<code>svg.pauseAnimations()</code>) и зеркалить при движении на запад. GIF — запасной вариант для писем и превью: он не останавливается и с неровным краем.</p>
+<script>
+const LIST = [['frigate', 'Фрегат «Паллада»'], ['steamer', 'Пароход'], ['carriage', 'Карета'], ['sledge', 'Кибитка на санях'],
+  ['rider', 'Верхом'], ['walker', 'Пешком по городу'], ['train', 'Поезд (Лондон — Портсмут)']];
+const tb = document.querySelector('#t tbody');
+(async () => {
+  for (const [k, ru] of LIST) {
+    const get = f => fetch(f + '.svg', {cache: 'no-cache'}).then(r => r.ok ? r.text() : '');
+    const [txt, sv, nv] = await Promise.all([get(k), get(k + '-s'), get(k + '-n')]);
+    const cell = t => t ? `<td><span class="me fb" style="width:64px;height:64px">${t}</span></td>` : '<td>—</td>';
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td class="name">${ru}</td>` + [48, 64, 96].map(s => `<td><span class="me" style="width:${s}px;height:${s}px">${txt}</span></td>`).join('') + cell(sv) + cell(nv)
+      + `<td class="gif"><img src="gif/${k}.gif" width="64" height="64" alt="" onerror="this.replaceWith('—')"></td>`;
+    tb.append(tr);
+  }
+})();
+const all = () => document.querySelectorAll('.me svg');
+const set = (id, on) => document.getElementById(id).setAttribute('aria-pressed', on);
+document.getElementById('play').onclick = () => { all().forEach(s => s.unpauseAnimations()); set('play', true); set('stop', false); };
+document.getElementById('stop').onclick = () => { all().forEach(s => s.pauseAnimations()); set('play', false); set('stop', true); };
+document.getElementById('flip').onclick = e => {
+  const on = e.target.getAttribute('aria-pressed') !== 'true'; set('flip', on);
+  document.querySelectorAll('.me:not(.fb)').forEach(m => m.classList.toggle('west', on));
+};
+</script>
+</body>
+</html>
