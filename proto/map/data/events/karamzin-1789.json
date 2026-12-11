@@ -1,0 +1,22 @@
+{
+ "events": [
+  {
+   "id": "opium-trade",
+   "title": "Опиум и англичане: от суда над Гастингсом до шанхайского рейда",
+   "short": "Опиумная торговля",
+   "period": "1773–1858",
+   "people": [
+    "goncharov",
+    "karamzin",
+    "putyatin"
+   ],
+   "related": [
+    "china-1853",
+    "japan-race"
+   ],
+   "stops": [
+    94
+   ]
+  }
+ ]
+}

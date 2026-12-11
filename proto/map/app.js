@@ -945,7 +945,12 @@ async function showEvCard(id) {
   const e = await fetch(`data/events/${id}.json`, {cache: 'no-cache'}).then(r => r.json()).catch(() => null);
   if (!e || $('stage').hidden) return;
   const sn = k => e.stop_names?.[k] || st.j.stops[k]?.name || '';
-  const stopA = k => `<a href="#" data-stop="${+k}">${esc(sn(k))}</a>`;
+  const cur = st.j?.journey || st.key;
+  const stopA = k => {  // a card across books writes stops as "journey:number"; another book's stop opens that book
+    const [j, i] = String(k).includes(':') ? String(k).split(':') : [cur, k];
+    if (j === cur) return `<a href="#" data-stop="${+i}">${esc(sn(k))}</a>`;
+    return `<a href="../${esc(e.journey_slugs?.[j] || '')}/#${esc(j)}/${+i}">${esc(sn(k))} <small>(${esc(e.journey_titles?.[j] || j)})</small></a>`;
+  };
   const pers = k => { const pr = st.people?.[k]; return pr ? `<a href="#" data-person="${esc(k)}">${esc(pr.name)}</a>` : ''; };
   const docA = d => { const c = docCard(d); return c ? `<a href="#" data-doc="${esc(d)}">${esc(c.short)}</a>` : ''; };
   const links = x => { const a = [
@@ -958,14 +963,15 @@ async function showEvCard(id) {
   box.innerHTML = `<div class="${im?.url ? 'hero' : 'nohero'}">
     ${im?.url ? `<figure><img src="${esc(commonsImg(im.url, 640))}" alt="${esc(im.title || '')}">
       <figcaption>${esc([im.title, im.author, im.license].filter(Boolean).join(' · '))} · <a href="${esc(im.url)}" target="_blank" rel="noopener">источник</a></figcaption></figure>` : ''}
-    <div><h1>${esc(e.title)}</h1><p class="sub">${esc(e.period || '')}</p><p class="lead">${esc(e.lead || '')}</p>
+    <div><h1>${esc(e.title)}</h1><p class="sub">${esc(e.period || '')}</p>
+      ${e.epigraph?.text ? `<blockquote class="epi">«${esc(dash(e.epigraph.text))}»<cite>${esc(e.epigraph.cite || '')}</cite></blockquote>` : ''}<p class="lead">${esc(e.lead || '')}</p>
       <dl>${(e.facts || []).map(([t, v]) => `<dt>${esc(t)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
       ${(e.route || []).length ? '<p><button type="button" class="ghost" data-route>Показать путь на карте →</button></p>' : ''}</div></div>
     ${(e.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}${links(x)}`).join('')}
     ${cmp?.rows?.length ? `<h3>Сравнение</h3><div class="tbl"><table><tr><th></th>${cmp.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr>
       ${cmp.rows.map(r => `<tr><th>${esc(r[0])}</th>${r.slice(1).map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>` : ''}
     ${(e.timeline || []).length ? `<h3>Хронология</h3><ol class="tl">${e.timeline.map(t => `<li><b>${esc(t.date_text || t.date || '')}</b> ${esc(t.text)}${refs(t.src)}${t.stop != null ? ` · ${stopA(t.stop)}` : ''}</li>`).join('')}</ol>` : ''}
-    ${(e.book_quotes || []).length ? `<h3>В книге</h3>${e.book_quotes.map(q => `<blockquote>«${esc(dash(q.text).replace(/^«|»$/g, ''))}»<cite>${esc(q.para || '')}</cite>${q.why ? `<span>${esc(q.why)}</span>` : ''}</blockquote>`).join('')}` : ''}
+    ${(e.book_quotes || []).length ? `<h3>В книге</h3>${e.book_quotes.map(q => `<blockquote>«${esc(dash(q.text).replace(/^«|»$/g, ''))}»<cite>${esc([q.book, q.para].filter(Boolean).join(', '))}</cite>${q.why ? `<span>${esc(q.why)}</span>` : ''}</blockquote>`).join('')}` : ''}
     ${(e.route || []).length ? `<h3>Путь</h3><ol class="tl">${e.route.map(r => `<li><b>${esc(r.name)}</b>${r.date_text ? ` — ${esc(r.date_text)}` : ''}${r.note ? `. ${esc(r.note)}` : ''}</li>`).join('')}</ol>` : ''}
     ${(e.related || []).filter(r => evList().some(x => x.id === r)).length ? '<h3>Связанные события</h3><div class="scenes docs rel"></div>' : ''}
     ${e.status === 'proposal' ? '<p class="sub">Карточка — предложение редактору, человеком ещё не проверена.</p>' : ''}

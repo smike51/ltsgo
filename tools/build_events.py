@@ -26,26 +26,48 @@ def main():
     out_dir = os.path.join(ROOT, 'proto', 'map', 'data', 'events')
     os.makedirs(out_dir, exist_ok=True)
     cache, index = {}, {}
-    for p in sorted(glob.glob(os.path.join(ROOT, 'crawl', 'out', 'events', '*.json'))):
-        e = json.load(open(p, encoding='utf-8-sig'))
-        jk = e.get('journey', 'goncharov-1852')
+    people = json.load(open(os.path.join(ROOT, 'proto', 'map', 'data', 'people', 'index.json'), encoding='utf-8'))
+    pkeys = set(people) if isinstance(people, dict) else {x.get('key') for x in people}
+    titles = {x['journey']: x for x in json.load(open(os.path.join(ROOT, 'proto', 'map', 'data', 'index.json'), encoding='utf-8'))}
+
+    def load(jk):
         if jk not in cache:
             paras = {}
             for line in open(os.path.join(ROOT, 'texts', BOOKS[jk], 'passages.jsonl'), encoding='utf-8'):
                 r = json.loads(line)
                 paras[r['seq']] = [norm(b) for b in r['body'].split('\n\n')]
             stops = json.load(open(os.path.join(ROOT, 'proto', 'map', 'data', jk + '.json'), encoding='utf-8'))['stops']
-            people = json.load(open(os.path.join(ROOT, 'proto', 'map', 'data', 'people', 'index.json'), encoding='utf-8'))
-            cache[jk] = (paras, stops, people)
-        paras, stops, people = cache[jk]
-        pkeys = set(people) if isinstance(people, dict) else {x.get('key') for x in people}
+            cache[jk] = (paras, stops)
+        return cache[jk]
 
-        def stop_ix(v):  # a key (all its visits) or a stop number
+    for p in sorted(glob.glob(os.path.join(ROOT, 'crawl', 'out', 'events', '*.json'))):
+        e = json.load(open(p, encoding='utf-8-sig'))
+        jk = e.get('journey', 'goncharov-1852')
+        # a card may cross books: journeys = [main, other…]; then every stop is written "journey:number"
+        # and a stop or quote of another book is given as "karamzin-1789:london" / quote.journey
+        multi = len(e.get('journeys') or []) > 1
+        jks = e.get('journeys') or [jk]
+        paras, stops = load(jk)
+
+        def stop_ix(v):  # a key (all its visits) or a stop number; "journey:key" for another book
+            j = jk
+            if isinstance(v, str) and ':' in v:
+                j, v = v.split(':', 1)
+            ss = load(j)[1]
             if isinstance(v, int) or (isinstance(v, str) and v.isdigit()):
-                return [int(v)] if 0 <= int(v) < len(stops) else []
-            return [k for k, s in enumerate(stops) if s['key'] == v]
+                ix = [int(v)] if 0 <= int(v) < len(ss) else []
+            else:
+                ix = [k for k, s in enumerate(ss) if s['key'] == v]
+            return [f'{j}:{k}' for k in ix] if multi else ix
 
-        def check(para, text):  # the quote must stand word for word in that paragraph (or, failing that, anywhere)
+        def sname(k):
+            if isinstance(k, str):
+                j, i = k.split(':')
+                return load(j)[1][int(i)]['name']
+            return stops[k]['name']
+
+        def check(para, text, j=None):  # the quote must stand word for word in that paragraph (or, failing that, anywhere)
+            paras = load(j or jk)[0]
             t = norm(text).strip('"').rstrip('.')
             m = re.findall(r'\d+', para or '')
             if len(m) >= 2:
@@ -61,8 +83,10 @@ def main():
         bad = []
         qs = []
         for q in e.get('book_quotes') or []:
-            ok = check(q.get('para'), q.get('text', ''))
+            ok = check(q.get('para'), q.get('text', ''), q.get('journey'))
             if ok:
+                if q.get('journey') and q['journey'] != jk:
+                    q = {**q, 'book': titles[q['journey']]['author_ru'] + ', «' + titles[q['journey']]['title_ru'] + '»'}
                 qs.append({**q, 'para': ok})
             else:
                 bad.append(q.get('text', '')[:50])
@@ -74,12 +98,18 @@ def main():
             ix = stop_ix(t['stop']) if t.get('stop') not in (None, '') else []
             t['stop'] = ix[0] if ix else None
         at = e.get('attach') or {}
-        e['stops'] = sorted({k for v in at.get('stops') or [] for k in stop_ix(v)})
+        e['stops'] = sorted({k for v in at.get('stops') or [] for k in stop_ix(v)}, key=str)
         e['people'] = [k for k in at.get('people') or [] if k in pkeys]
-        e['stop_names'] = {str(k): stops[k]['name'] for s in e.get('sections') or [] for k in s['stops']}
-        e['stop_names'].update({str(t['stop']): stops[t['stop']]['name'] for t in e.get('timeline') or [] if t.get('stop') is not None})
+        e['stop_names'] = {str(k): sname(k) for s in e.get('sections') or [] for k in s['stops']}
+        e['stop_names'].update({str(t['stop']): sname(t['stop']) for t in e.get('timeline') or [] if t.get('stop') is not None})
+        if multi:
+            e['journey_slugs'] = {j: titles[j]['slug'] for j in jks}
+            e['journey_titles'] = {j: titles[j]['title_ru'] for j in jks}
         json.dump(e, open(os.path.join(out_dir, e['id'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        index.setdefault(jk, []).append({k: e.get(k) for k in ('id', 'title', 'short', 'period', 'stops', 'people', 'related')})
+        for j in jks:  # in each book's index only its own stop numbers
+            row = {k: e.get(k) for k in ('id', 'title', 'short', 'period', 'people', 'related')}
+            row['stops'] = sorted(int(str(k).split(':')[1]) for k in e['stops'] if str(k).startswith(j + ':')) if multi else e['stops']
+            index.setdefault(j, []).append(row)
         print(e['id'], len(e.get('sections') or []), 'sections,', len(qs), 'quotes ok', ('dropped: ' + ' | '.join(bad)) if bad else '',
               '; stops', len(e['stops']), '; route', len(e.get('route') or []))
     for jk, evs in index.items():
