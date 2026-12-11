@@ -514,6 +514,18 @@ function renderStop(i) {
     b.onclick = () => showDoc(x.id, x.p);
     dc.append(b);
   });
+  const av = $('s-avv'), avd = st.avv?.[st.j.journey || st.key], ae = avd?.stops?.[i] || [];
+  av.replaceChildren(); $('s-avv-box').hidden = !ae.length;
+  ae.forEach((x, k) => {  // his entries of these days: date, his words, his page; Goncharov's words the commentators tied them to
+    const d = el('div', {class: 'avv'});
+    d.append(el('b', {}, x.date || 'дата не указана'));
+    x.quotes.forEach(q => d.append(el('q', {}, q)));
+    d.append(el('cite', {}, `Аввакум, дневник, с. ${x.avv_page}`));
+    if (x.lemma) d.append(el('small', {class: 'gon'}, `У Гончарова${x.para ? ' (§ ' + x.para + ')' : ''}: «${x.lemma.replace(/^\.\.\.|\.\.\.$/g, '').replace(/\s*~\s*/g, ' … ')}»`));
+    if (k < 3) av.append(d);
+    else { let more = av.querySelector('details'); if (!more) { more = el('details', {}); more.append(el('summary', {}, `ещё ${ae.length - 3} записей`)); av.append(more); } more.append(d); }
+  });
+  if (ae.length) av.append(el('small', {class: 'src'}, avd.source + '. Дневник не проверен с изданием; выписки — предложение.'));
   if (st.stageStop != null && st.stageStop !== i) closeStage();
 
   // text waypoints on the way to the next stop
@@ -1326,6 +1338,7 @@ map.once('style.load', async () => {
     for (const k of [p.key, ...(p.alias_keys || [])]) st.people[k] = p;
   st.scenes = await fetch('data/scenes.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   st.oldmaps = await fetch('data/oldmaps.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
+  st.avv = await fetch('data/avvakum.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   st.docs = await fetch('data/docs.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   const [hk, hs] = decodeURIComponent(location.hash.slice(1)).split('/');
   // the book comes from the link (#journey/stop), else from the address (/<slug>/), else the first one
