@@ -718,7 +718,7 @@ async function showPerson(x) {
       <p class="lead">${esc(p.lead)}</p>
       <dl>${p.born ? `<dt>Родился</dt><dd>${esc(pdate(p.born))}</dd>` : ''}${p.died ? `<dt>Умер</dt><dd>${esc(pdate(p.died))}</dd>` : ''}
       ${p.wiki_best ? `<dt>Ещё</dt><dd><a href="${esc(p.wiki_best)}" target="_blank" rel="noopener">статья в Википедии</a></dd>` : ''}</dl></div></div>
-    ${sec(st.about?.role_title || 'В экспедиции', role)}
+    ${sec(esc(p.role_title || st.about?.role_title || 'В экспедиции'), role)}
     ${sec('Характер', p.character?.text ? withRefs(p.character.text, p.character.src) : '')}
     ${sec('В книге и документах', eps)}
     ${sec('Любопытное', list(p.facts, r => `<li>${esc(r.text)}${refs(r.src)}</li>`))}
@@ -732,7 +732,7 @@ async function showPerson(x) {
   const tail = el('div'); personExtras(tail, x.key, p);
   box.querySelector('details').before(...tail.childNodes);
   const tk = el('div'); personTalks(tk, x.key);  // the conversation goes high, right after who he was to the traveller
-  const at = [...box.querySelectorAll(':scope > h3')].find(h => !/^(В экспедиции|В путешествии|Характер)/.test(h.textContent) && h.textContent !== st.about?.role_title) || box.querySelector('details');
+  const at = [...box.querySelectorAll(':scope > h3')].find(h => !/^(В экспедиции|В путешествии|Характер)/.test(h.textContent) && h.textContent !== st.about?.role_title && h.textContent !== p.role_title) || box.querySelector('details');
   if (tk.childNodes.length) at.before(...tk.childNodes);
 }
 
