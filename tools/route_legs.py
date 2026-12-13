@@ -141,24 +141,32 @@ class Roads:
     build is reproducible offline. A route that is far longer than the straight line (no road there in fact,
     e.g. Siberian rivers, the Okhotsk track) is rejected and the leg stays a straight line."""
 
-    def __init__(self, path):
+    def __init__(self, path, full=False):
+        """full: the whole road geometry (overview=full), thinned to ~80 m, instead of OSRM's coarse overview
+        whose long straight pieces cut corners (cache keys start with 'full|')."""
         self.path = path
+        self.full = full
         self.cache = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
         self.dirty = False
 
     def leg(self, a, b, mode):
         prof = "foot" if mode == "foot" else "car"
-        key = f"{prof}:{a[0]:.4f},{a[1]:.4f};{b[0]:.4f},{b[1]:.4f}"
+        key = ("full|" if self.full else "") + f"{prof}:{a[0]:.4f},{a[1]:.4f};{b[0]:.4f},{b[1]:.4f}"
         if key not in self.cache:
             import time
             url = ROUTER.format(prof, a[0], a[1], b[0], b[1])
+            if self.full:
+                url = url.replace("overview=simplified", "overview=full")
             try:
                 req = urllib.request.Request(url, headers={"User-Agent": "ltsgo-kb/0.1"})
                 r = json.load(urllib.request.urlopen(req, timeout=30))
                 rt = r["routes"][0] if r.get("code") == "Ok" else None
                 snap = max(w.get("distance", 0) for w in r.get("waypoints", [{}])) if rt else 0
+                cs = rt["geometry"]["coordinates"] if rt else []
+                if self.full:
+                    cs = simplify(cs, 0.0008)
                 self.cache[key] = {"km": round(rt["distance"] / 1000, 1), "snap_m": round(snap),
-                                   "coords": [[round(x, 4), round(y, 4)] for x, y in rt["geometry"]["coordinates"]]} \
+                                   "coords": [[round(x, 4), round(y, 4)] for x, y in cs]} \
                     if rt else {"km": None}
             except Exception as e:  # network down: leave uncached, straight line this time
                 print("router:", key, e)
@@ -259,6 +267,31 @@ class Rivers:
             u = prev[u]
             path.append(u)
         return [list(a)] + [list(self.pts[i]) for i in reversed(path)] + [list(b)]
+
+
+def simplify(pts, tol):
+    """Douglas-Peucker in degrees (longitude scaled by cos(lat)); keeps the ends."""
+    if len(pts) < 3:
+        return [list(p) for p in pts]
+    k = math.cos(math.radians(pts[0][1]))
+    keep = [False] * len(pts)
+    keep[0] = keep[-1] = True
+    stack = [(0, len(pts) - 1)]
+    while stack:
+        i, j = stack.pop()
+        (x1, y1), (x2, y2) = pts[i][:2], pts[j][:2]
+        dx, dy = (x2 - x1) * k, y2 - y1
+        n = math.hypot(dx, dy) or 1e-12
+        best, bi = 0, None
+        for m in range(i + 1, j):
+            px, py = (pts[m][0] - x1) * k, pts[m][1] - y1
+            d = abs(px * dy - py * dx) / n
+            if d > best:
+                best, bi = d, m
+        if bi is not None and best > tol:
+            keep[bi] = True
+            stack += [(i, bi), (bi, j)]
+    return [list(p) for p, f in zip(pts, keep) if f]
 
 
 def unwrap(coords):

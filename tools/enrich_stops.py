@@ -184,6 +184,10 @@ def enrich(root=ROOT):
             parts = [{"tr": p["tr"], "until": [keys[p["to"]]["lon"], keys[p["to"]]["lat"]]} for p in LP.get(s["key"], []) if p.get("to") in keys]
             if parts and s.get("leg"):
                 s["leg_parts"] = parts
+        import sys
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import fix_legs  # roads in full detail, boats on rivers and lakes, the book's leg_fix.json
+        fix_legs.apply(D, book)
         json.dump(D, open(path, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
         print(jkey, "stops", len(D["stops"]), "people quotes", nq, "city cards", nc, "with media", nm)
 

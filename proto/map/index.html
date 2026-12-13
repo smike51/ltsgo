@@ -56,10 +56,11 @@
     <span class="eyebrow">Слои</span>
     <label><input type="checkbox" id="l-borders" checked> Границы эпохи</label>
     <label><input type="checkbox" id="l-relief" checked> Рельеф</label>
+    <label id="l-old-w" hidden><input type="checkbox" id="l-old"> Карты того времени</label>
     <label><input type="checkbox" id="l-globe" checked> Глобус</label>
     <label><input type="checkbox" id="l-follow" checked> Камера за путешественником</label>
   </div>
-  <p class="src">Границы: historical-basemaps (A. Ourednik, GPL-3.0), <span id="b-borders"></span>. Рельеф: Terrarium (AWS Open Data). Суша, реки: Natural Earth (PD). Маршрут, цитаты, люди: kb/staging — предложения, не утверждены.</p>
+  <p class="src">Границы: historical-basemaps (A. Ourednik, GPL-3.0), <span id="b-borders"></span>. Рельеф: Terrarium (AWS Open Data). Суша, реки: Natural Earth (PD). Маршрут, цитаты, люди: kb/staging — предложения, не утверждены.<span id="b-old"></span></p>
 </aside>
 
 <aside class="arrive" id="arrive" hidden aria-live="polite"></aside>
@@ -99,6 +100,6 @@
 </div>
 
 <script src="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.js"></script>
-<script src="app.js?v=64"></script>
+<script src="app.js?v=68"></script>
 </body>
 </html>

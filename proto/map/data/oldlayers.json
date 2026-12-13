@@ -1,0 +1,267 @@
+{
+ "goncharov-1852": [
+  {
+   "id": "asia_1851",
+   "short": "Азия на карте 1851 года",
+   "title": "Asia",
+   "year": 1851,
+   "author": "John Tallis & Co., Лондон; карту начертил и гравировал J. Rapkin",
+   "license": "общественное достояние (напечатана в 1851 году)",
+   "source": "drevlit.ru — «Старинные исторические и географические карты»",
+   "page_url": "https://drevlit.ru/mapsold.html",
+   "img": "img/oldmaps/layer/asia_1851.webp",
+   "coords": [
+    [
+     -0.418,
+     80
+    ],
+    [
+     204.098,
+     80
+    ],
+    [
+     204.098,
+     -33.492
+    ],
+    [
+     -0.418,
+     -33.492
+    ]
+   ]
+  },
+  {
+   "id": "russia_1858_yakut",
+   "short": "Восточная Сибирь на карте 1858 года",
+   "title": "Карта земель Забайкальского казачьего войска и отдельных Иркутского и Енисейского конных полков и Якутского пешего городового казачьего полка в Восточной Сибири",
+   "year": 1858,
+   "author": "автор на листе не указан",
+   "license": "общественное достояние (напечатана в 1858 году)",
+   "source": "drevlit.ru — «Старинные исторические и географические карты»",
+   "page_url": "https://drevlit.ru/mapsold.html",
+   "img": "img/oldmaps/layer/russia_1858_yakut.webp",
+   "coords": [
+    [
+     66.558,
+     65.926
+    ],
+    [
+     184.962,
+     65.926
+    ],
+    [
+     184.962,
+     48.394
+    ],
+    [
+     66.558,
+     48.394
+    ]
+   ]
+  },
+  {
+   "id": "japan_1855",
+   "short": "Япония на карте 1855 года",
+   "title": "JAPAN, NIPPON, KIUSIU, SIKOK, YESSO and the JAPANESE KURILES (Published by J.H. Colton & Co., No. 172 William St. New York)",
+   "year": 1855,
+   "author": "J. H. Colton & Co., Нью-Йорк (по картам Зибольда и съёмкам американской экспедиции Перри)",
+   "license": "общественное достояние",
+   "source": "Викисклад — 1855 Colton Map of Japan - Geographicus - Japan-colton-1855.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:1855_Colton_Map_of_Japan_-_Geographicus_-_Japan-colton-1855.jpg",
+   "img": "img/oldmaps/layer/japan_1855.webp",
+   "coords": [
+    [
+     124.6614,
+     40.9368
+    ],
+    [
+     145.5036,
+     40.9368
+    ],
+    [
+     145.5036,
+     28.9272
+    ],
+    [
+     124.6614,
+     28.9272
+    ]
+   ]
+  },
+  {
+   "id": "tallis_cape_1850",
+   "short": "Капская колония на карте 1850 года",
+   "title": "Cape Colony",
+   "year": 1850,
+   "author": "John Tallis & Co. (The London Printing and Publishing Company); карту начертил и гравировал J. Rapkin, виды — H. Warren и E. Bond",
+   "license": "общественное достояние",
+   "source": "Викисклад — 1850 Tallis Map of the Cape Colony",
+   "page_url": "https://commons.wikimedia.org/wiki/File:1850_Tallis_Map_of_the_Cape_Colony.png",
+   "img": "img/oldmaps/layer/tallis_cape_1850.webp",
+   "coords": [
+    [
+     15.748,
+     -29.316
+    ],
+    [
+     27.772,
+     -29.316
+    ],
+    [
+     27.772,
+     -35.634
+    ],
+    [
+     15.748,
+     -35.634
+    ]
+   ]
+  }
+ ],
+ "karamzin-1789": [
+  {
+   "id": "russia_1788",
+   "short": "Европейская Россия на карте 1788 года",
+   "title": "The European Part of the Russian Empire, from the Maps Published by the Imperial Academy at St. Petersburg, with the New Provinces on the Black Sea",
+   "year": 1788,
+   "author": "Robert Sayer, Лондон (по картам Петербургской Академии наук)",
+   "license": "общественное достояние (напечатана 1 мая 1788 года)",
+   "source": "drevlit.ru — «Старинные исторические и географические карты»",
+   "page_url": "https://drevlit.ru/mapsold.html",
+   "img": "img/oldmaps/layer/russia_1788.webp",
+   "coords": [
+    [
+     -8.56,
+     71.816
+    ],
+    [
+     90.26,
+     71.816
+    ],
+    [
+     90.26,
+     39.074
+    ],
+    [
+     -8.56,
+     39.074
+    ]
+   ]
+  },
+  {
+   "id": "germany_1790",
+   "short": "Германия на карте 1790 года",
+   "title": "Map of the Empire of Germany, including all the states comprehended under that name, with the Kingdom of Prussia, &c. By L. Delarochette",
+   "year": 1790,
+   "author": "Louis Stanislas d'Arcy Delarochette, Лондон",
+   "license": "общественное достояние",
+   "source": "Викисклад — Map of the Empire of Germany (Delarochette, 1790).jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Map_of_the_Empire_of_Germany_(Delarochette,_1790).jpg",
+   "img": "img/oldmaps/layer/germany_1790.webp",
+   "coords": [
+    [
+     2.09746,
+     58.73058
+    ],
+    [
+     27.54334,
+     58.73058
+    ],
+    [
+     27.54334,
+     45.10782
+    ],
+    [
+     2.09746,
+     45.10782
+    ]
+   ]
+  },
+  {
+   "id": "france_1790",
+   "short": "Франция на карте 1790 года",
+   "title": "A NEW MAP OF THE KINGDOM OF FRANCE, divided into its Governments, with ALL THE POST ROADS according to the latest Description. Published by order of the Post master general (Thos. Kitchin, London, Robert Sayer)",
+   "year": 1790,
+   "author": "Thomas Kitchin, Лондон",
+   "license": "общественное достояние",
+   "source": "Викисклад — Kitchin, A New Map of the Kingdom of France, 1790.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Kitchin,_A_New_Map_of_the_Kingdom_of_France,_1790.jpg",
+   "img": "img/oldmaps/layer/france_1790.webp",
+   "coords": [
+    [
+     -9.38124,
+     54.01322
+    ],
+    [
+     12.64734,
+     54.01322
+    ],
+    [
+     12.64734,
+     40.23458
+    ],
+    [
+     -9.38124,
+     40.23458
+    ]
+   ]
+  },
+  {
+   "id": "england_1790",
+   "short": "Дороги Англии на карте 1790 года",
+   "title": "The Roads of Great Britain by William Faden, Geographer to the King, 1790, 2nd Edition (Itineraire de la Grande Bretagne)",
+   "year": 1790,
+   "author": "William Faden, географ короля, Лондон (2-е издание)",
+   "license": "общественное достояние",
+   "source": "Викисклад — 1790 Faden Map of the Roads of Great Britain or England - Geographicus - England-faden-1790.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:1790_Faden_Map_of_the_Roads_of_Great_Britain_or_England_-_Geographicus_-_England-faden-1790.jpg",
+   "img": "img/oldmaps/layer/england_1790.webp",
+   "coords": [
+    [
+     -8.4946,
+     56.92242
+    ],
+    [
+     4.8146,
+     56.92242
+    ],
+    [
+     4.8146,
+     48.17388
+    ],
+    [
+     -8.4946,
+     48.17388
+    ]
+   ]
+  },
+  {
+   "id": "suisse_1780",
+   "short": "Швейцария на карте Кокса",
+   "title": "CARTE DE LA SUISSE, Où l'on a marqué les routes suivies PAR Mr. Wil. COXE, Dans ses quatre Voyages EN 1776, 1779, 1785 et 1786",
+   "year": 1789,
+   "author": "William Coxe (карта к его «Путешествиям по Швейцарии», 1776–1786)",
+   "license": "CC0 (общественное достояние)",
+   "source": "Викисклад — Carte de la Suisse.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Carte_de_la_Suisse.jpg",
+   "img": "img/oldmaps/layer/suisse_1780.webp",
+   "coords": [
+    [
+     4.78768,
+     48.2978
+    ],
+    [
+     10.88752,
+     48.2978
+    ],
+    [
+     10.88752,
+     45.5942
+    ],
+    [
+     4.78768,
+     45.5942
+    ]
+   ]
+  }
+ ]
+}

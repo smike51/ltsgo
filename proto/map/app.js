@@ -85,6 +85,9 @@ const map = new maplibregl.Map({
       land: {type: 'geojson', data: NE + 'ne_50m_land.geojson', attribution: 'Natural Earth'},
       lakes: {type: 'geojson', data: NE + 'ne_50m_lakes.geojson'},
       rivers: {type: 'geojson', data: NE + 'ne_50m_rivers_lake_centerlines.geojson'},
+      // Europe in detail: the Swiss lakes and the rivers of Karamzin's boats (Saône, Rhine, Aare, Thames)
+      'lakes-eu': {type: 'geojson', data: NE + 'ne_10m_lakes_europe.geojson'},
+      'rivers-eu': {type: 'geojson', data: NE + 'ne_10m_rivers_europe.geojson'},
       dem: {type: 'raster-dem', tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'],
             encoding: 'terrarium', tileSize: 256, maxzoom: 12, attribution: 'Terrarium · Mapzen/AWS Open Data'},
       borders: {type: 'geojson', data: {type: 'FeatureCollection', features: []},
@@ -106,6 +109,9 @@ const map = new maplibregl.Map({
        paint: {'hillshade-exaggeration': 0.55, 'hillshade-shadow-color': '#4A5A55',
                'hillshade-highlight-color': '#FFFFFF', 'hillshade-accent-color': '#6E7B6A'}},
       {id: 'lakes', type: 'fill', source: 'lakes', paint: {'fill-color': '#AFCBD2'}},
+      {id: 'lakes-eu', type: 'fill', source: 'lakes-eu', minzoom: 4, paint: {'fill-color': '#AFCBD2'}},
+      {id: 'rivers-eu', type: 'line', source: 'rivers-eu', minzoom: 5,
+       paint: {'line-color': '#7FA9B5', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 0.5, 9, 1.6]}},
       {id: 'rivers', type: 'line', source: 'rivers',
        paint: {'line-color': '#7FA9B5', 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 0.4, 7, 1.4]}},
       {id: 'polity-line', type: 'line', source: 'borders',
@@ -190,17 +196,20 @@ const ICON = {
 // animated markers (img/markers/*.svg, tools/build_markers.py): side view facing east (mirrored for west),
 // -s coming at the reader (heading south), -n going away (north); SMIL runs only while the traveller moves
 const MARK = {water: 'frigate', carriage: 'carriage', horse: 'rider', sledge: 'sledge', foot: 'walker', rail: 'train'};
+// how a leg went: the book's words (leg_fix.json: «почтовая лодка по Тунскому озеру…») over the transport class
+const trText = s => s.transport_text && !/^[a-z _-]+$/i.test(s.transport_text) ? s.transport_text : (TR_RU[s.transport] || s.transport);
+const VESSEL_RU = {boat: 'лодка', ship: 'парусное судно', frigate: 'фрегат'};
 const MARK_NS = new Set(['frigate', 'carriage', 'sledge', 'rider', 'walker']);
 const MARK_SVG = {};
 const markLoad = f => MARK_SVG[f] ??= fetch('img/markers/' + f + '.svg?v=1').then(r => r.ok ? r.text() : '').catch(() => '');
 Object.values(MARK).forEach(markLoad);
 const meEl = document.createElement('div'); meEl.className = 'me';
 const meMk = new maplibregl.Marker({element: meEl, anchor: 'bottom', offset: [0, 4]}).setLngLat([0, 0]).addTo(map);
-function setMe(pos, tr, west, ns) {
+function setMe(pos, tr, west, ns, vessel) {  // vessel: boat (river, lake), ship (merchant, packet), frigate
   meMk.setLngLat(pos);
-  const f = MARK[tr] || 'carriage', key = (ns && MARK_NS.has(f) ? f + '-' + ns : f);
+  const f = (tr === 'water' && vessel) || MARK[tr] || 'carriage', key = (ns && MARK_NS.has(f) ? f + '-' + ns : f);
   if (meEl.dataset.key !== key) {
-    meEl.dataset.key = key; meEl.dataset.tr = tr; meEl.title = TR_RU[tr] || '';
+    meEl.dataset.key = key; meEl.dataset.tr = tr; meEl.title = (tr === 'water' && VESSEL_RU[vessel]) || TR_RU[tr] || '';
     if (!meEl.firstChild || meEl.dataset.tr0 !== tr) { meEl.dataset.tr0 = tr; meEl.classList.remove('anim'); meEl.innerHTML = ICON[tr] || ICON.carriage; }
     markLoad(key).then(txt => {
       if (!txt || meEl.dataset.key !== key) return;
@@ -294,14 +303,14 @@ async function openJourney(key, stopIdx = 0, title = false) {  // title: open th
   for (let i = 1; i < j.stops.length; i++) {
     const a = j.stops[i - 1], b = j.stops[i];
     // real leg geometry from the build (sea route through text waypoints), else a great circle
-    const coords = smoothLine(b.leg?.length > 1 ? b.leg : gcLine([a.lon, a.lat], [b.lon, b.lat]));
+    const coords = smoothLine(b.leg?.length > 1 ? b.leg : gcLine([a.lon, a.lat], [b.lon, b.lat]), b.leg_how);
     let km = 0; const cum = [0];
     for (let k = 1; k < coords.length; k++) { km += gcDist(coords[k - 1], coords[k]); cum.push(km); }
     // a leg of several transports (by rail to the port, then the frigate): parts end at the point nearest to 'until'
     const parts = (b.leg_parts || []).map(p => { let best = 0, bd = Infinity;
       coords.forEach((c, m) => { const d = (c[0] - p.until[0]) ** 2 + (c[1] - p.until[1]) ** 2; if (d < bd) { bd = d; best = m; } });
       return {tr: p.tr, m: best, f: cum[best] / (km || 1)}; });
-    st.segs.push({coords, tr: b.transport, km, cum, parts});
+    st.segs.push({coords, tr: b.transport, km, cum, parts, vessel: b.vessel});
     let m0 = 0;
     for (const p of parts) { feats.push({type: 'Feature', properties: {idx: i, tr: p.tr}, geometry: {type: 'LineString', coordinates: coords.slice(m0, p.m + 1)}}); m0 = p.m; }
     feats.push({type: 'Feature', properties: {idx: i, tr: b.transport}, geometry: {type: 'LineString', coordinates: coords.slice(m0)}});
@@ -309,6 +318,7 @@ async function openJourney(key, stopIdx = 0, title = false) {  // title: open th
   map.getSource('route').setData({type: 'FeatureCollection', features: feats});
   $('pos').max = (j.stops.length - 1) * 100; drawTicks(j);
   loadBorders(j.borders);
+  oldLayers();
 
   fitAll();
   buildList();
@@ -349,7 +359,7 @@ function setT(t, fromPlay) {
   let tr = (f > 0.001 && i < n ? st.segs[i] : st.segs[i - 1] || st.segs[i])?.tr;
   if (f > 0.001 && i < n) { const p = (st.segs[i].parts || []).find(p => f <= p.f); if (p) tr = p.tr; }
   if (!(f > 0.001) && st.j.stops[i].kind === 'stay' && tr && tr !== 'water') tr = 'foot';
-  setMe(me, tr, west, ns);
+  setMe(me, tr, west, ns, (f > 0.001 && i < n ? st.segs[i] : st.segs[i - 1] || st.segs[i])?.vessel);
   const way = f > 0.02 && i < n ? i + 1 : null;  // between stops the panel tells what the book says about the way
   if (way !== st.way) renderLeg(way);
   if (fromPlay) followCam(false);
@@ -373,8 +383,9 @@ function setT(t, fromPlay) {
   }
 }
 
-function smoothLine(c) {  // turns of a leg become arcs: keep the corner points, round each with a curve; road lines stay as built
-  if (c.length < 3 || c.length > 400 || c.some((p, k) => k && Math.abs(p[0] - c[k - 1][0]) > 90)) return c;
+function smoothLine(c, how) {  // turns of a sea leg become arcs: keep the corner points, round each with a curve;
+  // roads, rivers and lakes stay as built (thinning them to 5 km chords made straight lines and corners)
+  if (/road|river|lake/.test(how || '') || c.length < 3 || c.length > 400 || c.some((p, k) => k && Math.abs(p[0] - c[k - 1][0]) > 90)) return c;
   const keep = new Array(c.length).fill(false); keep[0] = keep[c.length - 1] = true;
   (function dp(i, j) {  // Douglas-Peucker, about 5 km
     let m = -1, md = 0.05; const [x1, y1] = c[i], [x2, y2] = c[j], L = Math.hypot(x2 - x1, y2 - y1) || 1e-9;
@@ -443,7 +454,7 @@ function renderLeg(k) {  // k = index of the stop the leg arrives at; null = bac
     el('h2', {}, `${a.name_then || a.name} → ${b.name_then || b.name}`));
   const dates = [pa && `из: ${fmt(pa)}`, pb && `прибытие: ${fmt(pb)}`].filter(Boolean).join(' · ');
   if (dates) box.append(el('div', {class: 'dates mono'}, dates + (pa?.d || pb?.d ? ' (ст. ст.)' : '')));
-  box.append(el('div', {class: 'meta'}, [TR_RU[b.transport] || b.transport, `около ${legKm(seg.km)} км`, HOW[b.leg_how]].filter(Boolean).join(' · ')));
+  box.append(el('div', {class: 'meta'}, [trText(b), `около ${legKm(seg.km)} км`, HOW[b.leg_how]].filter(Boolean).join(' · ')));
   const ex = b.on_way || [];
   if (ex.length) {
     box.append(el('span', {class: 'eyebrow'}, 'Что было в пути — по книге'));
@@ -481,7 +492,7 @@ function renderStop(i) {
 
   const [lbl, cls] = STATUS[s.status] || [s.status || '—', 'c-unk'];
   $('s-status').textContent = lbl; $('s-status').className = 'chip ' + cls;
-  $('s-tr').textContent = i === 0 ? 'начало пути' : (TR_RU[s.transport] || s.transport) +
+  $('s-tr').textContent = i === 0 ? 'начало пути' : s.leg_parts ? trText(s) : (TR_RU[s.transport] || s.transport) +
     (s.transport_text && !/^[a-z _-]+$/i.test(s.transport_text) && s.transport_text !== TR_RU[s.transport] ? ` · ${s.transport_text}` : '');
   $('s-letter').textContent = s.heading ? `Глава: ${s.heading}` : '';
 
@@ -1153,7 +1164,7 @@ function showLeg(i, at) {  // i = index of the stop the leg arrives at
   const a = st.j.stops[i - 1], b = st.j.stops[i], seg = st.segs[i - 1], d = el('div', {class: 'wp-pop leg'});
   const pa = parseDate(a.arrived), pb = parseDate(b.arrived), wps = (st.j.waypoints || []).filter(w => w.after === i - 1).length;
   d.append(el('b', {}, `Переход ${i} из ${st.j.stops.length - 1}`), el('strong', {}, `${a.name_then || a.name} → ${b.name_then || b.name}`));
-  d.append(el('small', {}, [TR_RU[b.transport] || b.transport, `около ${Math.round(seg.km / (seg.km > 300 ? 10 : 1)) * (seg.km > 300 ? 10 : 1)} км`, HOW[b.leg_how]].filter(Boolean).join(' · ')));
+  d.append(el('small', {}, [trText(b), `около ${Math.round(seg.km / (seg.km > 300 ? 10 : 1)) * (seg.km > 300 ? 10 : 1)} км`, HOW[b.leg_how]].filter(Boolean).join(' · ')));
   if (pa || pb) d.append(el('small', {}, [pa && `из: ${fmt(pa)}`, pb && `прибытие: ${fmt(pb)}`].filter(Boolean).join(' · ')));
   if (wps) d.append(el('small', {}, `Точек по тексту книги в пути: ${wps} — они в панели остановки «${a.name}»`));
   const nav = el('div', {class: 'nav'}), go = (t, f) => { const x = el('button', {type: 'button'}, t); x.onclick = () => { legPopup?.remove(); f(); }; nav.append(x); };
@@ -1468,6 +1479,24 @@ $('l-borders').onchange = e => ['polity', 'polity-line', 'polity-label'].forEach
 $('l-relief').onchange = e => map.setLayoutProperty('relief', 'visibility', e.target.checked ? 'visible' : 'none');
 $('l-globe').onchange = e => map.setProjection({type: e.target.checked ? 'globe' : 'mercator'});
 $('l-follow').onchange = e => { if (e.target.checked && st.j) flyToStop(st.cur, false); };
+// maps of the time under the route: the journey's old sheets warped to the map (tools/oldmap_layer.py)
+let oldP = null, oldOn = [];
+async function oldLayers() {
+  oldP ??= fetch('data/oldlayers.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  const all = await oldP, L = all[st.j?.journey || st.jkey] || [], on = $('l-old').checked;
+  $('l-old-w').hidden = !L.length;
+  oldOn.forEach(id => { if (map.getLayer(id)) map.removeLayer(id); if (map.getSource(id)) map.removeSource(id); });
+  oldOn = [];
+  $('b-old').textContent = on && L.length ? ' Старые карты: ' + L.map(m => `${m.short} (${m.author.split(';')[0]}, ${m.license})`).join('; ') + '.' : '';
+  if (!on) return;
+  for (const m of L) {
+    const id = 'old-' + m.id;
+    map.addSource(id, {type: 'image', url: m.img, coordinates: m.coords});
+    map.addLayer({id, type: 'raster', source: id, paint: {'raster-opacity': 0.92, 'raster-fade-duration': 0}}, 'route-case');
+    oldOn.push(id);
+  }
+}
+$('l-old').onchange = oldLayers;
 
 map.on('click', 'stop-dot', e => { stopPlay(); setT(e.features[0].properties.idx, false); });
 let tip = null;

@@ -602,7 +602,60 @@ def walker_fb(back):
     return svg(body, 'Пешеход уходит' if back else 'Пешеход идёт на зрителя', (28, 2, 40, 90))
 
 
-MARKERS = {'frigate': frigate, 'steamer': steamer, 'carriage': carriage, 'sledge': sledge,
+# ---------------------------------------------------------------- merchant brig / packet boat (Karamzin's ships)
+def ship():
+    """A small two-masted merchant vessel: no gun ports, no navy ensign."""
+    hull = (f'<path d="M14 62 L82 62 C80 69 75 74 68 76 L28 76 C21 74 16 69 14 62Z" fill="{BROWN}" stroke-width="1.4"/>'
+            f'<path d="M16 66 L80 66" stroke="{GOLD}" stroke-width="1.2"/>'
+            f'<path d="M14 62 L12 55 L24 56 L24 62Z" fill="{BROWN}" stroke-width="1.1"/>'
+            f'<path d="M81 62 L93 53" stroke-width="1.8"/>')
+    masts = f'<path d="M56 62V14M34 62V20" stroke-width="1.9"/>'
+    sl = (sails(56, [(18, 15, 11), (31, 19, 13), (46, 22, 14)], 2.8)
+          + sails(34, [(24, 12, 10), (36, 16, 12)], 2.8, -.5)
+          + f'<path d="M34 49 L34 60 L19 60 L23 49Z" fill="{PAPER}" stroke-width="1.1"/>'
+          + f'<path d="M57 20 L91 54 L62 56Z" fill="{PAPER}" stroke-width="1.1"/>')
+    p0, p1 = 'M56 14 C60 12 63 15 68 13 L56 17Z', 'M56 14 C60 16 64 12 68 15 L56 17Z'
+    pennant = (f'<path d="{p0}" fill="{RED}" stroke="{RED}" stroke-width=".7">'
+               f'<animate attributeName="d" values="{p0};{p1};{p0}" dur="1s" repeatCount="indefinite"/></path>')
+    foam = puffs(82, 74, 6, -2, 1, 3, 1.2, n=3, fill=SNOW, stroke=SEA, op=.9)
+    vessel = f'<g>{masts}{sl}{pennant}{hull}{foam}{rot([-3.5, 3.5, -3.5], 48, 74, 3)}</g>'
+    body = (waves(79, SEA2, 2.2, crest=False, amp=2.5)
+            + f'<g>{vessel}{move(["0 0", "0 1.6", "0 0"], 1.5)}</g>'
+            + waves(83, SEA, 1.3))
+    return svg(body, 'Торговое судно под парусами', (0, 8, 96, 88))
+
+
+# ---------------------------------------------------------------- post boat on a river or lake
+def boat():
+    """A lake/river post boat: rowers, a small square sail, a helmsman; calm water."""
+    dur = 1.6
+    hull = (f'<path d="M12 68 L84 66 C82 72 76 77 68 78 L26 78 C19 77 14 73 12 68Z" fill="{BROWN}" stroke-width="1.4"/>'
+            f'<path d="M15 71 L81 69.5" stroke="{PAPER}" stroke-width="1"/>')
+    mast = f'<path d="M52 67V30" stroke-width="1.8"/><path d="M44 33h16" stroke-width="1.4"/>'
+    s0, s1 = 'M44 33 L60 33 C62 42 62 52 60 60 L44 60 C46 52 46 42 44 33Z', 'M44 33 L60 33 C64 42 64 52 60 60 L44 60 C48 52 48 42 44 33Z'
+    sail_ = (f'<path d="{s0}" fill="{PAPER}" stroke-width="1.2"><animate attributeName="d" values="{s0};{s1};{s0}" '
+             f'dur="2.8s" repeatCount="indefinite" calcMode="spline" keySplines="{spl(3)}"/></path>')
+
+    def rower(x):  # body in the boat (the hull covers the legs), the oar over the gunwale into the water
+        man = (f'<g><path d="M{x - 3} 70 C{x - 4} 63 {x - 3} 59 {x} 58 C{x + 3} 59 {x + 4} 63 {x + 3} 70Z" fill="{NAVY}" stroke-width="1"/>'
+               f'<circle cx="{x}" cy="54.5" r="3.2" fill="{PAPER}" stroke-width="1"/>'
+               f'<path d="M{x - 3.4} 52.6 h6.8 l-1 -2.6 h-4.8z" fill="{INK}" stroke-width=".6"/>{rot([-12, 10, -12], x, 70, dur)}</g>')
+        oar = (f'<g><path d="M{x + 2} 61 L{x - 17} 85" stroke="{BROWN}" stroke-width="1.8"/>'
+               f'<path d="M{x - 15} 82.5 L{x - 19.5} 88" stroke="{BROWN}" stroke-width="3.6"/>{rot([-16, 14, -16], x + 2, 61, dur)}</g>')
+        return man, oar
+    m1, o1 = rower(36)
+    m2, o2 = rower(66)
+    helm = (f'<path d="M17 70 C16 64 17 60 20 59 C23 60 24 64 23 70Z" fill="{RED}" stroke-width="1"/>'
+            f'<circle cx="20" cy="55.5" r="3.1" fill="{PAPER}" stroke-width="1"/><path d="M15 67 L7 80" stroke="{BROWN}" stroke-width="2"/>'
+            f'<path d="M7 80 l-2 5" stroke="{BROWN}" stroke-width="4"/>')
+    craft = f'<g>{mast}{sail_}{helm}{m1}{m2}{hull}{o1}{o2}{rot([-1.5, 1.5, -1.5], 48, 76, 3.4)}</g>'
+    body = (waves(80, '#8DB7BE', 3.2, crest=False, amp=1.5)
+            + f'<g>{craft}{move(["0 0", "0 .8", "0 0"], 2)}</g>'
+            + waves(85, SEA2, 2.4, crest=False, amp=1.6))
+    return svg(body, 'Почтовая лодка', (0, 22, 96, 74))
+
+
+MARKERS = {'frigate': frigate, 'steamer': steamer, 'ship': ship, 'boat': boat, 'carriage': carriage, 'sledge': sledge,
            'rider': rider, 'walker': walker, 'train': train,
            'frigate-s': frigate_s, 'frigate-n': frigate_n, 'carriage-s': carriage_s, 'carriage-n': carriage_n,
            'sledge-s': sledge_s, 'sledge-n': sledge_n, 'rider-s': rider_s, 'rider-n': rider_n,
