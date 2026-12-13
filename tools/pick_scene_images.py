@@ -81,7 +81,7 @@ P = {
     (M, 54, "Т. Роуландсон. «Трактир «Дельфин»: кареты на Гринвич и Вулидж», 1816"), (M, 49, "Путники у трактира, по манере И. ван Остаде, XVII век"),
     (S, 197, "Постоялый двор, голландская гравюра XVIII века"),
     (H, 8, "Т. Жерико. «Трактир «Белая лошадь»», 1821–1822"), (H, 16, "Т. Жерико. «Старая лошадь у дверей трактира», литография 1822")]),
- "alps": ("Альпы: ледники и водопады", ["глетчер", "ледник", "лавин", "штаубах", "гриндельвальд", "водопад"],
+ "alps": ("Альпы: ледники и водопады", ["глетчер", "ледник", "лавин", "штаубб?ах", "гриндельвальд", "водопад"],
    [(S, 206, "К. Вольф. «Ледник Лаутерар», 1776"), (S, 209, "Нижний Гриндельвальдский ледник, XVIII век"), (S, 210, "Ж.-Ф. Жанине по К. Вольфу. «Водопад Штауббах», около 1776"),
     (S, 207, "Лавина у ледника Брейтхорн, гравюра 1776"),
     (H, 20, "Ж.-А. Линк. Панорама Гриндельвальда с Финстераархорном и ледниками, около 1820")]),
@@ -129,6 +129,7 @@ P = {
     (H, 61, "Японский лист о пароходах Перри, около 1853–1854")]),
 }
 SCOPE = {'lena': ['goncharov-1852'], 'dzhugdzhur': ['goncharov-1852'], 'yakutsk': ['goncharov-1852'], 'rac': ['goncharov-1852'], 'junks': ['goncharov-1852'], 'palanquin': ['goncharov-1852'], 'cape-wagon': ['goncharov-1852'], 'ice': ['goncharov-1852'], 'whales': ['goncharov-1852'], 'flying-fish': ['goncharov-1852'], 'albatross': ['goncharov-1852'], 'sea-glow': ['goncharov-1852'], 'southern-sky': ['goncharov-1852'], 'full-sail': ['goncharov-1852'], 'pilot': ['goncharov-1852'], 'salute': ['goncharov-1852'], 'ships-met': ['goncharov-1852'], 'night': ['goncharov-1852'], 'tacking': ['goncharov-1852'], 'cabin': ['goncharov-1852'], 'aground': ['goncharov-1852'], 'torn-sails': ['goncharov-1852'], 'waves': ['goncharov-1852'], 'alps': ['karamzin-1789'], 'packet-boat': ['karamzin-1789'], 'dover-road': ['karamzin-1789'], 'night-coach': ['karamzin-1789'], 'storm-road': ['karamzin-1789'], 'post-coach': ['karamzin-1789'], 'fog': ['goncharov-1852'], 'inn': ['karamzin-1789'], 'post-station': ['karamzin-1789']}  # themes shown only on one journey (a Siberian or Alpine picture must not land on another book)
+NOGROUP = {"alps"}  # landscape themes: passages that match them are different moments (the valley, the Staubbach), not one event
 YEAR = re.compile(r"(1[5-9]\d\d|20\d\d)")
 out = open(f"{ROOT}/crawl/out/scene-images.jsonl", "w", encoding="utf-8", newline="\n")
 n = 0
@@ -149,5 +150,7 @@ for tid, (title, stems, picks) in P.items():
     rec = {"id": tid, "title": title, "stems": stems, "images": ims}
     if tid in SCOPE or tid.startswith("ship-"):
         rec["journeys"] = SCOPE.get(tid, ["goncharov-1852"])
+    if tid in NOGROUP:
+        rec["nogroup"] = True
     out.write(json.dumps(rec, ensure_ascii=False) + "\n"); n += len(ims)
 print("themes", len(P), "pictures", n)

@@ -2,7 +2,7 @@
 # running aground, post station -- with a plain explanation, its source and quote, and a period picture from Commons).
 # A term is taken only with a source and a quote; a picture only with licence, author and a Commons file page.
 # Usage: python -I -X utf8 tools/build_glossary.py
-import json, os, re, urllib.parse
+import glob, json, os, re, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -69,9 +69,11 @@ def pic(im):
     return {"src": "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name) + "?width=640",
             "page": im["page"], "title": im.get("title"), "author": who(im["author"]), "year": im.get("year"), "licence": im["license"]}
 # scene themes (crawl/out/scene-images.jsonl): no definition, several period pictures for the events of the way
-sc = f"{ROOT}/crawl/out/scene-images.jsonl"
+# place-images-<place>.jsonl: photos of the places of one stretch of the way (the Oberland walk), shown first;
+# "bbox" [w, s, e, n] keeps a theme to the legs that end inside it
+sc = [f"{ROOT}/crawl/out/scene-images.jsonl"] + sorted(glob.glob(f"{ROOT}/crawl/out/place-images-*.jsonl"))
 ns = ni = 0
-for line in (open(sc, encoding="utf-8") if os.path.exists(sc) else []):
+for line in (l for f in sc if os.path.exists(f) for l in open(f, encoding="utf-8")):
     if not line.strip():
         continue
     r = json.loads(line)
@@ -87,7 +89,15 @@ for line in (open(sc, encoding="utf-8") if os.path.exists(sc) else []):
         if p and p["page"] not in seen:
             seen.add(p["page"]); ims.append(p)
     if r.get("id") and stems and ims:
-        out.append({"id": "scene:" + r["id"], "title": r.get("title"), "stems": stems, "scene": True, "images": ims, **({"journeys": r["journeys"]} if r.get("journeys") else {})}); ns += 1; ni += len(ims)
+        out.append({"id": "scene:" + r["id"], "title": r.get("title"), "stems": stems, "scene": True, "images": ims,
+                    **{k: r[k] for k in ("journeys", "bbox", "place", "nogroup") if r.get(k)}}); ns += 1; ni += len(ims)
+# a term may be kept to a region (crawl/glossary-terms.json "bbox"): the verst post belongs to Russian roads,
+# not to Karamzin's "versts" in Switzerland
+cfg = f"{ROOT}/crawl/glossary-terms.json"
+box = {t["id"]: t["bbox"] for t in (json.load(open(cfg, encoding="utf-8")) if os.path.exists(cfg) else []) if t.get("bbox")}
+for t in out:
+    if t["id"] in box:
+        t["bbox"] = box[t["id"]]
 print("scene themes", ns, "| pictures", ni)
 os.makedirs(f"{ROOT}/proto/map/data", exist_ok=True)
 json.dump(out, open(f"{ROOT}/proto/map/data/glossary.json", "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))

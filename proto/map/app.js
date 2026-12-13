@@ -1197,8 +1197,11 @@ function legEvents(k) {  // k = index of the stop the leg arrives at
     out.push({f: seg.cum[best] / (seg.km || 1), title: wpHead(w), text: w.quote, para: `глава ${w.passage}`, wp: n});
   });
   // passages of one kind on the same leg (two about the same hurricane) make one event with several passages
+  // a term or theme with a box (verst post: Russian roads; photos of the Oberland) fits only the legs ending inside it
+  const inBox = t => !t.bbox || (b.lon >= t.bbox[0] && b.lat >= t.bbox[1] && b.lon <= t.bbox[2] && b.lat <= t.bbox[3]);
+  const mine = t => (!t.journeys || t.journeys.includes(st.jkey)) && inBox(t);
   const kind = e => { const m = /^([^:—]{3,40})[:—]/.exec(e.why || ''); if (m) return m[1].trim().toLowerCase();
-    const t = (st.gloss || []).find(g => g.scene && g.re.test(`${e.why || ''} ${e.text}`)); return t ? t.id : null; };
+    const t = (st.gloss || []).find(g => g.scene && !g.place && !g.nogroup && mine(g) && g.re.test(`${e.why || ''} ${e.text}`)); return t ? t.id : null; };
   const groups = [];
   (b.on_way || []).forEach(e => {
     const kd = kind(e), g = kd && groups.find(x => x.kd === kd), part = {title: e.why, text: e.text, para: e.para, heading: e.heading};
@@ -1212,13 +1215,14 @@ function legEvents(k) {  // k = index of the stop the leg arrives at
   out.sort((x, y) => x.f - y.f);
   out.forEach((e, n) => {
     e.f = Math.max(0.06, Math.min(0.94, e.f)); if (n && e.f < out[n - 1].f + 0.04) e.f = Math.min(0.96, out[n - 1].f + 0.04);
-    const hit = (st.gloss || []).filter(t => (!t.journeys || t.journeys.includes(st.jkey)) && t.re.test(e.all || `${e.title || ''} ${e.text}`));
+    const hit = (st.gloss || []).filter(t => mine(t) && t.re.test(e.all || `${e.title || ''} ${e.text}`));
     e.terms = hit.filter(t => !t.scene);
     e.title = e.title ? e.title[0].toUpperCase() + e.title.slice(1) : e.terms[0]?.title || 'В пути';
     e.k = k; e.n = n;
-    // pictures of the scene first, then of the terms; neighbouring events start from different pictures
-    const seen = new Set(), sc = hit.filter(t => t.scene).flatMap(t => t.images), rot = sc.length ? (k * 7 + n) % sc.length : 0;
-    e.imgs = [...sc.slice(rot), ...sc.slice(0, rot), ...e.terms.flatMap(t => t.images)].filter(m => !seen.has(m.page) && seen.add(m.page));
+    // photos of the place first, then pictures of the scene, then of the terms; neighbouring events start from different pictures
+    const seen = new Set(), ph = hit.filter(t => t.place).flatMap(t => t.images),
+          sc = hit.filter(t => t.scene && !t.place).flatMap(t => t.images), rot = sc.length ? (k * 7 + n) % sc.length : 0;
+    e.imgs = [...ph, ...sc.slice(rot), ...sc.slice(0, rot), ...e.terms.flatMap(t => t.images)].filter(m => !seen.has(m.page) && seen.add(m.page));
   });
   return st.ev[k] = out;
 }
