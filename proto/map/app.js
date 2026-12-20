@@ -839,6 +839,22 @@ async function showPerson(x) {
   if (tk.childNodes.length) at.before(...tk.childNodes);
 }
 
+// inns, hotels and coffee houses of the book at this stop, and what became of the house (crawl/out/inns -> enrich_stops.py)
+const INN_USE = {stayed: 'жил', dined: 'обедал', visited: 'заходил', stopped: 'останавливался', mentioned: 'упоминает', refused: 'не остановился'};
+function innsHtml(s) {
+  if (!(s.inns || []).length) return '';
+  const who = st.about?.traveller || (st.jkey === 'goncharov-1852' ? 'Гончаров' : 'Карамзин');
+  return `<h3>Путешественнику того времени: где ${esc(who)} жил и ел</h3>${s.inns.map(x => {
+    const t = x.today || {}, f = t.fate && t.fate !== 'не установлено' ? t.fate : '';
+    const cls = /сохранил|работает/.test(f) ? 'ok' : /снес|разруш/.test(f) ? 'gone' : '';
+    const src = (t.sources || []).filter(y => y.url !== t.wiki).slice(0, 3);
+    return `<div class="inn"><b>${esc(x.name ? `«${x.name}»` : x.kind[0].toUpperCase() + x.kind.slice(1))}</b><span class="k">${esc([x.name ? x.kind : '', INN_USE[x.use] || ''].filter(Boolean).join(' · '))}</span>
+      <blockquote>«${esc(dash(x.quote))}»<cite>${esc(x.para || '')}</cite></blockquote>
+      ${t.then_address ? `<p><b>Тогда:</b> ${esc(t.then_address)}${t.then_approx ? ' (примерно)' : ''}</p>` : x.hint ? `<p><b>Где:</b> ${esc(x.hint)}</p>` : ''}
+      ${f ? `<p><span class="fate ${cls}">${esc(f)}</span>${esc([t.today_what, t.today_address].filter(Boolean).join('; '))}</p>` : t.fate ? '<p class="sub">Что стало со зданием, установить не удалось.</p>' : ''}
+      ${t.wiki || src.length ? `<p class="sub">${t.wiki ? `<a href="${esc(t.wiki)}" target="_blank" rel="noopener">Википедия</a> ` : ''}${src.map((y, k) => `<a href="${esc(y.url)}" target="_blank" rel="noopener" title="${esc(y.quote)}">источник ${k + 1}</a>`).join(' ')}${t.status === 'unverified' ? ' · не проверено' : ''}</p>` : ''}
+    </div>`; }).join('')}<p class="sub">Найдено в тексте книги; что стало с домами — по открытым источникам, предложение редактору.</p>`;
+}
 async function showPlace(i) {  // the full page of a place in the year of the visit: facts, all images, the book, people, today
   const s = st.j.stops[i], c = s.city, jk = st.j.journey || st.key;
   const box = el('div', {class: 'pg place'});
@@ -864,6 +880,7 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
     ${p?.famous ? `<h3>Чем знаменито</h3>${withRefs(p.famous.text, p.famous.src)}` : ''}
     ${p?.danger ? `<h3 class="warnh">Чем было опасно</h3>${withRefs(p.danger.text, p.danger.src)}` : ''}
     ${p?.interest ? `<h3>Что было интересно путешественнику</h3>${withRefs(p.interest.text, p.interest.src)}` : ''}
+    ${innsHtml(s)}
     ${(p?.sections || []).length && (p.famous || p.why_here) ? '<h3 class="part">История места</h3>' : ''}
     ${(p?.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}`).join('')}
     ${!p && c ? `<p class="sub">Подробная страница этого места ещё собирается; ниже — короткая карточка и всё, что у нас есть.</p>` : ''}

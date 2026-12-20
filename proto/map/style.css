@@ -414,6 +414,11 @@ a.home{color:var(--ink);font-weight:600}
 .placecard .ph{width:84px;height:64px;object-fit:cover;border-radius:4px;flex:none;border:1px solid #d8c8a6}
 .placecard .tx{flex:1;min-width:0}
 .pg.place h3.warnh{color:#8a2d1d}
+.pg.place .inn{border-left:3px solid #ddd3c0;padding:2px 0 2px 12px;margin:10px 0 14px}
+.pg.place .inn .k{font-size:.78rem;color:var(--muted);margin-left:6px}
+.pg.place .inn p{margin:4px 0}
+.pg.place .inn .fate{display:inline-block;font-size:.72rem;padding:1px 7px;border-radius:9px;background:#ece4d3;margin-right:6px}
+.pg.place .inn .fate.ok{background:#dbe9d4}.pg.place .inn .fate.gone{background:#ecd8d2}
 .pg.place h3.part{border-top:1px solid #ddd3c0;padding-top:10px;margin-top:18px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#777}
 
 /* stop marks under the route slider, with a tooltip */
