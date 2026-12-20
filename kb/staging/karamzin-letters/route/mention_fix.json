@@ -1,0 +1,12 @@
+{
+  "_about": "Hand fixes of people per stop, applied by tools/enrich_stops.py after the automatic anchors (nearest preceding stop). drop: stop keys where the person must not be; add: passage, surface as it stands in the text, stop key.",
+  "lenz": {
+    "why": "Л* is Jakob Lenz: the book's own footnote in the Dorpat paragraph («Л* {Ленца, немецкого автора...}»); the Weimar anecdotes are about the same man («приехал сюда для Гете, друга своего, который вместе с ним учился в Стразбурге»). «Господин де Л*» at Lausanne is somebody else.",
+    "drop": ["riga"],
+    "add": [
+      {"passage_seq": 4, "surface": "Ленца", "stop": "tartu"},
+      {"passage_seq": 32, "surface": "Л*", "stop": "weimar"},
+      {"passage_seq": 45, "surface": "Л*", "stop": "zurich"}
+    ]
+  }
+}

@@ -88,6 +88,33 @@ def enrich(root=ROOT):
 
         # 1. people: quote and context
         links = [L for L in rd(os.path.join(root, "kb", "staging", book, "route", "mention_anchors.jsonl")) if L["anchor"] == "stop"]
+        # hand fixes (route/mention_fix.json): «Л*» is Lenz at Dorpat and Weimar, not at Riga
+        fx_path = os.path.join(root, "kb", "staging", book, "route", "mention_fix.json")
+        fx = {k: v for k, v in (json.load(open(fx_path, encoding="utf-8")) if os.path.exists(fx_path) else {}).items() if not k.startswith("_")}
+        idx = {}
+        for i, s in enumerate(D["stops"]):
+            idx.setdefault(s["key"], i)
+        added = {}
+        for ek, f in fx.items():
+            gone = {idx[k] for k in f.get("drop", []) if k in idx}
+            links = [L for L in links if not (L["entity_key"] == ek and L["anchor_index"] in gone)]
+            for s in D["stops"]:
+                if idx.get(s["key"]) in gone:
+                    s["people"] = [p for p in s["people"] if p["key"] != ek]
+            for a in f.get("add", []):
+                off = nb.get(a["passage_seq"], "").find(a["surface"])  # anchor offsets count in the normalized text
+                if off < 0 or a["stop"] not in idx:
+                    print("mention_fix: not found", ek, a); continue
+                links.append({"entity_key": ek, "passage_seq": a["passage_seq"], "offset": off, "surface": a["surface"],
+                              "anchor": "stop", "anchor_index": idx[a["stop"]]})
+                added.setdefault(idx[a["stop"]], []).append(ek)
+        if added:
+            ents = {e["key"]: e for e in rd(os.path.join(root, "kb", "staging", "_shared", "entities.jsonl"))}
+            for i, eks in added.items():
+                for ek in eks:
+                    if ek in ents and ek not in [p["key"] for p in D["stops"][i]["people"]]:
+                        e = ents[ek]
+                        D["stops"][i]["people"].insert(0, {"key": ek, "name": e["name"].get("ru") or e["name"].get("en"), "wikidata": e.get("wikidata")})
         surf = {}
         for L in links:
             surf.setdefault(L["entity_key"], set()).add(L["surface"].lower())
