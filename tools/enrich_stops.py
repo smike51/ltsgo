@@ -215,6 +215,27 @@ def enrich(root=ROOT):
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import fix_legs  # roads in full detail, boats on rivers and lakes, the book's leg_fix.json
         fix_legs.apply(D, book)
+        # 5. inns, hotels, coffee houses of the book at this stop and what became of them (crawl/out/inns/<book>.jsonl,
+        #    tools/build_inns.py; proposals, the book's words checked); shown on the place page
+        inns = rd(os.path.join(root, "crawl", "out", "inns", book + ".jsonl"))
+        TODAY = ("fate", "then_address", "then_approx", "today_what", "today_address", "wiki", "note", "status", "unverified")
+        for s in D["stops"]:
+            s.pop("inns", None)
+        first = {}
+        for s in D["stops"]:
+            first.setdefault(s["key"], s)
+        ni = 0
+        for r in inns:
+            s = first.get(r.get("stop"))
+            if not s:
+                continue
+            t = r.get("today") or {}
+            s.setdefault("inns", []).append({
+                "name": r.get("name_text") or None, "name_full": r.get("name"), "kind": r.get("kind"), "use": r.get("use"),
+                "quote": r.get("quote"), "para": r.get("para"), "hint": r.get("hint"),
+                "today": ({k: t[k] for k in TODAY if t.get(k) not in (None, "", [])} | {"sources": [{"url": x["url"], "quote": x["quote"]} for x in t.get("sources", [])]}) if t else None})
+            ni += 1
+        print("  inns:", ni, "at", sum(1 for s in D["stops"] if s.get("inns")), "stops")
         json.dump(D, open(path, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
         print(jkey, "stops", len(D["stops"]), "people quotes", nq, "city cards", nc, "with media", nm)
 
