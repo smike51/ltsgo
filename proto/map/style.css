@@ -432,3 +432,29 @@ a.home{color:var(--ink);font-weight:600}
 .pg.event .nohero dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px}
 #ev-bar{flex-wrap:wrap;max-width:min(92vw,760px)}
 #ev-bar>b,#ev-bar .leg,#ev-bar button{white-space:nowrap}
+
+/* period newspapers and theme notes at a stop */
+#s-news-box .news-note{font-size:.85rem;margin:4px 0 8px;color:#555}
+#s-news .np{border-left:3px solid #4a5d7a;padding:4px 0 8px 10px;margin:0 0 12px}
+#s-news .np b{display:block;font-size:.9rem}
+#s-news .np small{display:block}
+#s-news .np-date,#s-news .np-title{font-size:.8rem;color:#555}
+#s-news .np p{margin:4px 0;font-size:.88rem}
+#s-news .np q{display:block;font-style:italic;margin:4px 0;font-size:.85rem;color:#333}
+#s-news .np-tr,#s-news .np-book{font-size:.82rem;color:#444;margin:3px 0}
+#s-news .np-links,#s-themes .np-links{font-size:.78rem;color:#666;margin-top:3px}
+#s-news .np-why summary,#s-news .np-more>summary{cursor:pointer;font-size:.8rem;color:#666}
+#s-news .np-why small{font-size:.78rem;color:#666}
+#s-news figure,#s-themes figure{margin:6px 0;cursor:zoom-in}
+#s-news figure img,#s-themes figure img{max-width:100%;max-height:220px;object-fit:contain;border:1px solid #ddd;background:#fafafa}
+#s-news figcaption,#s-themes figcaption{font-size:.75rem;color:#666}
+#s-news .src,#s-themes .src{display:block;font-size:.75rem;color:#777;margin-top:6px}
+#s-themes .theme{border-left:3px solid #7a4a5d;padding:2px 0 6px 10px;margin:0 0 10px}
+#s-themes .theme>summary{cursor:pointer;font-weight:600;font-size:.92rem}
+#s-themes .theme p{font-size:.88rem;margin:6px 0}
+#s-themes .th-h{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:#777;margin:8px 0 3px}
+#s-themes .theme q{display:block;font-style:italic;font-size:.85rem;margin:3px 0}
+#s-themes ul{margin:0;padding-left:18px;font-size:.84rem}
+#s-themes li{margin:0 0 6px}
+#s-themes li q{display:inline;font-style:italic;color:#444}
+#s-themes .th-imgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}

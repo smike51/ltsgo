@@ -438,6 +438,55 @@ function followCam(snap) {  // while playing the camera glides after the travell
 }
 
 /* ---------- panel ---------- */
+function renderNews(i) {  // period newspapers and theme notes of this stop (proposals, not reviewed)
+  const nd = st.news?.[st.j.journey || st.key] || {}, items = nd.stops?.[i] || [], themes = nd.themes?.[i] || [];
+  const nw = $('s-news'); nw.replaceChildren(); $('s-news-box').hidden = !items.length;
+  const link = (href, t) => { const a = el('a', {href, target: '_blank', rel: 'noopener'}, t); return a; };
+  items.forEach((x, k) => {
+    const d = el('div', {class: 'np'});
+    d.append(el('b', {}, x.paper), el('small', {class: 'np-date'}, [pdate(x.date), x.place].filter(Boolean).join(' · ')));
+    if (x.title) d.append(el('small', {class: 'np-title'}, x.title));
+    if (x.image?.src) {
+      const f = el('figure'), im = el('img', {src: x.image.src, alt: x.image.title || '', loading: 'lazy'});
+      im.onerror = () => f.remove();
+      f.append(im, el('figcaption', {}, [x.image.title, x.image.author, x.image.licence].filter(Boolean).join(' · ')));
+      f.onclick = () => window.open(x.image.page, '_blank', 'noopener'); d.append(f);
+    }
+    if (x.summary) d.append(el('p', {}, x.summary));
+    if (x.quote) d.append(el('q', {lang: x.lang || ''}, x.quote));
+    if (x.tr) d.append(el('small', {class: 'np-tr'}, 'Перевод: ' + x.tr));
+    (x.book || []).forEach(b => d.append(el('small', {class: 'np-book'}, `В книге (${b.para}): «${dash(b.quote)}»`)));
+    const ln = el('small', {class: 'np-links'});
+    if (x.scan) ln.append(link(x.scan, 'скан страницы'));
+    if (x.item) { if (ln.childNodes.length) ln.append(' · '); ln.append(link(x.item, 'номер целиком')); }
+    if (x.archive) ln.append(` · ${x.archive}`);
+    d.append(ln);
+    if (x.why) { const w = el('details', {class: 'np-why'}); w.append(el('summary', {}, 'как проверено'), el('small', {}, x.why)); d.append(w); }
+    if (k < 3) nw.append(d);
+    else { let more = nw.querySelector(':scope > details.np-more'); if (!more) { more = el('details', {class: 'np-more'}); more.append(el('summary', {}, `ещё ${items.length - 3} заметок`)); nw.append(more); } more.append(d); }
+  });
+  if (items.length) nw.append(el('small', {class: 'src'}, 'Цитаты дословно из распознанного текста (ошибки распознавания оставлены); подбор — предложение, редактор не смотрел.'));
+  const tw = $('s-themes'); tw.replaceChildren(); $('s-themes-box').hidden = !themes.length;
+  themes.forEach(t => {
+    const d = el('details', {class: 'theme'});
+    d.append(el('summary', {}, t.title_ru));
+    if (t.background_ru) d.append(el('p', {}, t.background_ru));
+    if ((t.book || []).length) { d.append(el('span', {class: 'th-h'}, 'В книге')); t.book.forEach(b => d.append(el('q', {}, `${dash(b.quote)} (${b.para})`))); }
+    if ((t.facts || []).length) {
+      d.append(el('span', {class: 'th-h'}, 'Факты с источниками'));
+      const ul = el('ul'); t.facts.forEach(f => { const li = el('li', {}, f.text_ru + ' '); li.append(el('q', {lang: f.lang || ''}, f.quote), ' — ', link(f.url, f.source)); ul.append(li); }); d.append(ul);
+    }
+    if ((t.images || []).length) {
+      const g = el('div', {class: 'th-imgs'});
+      t.images.forEach(m => { const f = el('figure'), im = el('img', {src: m.src, alt: m.title, loading: 'lazy'}); im.onerror = () => f.remove();
+        f.append(im, el('figcaption', {}, [m.title, m.author, m.date, m.licence].filter(Boolean).join(' · '))); f.onclick = () => window.open(m.url, '_blank', 'noopener'); g.append(f); });
+      d.append(g);
+    }
+    if ((t.wikipedia || []).length) { const w = el('small', {class: 'np-links'}, 'Википедия: '); t.wikipedia.forEach((u, k) => { if (k) w.append(' · '); w.append(link(u, decodeURIComponent(u.split('/wiki/')[1] || u).replace(/_/g, ' '))); }); d.append(w); }
+    d.append(el('small', {class: 'src'}, 'Предложение редактору, не проверено человеком. ' + (t.why || '')));
+    tw.append(d);
+  });
+}
 function el(tag, attrs = {}, text) {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
@@ -569,6 +618,7 @@ function renderStop(i) {
     else { let more = av.querySelector('details'); if (!more) { more = el('details', {}); more.append(el('summary', {}, `ещё ${ae.length - 3} записей`)); av.append(more); } more.append(d); }
   });
   if (ae.length) av.append(el('small', {class: 'src'}, avd.source + '. Дневник не проверен с изданием; выписки — предложение.'));
+  renderNews(i);
   if (st.stageStop != null && st.stageStop !== i) closeStage();
 
   // text waypoints on the way to the next stop
@@ -1526,6 +1576,7 @@ map.once('style.load', async () => {
   st.oldmaps = await fetch('data/oldmaps.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   st.avv = await fetch('data/avvakum.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
   st.docs = await fetch('data/docs.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));
+  st.news = await fetch('data/newspapers.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({}));  // tools/build_newspapers.py
   st.events = {};
   for (const x of st.index) st.events[x.journey] = await fetch(`data/events/${x.journey}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
   const [hk, hs] = decodeURIComponent(location.hash.slice(1)).split('/');
