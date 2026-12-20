@@ -1004,6 +1004,17 @@ function evButton(e, sub) {
   b.append(el('b', {}, e.title), el('small', {}, sub || [e.period, 'событие эпохи'].filter(Boolean).join(' · ')));
   b.onclick = () => showEvCard(e.id); return b;
 }
+function evNewsHtml(id, cur, stopA) {  // what the papers of the time wrote about this event (tools/build_newspapers.py)
+  const items = Object.values(st.news || {}).flatMap(x => x.events?.[id] || []).sort((a, b) => (a.date.gregorian || '').localeCompare(b.date.gregorian || ''));
+  if (!items.length) return '';
+  const one = x => `<div class="np"><b>${esc(x.paper)}</b> <span class="sub">${esc([pdate(x.date), x.place].filter(Boolean).join(' · '))}${x.stop_i != null && x.j === cur ? ' · ' + stopA(x.stop_i) : ''}</span>
+    ${x.image?.src ? `<figure><img src="${esc(x.image.src)}" alt="${esc(x.image.title || '')}" loading="lazy" onerror="this.parentNode.remove()"><figcaption>${esc([x.image.title, x.image.author, x.image.licence].filter(Boolean).join(' · '))} · <a href="${esc(x.image.page)}" target="_blank" rel="noopener">источник</a></figcaption></figure>` : ''}
+    ${x.summary ? `<p>${esc(x.summary)}</p>` : ''}${x.quote ? `<q lang="${esc(x.lang || '')}">${esc(x.quote)}</q>` : ''}${x.tr ? `<p class="tr">Перевод: ${esc(x.tr)}</p>` : ''}
+    <p class="sub">${x.scan ? `<a href="${esc(x.scan)}" target="_blank" rel="noopener">скан страницы</a>` : ''}${x.item ? ` · <a href="${esc(x.item)}" target="_blank" rel="noopener">номер целиком</a>` : ''}${x.archive ? ` · ${esc(x.archive)}` : ''}</p>
+    ${x.why ? `<details><summary>как проверено</summary><p class="sub">${esc(x.why)}</p></details>` : ''}</div>`;
+  return `<h3>Газеты тех дней (${items.length})</h3><div class="ev-news">${items.slice(0, 4).map(one).join('')}${items.length > 4 ? `<details><summary>ещё ${items.length - 4} заметок</summary>${items.slice(4).map(one).join('')}</details>` : ''}
+    <p class="sub">Цитаты дословно из распознанного текста (ошибки распознавания оставлены); подбор — предложение, редактор не смотрел.</p></div>`;
+}
 async function showEvCard(id) {
   const box = el('div', {class: 'pg event'});
   box.innerHTML = '<p class="sub">Загрузка…</p>'; openStage('Событие', box); st.stageStop = null;
@@ -1038,6 +1049,7 @@ async function showEvCard(id) {
     ${(e.timeline || []).length ? `<h3>Хронология</h3><ol class="tl">${e.timeline.map(t => `<li><b>${esc(t.date_text || t.date || '')}</b> ${esc(t.text)}${refs(t.src)}${t.stop != null ? ` · ${stopA(t.stop)}` : ''}</li>`).join('')}</ol>` : ''}
     ${(e.book_quotes || []).length ? `<h3>В книге</h3>${e.book_quotes.map(q => `<blockquote>«${esc(dash(q.text).replace(/^«|»$/g, ''))}»<cite>${esc([q.book, q.para].filter(Boolean).join(', '))}</cite>${q.why ? `<span>${esc(q.why)}</span>` : ''}</blockquote>`).join('')}` : ''}
     ${(e.route || []).length ? `<h3>Путь</h3><ol class="tl">${e.route.map(r => `<li><b>${esc(r.name)}</b>${r.date_text ? ` — ${esc(r.date_text)}` : ''}${r.note ? `. ${esc(r.note)}` : ''}</li>`).join('')}</ol>` : ''}
+    ${evNewsHtml(id, cur, stopA)}
     ${(e.related || []).filter(r => evList().some(x => x.id === r)).length ? '<h3>Связанные события</h3><div class="scenes docs rel"></div>' : ''}
     ${e.status === 'proposal' ? '<p class="sub">Карточка — предложение редактору, человеком ещё не проверена.</p>' : ''}
     <details><summary>Источники (${(e.sources || []).length})</summary><ol class="srcs">${(e.sources || []).map(s =>

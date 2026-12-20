@@ -1,6 +1,7 @@
 # Period newspapers and theme notes at the stops.
 # crawl/out/newspapers/<book>.jsonl (items) and <book>-themes.jsonl (themes) -> proto/map/data/newspapers.json
-# {journey: {"stops": {stop_i: [item...]}, "themes": {stop_i: [theme...]}, "unplaced": n}}
+# {journey: {"stops": {stop_i: [item...]}, "themes": {stop_i: [theme...]}, "events": {event_id: [item...]}, "unplaced": n}}
+# Every item with an event also goes to its event card (by date); items without a stop are shown only there.
 # An item is placed by stop_i, else by its stop key (every visit of that key whose dates fit, else the first visit).
 # Usage: py -3 -I -X utf8 tools/build_newspapers.py
 import json, os, glob, re, urllib.parse
@@ -21,20 +22,22 @@ def place(x, stops):
 out = {}
 for journey, book in BOOKS.items():
     stops = json.load(open(os.path.join(ROOT, f'proto/map/data/{journey}.json'), encoding='utf-8'))['stops']
-    res = {'stops': {}, 'themes': {}, 'unplaced': 0}
+    res = {'stops': {}, 'themes': {}, 'events': {}, 'unplaced': 0}
     p = os.path.join(ROOT, f'crawl/out/newspapers/{book}.jsonl')
     for l in open(p, encoding='utf-8') if os.path.exists(p) else []:
         x = json.loads(l)
         i = place(x, stops)
-        if i is None: res['unplaced'] += 1; continue
         img = x.get('image') or None
-        res['stops'].setdefault(str(i), []).append({
+        rec = {
             'paper': x['paper'], 'place': x.get('place'), 'date': x['date'], 'title': x.get('title'), 'lang': x.get('lang'),
             'summary': x.get('summary_ru'), 'quote': x.get('quote'), 'tr': x.get('translation_ru'),
             'scan': x.get('url_scan'), 'item': x.get('url_item'), 'archive': x.get('source_archive'),
             'image': {'title': img.get('title'), 'author': img.get('author'), 'licence': img.get('licence'), 'page': img.get('url'), 'src': thumb(img.get('url'))} if img else None,
-            'book': x.get('book') or [], 'why': x.get('why')})
-    for v in res['stops'].values(): v.sort(key=lambda y: y['date'].get('gregorian') or '')
+            'book': x.get('book') or [], 'why': x.get('why')}
+        if x.get('event'): res['events'].setdefault(x['event'], []).append({**rec, 'stop_i': i, 'j': journey})
+        if i is None: res['unplaced'] += 1; continue
+        res['stops'].setdefault(str(i), []).append(rec)
+    for v in list(res['stops'].values()) + list(res['events'].values()): v.sort(key=lambda y: y['date'].get('gregorian') or '')
     p = os.path.join(ROOT, f'crawl/out/newspapers/{book}-themes.jsonl')
     for l in open(p, encoding='utf-8') if os.path.exists(p) else []:
         t = json.loads(l)
@@ -43,5 +46,5 @@ for journey, book in BOOKS.items():
         for im in t.get('images', []): im['src'] = thumb(im['url'])
         res['themes'].setdefault(str(i), []).append({k: t.get(k) for k in ('theme', 'title_ru', 'background_ru', 'book', 'facts', 'images', 'wikipedia', 'why')})
     out[journey] = res
-    print(journey, 'items at stops', sum(len(v) for v in res['stops'].values()), 'on', len(res['stops']), 'stops; themes', sum(len(v) for v in res['themes'].values()), '; without a stop', res['unplaced'])
+    print(journey, 'items at stops', sum(len(v) for v in res['stops'].values()), 'on', len(res['stops']), 'stops; themes', sum(len(v) for v in res['themes'].values()), '; without a stop', res['unplaced'], '; events', {k: len(v) for k, v in res['events'].items()})
 json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
