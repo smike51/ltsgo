@@ -100,6 +100,13 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   мелкие места и пешие линии, маршрут из любого источника (идеи в PROJECT_PLAN).
 - **Заморожено/нет:** ИИ-оживление и озвучка (только задел), монетизация, туры.
 - Старт — две книги (15.11): Карамзин и Гончаров; первая волна дальше: Марко Поло, Ибн Баттута, Клавихо, Верн + Нелли Блай, Стивенсон.
+- **Марко Поло (21.12, ветка `claude/infallible-moore-0e474e`, не выложено):** журнал `polo-1271`, адрес `/polo/`, граница `world_1279`.
+  Факты пути — из оригинала F (франко-итальянский, изд. 1824, OCR: `tools/polo_f_to_text.py` -> `texts/marco-polo/original/passages-f.jsonl`),
+  читателю — русский Минаева (`tools/minaev_polo_to_text.py` -> `passages.jsonl`; нет глав CC–CCIX). Главы I–CCXXXII общие, `§` один.
+  Стоянки — `kb/staging/marco-polo/route/stops-spec.json` (54, якоря `ru_q` и `f_q`, отождествления в `ident`) ->
+  `py -3 -I -X utf8 tools/polo_staging.py` (сверяет якоря, пишет места в `_shared/entities.jsonl`, `merged/stops.jsonl` с полем `original`).
+  Море — точками `via` в `route/leg_fix.json` (searoute не нужен). Даты — только годы, `date_approx`. Что движок не умеет для XIII века —
+  `research/polo-check.md`.
 
 - **Картины к событиям пути (10.12, на сайте, экран v34):** 43 темы, 111 картин (ураган, штиль, мель, каюта, киты, джонки, кареты, трактиры,
   кибитки, Альпы, Лена, корабли экспедиции — «Паллада», «Восток», «Оливуца», «Диана», «Хеда», «Аврора», эскадра Перри, Российско-Американская
@@ -272,7 +279,11 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - На машине Mike команда `python` не работает — запускать `py -3` (так и в `.claude/launch.json`).
 - Адрес книги — `slug` в `JOURNEYS` (`build_proto_data.py`) и `data/index.json`; страница `/<slug>/` грузит карту через `<base href="../map/">`,
   поэтому `history.replaceState` в app.js пишет полный путь, а не голый `#…`.
-- `build_proto_data.py` на машине Mike не запускается (нет `searoute`); `enrich_stops.py` и `build_site.py` — запускаются.
+- `build_proto_data.py` на машине Mike без `searoute` рисует море дугой большого круга (через сушу), если у перехода нет `via` в `leg_fix`; одну книгу собирать
+  с `LTSGO_ONLY=<journey>` (понимают `build_proto_data.py`, `enrich_stops.py`, `enrich_legs.py`) — иначе перерисуются чужие книги.
+  `build_places.py` и `build_events.py` переписывают файлы всех книг — после запуска чужие изменения откатывать `git checkout`.
+  `merge_staging.py` не идемпотентен (merged других книг правлены руками) — не запускать.
+- Повторная стоянка: в `leg_fix.json` второй визит — `key#N`, счёт с stops[1] (возврат в стартовый город — `#1`, не `#2`).
 - `build_site.py` не делает `rmtree` начисто (папку держит dev-сервер/OneDrive) — устаревшие файлы в `deploy/history/site` убирать руками.
 - В `mention_anchors.jsonl` есть ложные упоминания по производным словам («адмиралтейство» -> Путятин): `enrich_stops.py` их отбрасывает.
 - В карточках городов поле `ruler_then` местами без своей цитаты (отчёты агентов) — блок помечен «предложение»; при ревью сверять.

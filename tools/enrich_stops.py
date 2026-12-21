@@ -9,7 +9,9 @@
 import glob, json, os, re, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JOURNEYS = {"karamzin-1789": ("karamzin-letters", "karamzin"), "goncharov-1852": ("goncharov-pallada", "goncharov")}
+JOURNEYS = {"karamzin-1789": ("karamzin-letters", "karamzin"), "goncharov-1852": ("goncharov-pallada", "goncharov"),
+            "polo-1271": ("marco-polo", "polo")}
+ONLY = [x for x in os.environ.get("LTSGO_ONLY", "").split(",") if x]  # LTSGO_ONLY=polo-1271: only these journeys
 norm = lambda s: " ".join((s or "").split())
 
 
@@ -80,7 +82,7 @@ def enrich(root=ROOT):
     extra = [r for path in sorted(glob.glob(os.path.join(root, "crawl", "out", "city-media", "*.jsonl"))) for r in rd(path)]
     for jkey, (book, short) in JOURNEYS.items():
         path = os.path.join(root, "proto", "map", "data", jkey + ".json")
-        if not os.path.exists(path):
+        if not os.path.exists(path) or (ONLY and jkey not in ONLY):
             continue
         D = json.load(open(path, encoding="utf-8"))
         raw = {json.loads(x)["seq"]: json.loads(x)["body"] for x in open(os.path.join(root, "texts", book, "passages.jsonl"), encoding="utf-8")}

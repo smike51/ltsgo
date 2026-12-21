@@ -30,7 +30,12 @@ JOURNEYS = {
                       "author_ru": "Николай Карамзин", "years": "1789–1790", "borders": "world_1783"},
     "goncharov-1852": {"book": "goncharov-pallada", "short": "goncharov", "slug": "pallada", "title_ru": "Фрегат «Паллада»",
                        "author_ru": "Иван Гончаров", "years": "1852–1855", "borders": "world_1815"},
+    "polo-1271": {"book": "marco-polo", "short": "polo", "slug": "polo", "title_ru": "Книга о разнообразии мира",
+                  "author_ru": "Марко Поло", "years": "1271–1295", "borders": "world_1279"},
 }
+# LTSGO_ONLY=polo-1271 (comma list): rebuild only these journeys; the others' data files stay as they are
+# (on a machine without searoute a full run would redraw their sea legs as straight lines)
+ONLY = [x for x in os.environ.get("LTSGO_ONLY", "").split(",") if x]
 
 
 def rd(p):
@@ -179,6 +184,9 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     index = []
     for jkey, j in JOURNEYS.items():
+        index.append({"journey": jkey, "slug": j["slug"], "title_ru": j["title_ru"], "author_ru": j["author_ru"], "years": j["years"]})
+        if ONLY and jkey not in ONLY:
+            continue
         m = os.path.join(ST, j["book"], "merged")
         passages = {p["seq"]: p for p in rd(os.path.join(ROOT, "texts", j["book"], "passages.jsonl"))}
         quotes = defaultdict(list)
@@ -241,7 +249,6 @@ def main():
                 "stops": stops, "waypoints": wps, "skipped": sorted(set(skipped))}
         with open(os.path.join(out_dir, f"{jkey}.json"), "w", encoding="utf-8", newline="\n") as f:
             json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
-        index.append({"journey": jkey, "slug": j["slug"], "title_ru": j["title_ru"], "author_ru": j["author_ru"], "years": j["years"]})
         print(jkey, "stops", len(stops), "waypoints", len(wps), "with media", sum(1 for s in stops if s["media"]),
               "skipped", len(set(skipped)), "legs", dict(Counter(s.get("leg_how") for s in stops[1:])))
     with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8", newline="\n") as f:

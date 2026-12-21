@@ -1,0 +1,331 @@
+{
+ "Acre, Israel": {
+  "wikidata": "Q126084",
+  "enwiki": "Acre, Israel",
+  "ruwiki": "Акко",
+  "lat": 32.9261,
+  "lon": 35.0839
+ },
+ "Balkh": {
+  "wikidata": "Q182159",
+  "enwiki": "Balkh",
+  "ruwiki": "Балх (город)",
+  "lat": 36.7581,
+  "lon": 66.8989
+ },
+ "Bintan Island": {
+  "wikidata": "Q774859",
+  "enwiki": "Bintan Island",
+  "ruwiki": "Бинтан",
+  "lat": 1.0833,
+  "lon": 104.4908
+ },
+ "Chalcis": {
+  "wikidata": "Q200133",
+  "enwiki": "Chalcis",
+  "ruwiki": "Халкида",
+  "lat": 38.4625,
+  "lon": 23.595
+ },
+ "Champa": {
+  "wikidata": "Q216786",
+  "enwiki": "Champa",
+  "ruwiki": "Тямпа",
+  "lat": 14,
+  "lon": 108
+ },
+ "Constantinople": {
+  "wikidata": "Q16869",
+  "enwiki": "Constantinople",
+  "ruwiki": "Константинополь",
+  "lat": 41.0122,
+  "lon": 28.976
+ },
+ "Dunhuang": {
+  "wikidata": "Q319114",
+  "enwiki": "Dunhuang",
+  "ruwiki": "Дуньхуан",
+  "lat": 40.1411,
+  "lon": 94.6639
+ },
+ "Erzincan": {
+  "wikidata": "Q136217",
+  "enwiki": "Erzincan",
+  "ruwiki": "Эрзинджан",
+  "lat": 39.7464,
+  "lon": 39.4914
+ },
+ "Erzurum": {
+  "wikidata": "Q122803",
+  "enwiki": "Erzurum",
+  "ruwiki": "Эрзурум",
+  "lat": 39.9097,
+  "lon": 41.2756
+ },
+ "Fayzabad, Badakhshan": {
+  "wikidata": "Q156558",
+  "enwiki": "Fayzabad, Badakhshan",
+  "ruwiki": "Файзабад (Афганистан)",
+  "lat": 37.1219,
+  "lon": 70.5833
+ },
+ "Ferdows": {
+  "wikidata": "Q720397",
+  "enwiki": "Ferdows",
+  "ruwiki": "Фердоус (город)",
+  "lat": 34.0186,
+  "lon": 58.1722
+ },
+ "Fuzhou": {
+  "wikidata": "Q68481",
+  "enwiki": "Fuzhou",
+  "ruwiki": "Фучжоу",
+  "lat": 26.0769,
+  "lon": 119.2917
+ },
+ "Hangzhou": {
+  "wikidata": "Q4970",
+  "enwiki": "Hangzhou",
+  "ruwiki": "Ханчжоу",
+  "lat": 30.25,
+  "lon": 120.1675
+ },
+ "Hotan": {
+  "wikidata": "Q235389",
+  "enwiki": "Hotan",
+  "ruwiki": "Хотан",
+  "lat": 37.1012,
+  "lon": 79.9327
+ },
+ "Jerusalem": {
+  "wikidata": "Q1218",
+  "enwiki": "Jerusalem",
+  "ruwiki": "Иерусалим",
+  "lat": 31.7767,
+  "lon": 35.2342
+ },
+ "Jiroft": {
+  "wikidata": "Q720007",
+  "enwiki": "Jiroft",
+  "ruwiki": "Джирофт",
+  "lat": 28.6781,
+  "lon": 57.7406
+ },
+ "Kashgar": {
+  "wikidata": "Q170521",
+  "enwiki": "Kashgar",
+  "ruwiki": "Кашгар",
+  "lat": 39.45,
+  "lon": 75.9833
+ },
+ "Kayalpatnam": {
+  "wikidata": "Q603704",
+  "enwiki": "Kayalpatnam",
+  "ruwiki": null,
+  "lat": 8.5664,
+  "lon": 78.1164
+ },
+ "Kerman": {
+  "wikidata": "Q171714",
+  "enwiki": "Kerman",
+  "ruwiki": "Керман",
+  "lat": 30.2911,
+  "lon": 57.0678
+ },
+ "Kollam": {
+  "wikidata": "Q321475",
+  "enwiki": "Kollam",
+  "ruwiki": "Коллам",
+  "lat": 8.8853,
+  "lon": 76.5864
+ },
+ "Kuhbanan": {
+  "wikidata": "Q2416601",
+  "enwiki": "Kuhbanan",
+  "ruwiki": null,
+  "lat": 31.4103,
+  "lon": 56.2825
+ },
+ "Nicobar Islands": {
+  "wikidata": "Q157286",
+  "enwiki": "Nicobar Islands",
+  "ruwiki": "Никобарские острова",
+  "lat": 7.8667,
+  "lon": 93.5
+ },
+ "Qiemo County": {
+  "wikidata": "Q643714",
+  "enwiki": "Qiemo County",
+  "ruwiki": "Черчен (уезд)",
+  "lat": 38.138,
+  "lon": 85.5287
+ },
+ "Quanzhou": {
+  "wikidata": "Q68695",
+  "enwiki": "Quanzhou",
+  "ruwiki": "Цюаньчжоу",
+  "lat": 24.9139,
+  "lon": 118.5858
+ },
+ "Ruoqiang County": {
+  "wikidata": "Q1023120",
+  "enwiki": "Ruoqiang County",
+  "ruwiki": "Чарклык (уезд)",
+  "lat": 39.0205,
+  "lon": 88.169
+ },
+ "Samudera Pasai Sultanate": {
+  "wikidata": "Q3284315",
+  "enwiki": "Samudera Pasai Sultanate",
+  "ruwiki": "Пасей",
+  "lat": 5.1341,
+  "lon": 97.2006
+ },
+ "Saveh": {
+  "wikidata": "Q765518",
+  "enwiki": "Saveh",
+  "ruwiki": "Саве (город)",
+  "lat": 35.0214,
+  "lon": 50.3567
+ },
+ "Shangdu": {
+  "wikidata": "Q471765",
+  "enwiki": "Shangdu",
+  "ruwiki": "Шанду",
+  "lat": 42.358,
+  "lon": 116.1852
+ },
+ "Sheberghan": {
+  "wikidata": "Q838954",
+  "enwiki": "Sheberghan",
+  "ruwiki": "Шибарган",
+  "lat": 36.665,
+  "lon": 65.752
+ },
+ "Sivas": {
+  "wikidata": "Q107401",
+  "enwiki": "Sivas",
+  "ruwiki": "Сивас",
+  "lat": 39.75,
+  "lon": 37.0167
+ },
+ "Sri Lanka": {
+  "wikidata": "Q854",
+  "enwiki": "Sri Lanka",
+  "ruwiki": "Шри-Ланка",
+  "lat": 7,
+  "lon": 81
+ },
+ "Tabriz": {
+  "wikidata": "Q80053",
+  "enwiki": "Tabriz",
+  "ruwiki": "Тебриз",
+  "lat": 38.0739,
+  "lon": 46.2961
+ },
+ "Taloqan": {
+  "wikidata": "Q477238",
+  "enwiki": "Taloqan",
+  "ruwiki": "Талукан",
+  "lat": 36.7358,
+  "lon": 69.5347
+ },
+ "Togtoh County": {
+  "wikidata": "Q661113",
+  "enwiki": "Togtoh County",
+  "ruwiki": "Тогтох (уезд)",
+  "lat": 40.2745,
+  "lon": 111.191
+ },
+ "Trabzon": {
+  "wikidata": "Q45301",
+  "enwiki": "Trabzon",
+  "ruwiki": "Трабзон",
+  "lat": 41.005,
+  "lon": 39.7225
+ },
+ "Venice": {
+  "wikidata": "Q641",
+  "enwiki": "Venice",
+  "ruwiki": "Венеция",
+  "lat": 45.4397,
+  "lon": 12.3319
+ },
+ "Wakhan": {
+  "wikidata": "Q960113",
+  "enwiki": "Wakhan",
+  "ruwiki": null,
+  "lat": 37.1292,
+  "lon": 73.6187
+ },
+ "Wuwei, Gansu": {
+  "wikidata": "Q249007",
+  "enwiki": "Wuwei, Gansu",
+  "ruwiki": "Увэй (Ганьсу)",
+  "lat": 37.9278,
+  "lon": 102.6329
+ },
+ "Yarkant County": {
+  "wikidata": "Q857618",
+  "enwiki": "Yarkant County",
+  "ruwiki": "Яркенд",
+  "lat": 38.4145,
+  "lon": 77.2496
+ },
+ "Yazd": {
+  "wikidata": "Q182394",
+  "enwiki": "Yazd",
+  "ruwiki": "Йезд",
+  "lat": 31.8972,
+  "lon": 54.3675
+ },
+ "Yinchuan": {
+  "wikidata": "Q211243",
+  "enwiki": "Yinchuan",
+  "ruwiki": "Иньчуань",
+  "lat": 38.485,
+  "lon": 106.225
+ },
+ "Yumurtalık": {
+  "wikidata": "Q939243",
+  "enwiki": "Yumurtalık",
+  "ruwiki": "Юмурталык",
+  "lat": 36.7678,
+  "lon": 35.7922
+ },
+ "Zhangye": {
+  "wikidata": "Q197402",
+  "enwiki": "Zhangye",
+  "ruwiki": "Чжанъе",
+  "lat": 38.9355,
+  "lon": 100.4553
+ },
+ "Zorkul": {
+  "wikidata": "Q226748",
+  "enwiki": "Zorkul",
+  "ruwiki": "Зоркуль",
+  "lat": 37.4503,
+  "lon": 73.7251
+ },
+ "Dadu (Beijing)": {
+  "wikidata": "Q101186473",
+  "enwiki": "Dadu (Beijing)",
+  "ruwiki": "Ханбалык",
+  "lat": 39.9333,
+  "lon": 116.4
+ },
+ "Kingdom of Hormuz": {
+  "wikidata": "Q2478280",
+  "enwiki": "Kingdom of Hormuz",
+  "ruwiki": "Ормуз (государство)",
+  "lat": 27.0924,
+  "lon": 56.4523
+ },
+ "Yutian County, Xinjiang": {
+  "wikidata": "Q1209102",
+  "enwiki": "Yutian County, Xinjiang",
+  "ruwiki": "Керия (уезд)",
+  "lat": 36.8555,
+  "lon": 81.6665
+ }
+}
