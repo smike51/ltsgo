@@ -1,0 +1,213 @@
+"""Coins and prices of the books -> proto/map/data/money.json (page 'Сколько это стоило', the prices at each stop, the hint
+'≈ N ₽ сегодня' on the amounts in the text) and crawl/out/coins-glossary.jsonl (the coins as glossary terms, read by build_glossary.py).
+
+  py -3 -I -X utf8 tools/prices_scan.py      (amounts in the text -> crawl/out/prices/<book>.jsonl)
+  py -3 -I -X utf8 tools/build_money.py
+  py -3 -I -X utf8 tools/build_glossary.py
+
+Inputs: crawl/coins.json (coins, their metal and the rate in the traveller's roubles, with sources and quotes),
+crawl/prices-fix.json (what was paid for, kind of sum, hand-corrected amounts, stop), METHOD below (today's prices with sources).
+Method (research/prices.md): one rouble of the traveller in today's roubles is given as a range —
+  low: its silver at today's Bank of Russia price; high: the days of an unskilled worker's pay it was worth, paid at today's minimum wage.
+Everything is an estimate and a proposal: the page says so.
+"""
+import json, os, re, urllib.parse
+from collections import OrderedDict
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BOOKS = {"karamzin-letters": "karamzin-1789", "goncharov-pallada": "goncharov-1852"}
+
+TODAY = {
+    "silver_rub_g": 115.74, "gold_rub_g": 9822.56, "metal_date": "19.12.2026",
+    "metal_src": {"title": "Банк России: учётные цены на аффинированные драгоценные металлы", "url": "https://www.cbr.ru/hd_base/metall/metall_base_new/",
+                  "quote": "| 19.12.2026 | 9 822,56 | 115,74 | 3 552,62 | 2 472,51 |"},
+    "mrot": 27093, "work_days": 21, "day_wage": round(27093 / 21),
+    "mrot_src": {"title": "МРОТ с 1 января 2026 года (Федеральный закон от 28.11.2025 № 429-ФЗ)", "url": "https://buh.ru/news/s-1-yanvarya-2026-goda-mrot-sostavit-27-093-rublya.html",
+                 "quote": "С 1 января 2026 года МРОТ составит 27 093 рубля"},
+}
+RUBLE = {
+    "karamzin-1789": {
+        "label": "рубль Карамзина — бумажный рубль (ассигнация) 1789–1790 годов",
+        "silver_g": [round(18 * 100 / 115, 2), round(18 * 100 / 109, 2)],
+        "silver_how": "серебряный рубль — 18 г чистого серебра; за него давали 109 копеек ассигнациями в 1789 году и 115 — в 1790-м, "
+                      "значит бумажный рубль — от 15,65 до 16,51 г серебра",
+        "wage_kop": [12, 14],
+        "wage_how": "подённый заработок чернорабочего в Москве: в среднем 14 копеек в день в 1780-е и 12 копеек в 1790-е",
+        "wage_src": {"title": "Е. С. Корчмина. Подённые заработки чернорабочих и цены в Москве и Тобольске в XVIII в. (НИУ ВШЭ), табл. 3",
+                     "url": "https://publications.hse.ru/pubs/share/direct/380312141.pdf",
+                     "quote": "НОМИНАЛЬНЫЕ СРЕДНИЕ ПОДЕННЫЕ ЗАРАБОТКИ В РУБЛЯХ В МОСКВЕ И ТОБОЛЬСКЕ ВО ВТОРОЙ ПОЛОВИНЕ XVIII В."},
+        "silver_src": [{"title": "Википедия: Рубль", "url": "https://ru.wikipedia.org/wiki/Рубль",
+                        "quote": "первоначально в 28 граммов при содержании чистого серебра около 25—26 граммов, с 1764 года — 18 граммов"},
+                       {"title": "Википедия: Ассигнационный рубль, таблица среднегодового курса (1789 — 109, 1790 — 115)",
+                        "url": "https://ru.wikipedia.org/wiki/Ассигнационный_рубль", "quote": "Курс, коп. асс. за сер.рубль"}],
+        "abroad": "Цены за границей Карамзин чаще всего сам переводит «на наши деньги»; где не переводит, мы пересчитываем по его же курсам "
+                  "(грош — 5 копеек, талер — 120, экю — 2 рубля, луидор — около 7½ рубля). Его рубль сравнивается с московским заработком, "
+                  "поэтому оценка показывает, сколько эта трата значила для русского путешественника, а не для немца или француза.",
+    },
+    "goncharov-1852": {
+        "label": "рубль серебром 1850-х годов",
+        "silver_g": [18, 18],
+        "silver_how": "в рубле серебром — 18 г чистого серебра",
+        "wage_kop": [49.6, 49.6],
+        "wage_how": "подённая плата чернорабочего на стройках Петербурга в 1853–1857 годах — в среднем 49,6 копейки серебром",
+        "wage_src": {"title": "Л. И. Бородкин. Неравенство доходов в период индустриальной революции (по А. Рыкачеву и С. Г. Струмилину), МГУ",
+                     "url": "https://www.hist.msu.ru/Labour/Article/borodkin.htm",
+                     "quote": "1853-1857 гг. 24 - 49,6 коп., 1858-1862 гг. - 60,8 коп., 1863-1867 гг. - 67,8 коп."},
+        "silver_src": [{"title": "Википедия: Рубль", "url": "https://ru.wikipedia.org/wiki/Рубль",
+                        "quote": "первоначально в 28 граммов при содержании чистого серебра около 25—26 граммов, с 1764 года — 18 граммов"}],
+        "abroad": "Иностранные цены Гончаров часто переводит сам (доллар — 1 р. 33 к., реал — около 14 коп., тысяча сигар — «около 19 р. сер.»); "
+                  "где не переводит, считаем по его курсу доллара и по металлу монет.",
+    },
+}
+
+
+ABBR = re.compile(r"(?:^|\s)(р|к|коп|руб|сер|асс|стерл|ст|ф|г|т|п|св|гг|см|ср)\.$", re.I)
+
+
+def sentences(t):
+    """Sentences of a paragraph; a full stop after an abbreviation (р., коп., стерл., асс.) does not end one."""
+    out = []
+    for piece in re.split(r"(?<=[.!?…])\s+", t):
+        if out and ABBR.search(out[-1]):
+            out[-1] += " " + piece
+        else:
+            out.append(piece)
+    return out
+
+
+def norm(t):
+    return " ".join(str(t).split())
+
+
+def commons_src(page, w=640):
+    m = re.search(r"/wiki/(File:.+)$", page)
+    name = urllib.parse.unquote(m.group(1)).split(":", 1)[1]
+    return "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name) + f"?width={w}"
+
+
+def wiki_url(u):
+    """Readable Wikipedia links in the config ('/wiki/Рубль') are percent-encoded for the page."""
+    p = urllib.parse.urlsplit(u)
+    return urllib.parse.urlunsplit((p.scheme, p.netloc, urllib.parse.quote(urllib.parse.unquote(p.path)), p.query, p.fragment))
+
+
+def main():
+    cfg = json.load(open(f"{ROOT}/crawl/coins.json", encoding="utf-8"))["coins"]
+    fixes = json.load(open(f"{ROOT}/crawl/prices-fix.json", encoding="utf-8"))
+    # the traveller's rouble in today's roubles: low by silver, high by a day's pay
+    for jk, r in RUBLE.items():
+        sv = [round(g * TODAY["silver_rub_g"]) for g in r["silver_g"]]
+        wg = [round(100 / k * TODAY["day_wage"]) for k in r["wage_kop"]]
+        r["by_silver"], r["by_wage"] = sorted(sv), sorted(wg)
+        r["days"] = sorted(round(100 / k, 2) for k in r["wage_kop"])
+        r["lo"], r["hi"] = min(sv + wg), max(sv + wg)
+    units = {jk: {} for jk in RUBLE}
+    coins, gl = [], []
+    for c in cfg:
+        for jk in c["journeys"]:
+            units[jk].update(c.get("units") or {})
+        ims = [{"src": commons_src(m["page"]), "page": m["page"], "title": m["title"], "author": m["author"], "year": m.get("year"),
+                "licence": m["license"]} for m in c.get("images") or []]
+        jk = c["journeys"][0]
+        rub = c.get("rub")
+        today = None
+        if rub:
+            today = [round(rub * RUBLE[jk]["lo"]), round(rub * RUBLE[jk]["hi"])]
+        metal_today = round(c["metal_g"] * TODAY[f"{c['metal']}_rub_g"]) if c.get("metal") in ("silver", "gold") and c.get("metal_g") else None
+        src = [{"title": c["source_title"], "url": wiki_url(c["source_url"]), "quote": c["quote"]}] + \
+              [{**s, "url": wiki_url(s["url"])} for s in c.get("sources") or []]
+        coins.append({k: v for k, v in {
+            "id": c["id"], "title": c["title"], "journeys": c["journeys"], "text": c["text_ru"], "metal": c.get("metal"), "metal_g": c.get("metal_g"),
+            "rub": rub, "how": c.get("how"), "para": c.get("para"), "book_quote": c.get("book_quote"), "today": today,
+            "metal_today": metal_today, "sources": src, "images": ims}.items() if v not in (None, [], "")})
+        # the same coin as a glossary term (an event of the way or a quote with the word shows it)
+        g = {"id": c["id"], "title": c["title"], "stems": c["stems"], "journeys": c["journeys"], "text_ru": c["text_ru"],
+             "source_url": wiki_url(c["source_url"]), "source_title": c["source_title"], "quote": c["quote"], "coin": True}
+        if c.get("origin"):
+            o = dict(c["origin"]); o.setdefault("source_url", wiki_url(c["source_url"])); o.setdefault("source_title", c["source_title"])
+            o.setdefault("quote", c["quote"]); o["source_url"] = wiki_url(o["source_url"]); g["origin"] = o
+        if ims:
+            m = c["images"][0]
+            g["image"] = {"page": m["page"], "title": m["title"], "author": m["author"], "year": m.get("year"), "license": m["license"]}
+        gl.append(g)
+    # the books' own rates must stand in the text
+    texts = {}
+    for book, jk in BOOKS.items():
+        for l in open(f"{ROOT}/texts/{book}/passages.jsonl", encoding="utf-8"):
+            p = json.loads(l)
+            for k, para in enumerate(p["body"].split("\n\n"), 1):
+                texts[(book, f"§ {p['seq']}.{k}")] = (norm(para), p.get("heading"))
+    for c in coins:
+        if c.get("book_quote"):
+            book = [b for b, j in BOOKS.items() if j == c["journeys"][0]][0]
+            t = texts.get((book, c["para"]), ("", None))[0]
+            if norm(c["book_quote"]) not in t:
+                print("!! rate quote not in the text:", c["id"], c["para"]); c.pop("book_quote"); c.pop("para")
+
+    prices = {}
+    bad = 0
+    for book, jk in BOOKS.items():
+        stops = json.load(open(f"{ROOT}/proto/map/data/{jk}.json", encoding="utf-8"))["stops"]
+        fx = fixes.get(book, {})
+        chap, paras = fx.get("chapters", {}), fx.get("paras", {})
+
+        def stop_of(key, seq):
+            best = None
+            for i, s in enumerate(stops):
+                if s["key"] == key:
+                    if best is None or int(s.get("passage") or 0) <= seq:
+                        best = i
+            return best
+
+        scanned = OrderedDict()
+        for l in open(f"{ROOT}/crawl/out/prices/{book}.jsonl", encoding="utf-8"):
+            r = json.loads(l)
+            scanned.setdefault(r["para"], []).append(r)
+        order = list(scanned) + [p for p in paras if p not in scanned and paras[p].get("amounts")]
+        out = []
+        for para in order:
+            f = paras.get(para, {})
+            if f.get("kind") == "skip":
+                continue
+            ptext, heading = texts.get((book, para), ("", None))
+            if f.get("amounts"):
+                am = [{"phrase": a[0], "n": a[1], "unit": a[2]} for a in f["amounts"]]
+            else:
+                am = [a for r in scanned.get(para, []) for a in r["amounts"]]
+            am = [a for a in am if a["n"] != "vague" and a["phrase"] not in f.get("drop", [])]
+            ok = []
+            for a in am:
+                if norm(a["phrase"]) not in ptext:
+                    print("!! phrase not in the text:", book, para, a["phrase"]); bad += 1; continue
+                rate = units[jk].get(a["unit"])
+                if rate is None:
+                    print("!! no rate for", a["unit"], book, para); bad += 1; continue
+                rub = a["n"] * rate
+                ok.append({"phrase": norm(a["phrase"]), "n": a["n"], "unit": a["unit"], "rub": round(rub, 4),
+                           "lo": round(rub * RUBLE[jk]["lo"]), "hi": round(rub * RUBLE[jk]["hi"])})
+            if not ok:
+                continue
+            # the sentences that hold the amounts, verbatim
+            sents = [s for s in sentences(ptext) if any(a["phrase"] in s for a in ok)]
+            seq = int(para.split()[1].split(".")[0])
+            key = f.get("stop") or chap.get(str(seq)) or (scanned.get(para) or [{}])[0].get("stop")
+            si = stop_of(key, seq) if key and f.get("kind") != "aside" else None
+            if key and si is None and f.get("kind") != "aside":
+                print("!! no stop", key, book, para)
+            kind = f.get("kind") or ("big" if max(a["rub"] for a in ok) >= 1000 else "daily")
+            out.append({"para": para, "heading": heading, "stop_i": si, "stop": key if si is not None else None,
+                        "what": f.get("what"), "kind": kind, "text": " ".join(sents), "amounts": ok})
+        prices[jk] = out
+        print(book, "prices", len(out), "| daily", sum(p["kind"] == "daily" for p in out), "| at a stop", sum(p["stop_i"] is not None for p in out))
+    os.makedirs(f"{ROOT}/proto/map/data", exist_ok=True)
+    json.dump({"today": TODAY, "ruble": RUBLE, "units": units, "coins": coins, "prices": prices, "status": "proposal"},
+              open(f"{ROOT}/proto/map/data/money.json", "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
+    with open(f"{ROOT}/crawl/out/coins-glossary.jsonl", "w", encoding="utf-8", newline="\n") as o:
+        for g in gl:
+            o.write(json.dumps(g, ensure_ascii=False) + "\n")
+    for jk, r in RUBLE.items():
+        print(jk, "rouble today", r["lo"], "-", r["hi"], "| silver", r["by_silver"], "| wage", r["by_wage"])
+    print("coins", len(coins), "| problems", bad)
+
+
+main()

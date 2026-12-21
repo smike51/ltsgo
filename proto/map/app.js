@@ -863,6 +863,7 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
   if (!box.isConnected) return;
   const year = c?.year || p?.year || (s.arrived || '').slice(0, 4);
   const hk = s.media.findIndex(m => m.era !== 'now'), hm = s.media[hk < 0 ? 0 : hk];
+  const nowPics = s.media.map((m, k) => [m, k]).filter(([m]) => m.era === 'now');  // photos of today go to the section «Сегодня»
   const pop = c?.population_then;
   const nums = [[c?.kind_then, 'Чем было'], [c?.state_then, 'Государство'], [c?.ruler_then, 'Власть'],
     [pop?.value && `${pop.approx ? 'около ' : ''}${pop.value.toLocaleString('ru-RU')} (${pop.year})`, 'Жителей'],
@@ -885,12 +886,13 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
     ${(p?.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}`).join('')}
     ${!p && c ? `<p class="sub">Подробная страница этого места ещё собирается; ниже — короткая карточка и всё, что у нас есть.</p>` : ''}
     ${(p?.timeline || []).length ? `<h3>Годы вокруг визита</h3><ul class="tl">${p.timeline.map(x => `<li><b>${esc(x.date)}</b> ${esc(x.text)}${refs(x.src)}</li>`).join('')}</ul>` : ''}
-    ${s.media.length ? `<h3>Изображения (${s.media.length})</h3><div class="gal">${s.media.map((m, k) => `<figure data-k="${k}"><img src="${esc(m.src)}" alt="${esc(m.title || '')}" loading="lazy"><figcaption><i>${esc(m.title || '')}</i> ${esc([m.author, m.year].filter(Boolean).join(', '))}</figcaption></figure>`).join('')}</div>` : ''}
+    ${s.media.length > nowPics.length ? `<h3>Изображения того времени (${s.media.length - nowPics.length})</h3><div class="gal">${s.media.map((m, k) => m.era === 'now' ? '' : `<figure data-k="${k}"><img src="${esc(m.src)}" alt="${esc(m.title || '')}" loading="lazy"><figcaption><i>${esc(m.title || '')}</i> ${esc([m.author, m.year].filter(Boolean).join(', '))}</figcaption></figure>`).join('')}</div>` : ''}
     ${(s.quotes || []).length ? `<h3>Что написал путешественник</h3>${s.quotes.slice(0, 6).map(q => `<blockquote>«${esc(dash(q))}»</blockquote>`).join('')}` : ''}
     ${talks.length ? `<h3>Разговор здесь</h3><div class="scenes docs talks">${talks.map(([t, k]) => `<button type="button" data-talk="${k}"><b>${esc(t.title || t.name)}</b><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
     ${ppl.length ? `<h3>Кто здесь</h3><div class="people crew">${ppl.map(x => { const pr = st.people?.[x.key]; return `<button type="button" class="${pr ? 'has' : ''}" data-key="${esc(x.key)}">${pr?.portrait ? `<img class="ph" src="${esc(commonsImg(pr.portrait, 120))}" alt="" loading="lazy">` : `<span class="ph">${esc((x.name || '?').split(' ').pop()[0] || '?')}</span>`}<b>${esc(x.name)}</b></button>`; }).join('')}</div>` : ''}
-    ${p?.today ? `<h3>Сегодня</h3>${withRefs(p.today.text, p.today.src)}` : ''}
-    ${(s.now || []).length ? `${p?.today ? '' : '<h3>Сегодня</h3>'}${s.now.map(f => `<p>${esc(f.value)} <a href="${esc(f.source_url)}" target="_blank" rel="noopener">${esc(f.source_title || 'источник')}</a></p>`).join('')}` : ''}
+    ${p?.today || nowPics.length ? '<h3>Сегодня</h3>' : ''}${nowPics.length ? `<div class="gal now">${nowPics.map(([m, k]) => `<figure data-k="${k}"><img src="${esc(m.src)}" alt="${esc(m.title || '')}" loading="lazy"><figcaption><i>${esc(m.title || '')}</i> ${esc([m.author, m.year].filter(Boolean).join(', '))}</figcaption></figure>`).join('')}</div>` : ''}
+    ${p?.today ? withRefs(p.today.text, p.today.src) : ''}
+    ${(s.now || []).length ? `${p?.today || nowPics.length ? '' : '<h3>Сегодня</h3>'}${s.now.map(f => `<p>${esc(f.value)} <a href="${esc(f.source_url)}" target="_blank" rel="noopener">${esc(f.source_title || 'источник')}</a></p>`).join('')}` : ''}
     <p>${[p?.wiki_url || c?.wiki_url].filter(Boolean).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">Статья в Википедии</a>`).join('')}</p>
     <p class="sub">Собрано по открытым источникам, у каждого факта — источник и цитата; редактор ещё не утвердил.</p>
     <details><summary>Источники (${facts.length})</summary><ol class="srcs">${facts.map(f =>

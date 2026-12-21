@@ -1,0 +1,9 @@
+{
+  "cabin-museum": ["incategory:\"Jylland (ship, 1862)\" cabin", "incategory:\"Jylland (ship, 1862)\" interior", "incategory:\"USS Constellation (ship, 1854)\" cabin", "incategory:\"HMS Trincomalee (ship, 1817)\" cabin", "incategory:\"HMS Trincomalee (ship, 1817)\" interior", "incategory:\"Interior of HMS Victory at Portsmouth Historic Dockyard\" cabin", "incategory:\"Interior of the USS Constitution\""],
+  "guns-ship": ["incategory:\"Jylland (ship, 1862)\" gun", "incategory:\"USS Constellation (ship, 1854)\" gun deck", "incategory:\"HMS Trincomalee (ship, 1817)\" gun", "incategory:\"Interior of HMS Victory at Portsmouth Historic Dockyard\" gun deck", "incategory:Carronades"],
+  "guns-fort": ["incategory:\"Gribeauval system\"", "incategory:\"18th-century cannons\""],
+  "muskets-1789": ["incategory:\"Charleville muskets\"", "incategory:\"Brown Bess\"", "incategory:\"French infantry musket model 1777-MCAH HIS 91 01\""],
+  "muskets-1850": ["incategory:Tanegashima matchlock", "incategory:\"Matsumoto Castle Gun Corps\"", "hinawaju matchlock Japan museum"],
+  "soldiers-1789": ["incategory:\"Gardes-Françaises\"", "Viskovatov 1786 infantry", "Viskovatov grenadier 1786", "Knötel Preußen Infanterie 1786", "Garde nationale 1790 uniforme"],
+  "soldiers-1850": ["incategory:\"Uniforms of Imperial Russian Navy\"", "incategory:\"Military uniforms of the Imperial Russian Navy\"", "incategory:\"Historic samurai photographs\"", "incategory:\"Foreign soldiers in the Qing dynasty\"", "Viskovatov 1855 navy", "Viskovatov sailor Guards crew"]
+}

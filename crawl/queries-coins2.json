@@ -1,0 +1,16 @@
+{
+  "ruble-1789": ["rouble Catherine 1789", "Russia 1 rouble 1790", "rouble Ekaterina II", "Russia 1782 rouble"],
+  "kopeck-1789": ["5 kopecks Catherine", "kopecks 1789", "Russia 5 kopecks 1790"],
+  "ruble-1852": ["Russia 1 rouble 1850", "rouble 1854 Russia", "rouble Nicholas I 1840", "Russia rouble 1847"],
+  "kopeck-1852": ["Russia 3 kopecks 1850", "kopecks 1853", "Russia 20 kopecks 1851"],
+  "assignat-ru": ["assignation rouble", "Russian assignat banknote", "Russia 5 rubles 1819 assignation"],
+  "chervonets": ["ducat Netherlands 1787", "Dutch gold ducat", "ducat Holland 1790"],
+  "thaler-prussia": ["Prussia thaler 1786", "Friedrich Wilhelm II thaler", "Taler 1785 Preussen", "Reichstaler Prussia 1790"],
+  "groschen": ["groschen 1786 Prussia", "Prussia 1/24 thaler", "Gute Groschen"],
+  "gulden": ["Gulden 1780", "Konventionstaler gulden", "Gulden 1790 Frankfurt"],
+  "ecu": ["Ecu Louis XVI", "écu aux branches d'olivier Louis XVI", "écu 1790"],
+  "penny-1789": ["George III cartwheel penny", "halfpenny George III", "penny 1797"],
+  "penny-1852": ["penny 1853", "Victoria penny copper 1855", "Victoria penny 1854"],
+  "real": ["1 real Carlos IV", "Spanish real silver Carlos IV", "real Fernando VII"],
+  "cash": ["Xianfeng Tongbao", "Daoguang Tongbao", "cash coin Qing", "Xianfeng cash"]
+}
