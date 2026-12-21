@@ -228,6 +228,10 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   80 заведений (Карамзин 57 на 43 стоянках, Гончаров 23 на 17): цитата с §, адрес тогда, судьба дома (8 стоят, 5 работают, 6 нет,
   остальное не установлено), источники. `crawl/inns-seed.json` + `crawl/out/inns/_web/*.jsonl` -> `tools/build_inns.py` ->
   `crawl/out/inns/<book>.jsonl` -> `enrich_stops.py` (`stop.inns`) -> `innsHtml`. Предложения, не проверены; отчёт `research/inns.md`.
+- **Проверка на «Одиссее» (21.12, ветка `claude/upbeat-lalande-045e95`, не на сайте):** журнал `homer-odyssey` (`/odyssey/`), текст —
+  греческий оригинал (Murray 1919, Perseus), § = песнь.стих; параллельно Жуковский `passages.ru.jsonl` (стих в стих). 20 стоянок по
+  античной традиции (`approx`, «вероятно»), путь морем, 11 страниц героев. Что движку не подходит (порядок рассказа ≠ порядок пути,
+  нет дат до н. э., города 1850 г., один язык текста) — `research/odyssey-check.md`. Сборка одной книги: `build_proto_data.py --only <journey>`.
 - **Лендинг (10.12, на сайте):** основной язык русский (текст в разметке, `<html lang="ru">`), английский — перевод `T.en` в `landing.js`,
   кнопка EN; на английском Карамзин не назван.
   Страница Гончарова — профиль `goncharov` (портрет — его кадр из группового снимка Левицкого 1856, PD, копия `data/people/img/goncharov.jpg`).
@@ -272,7 +276,8 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - На машине Mike команда `python` не работает — запускать `py -3` (так и в `.claude/launch.json`).
 - Адрес книги — `slug` в `JOURNEYS` (`build_proto_data.py`) и `data/index.json`; страница `/<slug>/` грузит карту через `<base href="../map/">`,
   поэтому `history.replaceState` в app.js пишет полный путь, а не голый `#…`.
-- `build_proto_data.py` на машине Mike не запускается (нет `searoute`); `enrich_stops.py` и `build_site.py` — запускаются.
+- На машине Mike `searoute` поставлен 21.12 (`py -3 -m pip install --user searoute python-igraph`) — `build_proto_data.py` запускается;
+  чтобы не пересобирать чужие книги, `--only <journey>`.
 - `build_site.py` не делает `rmtree` начисто (папку держит dev-сервер/OneDrive) — устаревшие файлы в `deploy/history/site` убирать руками.
 - В `mention_anchors.jsonl` есть ложные упоминания по производным словам («адмиралтейство» -> Путятин): `enrich_stops.py` их отбрасывает.
 - В карточках городов поле `ruler_then` местами без своей цитаты (отчёты агентов) — блок помечен «предложение»; при ревью сверять.

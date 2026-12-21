@@ -10,7 +10,7 @@
 import json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JOURNEYS = {"karamzin-1789": "karamzin-letters", "goncharov-1852": "goncharov-pallada"}
+JOURNEYS = {"karamzin-1789": "karamzin-letters", "goncharov-1852": "goncharov-pallada", "homer-odyssey": "homer-odyssey"}
 norm = lambda s: " ".join((s or "").split())
 SPLIT = re.compile(r'(?<=[.!?…"»)])\s+(?=[-–—«"(]*\s*[A-ZА-ЯЁ])')  # the closing quote stays with its sentence
 STRONG = re.compile(r"шторм|бур[яюеи]\b|буря|ураган|шквал|тайфун|качк|качал|штил|туман|гроз[аыу]\b|крушени|мел[ьи]\b|риф|"
@@ -37,8 +37,10 @@ def excerpt(par):
     return " ".join(ss[a:b + 1])
 
 
-def enrich():
+def enrich(only=None):
     for jkey, book in JOURNEYS.items():
+        if only and jkey != only:
+            continue
         path = f"{ROOT}/proto/map/data/{jkey}.json"
         if not os.path.exists(path):
             continue
@@ -114,4 +116,5 @@ def enrich():
 
 
 if __name__ == "__main__":
-    enrich()
+    import sys
+    enrich(only=sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None)

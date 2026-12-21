@@ -9,7 +9,8 @@
 import glob, json, os, re, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JOURNEYS = {"karamzin-1789": ("karamzin-letters", "karamzin"), "goncharov-1852": ("goncharov-pallada", "goncharov")}
+JOURNEYS = {"karamzin-1789": ("karamzin-letters", "karamzin"), "goncharov-1852": ("goncharov-pallada", "goncharov"),
+            "homer-odyssey": ("homer-odyssey", "homer")}
 norm = lambda s: " ".join((s or "").split())
 
 
@@ -71,7 +72,7 @@ def city_ok(c):
         and (not c.get("wiki_url") or "wikipedia.org" in c["wiki_url"])
 
 
-def enrich(root=ROOT):
+def enrich(root=ROOT, only=None):
     cards = {}
     for path in sorted(glob.glob(os.path.join(root, "crawl", "out", "city-cards", "*.jsonl"))):
         for c in rd(path):
@@ -79,6 +80,8 @@ def enrich(root=ROOT):
                 cards[(c["book"], c["key"])] = c
     extra = [r for path in sorted(glob.glob(os.path.join(root, "crawl", "out", "city-media", "*.jsonl"))) for r in rd(path)]
     for jkey, (book, short) in JOURNEYS.items():
+        if only and jkey != only:
+            continue
         path = os.path.join(root, "proto", "map", "data", jkey + ".json")
         if not os.path.exists(path):
             continue
@@ -241,4 +244,5 @@ def enrich(root=ROOT):
 
 
 if __name__ == "__main__":
-    enrich()
+    import sys
+    enrich(only=sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None)

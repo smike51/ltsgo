@@ -1,0 +1,144 @@
+"""Homer's Odyssey -> the staging files the map engine reads (the same shape as the Karamzin / Goncharov books).
+
+Usage: py -3 -I -X utf8 tools/odyssey_stage.py
+In:  kb/staging/homer-odyssey/stops.hand.json  stops in the order Odysseus went, § = book.verse of the Greek text
+     texts/homer-odyssey/passages.jsonl (Greek, one verse per block), passages.ru.jsonl (Zhukovsky, same numbering)
+Out: kb/staging/homer-odyssey/merged/stops.jsonl, quotes.jsonl, mentions.jsonl; route/waypoints.jsonl;
+     route/mention_fix.json (people of books 1-8: the engine ties a mention to the nearest preceding stop *in the text*,
+     but the wanderings are told in books 9-12, so everything in books 1-8 would come before the "first" stop);
+     route/leg_fix.json (an ancient ship, a raft, not a frigate);
+     kb/staging/_shared/entities.jsonl - the places and people of the poem are appended once (key not yet there).
+Every anchor and quote is checked against the text: a miss stops the script.
+"""
+import json, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BOOK, JKEY = "homer-odyssey", "homer-odyssey"
+ST = os.path.join(ROOT, "kb", "staging", BOOK)
+norm = lambda s: " ".join((s or "").split())
+
+# people: Greek stems -> every inflected form found in the text is a "surface" (whole word)
+PEOPLE = {
+    "odysseus": ("Одиссей", "Odysseus", r"Ὀδυσ{1,2}[εῆ]\w*", "Q47231"),
+    "penelope": ("Пенелопа", "Penelope", r"Πηνελόπει\w*", "Q165769"),
+    "telemachus": ("Телемах", "Telemachus", r"Τηλέμαχ\w*", "Q192482"),
+    "athena": ("Афина", "Athena", r"(?:Ἀθήν[ηῃη]\w*|Ἀθηναί\w*|Παλλὰς)", "Q37122"),
+    "poseidon": ("Посейдон", "Poseidon", r"Ποσειδ\w+", "Q41127"),
+    "polyphemus": ("Полифем", "Polyphemus", r"(?:Πολύφημ\w*|Κύκλωψ|Κύκλωπα|Κύκλωπος|Κύκλωπι|Κύκλωπ(?=ʼ))", "Q193567"),
+    "circe": ("Цирцея (Кирка)", "Circe", r"Κίρκ\w*", "Q187602"),
+    "calypso": ("Калипсо", "Calypso", r"Καλυψ\w*", "Q48961"),
+    "nausicaa": ("Навсикая", "Nausicaa", r"Ναυσικά\w*", "Q135224"),
+    "alcinous": ("Алкиной", "Alcinous", r"Ἀλκίνο\w*", "Q496595"),
+    "eumaeus": ("Евмей", "Eumaeus", r"Εὔμαι\w*", "Q1333846"),
+    "aeolus": ("Эол", "Aeolus", r"Αἴολ\w*", "Q4532166"),
+    "tiresias": ("Тиресий", "Tiresias", r"Τειρεσί\w*", "Q656881"),
+    "laertes": ("Лаэрт", "Laertes", r"Λαέρτ\w*", "Q748296"),
+    "hermes": ("Гермес", "Hermes", r"(?:Ἑρμεί\w*|Ἑρμῆ\w*|Ἑρμέ\w*)", "Q41484"),
+    "arete": ("Арета", "Arete", r"Ἀρήτ\w*", "Q3622209"),
+}
+# a person in books 1-8 is put at the stop where that part of the poem happens (Ithaca, Ogygia, Scheria);
+# books 1-4 (Telemachus at Ithaca, Pylos, Sparta) are not on Odysseus' way: only Ithaca is a stop of his
+BOOK_STOP = {1: "ithaca-palace", 2: "ithaca-palace", 4: "ithaca-palace", 5: "ogygia", 6: "scheria", 7: "scheria", 8: "scheria"}
+
+
+def rd(p):
+    return [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()] if os.path.exists(p) else []
+
+
+def wr(p, rows):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8", newline="\n") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
+def main():
+    H = json.load(open(os.path.join(ST, "stops.hand.json"), encoding="utf-8"))
+    g = {p["seq"]: p["body"].split("\n\n") for p in rd(os.path.join(ROOT, "texts", BOOK, "passages.jsonl"))}
+    r = {p["seq"]: p["body"].split("\n\n") for p in rd(os.path.join(ROOT, "texts", BOOK, "passages.ru.jsonl"))}
+    bad = 0
+    stops, quotes, ents = [], [], {}
+    for n, s in enumerate(H["stops"], 1):
+        v = g[s["seq"]][s["verse"] - 1]
+        if s["anchor"] not in v:
+            print("anchor not in verse", s["key"], s["seq"], s["verse"]); bad += 1
+        ru = r[s["seq"]][s["verse"] - 1]
+        tr = s.get("transport")
+        stops.append({"journey_key": JKEY, "seq_hint": n, "place_key": s["key"], "arrived": None, "departed": None,
+                      "calendar": None, "date_precision": None, "date_in_text": s["anchor"],
+                      "transport_in": ("корабль" if not tr or "корабль" in tr else tr),  # Troy: he leaves by ship
+                      "passage_from": s["seq"], "passage_to": s["seq"], "kind": s["kind"], "status": "book_only",
+                      "note": s["note"] + " Время: " + s["when"] + ".", "verse": f"§ {s['seq']}.{s['verse']}"})
+        # quotes of the stop: the Greek verse and Zhukovsky's verse with the same number
+        quotes.append({"passage_seq": s["seq"], "text": v, "stop_ref": s["key"], "entity_keys": [s["key"]],
+                       "tags": ["grc", f"§ {s['seq']}.{s['verse']}"], "quote_ok": True, "stop_seq": n})
+        quotes.append({"passage_seq": s["seq"], "text": "Жуковский: " + ru, "stop_ref": s["key"], "entity_keys": [s["key"]],
+                       "tags": ["ru", f"§ {s['seq']}.{s['verse']}"], "quote_ok": True, "lang": "ru", "stop_seq": n})
+        ents.setdefault(s["key"], {"key": s["key"], "kind": "place", "wikidata": None, "name": {"ru": s["ru"], "en": s["en"]},
+                                   "names_then": [], "parent_key": None, "lat": s["lat"], "lon": s["lon"],
+                                   "geo_precision": "approx" if s["approx"] else "site", "approx": s["approx"],
+                                   "born": None, "died": None, "starts": None, "ends": None, "preservation": None,
+                                   "status": "unverified" if s["approx"] else "verified_wiki", "meta": {"myth": s["approx"]},
+                                   "created_by": "claude:odyssey-check"})
+    wps = []
+    for w in H["waypoints"]:
+        if norm(w["quote"]) not in norm(" ".join(g[w["seq"]])):
+            print("waypoint quote not found", w["quote"]); bad += 1
+        wps.append({"journey_key": JKEY, "passage_seq": w["seq"], "quote": w["quote"], "lat": w["lat"], "lon": w["lon"],
+                    "lat_only": False, "lon_only": False, "date": None, "date_precision": None, "calendar": None,
+                    "kind": "place", "winds": [], "status": "book_only", "note": w["note"]})
+    # people: every inflected form in the text
+    mentions, forms = [], {}
+    for k, (ru, en, pat, q) in PEOPLE.items():
+        rx = re.compile(r"(?<!\w)" + pat)
+        for seq, lines in g.items():
+            for f in sorted({m.group(0) for m in rx.finditer(" ".join(lines))}):
+                mentions.append({"passage_seq": seq, "entity_key": k, "surface": f})
+                forms.setdefault(k, set()).add(f)
+        ents.setdefault(k, {"key": k, "kind": "person", "wikidata": q, "name": {"ru": ru, "en": en}, "names_then": [],
+                            "parent_key": None, "lat": None, "lon": None, "geo_precision": None, "born": None, "died": None,
+                            "starts": None, "ends": None, "preservation": None, "status": "book_only", "meta": {"myth": True},
+                            "created_by": "claude:odyssey-check"})
+    # Athens the city (7.80 «εὐρυάγυιαν Ἀθήνην») is not Athena: drop that form there
+    mentions = [m for m in mentions if not (m["entity_key"] == "athena" and m["passage_seq"] == 7 and m["surface"] == "Ἀθήνην")]
+    # people of books 1-8 -> the stop of that part of the poem, at their first verse in the book
+    fix = {"_note": "people of books 1-8 put at the stop of that part of the poem (the engine anchors by text order)"}
+    keys = {s["key"] for s in H["stops"]}
+    for m in mentions:
+        st = BOOK_STOP.get(m["passage_seq"])
+        if not st or st not in keys:
+            continue
+        add = fix.setdefault(m["entity_key"], {"add": []})["add"]
+        if not any(a["passage_seq"] == m["passage_seq"] for a in add) and len(add) < 3:
+            add.append({"passage_seq": m["passage_seq"], "surface": m["surface"], "stop": st})
+    legs = {"journey": JKEY, "note": "An ancient ship (a black ship with a mast and oars), not a frigate; a raft from Ogygia.",
+            "legs": {}}
+    seen = {}
+    for i, s in enumerate(H["stops"][1:], 1):
+        tr = s.get("transport") or ""
+        seen[s["key"]] = seen.get(s["key"], 0) + 1
+        if "пешком" in tr:
+            continue
+        legs["legs"][s["key"] + (f"#{seen[s['key']]}" if seen[s["key"]] > 1 else "")] = {"vessel": "boat" if ("плот" in tr or "обломк" in tr) else "ship", "transport_text": tr,
+                                  "note": "Odyssey: " + s["when"]}
+    wr(os.path.join(ST, "merged", "stops.jsonl"), stops)
+    wr(os.path.join(ST, "merged", "quotes.jsonl"), quotes)
+    wr(os.path.join(ST, "merged", "mentions.jsonl"), mentions)
+    wr(os.path.join(ST, "route", "waypoints.jsonl"), wps)
+    json.dump(fix, open(os.path.join(ST, "route", "mention_fix.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
+    json.dump(legs, open(os.path.join(ST, "route", "leg_fix.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
+    # shared entities: append the ones not there yet
+    ep = os.path.join(ROOT, "kb", "staging", "_shared", "entities.jsonl")
+    have = {e["key"] for e in rd(ep)}
+    new = [e for k, e in ents.items() if k not in have]
+    with open(ep, "a", encoding="utf-8", newline="\n") as f:
+        for e in new:
+            f.write(json.dumps(e, ensure_ascii=False) + "\n")
+    print("stops", len(stops), "waypoints", len(wps), "mentions", len(mentions), "new entities", len(new), "errors", bad)
+    for k, f in forms.items():
+        print(" ", k, len(f), "forms:", " ".join(sorted(f))[:120])
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,230 @@
+{
+ "_note": "people of books 1-8 put at the stop of that part of the poem (the engine anchors by text order)",
+ "odysseus": {
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Ὀδυσσεύς",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 2,
+    "surface": "Ὀδυσεὺς",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 4,
+    "surface": "Ὀδυσεὺς",
+    "stop": "ithaca-palace"
+   }
+  ]
+ },
+ "penelope": {
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Πηνελόπεια",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 4,
+    "surface": "Πηνελόπεια",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 5,
+    "surface": "Πηνελόπεια",
+    "stop": "ogygia"
+   }
+  ]
+ },
+ "telemachus": {
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Τηλέμαχʼ",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 2,
+    "surface": "Τηλέμαχʼ",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 4,
+    "surface": "Τηλέμαχʼ",
+    "stop": "ithaca-palace"
+   }
+  ]
+ },
+ "athena": {
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Παλλὰς",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 2,
+    "surface": "Παλλὰς",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 4,
+    "surface": "Παλλὰς",
+    "stop": "ithaca-palace"
+   }
+  ]
+ },
+ "poseidon": {
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Ποσειδάων",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 4,
+    "surface": "Ποσειδάων",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 5,
+    "surface": "Ποσειδάων",
+    "stop": "ogygia"
+   }
+  ]
+ },
+ "polyphemus": {
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Κύκλωπος",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 2,
+    "surface": "Κύκλωψ",
+    "stop": "ithaca-palace"
+   }
+  ]
+ },
+ "circe": {
+  "add": [
+   {
+    "passage_seq": 8,
+    "surface": "Κίρκη",
+    "stop": "scheria"
+   }
+  ]
+ },
+ "calypso": {
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Καλυψὼ",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 4,
+    "surface": "Καλυψοῦς",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 5,
+    "surface": "Καλυψοῦς",
+    "stop": "ogygia"
+   }
+  ]
+ },
+ "nausicaa": {
+  "add": [
+   {
+    "passage_seq": 6,
+    "surface": "Ναυσικάα",
+    "stop": "scheria"
+   },
+   {
+    "passage_seq": 7,
+    "surface": "Ναυσικάαν",
+    "stop": "scheria"
+   },
+   {
+    "passage_seq": 8,
+    "surface": "Ναυσικάα",
+    "stop": "scheria"
+   }
+  ]
+ },
+ "alcinous": {
+  "add": [
+   {
+    "passage_seq": 6,
+    "surface": "Ἀλκίνοος",
+    "stop": "scheria"
+   },
+   {
+    "passage_seq": 7,
+    "surface": "Ἀλκίνοʼ",
+    "stop": "scheria"
+   },
+   {
+    "passage_seq": 8,
+    "surface": "Ἀλκίνοε",
+    "stop": "scheria"
+   }
+  ]
+ },
+ "laertes": {
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Λαέρτην",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 2,
+    "surface": "Λαέρτῃ",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 4,
+    "surface": "Λαέρτεω",
+    "stop": "ithaca-palace"
+   }
+  ]
+ },
+ "hermes": {
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Ἑρμείαν",
+    "stop": "ithaca-palace"
+   },
+   {
+    "passage_seq": 5,
+    "surface": "Ἑρμεία",
+    "stop": "ogygia"
+   },
+   {
+    "passage_seq": 8,
+    "surface": "Ἑρμεία",
+    "stop": "scheria"
+   }
+  ]
+ },
+ "arete": {
+  "add": [
+   {
+    "passage_seq": 7,
+    "surface": "Ἀρήτη",
+    "stop": "scheria"
+   },
+   {
+    "passage_seq": 8,
+    "surface": "Ἀρήτη",
+    "stop": "scheria"
+   }
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 """Build route data for the map prototype (proto/map/data/<journey>.json) from kb/staging merged files.
 
-Usage: python -I -X utf8 tools/build_proto_data.py [repo_root]
+Usage: python -I -X utf8 tools/build_proto_data.py [repo_root] [--only <journey>]
 Per stop: place (ru/en, lat/lon), dates (julian), transport class, status, passage, quotes, people mentioned,
 images (only with a known licence). Stops without coordinates are skipped and listed in "skipped".
 Everything stays a proposal: statuses are copied as they are.
@@ -23,13 +23,18 @@ from collections import Counter, defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import route_legs as rl  # noqa: E402
 
-ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ONLY = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None  # build one journey, keep the others
+ARGS = [a for i, a in enumerate(sys.argv) if a != "--only" and (i == 0 or sys.argv[i - 1] != "--only")]
+ROOT = ARGS[1] if len(ARGS) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ST = os.path.join(ROOT, "kb", "staging")
 JOURNEYS = {
     "karamzin-1789": {"book": "karamzin-letters", "short": "karamzin", "slug": "pisma", "title_ru": "Письма русского путешественника",
                       "author_ru": "Николай Карамзин", "years": "1789–1790", "borders": "world_1783"},
     "goncharov-1852": {"book": "goncharov-pallada", "short": "goncharov", "slug": "pallada", "title_ru": "Фрегат «Паллада»",
                        "author_ru": "Иван Гончаров", "years": "1852–1855", "borders": "world_1815"},
+    # a myth, not a dated journey: no calendar, places are proposals (approx); see research/odyssey-check.md
+    "homer-odyssey": {"book": "homer-odyssey", "short": "homer", "slug": "odyssey", "title_ru": "Одиссея",
+                      "author_ru": "Гомер", "years": "около XII в. до н. э.", "borders": "world_bc1000"},
 }
 
 
@@ -43,7 +48,7 @@ def transport(t):
         return None
     for cls, words in (("foot", ("пешком", "foot")), ("horse", ("верхом", "horse")),
                        ("sledge", ("sledge", "сани")), ("rail", ("rail", "поезд")),
-                       ("water", ("лодк", "boat", "ship", "packet", "sail", "frigate", "schooner", "корабл"))):
+                       ("water", ("лодк", "boat", "ship", "packet", "sail", "frigate", "schooner", "корабл", "плот", "raft"))):
         if any(w in t for w in words):
             return cls
     return "carriage"
@@ -178,7 +183,12 @@ def main():
     out_dir = os.path.join(ROOT, "proto", "map", "data")
     os.makedirs(out_dir, exist_ok=True)
     index = []
+    ip = os.path.join(out_dir, "index.json")
+    if ONLY and os.path.exists(ip):  # one journey: the others stay in the index as they are
+        index = [x for x in json.load(open(ip, encoding="utf-8")) if x["journey"] != ONLY]
     for jkey, j in JOURNEYS.items():
+        if ONLY and jkey != ONLY:
+            continue
         m = os.path.join(ST, j["book"], "merged")
         passages = {p["seq"]: p for p in rd(os.path.join(ROOT, "texts", j["book"], "passages.jsonl"))}
         quotes = defaultdict(list)
@@ -218,7 +228,8 @@ def main():
             prev_tr = tr
             pf = s.get("passage_from")
             pq = quotes.get(pf, [])
-            own = [q for q in pq if s["place_key"] in (q.get("entity_keys") or [])]
+            own = [q for q in pq if s["place_key"] in (q.get("entity_keys") or [])
+                   and q.get("stop_seq") in (None, s.get("seq_hint"))]  # two visits in one chapter (Aeolia ×2): each its own lines
             ps = passages.get(pf, {})
             stops.append({
                 "key": s["place_key"], "name": e["name"].get("ru") or e["name"].get("en"),
@@ -244,6 +255,7 @@ def main():
         index.append({"journey": jkey, "slug": j["slug"], "title_ru": j["title_ru"], "author_ru": j["author_ru"], "years": j["years"]})
         print(jkey, "stops", len(stops), "waypoints", len(wps), "with media", sum(1 for s in stops if s["media"]),
               "skipped", len(set(skipped)), "legs", dict(Counter(s.get("leg_how") for s in stops[1:])))
+    index.sort(key=lambda x: list(JOURNEYS).index(x["journey"]) if x["journey"] in JOURNEYS else 99)
     with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(index, f, ensure_ascii=False)
 
@@ -251,6 +263,6 @@ def main():
 if __name__ == "__main__":
     main()
     import enrich_stops  # people quotes, city cards of the year, extra period images
-    enrich_stops.enrich()
+    enrich_stops.enrich(only=ONLY)
     import enrich_legs  # what the book says about each leg
-    enrich_legs.enrich()
+    enrich_legs.enrich(only=ONLY)

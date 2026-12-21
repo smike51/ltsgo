@@ -1,0 +1,91 @@
+{
+ "journey": "homer-odyssey",
+ "note": "An ancient ship (a black ship with a mast and oars), not a frigate; a raft from Ogygia.",
+ "legs": {
+  "ismaros": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 1-й"
+  },
+  "lotophagi": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 1-й: девять дней бури от Малеи, на десятый"
+  },
+  "cyclopes": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 1-й"
+  },
+  "aeolia": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 1-й: месяц у Эола (10.14)"
+  },
+  "ithaca-coast": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 1-й: девять суток с ветром Зефиром, на десятые видны огни Итаки"
+  },
+  "aeolia#2": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 1-й: Эол прогоняет их"
+  },
+  "laestrygonians": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 1-й: шесть суток пути, на седьмые"
+  },
+  "aeaea": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: годы 1-й–2-й: целый год у Цирцеи (10.467–470)"
+  },
+  "hades": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 2-й"
+  },
+  "aeaea#2": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 2-й: похороны Эльпенора, совет Цирцеи"
+  },
+  "sirens": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 2-й"
+  },
+  "scylla-charybdis": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 2-й: Сцилла хватает шестерых"
+  },
+  "thrinacia": {
+   "vessel": "ship",
+   "transport_text": "корабль",
+   "note": "Odyssey: год 2-й: месяц непрерывного Нота (12.325), спутники режут быков Гелиоса"
+  },
+  "scylla-charybdis#2": {
+   "vessel": "boat",
+   "transport_text": "на обломках корабля",
+   "note": "Odyssey: год 2-й: после крушения Нот за ночь несёт обломки назад к Харибде"
+  },
+  "ogygia": {
+   "vessel": "boat",
+   "transport_text": "на обломках корабля",
+   "note": "Odyssey: годы 2-й–9-й: девять дней по морю, затем семь лет у Калипсо (7.259)"
+  },
+  "scheria": {
+   "vessel": "boat",
+   "transport_text": "плот",
+   "note": "Odyssey: год 10-й: семнадцать дней на плоту, на восемнадцатый горы Схерии (5.278–281); Посейдон разбивает плот"
+  },
+  "ithaca-phorcys": {
+   "vessel": "ship",
+   "transport_text": "корабль феаков",
+   "note": "Odyssey: год 10-й: феаки за одну ночь доставляют спящего Одиссея"
+  }
+ }
+}

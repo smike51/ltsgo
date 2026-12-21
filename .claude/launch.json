@@ -70,6 +70,20 @@
         "deploy/history/site"
       ],
       "port": 8221
+    },
+    {
+      "name": "ltsgo-map-odyssey",
+      "runtimeExecutable": "py",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8227",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "proto/map"
+      ],
+      "port": 8227
     }
   ]
 }
