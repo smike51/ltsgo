@@ -52,23 +52,46 @@ def wr(p, rows):
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
 
+GEO_KEY = {"ithaca-phorcys": "ithaca", "eumaeus": None, "ithaca-palace": "ithaca", "ithaca-coast": None}
+
+
+def versions(geo, key):
+    """«Где ещё искали» for the note: other identifications with who proposed them (crawl/out/odyssey-geo.json,
+    agent's proposals; every quote was checked against the Wikipedia page)."""
+    g = geo.get(GEO_KEY.get(key, key)) if GEO_KEY.get(key, key) else None
+    if not g:
+        return ""
+    seen, out = set(), []
+    for v in g["versions"]:
+        name = v["place_ru"].split(" (")[0]
+        if name.lower() in seen or name.lower() in g["main"]["place_ru"].lower():
+            continue
+        seen.add(name.lower())
+        out.append(f"{v['place_ru']} — {v['who']}")
+    return " Где ещё искали (Википедия): " + "; ".join(out[:8]) + "." if out else ""
+
+
 def main():
     H = json.load(open(os.path.join(ST, "stops.hand.json"), encoding="utf-8"))
+    gp = os.path.join(ROOT, "crawl", "out", "odyssey-geo.json")
+    geo = {x["key"]: x for x in json.load(open(gp, encoding="utf-8"))["stops"]} if os.path.exists(gp) else {}
     g = {p["seq"]: p["body"].split("\n\n") for p in rd(os.path.join(ROOT, "texts", BOOK, "passages.jsonl"))}
     r = {p["seq"]: p["body"].split("\n\n") for p in rd(os.path.join(ROOT, "texts", BOOK, "passages.ru.jsonl"))}
     bad = 0
-    stops, quotes, ents = [], [], {}
+    stops, quotes, ents, seen_v = [], [], {}, set()
     for n, s in enumerate(H["stops"], 1):
         v = g[s["seq"]][s["verse"] - 1]
         if s["anchor"] not in v:
             print("anchor not in verse", s["key"], s["seq"], s["verse"]); bad += 1
         ru = r[s["seq"]][s["verse"] - 1]
+        if stops and any(x["place_key"] == s["key"] for x in stops):
+            seen_v.add(s["key"])  # versions only at the first visit
         tr = s.get("transport")
         stops.append({"journey_key": JKEY, "seq_hint": n, "place_key": s["key"], "arrived": None, "departed": None,
                       "calendar": None, "date_precision": None, "date_in_text": s["anchor"],
                       "transport_in": ("корабль" if not tr or "корабль" in tr else tr),  # Troy: he leaves by ship
                       "passage_from": s["seq"], "passage_to": s["seq"], "kind": s["kind"], "status": "book_only",
-                      "note": s["note"] + " Время: " + s["when"] + ".", "verse": f"§ {s['seq']}.{s['verse']}"})
+                      "note": s["note"] + " Время: " + s["when"] + "." + (versions(geo, s["key"]) if s["key"] not in seen_v else ""), "verse": f"§ {s['seq']}.{s['verse']}"})
         # quotes of the stop: the Greek verse and Zhukovsky's verse with the same number
         quotes.append({"passage_seq": s["seq"], "text": v, "stop_ref": s["key"], "entity_keys": [s["key"]],
                        "tags": ["grc", f"§ {s['seq']}.{s['verse']}"], "quote_ok": True, "stop_seq": n})

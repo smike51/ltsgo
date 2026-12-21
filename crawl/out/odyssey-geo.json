@@ -1,0 +1,1330 @@
+{
+ "stops": [
+  {
+   "key": "troy",
+   "main": {
+    "place_ru": "Троя (Хиссарлык)",
+    "place_en": "Troy (Hisarlik)",
+    "lat": 39.9575,
+    "lon": 26.2389,
+    "coord_src": "A: en.wikipedia Troy",
+    "who": "traditional (Schliemann)",
+    "url": "https://en.wikipedia.org/wiki/Troy",
+    "quote": "Troy or Ilion was an ancient city located in present-day Çanakkale, Turkey.",
+    "wiki_en": "https://en.wikipedia.org/wiki/Troy",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "юг Англии (атлантическая теория)",
+     "place_en": "southern England (Atlantic theory)",
+     "lat": null,
+     "lon": null,
+     "coord_src": "none: page gives no point",
+     "who": "unnamed authors of 'northern Atlantic' theory",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "According to this, Troy is in southern England, Telemachus's journey is in southern Spain, and Odysseus was wandering the Atlantic coast.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Балтика (Винчи)",
+     "place_en": "Baltic (Vinci)",
+     "lat": null,
+     "lon": null,
+     "coord_src": "none: page gives no point",
+     "who": "Felice Vinci",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "Felice Vinci has suggested that many Homeric places can be identified in the geographic landscape of the Baltic.",
+     "quote_checked": true
+    }
+   ],
+   "why": "Troy is not a mythical stop; coordinates from the en Troy article. ru article Троя not checked, so wiki_ru is omitted."
+  },
+  {
+   "key": "ismaros",
+   "main": {
+    "place_ru": "Исмар (киконы), южное побережье Фракии, район Маронеи",
+    "place_en": "Ismaros (Cicones), south coast of Thrace, near Maroneia",
+    "lat": 40.9,
+    "lon": 25.517,
+    "coord_src": "A: en.wikipedia Maroneia (nearby town; Ismarus' exact site is unlocated)",
+    "who": "Homer's text; en/ru Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cicones",
+    "quote": "whose stronghold in the time of Odysseus was the town of Ismara (or Ismarus), located at the foot of mount Ismara, on the south coast of Thrace (in modern Greece).",
+    "wiki_en": "https://en.wikipedia.org/wiki/Cicones",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Киконы",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "озеро Исмарида / Митрикон (Фракия)",
+     "place_en": "Lake Ismaris / Lake Mitrikon (Thrace)",
+     "lat": null,
+     "lon": null,
+     "coord_src": "none: coordinates not available from the article",
+     "who": "Wikipedia (identification of the lake near Ismarus)",
+     "url": "https://en.wikipedia.org/wiki/Ismaros",
+     "quote": "Although Lake Ismaris is identified with the modern Lake Mitrikon; Ismarus' site is unlocated.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Исмара у подножия горы Исмара, Фракия",
+     "place_en": "Ismaros (ru): south coast of Thrace",
+     "lat": 40.9,
+     "lon": 25.517,
+     "coord_src": "A: Maroneia",
+     "who": "ru Wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Киконы",
+     "quote": "город киконов Исмара, расположенный у подножия горы Исмара, на южном побережье Фракии (современная Греция)",
+     "quote_checked": true
+    }
+   ],
+   "why": "No rival identifications of Ismaros found on the fetched pages; the site itself is 'unlocated' per en article. Maroneia coordinates are a nearby town used as a proxy, not claimed by the page as Ismaros. The ru article 'Исмар' is only a disambiguation page."
+  },
+  {
+   "key": "lotophagi",
+   "main": {
+    "place_ru": "Джерба (Менинга), Тунис",
+    "place_en": "Djerba (Meninx), Tunisia",
+    "lat": 33.8,
+    "lon": 10.883,
+    "coord_src": "A: en.wikipedia Djerba",
+    "who": "Polybius, Strabo; Bérard",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+    "quote": "He also identifies the land of the lotus-eaters as the island of Djerba (ancient Meninx), off the coast of Tunisia.",
+    "wiki_en": "https://en.wikipedia.org/wiki/Lotophagi",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Лотофаги",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "Джерба",
+     "place_en": "Djerba (en Djerba article)",
+     "lat": 33.8,
+     "lon": 10.883,
+     "coord_src": "A: en.wikipedia Djerba",
+     "who": "tradition cited on Djerba page",
+     "url": "https://en.wikipedia.org/wiki/Djerba",
+     "quote": "Djerba is speculated to have been the island of the lotus-eaters where Odysseus was stranded on his voyage through the Mediterranean Sea.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Менинга в Малом Сирте",
+     "place_en": "Meninx, Lesser Syrtis (ru)",
+     "lat": 33.8,
+     "lon": 10.883,
+     "coord_src": "A: Djerba",
+     "who": "ru Wikipedia (ancient tradition)",
+     "url": "https://ru.wikipedia.org/wiki/Лотофаги",
+     "quote": "Их землёй обычно считали Менингу в Малом Сирте, где показывали алтарь Одиссея и плод лотоса.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "мыс в земле гиндан, Ливия",
+     "place_en": "headland of the Gindanes, Libya",
+     "lat": 33.0,
+     "lon": 12.5,
+     "coord_src": "K: approx. Tripolitanian coast, low precision",
+     "who": "Herodotus",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Herodotus identifies the land of the lotus-eaters as a headland in the territory of the Gindanes tribe in Libya",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "побережье Ливии (Северин)",
+     "place_en": "coast of Libya (Severin)",
+     "lat": 32.5,
+     "lon": 15.0,
+     "coord_src": "K: approx., low precision; page says only 'modern Libya'",
+     "who": "Tim Severin",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Severin agrees with the common opinion that the Lotus Eaters are in North Africa (although he placed them in modern Libya rather than Tunisia)",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "залив Сидра (Обрегоны)",
+     "place_en": "Gulf of Sidra (Obregons)",
+     "lat": 31.0,
+     "lon": 18.0,
+     "coord_src": "K: approx., Gulf of Sidra",
+     "who": "the Obregons, 'Odysseus Airborne'",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "The Lotus Eaters are in the Gulf of Sidra",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Далмация",
+     "place_en": "Dalmatia",
+     "lat": 44.0,
+     "lon": 15.3,
+     "coord_src": "K: approx., northern/central Dalmatia",
+     "who": "Pseudo-Scylax",
+     "url": "https://en.wikipedia.org/wiki/Lotophagi",
+     "quote": "Pseudo-Scylax mentions lotus-eaters in area of northern and central Dalmatia",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "близ Акраганта и Камарины (Сицилия)",
+     "place_en": "near Acragas and Camarina, Sicily",
+     "lat": 37.2,
+     "lon": 13.9,
+     "coord_src": "K: approx., south coast of Sicily between Agrigento and Camarina",
+     "who": "ru Wikipedia ('по другим сведениям')",
+     "url": "https://ru.wikipedia.org/wiki/Лотофаги",
+     "quote": "По другим сведениям, лотофаги жили близ Акраганта и Камарины.",
+     "quote_checked": true
+    }
+   ],
+   "why": "Main chosen because the en 'Geography of the Odyssey' lists Djerba as Polybius/Strabo/Bérard's identification and the Lotophagi article names it; a judgement of 'most common'. Coordinates marked K are rough guesses of the named region, not taken from the pages."
+  },
+  {
+   "key": "cyclopes",
+   "main": {
+    "place_ru": "юго-восточная Сицилия, у Этны и Леонтин",
+    "place_en": "south-east Sicily, near Etna and Lentini",
+    "lat": 37.755,
+    "lon": 14.995,
+    "coord_src": "A: en.wikipedia Mount Etna",
+    "who": "Thucydides, Strabo (standard ancient identification)",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+    "quote": "Cyclops: south-east Sicily, near Etna and Lentini (1.2.9)",
+    "wiki_en": "https://en.wikipedia.org/wiki/Cyclopes",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Циклопы",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "Сицилия",
+     "place_en": "Sicily (standard ancient)",
+     "lat": 37.6,
+     "lon": 14.0,
+     "coord_src": "K: centre of Sicily",
+     "who": "Thucydides and standard ancient identification",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "land of the Cyclopes = Sicily",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Позиллипо (Неаполь)",
+     "place_en": "Posillipo, Naples",
+     "lat": 40.811,
+     "lon": 14.201,
+     "coord_src": "A: en.wikipedia Posillipo",
+     "who": "Victor Bérard",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the land of the Cyclopes was at Posillipo in Italy",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Марсала (западная Сицилия)",
+     "place_en": "Marsala, western Sicily",
+     "lat": 37.8,
+     "lon": 12.43,
+     "coord_src": "K: Marsala, approx.",
+     "who": "Ernle Bradford",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the land of the Cyclopes was around Marsala in western Sicily",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "район Трапани (Сицилия)",
+     "place_en": "Trapani coast, Sicily",
+     "lat": 38.0175,
+     "lon": 12.515,
+     "coord_src": "A: en.wikipedia Trapani",
+     "who": "Samuel Butler",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the scenes of the poem reflected the coast of Sicily, especially the territory of Trapani and its nearby islands.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Балеарские острова",
+     "place_en": "Balearic Islands",
+     "lat": 39.6,
+     "lon": 3.0,
+     "coord_src": "K: approx., Balearic Islands",
+     "who": "the Obregons",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the Cyclops and Aeolus are both to be found in the Balearic Isles",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Этна и Эолийские острова (кузница циклопов)",
+     "place_en": "Mount Etna / Aeolian Islands (forge of the Cyclopes)",
+     "lat": 37.755,
+     "lon": 14.995,
+     "coord_src": "A: Mount Etna",
+     "who": "Callimachus, Virgil (Hesiodic Cyclopes)",
+     "url": "https://en.wikipedia.org/wiki/Cyclopes",
+     "quote": "From at least the fifth century BC, Cyclopes have been associated with the Italian island of Sicily and the volcanic Aeolian Islands.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Сицилия (Овидий)",
+     "place_en": "Sicily (ru, Ovid)",
+     "lat": 37.6,
+     "lon": 14.0,
+     "coord_src": "K: centre of Sicily",
+     "who": "Ovid (cited ru Wikipedia)",
+     "url": "https://ru.wikipedia.org/wiki/Циклопы",
+     "quote": "Согласно Овидию, они (Бронт, Акмонид и Стероп) живут на Сицилии.",
+     "quote_checked": true
+    }
+   ],
+   "why": "Strabo's own note that Homer may have borrowed the one-eyed Cyclopes from Scythia (Arimaspians) is on the Geography page but names a people, not a place, so not listed as a coordinate version."
+  },
+  {
+   "key": "aeolia",
+   "main": {
+    "place_ru": "Эолийские (Липарские) острова к северу от Сицилии",
+    "place_en": "Aeolian (Lipari) Islands, north of Sicily",
+    "lat": 38.467,
+    "lon": 14.95,
+    "coord_src": "A: en.wikipedia Lipari",
+    "who": "Strabo, Polybius and later writers",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+    "quote": "island of Aeolus = one or more of the Aeolian Islands off Sicily's north coast",
+    "wiki_en": "https://en.wikipedia.org/wiki/Aeolia_(mythical_island)",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Эолийские_острова",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "Липари",
+     "place_en": "Lipari",
+     "lat": 38.467,
+     "lon": 14.95,
+     "coord_src": "A: Lipari",
+     "who": "Strabo (Lipara per Aeolia article)",
+     "url": "https://en.wikipedia.org/wiki/Aeolia_(mythical_island)",
+     "quote": "Others associated the island of Lipara (modern Lipari) with Aeolia.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Стромболи (Стронгила)",
+     "place_en": "Stromboli (Strongyle)",
+     "lat": 38.794,
+     "lon": 15.211,
+     "coord_src": "A: Stromboli",
+     "who": "Strabo (reports a tradition); Victor Bérard",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the island of Aeolus was Stromboli",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Устика",
+     "place_en": "Ustica",
+     "lat": 38.705,
+     "lon": 13.176,
+     "coord_src": "A: Ustica",
+     "who": "Ernle Bradford",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the island of Aeolus was Ustica off Sicily",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Балеарские острова",
+     "place_en": "Balearic Islands",
+     "lat": 39.6,
+     "lon": 3.0,
+     "coord_src": "K: approx.",
+     "who": "the Obregons",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the Cyclops and Aeolus are both to be found in the Balearic Isles",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Мессинский пролив (рационализация Полибия)",
+     "place_en": "Strait of Messina (Aeolus as the one who taught navigation)",
+     "lat": 38.246,
+     "lon": 15.633,
+     "coord_src": "A: Strait of Messina",
+     "who": "Polybius (rationalising)",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "taught navigators how to steer a course in the regions of the Strait of Messina",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Липарские острова (в древности Эолийские)",
+     "place_en": "Lipari Islands (ru)",
+     "lat": 38.467,
+     "lon": 14.95,
+     "coord_src": "A: Lipari",
+     "who": "ru Wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Эолийские_острова",
+     "quote": "В древности Липарские острова также назывались Эоловыми (Эолийскими) по имени Эола.",
+     "quote_checked": true
+    }
+   ],
+   "why": "A ru article 'Эолия (остров)' does not exist (checked: missing); the ru links are to the Aeolian Islands. Main = ancient standard identification, a judgement. The en 'Aeolia (island)' title is missing; the article is 'Aeolia (mythical island)'."
+  },
+  {
+   "key": "laestrygonians",
+   "main": {
+    "place_ru": "юго-восточная Сицилия (Леонтины)",
+    "place_en": "south-east Sicily (Leontini)",
+    "lat": 37.28,
+    "lon": 14.99,
+    "coord_src": "K: Lentini, approx.",
+    "who": "Thucydides, Strabo",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+    "quote": "Laestrygonians: south-east Sicily (1.2.9)",
+    "wiki_en": "https://en.wikipedia.org/wiki/Laestrygonians",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Лестригоны",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "Сицилия",
+     "place_en": "Sicily (standard ancient)",
+     "lat": 37.6,
+     "lon": 14.0,
+     "coord_src": "K: centre of Sicily",
+     "who": "Thucydides and standard ancient identification",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "land of the Laestrygonians = Sicily",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "северная Сардиния",
+     "place_en": "northern Sardinia",
+     "lat": 41.2,
+     "lon": 9.3,
+     "coord_src": "K: approx., Gallura",
+     "who": "Victor Bérard",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the Laestrygonians were in northern Sardinia",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "юг Корсики",
+     "place_en": "southern Corsica (Bonifacio area)",
+     "lat": 41.39,
+     "lon": 9.15,
+     "coord_src": "K: Bonifacio, approx. (page says only 'southern Corsica')",
+     "who": "Michel Gall",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Michel Gall, for example, followed Bérard throughout except that he placed the Laestrygonians in southern Corsica.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Италия и Сицилия",
+     "place_en": "Italy and Sicily",
+     "lat": null,
+     "lon": null,
+     "coord_src": "none: vague",
+     "who": "Pliny the Elder",
+     "url": "https://en.wikipedia.org/wiki/Laestrygonians",
+     "quote": "places them \"in the very centre of the Earth, in Italy and Sicily\"",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Монте-Прама, Сардиния",
+     "place_en": "Mont'e Prama, Sardinia",
+     "lat": 40.0,
+     "lon": 8.5,
+     "coord_src": "K: approx., Cabras area",
+     "who": "Angelo Paratico (modern historian)",
+     "url": "https://en.wikipedia.org/wiki/Laestrygonians",
+     "quote": "According to historian Angelo Paratico, the Laestrygonians were the result of a legend originated by the sighting by Greek sailors of the Giants of Mont'e Prama, recently excavated in Sardinia.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Кизик (источник Артакия)",
+     "place_en": "Cyzicus (the spring Artacia)",
+     "lat": 40.38,
+     "lon": 27.88,
+     "coord_src": "K: Cyzicus peninsula, approx.",
+     "who": "geographers cited by ru Wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Лестригоны",
+     "quote": "Гомер упоминает, что они живут у вод источника Артакии, а географы указывают, что Артакия находилась у Кизика.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Леонтинская равнина, Сицилия (Феопомп)",
+     "place_en": "Leontine plain, Sicily (Theopompus)",
+     "lat": 37.28,
+     "lon": 14.99,
+     "coord_src": "K: Lentini, approx.",
+     "who": "Theopompus (cited ru Wikipedia)",
+     "url": "https://ru.wikipedia.org/wiki/Лестригоны",
+     "quote": "По Феопомпу, жили на Леонтинской равнине (Сицилия).",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "далёкий север, краткие ночи (Кратет)",
+     "place_en": "far north, short nights (Crates)",
+     "lat": null,
+     "lon": null,
+     "coord_src": "none: no place",
+     "who": "Crates (cited ru Wikipedia)",
+     "url": "https://ru.wikipedia.org/wiki/Лестригоны",
+     "quote": "По Кратету, живут на севере, где краткие ночи.",
+     "quote_checked": true
+    }
+   ],
+   "why": "Bérard's Sardinian site is not narrowed to a town on the pages; the old claim of Bonifacio (Corsica) is only 'southern Corsica' in the en article. Coordinates are rough."
+  },
+  {
+   "key": "aeaea",
+   "main": {
+    "place_ru": "Монте-Чирчео (мыс Цирцеи)",
+    "place_en": "Monte Circeo (Cape Circeo), Lazio",
+    "lat": 41.2333,
+    "lon": 13.05,
+    "coord_src": "A: en.wikipedia Mount Circeo",
+    "who": "classical Roman writers; Strabo, Theophrastus, Pliny per general tradition; Bérard",
+    "url": "https://en.wikipedia.org/wiki/Aeaea",
+    "quote": "Aeaea was later identified by classical Roman writers with Mount Circeo on Cape Circeo (Cape Circaeum) on the western coast of Italy",
+    "wiki_en": "https://en.wikipedia.org/wiki/Aeaea",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Ээя",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "Понца",
+     "place_en": "Ponza",
+     "lat": 40.92,
+     "lon": 12.96,
+     "coord_src": "K: Ponza, approx.",
+     "who": "tradition cited on Aeaea page",
+     "url": "https://en.wikipedia.org/wiki/Aeaea",
+     "quote": "which possibly was the island Homer called Aeaea",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Искья (Неаполитанский залив)",
+     "place_en": "Ischia (Bay of Naples)",
+     "lat": 40.73,
+     "lon": 13.9,
+     "coord_src": "K: Ischia, approx.",
+     "who": "the Obregons",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the island of Circe is Ischia in the Bay of Naples",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Энария у Кум (Искья)",
+     "place_en": "Enaria near Cumae (= Ischia), ru",
+     "lat": 40.73,
+     "lon": 13.9,
+     "coord_src": "K: Ischia, approx.",
+     "who": "ancient tradition cited by ru Wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Ээя",
+     "quote": "Ээя отождествлялась с островом Энария у Кум.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Лошинь, северная Адриатика",
+     "place_en": "Lošinj, northern Adriatic",
+     "lat": 44.55,
+     "lon": 14.45,
+     "coord_src": "K: Lošinj, approx.",
+     "who": "Robert Graves",
+     "url": "https://en.wikipedia.org/wiki/Aeaea",
+     "quote": "Robert Graves (The Greek Myths) points out Aeaea as the island of Lošinj, near the Istrian Peninsula in the north Adriatic Sea.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Салина (Дидима), Эолийские острова",
+     "place_en": "Salina (Didyme), Aeolian Islands",
+     "lat": 38.55,
+     "lon": 14.85,
+     "coord_src": "K: Salina, approx.",
+     "who": "Fernando Jaume",
+     "url": "https://en.wikipedia.org/wiki/Aeaea",
+     "quote": "Fernando Jaume identifies the \"Island of Circe\" with Didyme aka Salina",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Паксос (Ионическое море)",
+     "place_en": "Paxos (Ionian Sea)",
+     "lat": 39.2,
+     "lon": 20.167,
+     "coord_src": "A: en.wikipedia Paxos",
+     "who": "Tim Severin",
+     "url": "https://en.wikipedia.org/wiki/Aeaea",
+     "quote": "Tim Severin names in The Ulysses Voyage the island of Paxos near the Greek coast of the Ionian Sea.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "восток мира, у Колхиды",
+     "place_en": "east, near Colchis",
+     "lat": 42.2,
+     "lon": 41.7,
+     "coord_src": "K: Colchis (Phasis mouth), approx.",
+     "who": "Ioannis Kakridis; Aea of Colchis tradition",
+     "url": "https://en.wikipedia.org/wiki/Aeaea",
+     "quote": "Homer vaguely located Aeaea somewhere in the eastern part of his world, perhaps near Colchis",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "к югу от Эльбы, берег Тирренского моря",
+     "place_en": "south of Elba, Tyrrhenian shore",
+     "lat": 42.77,
+     "lon": 10.27,
+     "coord_src": "K: Elba, approx. (page says 'somewhere south of Aethalia')",
+     "who": "Apollonius of Rhodes",
+     "url": "https://en.wikipedia.org/wiki/Aeaea",
+     "quote": "he locates the island somewhere south of Aethalia (Elba), within view of the Tyrrhenian shore (western coast of Italy)",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Мадейра",
+     "place_en": "Madeira",
+     "lat": 32.75,
+     "lon": -17.0,
+     "coord_src": "K: Madeira, approx.",
+     "who": "Henriette Mertz",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Circe's island is Madeira",
+     "quote_checked": true
+    }
+   ],
+   "why": "Main is a judgement from the Aeaea article (Roman identification with Monte Circeo). The en article does not itself name Strabo/Theophrastus/Pliny for Circeo; 'who' mentions only Roman writers and Bérard (Bérard from the Geography article). ru article 'Монте-Чирчео' not found."
+  },
+  {
+   "key": "hades",
+   "main": {
+    "place_ru": "Кумы / озеро Аверн, Кампания",
+    "place_en": "Cumae / Lake Avernus, Campania",
+    "lat": 40.8486,
+    "lon": 14.0536,
+    "coord_src": "A: en.wikipedia Cumae (Lake Avernus ~4 km west of Pozzuoli)",
+    "who": "Victor Bérard; Roman tradition (Virgil, Hyginus)",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+    "quote": "the entrance to the Underworld was near Cumae, just where Aeneas found it in the Aeneid",
+    "wiki_en": "https://en.wikipedia.org/wiki/Lake_Avernus",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Кумы",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "озеро Аверн",
+     "place_en": "Lake Avernus (Roman entrance to Hades)",
+     "lat": 40.84,
+     "lon": 14.08,
+     "coord_src": "K: Lake Avernus, approx.",
+     "who": "Romans; Hyginus (Fabulae) for Odysseus",
+     "url": "https://en.wikipedia.org/wiki/Lake_Avernus",
+     "quote": "Avernus was of major importance to the Romans, who considered it to be the entrance to Hades.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "озеро Аверн (Гигин)",
+     "place_en": "Lake Avernus, Odysseus (Hyginus)",
+     "lat": 40.84,
+     "lon": 14.08,
+     "coord_src": "K: Lake Avernus, approx.",
+     "who": "Hyginus",
+     "url": "https://en.wikipedia.org/wiki/Lake_Avernus",
+     "quote": "In Hyginus' Fabulae, Odysseus also goes to the lower world from this spot, where he meets Elpenor",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Ахерон / Некромантейон, Эпир",
+     "place_en": "Acheron / Nekromanteion, Epirus",
+     "lat": 39.23,
+     "lon": 20.54,
+     "coord_src": "K: Mesopotamos, Epirus, approx.",
+     "who": "Pausanias; Sotirios Dakaris; Tim Severin",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "suggested that the nekyia took place at the river Acheron in north west Greece, where the Necromanteion was subsequently built.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Некромантейон Эфиры",
+     "place_en": "Nekromanteion of Ephyra (Odyssey link)",
+     "lat": 39.23,
+     "lon": 20.54,
+     "coord_src": "K: Mesopotamos, Epirus, approx.",
+     "who": "en Wikipedia Nekromanteion",
+     "url": "https://en.wikipedia.org/wiki/Nekromanteion",
+     "quote": "In Homer's Odyssey, the Necromanteion was also described as the entrance by which Odysseus made his katabasis or journey to the underworld.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Боспор (земля киммерийцев)",
+     "place_en": "Bosporus (land of the Cimmerians)",
+     "lat": 45.3,
+     "lon": 36.6,
+     "coord_src": "K: Kerch Strait / Cimmerian Bosporus, approx.",
+     "who": "Strabo",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "land of the Cimmerians: the Bosporus (1.2.9)",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Океан = Чёрное море",
+     "place_en": "the Ocean = Black Sea",
+     "lat": 43.5,
+     "lon": 34.0,
+     "coord_src": "K: Black Sea centre, approx.",
+     "who": "Strabo",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the Ocean: the Black Sea (ancient Pontus; 1.2.10)",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "острова в устье Рейна",
+     "place_en": "islands at the mouth of the Rhine",
+     "lat": 52.0,
+     "lon": 4.2,
+     "coord_src": "K: approx., Rhine delta",
+     "who": "Charles-Joseph de Grave",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Charles-Joseph de Grave argued that the Underworld visited by Odysseus was the islands at the mouth of the river Rhine.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "слияние рио-Сантьяго и Мараньон (Перу)",
+     "place_en": "Rio Santiago / Marañón confluence, Peru",
+     "lat": -4.5,
+     "lon": -77.6,
+     "coord_src": "K: approx.",
+     "who": "Enrico Mattievich",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "after a long voyage upstream Odysseus meets the spirits of the dead at the confluence of the rio Santiago and rio Mara",
+     "quote_checked": true
+    }
+   ],
+   "why": "No single 'traditional' main exists; main = Bérard / Roman Avernus tradition, a judgement. Last quote is truncated before the 'ñ' on purpose (non-ASCII). The Cimmerian text in the en Cimmerians article says Homer describes them as at the entrance of Hades beyond the western shore of Oceanus (not mapped). ru Некромантейон and Аверн articles under these titles are missing."
+  },
+  {
+   "key": "sirens",
+   "main": {
+    "place_ru": "Сиренусские острова / Ли-Галли, Сорренто",
+    "place_en": "Sirenussae (Sirenuse / Li Galli), Sorrento peninsula",
+    "lat": 40.567,
+    "lon": 14.433,
+    "coord_src": "K: Li Galli, approx.",
+    "who": "Strabo; en Sirenum scopuli",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+    "quote": "Sirenussae, a headland in Italy between the Bay of Naples and the Gulf of Salerno",
+    "wiki_en": "https://en.wikipedia.org/wiki/Sirenum_scopuli",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Сирены",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "мыс Фаро / Пелор, Мессинский пролив",
+     "place_en": "Cape Faro / Capo Peloro, Strait of Messina",
+     "lat": 38.27,
+     "lon": 15.65,
+     "coord_src": "K: Capo Peloro, approx.",
+     "who": "Strabo",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Sirens: either Cape Faro, by the Strait of Messina",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Неаполь",
+     "place_en": "Naples",
+     "lat": 40.85,
+     "lon": 14.27,
+     "coord_src": "K: Naples, approx.",
+     "who": "Strabo",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "or Naples itself (1.2.12",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Капри",
+     "place_en": "Capri",
+     "lat": 40.55,
+     "lon": 14.233,
+     "coord_src": "A: en.wikipedia Capri",
+     "who": "Joseph Addison",
+     "url": "https://en.wikipedia.org/wiki/Sirenum_scopuli",
+     "quote": "of Capri, was Joseph Addison's confident identification.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Капри / Искья (Антемоэсса)",
+     "place_en": "Capri / Ischia (Anthemoessa)",
+     "lat": 40.64,
+     "lon": 14.07,
+     "coord_src": "K: between Capri and Ischia, approx.",
+     "who": "varying accounts",
+     "url": "https://en.wikipedia.org/wiki/Sirenum_scopuli",
+     "quote": "varying accounts attribute Anthemoessa to the island of Ischia or Capri, in the Gulf of Naples.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "близ Пестума / между Сорренто и Капри",
+     "place_en": "near Paestum / Sorrento-Capri",
+     "lat": 40.4,
+     "lon": 14.9,
+     "coord_src": "K: approx., Gulf of Salerno",
+     "who": "various authorities",
+     "url": "https://en.wikipedia.org/wiki/Sirenum_scopuli",
+     "quote": "Often they have been placed in the Tyrrhenian Sea, off the coast of south-western Italy near Paestum or between Sorrento and Capri",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "берег Лукании",
+     "place_en": "coast of Lucania",
+     "lat": 40.0,
+     "lon": 15.6,
+     "coord_src": "K: approx., Tyrrhenian coast of Lucania",
+     "who": "Victor Bérard",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the Sirens were on the coast of Lucania",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "мыс Пелор, Капрея или Сиренусские острова",
+     "place_en": "Cape Pelorus, Capri or the Sirenuse (ru)",
+     "lat": 38.27,
+     "lon": 15.65,
+     "coord_src": "K: Capo Peloro, approx.",
+     "who": "ru Wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Сирены",
+     "quote": "или сицилийский мыс Пелор, или Капрею, или Сиренузские острова (близ Кампанского берега)",
+     "quote_checked": true
+    }
+   ],
+   "why": "Main is a judgement (the en Sirens article and Sirenum scopuli list Sirenuse/Capri/Naples; Strabo gives three options). The Naples quote ends mid-parenthesis exactly as on the page. Coordinates marked K are approximate."
+  },
+  {
+   "key": "scylla-charybdis",
+   "main": {
+    "place_ru": "Мессинский пролив",
+    "place_en": "Strait of Messina",
+    "lat": 38.2458,
+    "lon": 15.6325,
+    "coord_src": "A: en.wikipedia Strait of Messina",
+    "who": "Polybius (earliest), Thucydides, Virgil, Strabo; Bérard",
+    "url": "https://en.wikipedia.org/wiki/Charybdis",
+    "quote": "modern scholars generally agree that Charybdis was said to have been located in the Strait of Messina, off the coast of Sicily and opposite a rock on the mainland identified with Scylla.",
+    "wiki_en": "https://en.wikipedia.org/wiki/Scylla",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Сцилла",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "Мессинский пролив (Полибий)",
+     "place_en": "Strait of Messina (Polybius)",
+     "lat": 38.2458,
+     "lon": 15.6325,
+     "coord_src": "A: Strait of Messina",
+     "who": "Polybius",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "is the earliest source to identify Scylla and Charybdis explicitly with the Strait of Messina",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Сцилла в Калабрии",
+     "place_en": "Scilla, Calabria (rock of Scylla)",
+     "lat": 38.253,
+     "lon": 15.719,
+     "coord_src": "K: Scilla, approx.",
+     "who": "Virgil, Aeneid III",
+     "url": "https://en.wikipedia.org/wiki/Scylla",
+     "quote": "The coastal town of Scilla in Calabria takes its name from the mythological figure of Scylla",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "мыс Скилла, Амбракийский залив",
+     "place_en": "Cape Skilla, Ambracian Gulf",
+     "lat": 38.93,
+     "lon": 20.76,
+     "coord_src": "K: approx., entrance of the Ambracian Gulf",
+     "who": "Tim Severin",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Along the way he found on the map Cape Skilla (at the entrance to the Ambracian Gulf)",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "залив Фанди",
+     "place_en": "Bay of Fundy",
+     "lat": 45.0,
+     "lon": -66.0,
+     "coord_src": "K: approx.",
+     "who": "Henriette Mertz",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Scylla and Charybdis are in the Bay of Fundy",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Мессинский пролив (ru)",
+     "place_en": "Strait of Messina (ru, ancient localisation)",
+     "lat": 38.2458,
+     "lon": 15.6325,
+     "coord_src": "A: Strait of Messina",
+     "who": "ancient authors cited by ru Wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Харибда",
+     "quote": "Харибда помещалась в сицилийской части пролива под Пелорским мысом, а Сцилла на противоположном мысе (в Бруттии, близ Регия)",
+     "quote_checked": true
+    }
+   ],
+   "why": "The ru Харибда quote is the whole clause; check by code. Severin places Scylla and Charybdis (as 'Roving Rocks') in NW Greece per the en Tim Severin article, but only the Cape Skilla item has a clear sentence."
+  },
+  {
+   "key": "thrinacia",
+   "main": {
+    "place_ru": "Сицилия",
+    "place_en": "Sicily",
+    "lat": 37.6,
+    "lon": 14.0,
+    "coord_src": "K: centre of Sicily",
+    "who": "later Greek tradition; Bérard",
+    "url": "https://en.wikipedia.org/wiki/Thrinacia",
+    "quote": "Homeric Thrinacia was later identified with Sicily, and its name re-interpreted as Trinakria",
+    "wiki_en": "https://en.wikipedia.org/wiki/Thrinacia",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Тринакия",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "Сицилия (Берар)",
+     "place_en": "Sicily (Bérard)",
+     "lat": 37.6,
+     "lon": 14.0,
+     "coord_src": "K: centre of Sicily",
+     "who": "Victor Bérard",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "the Island of the Sun was Sicily",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Мальта",
+     "place_en": "Malta",
+     "lat": 35.9,
+     "lon": 14.4,
+     "coord_src": "K: Malta, approx.",
+     "who": "ru Wikipedia (association)",
+     "url": "https://ru.wikipedia.org/wiki/Тринакия",
+     "quote": "Однако она также ассоциируется и с Мальтой.",
+     "quote_checked": true
+    }
+   ],
+   "why": "Few rival identifications on the fetched pages. The en article 'Thrinacia' redirects to Cattle of Helios."
+  },
+  {
+   "key": "ogygia",
+   "main": {
+    "place_ru": "Гоцо (Гавлос), Мальта",
+    "place_en": "Gozo (Gaulos), Malta",
+    "lat": 36.05,
+    "lon": 14.26,
+    "coord_src": "K: Gozo, approx. (API gave no coordinates)",
+    "who": "Euhemerus, Callimachus; Thucydides-era standard identification; Maltese tradition",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+    "quote": "Ogygia, the island home of the nymph Calypso = Gaulos, modern Gozo, part of the Maltese archipelago.",
+    "wiki_en": "https://en.wikipedia.org/wiki/Ogygia",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Огигия",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "Гоцо",
+     "place_en": "Gozo (Ogygia article)",
+     "lat": 36.05,
+     "lon": 14.26,
+     "coord_src": "K: Gozo",
+     "who": "Euhemerus, Callimachus",
+     "url": "https://en.wikipedia.org/wiki/Ogygia",
+     "quote": "identifies Ogygia with the island of Gozo, the second-largest island in the Maltese archipelago.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Перехиль (Гибралтарский пролив)",
+     "place_en": "Perejil (Strait of Gibraltar)",
+     "lat": 35.914,
+     "lon": -5.419,
+     "coord_src": "A: en.wikipedia Perejil Island",
+     "who": "Victor Bérard",
+     "url": "https://en.wikipedia.org/wiki/Ogygia",
+     "quote": "Victor Bérard identified Perejil as the location of the mythical island of Ogygia.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Мальта",
+     "place_en": "Malta",
+     "lat": 35.9,
+     "lon": 14.4,
+     "coord_src": "K: Malta, approx.",
+     "who": "Ernle Bradford",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Calypso was on Malta",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Гавдос (южнее Крита)",
+     "place_en": "Gavdos (south of Crete)",
+     "lat": 34.85,
+     "lon": 24.08,
+     "coord_src": "K: Gavdos, approx.",
+     "who": "en Wikipedia Gavdos",
+     "url": "https://en.wikipedia.org/wiki/Gavdos",
+     "quote": "Gavdos has been identified as a possible site of the mythical Ogygia where Kalypso held Odysseus prisoner.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Атлантика, к западу от Британии",
+     "place_en": "Atlantic, west of Britain",
+     "lat": 54.0,
+     "lon": -12.0,
+     "coord_src": "K: very approx.",
+     "who": "Strabo, Plutarch",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Plutarch agrees with Strabo on the location of Calypso's island of Ogygia in the Atlantic, and specifically west of Britain.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Отони (Ионические острова)",
+     "place_en": "Othonoi (Ionian Islands)",
+     "lat": 39.85,
+     "lon": 19.4,
+     "coord_src": "K: Othonoi, approx.",
+     "who": "modern Greek tradition; old maps",
+     "url": "https://en.wikipedia.org/wiki/Ogygia",
+     "quote": "which adds fuel to modern Greek tradition that Ogygia is, indeed, the same island as the island of Othonoi.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "один из Азорских островов",
+     "place_en": "one of the Azores",
+     "lat": 38.7,
+     "lon": -27.2,
+     "coord_src": "K: approx., Azores",
+     "who": "Henriette Mertz",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Calypso's island one of the Azores",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Нимфея / Сазани (Адриатика)",
+     "place_en": "Nymphaea / Sazan (Adriatic)",
+     "lat": 40.494,
+     "lon": 19.281,
+     "coord_src": "A: en.wikipedia Sazan",
+     "who": "Apollonius of Rhodes (ru Wikipedia)",
+     "url": "https://ru.wikipedia.org/wiki/Огигия",
+     "quote": "По описанию Аполлония Родосского, нимфа жила на острове Нимфея в Адриатике (ныне это остров Сазани).",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Ирландия",
+     "place_en": "Ireland",
+     "lat": 53.4,
+     "lon": -8.0,
+     "coord_src": "K: approx.",
+     "who": "Plutarch, O'Flaherty (ru Wikipedia)",
+     "url": "https://ru.wikipedia.org/wiki/Огигия",
+     "quote": "Согласно мнению, приводимому Плутархом, остров Огигия лежал на западе от Британии (то есть отождествлялся с Ирландией).",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Млет, пещера Одиссея",
+     "place_en": "Mljet, Odysseus' Cave",
+     "lat": 42.74,
+     "lon": 17.58,
+     "coord_src": "K: Babino Polje, approx.",
+     "who": "local tradition (ru Wikipedia)",
+     "url": "https://ru.wikipedia.org/wiki/Огигия",
+     "quote": "Вблизи села Бабино-Поле на острове Млет у побережья Хорватии находится пещера Одиссея, где по преданию жила Калипсо.",
+     "quote_checked": true
+    }
+   ],
+   "why": "Main = the 'standard identification' in the en Geography article; judgement. Gozo coordinates not from API (none returned). Bérard: Geography says 'Straits of Gibraltar', Ogygia article names Perejil. The ru Огигия says Гавд for Callimachus ('Гавд близ Мальты (ныне Гоцо)'), meaning Gaulos=Gozo, not the island Gavdos."
+  },
+  {
+   "key": "scheria",
+   "main": {
+    "place_ru": "Корфу (Керкира)",
+    "place_en": "Corfu (Corcyra)",
+    "lat": 39.6,
+    "lon": 19.87,
+    "coord_src": "A: en.wikipedia Corfu",
+    "who": "Thucydides, Callimachus, Apollonius, Bérard, Severin",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+    "quote": "Scheria, the land of the Phaeacians = Corcyra (modern Corfu), off the west coast of Greece and Albania",
+    "wiki_en": "https://en.wikipedia.org/wiki/Scheria",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Схерия",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "Корфу (Фукидид)",
+     "place_en": "Corfu (Thucydides)",
+     "lat": 39.6,
+     "lon": 19.87,
+     "coord_src": "A: Corfu",
+     "who": "Thucydides",
+     "url": "https://en.wikipedia.org/wiki/Scheria",
+     "quote": "Thucydides, in his Peloponnesian War, identifies Scheria as Corfu or, with its ancient name, Corcyra.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Керкира (Корфу)",
+     "place_en": "Corfu (ru)",
+     "lat": 39.6,
+     "lon": 19.87,
+     "coord_src": "A: Corfu",
+     "who": "ru Wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Схерия",
+     "quote": "Толкователи Гомера отождествляли Схерию с островом Керкира (Корфу) в 110 км от Итаки.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Атлантический океан",
+     "place_en": "Atlantic Ocean",
+     "lat": null,
+     "lon": null,
+     "coord_src": "none: no point",
+     "who": "Strabo, Plutarch",
+     "url": "https://en.wikipedia.org/wiki/Scheria",
+     "quote": "Since ancient times, some scholars who examined the work and geography of Homer, have suggested that Scheria was located in the Atlantic Ocean, among them were Strabo and Plutarch.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Кипр",
+     "place_en": "Cyprus",
+     "lat": 35.0,
+     "lon": 33.0,
+     "coord_src": "K: Cyprus, approx.",
+     "who": "the Obregons",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "most unexpectedly, Scheria is Cyprus",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Карибское море",
+     "place_en": "Caribbean",
+     "lat": 15.0,
+     "lon": -75.0,
+     "coord_src": "K: very approx.",
+     "who": "Henriette Mertz",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Scheria in the Caribbean",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Минойский Крит (по сходству)",
+     "place_en": "Minoan Crete (analogy)",
+     "lat": 35.2,
+     "lon": 25.0,
+     "coord_src": "K: Crete, approx.",
+     "who": "unnamed scholars (en Scheria)",
+     "url": "https://en.wikipedia.org/wiki/Scheria",
+     "quote": "Some suggest that many characteristics of the Phaeacians, including their seafaring and relaxed lifestyle, are suggestive of Minoan Crete.",
+     "quote_checked": true
+    }
+   ],
+   "why": "The Minoan Crete item is an analogy not a locational identification; included as stated on the page, coordinates approximate. Butler's Trapani theory is stated for the poem's scenery in general, not Scheria specifically, so not listed here."
+  },
+  {
+   "key": "ithaca",
+   "main": {
+    "place_ru": "остров Итака (Тиаки)",
+    "place_en": "Ithaki (Thiaki), Ionian Islands",
+    "lat": 38.37,
+    "lon": 20.72,
+    "coord_src": "K: Ithaca island, approx. (API gave none)",
+    "who": "traditional identification",
+    "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+    "quote": "Odysseus' Ithaca is usually identified with the island traditionally called Thiaki and now officially renamed Ithake",
+    "wiki_en": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+    "wiki_ru": "https://ru.wikipedia.org/wiki/Итака",
+    "quote_checked": true
+   },
+   "versions": [
+    {
+     "place_ru": "полуостров Палики, Кефалиния",
+     "place_en": "Paliki peninsula, Kefalonia",
+     "lat": 38.2,
+     "lon": 20.4,
+     "coord_src": "K: Paliki, approx. (API gave none)",
+     "who": "Robert Bittlestone (with Diggle and Underhill); earlier Volteras 1903",
+     "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+     "quote": "Lately, Robert Bittlestone, in his book Odysseus Unbound, has identified the Paliki peninsula on Cephalonia with Homeric Ithaca.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Палики (Биттлстоун)",
+     "place_en": "Paliki (Bittlestone), Homeric Ithaca article",
+     "lat": 38.2,
+     "lon": 20.4,
+     "coord_src": "K: Paliki",
+     "who": "Bittlestone, Diggle, Underhill (2003 onward)",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "Robert Bittlestone, James Diggle, and John Underhill—first working in 2003—believe that Paliki is the location of Ithaca",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Лефкада, к западу от Нидри (дворец)",
+     "place_en": "Lefkada, west of Nidri (palace)",
+     "lat": 38.7,
+     "lon": 20.71,
+     "coord_src": "A: Lefkada island 38.72, 20.65; Nidri approx.",
+     "who": "Wilhelm Dörpfeld (1927)",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "proposed, after performing extensive excavations at various locations of Ithaca and Lefkada, that the palace of Odysseus was located west of Nidri on the south coast of Lefkada.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Лефкада (Страбон)",
+     "place_en": "Lefkada (Strabo 10.2.12)",
+     "lat": 38.717,
+     "lon": 20.65,
+     "coord_src": "A: en.wikipedia Lefkada",
+     "who": "Strabo (ambiguous)",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "but in 10.2.12, he seems rather to identify it with Lefkada.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "перешеек Аэтос, Итака (дворец)",
+     "place_en": "Aetos isthmus, Ithaki (palace)",
+     "lat": 38.375,
+     "lon": 20.71,
+     "coord_src": "K: Aetos, approx.",
+     "who": "William Gell (1807)",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "believed that Homer's Ithaca was on the Aetos isthmus of Ithaki island, facing east, in or near the bay of Vathy.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "бухта Полис, северо-запад Итаки (дворец)",
+     "place_en": "Polis Bay, north-west Ithaki (palace)",
+     "lat": 38.43,
+     "lon": 20.65,
+     "coord_src": "K: Polis Bay, approx.",
+     "who": "William Leake (1835)",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "thought that Ithaca was on the northwestern coast of Ithaki island, near Polis Bay.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Агиос-Атанасиос, «Школа Гомера», север Итаки (дворец)",
+     "place_en": "Agios Athanasios, 'School of Homer', northern Ithaki (palace)",
+     "lat": 38.42,
+     "lon": 20.67,
+     "coord_src": "K: approx., near Stavros",
+     "who": "Thanasis Papadopoulos and Litsa Kontorli-Papadopoulou (Ioannina)",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "The site is now referred to as the \"Palace of Odysseus\"",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "юго-восток Кефалинии",
+     "place_en": "south-east Kefalonia",
+     "lat": 38.07,
+     "lon": 20.78,
+     "coord_src": "K: Poros, approx.",
+     "who": "Putman Cramer and Metaxas",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "have proposed that the center of Homeric Ithaca was in south-east Kefalonia",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Эриссос, Фискардо, север Кефалинии",
+     "place_en": "Erissos / Fiscardo, northern Kefalonia",
+     "lat": 38.46,
+     "lon": 20.58,
+     "coord_src": "K: Fiscardo, approx.",
+     "who": "C. H. Goekoop (1990)",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "thought that Ithaca was on Kefalonia, but in the northern Erissos region, near the town of Fiscardo.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Паксос",
+     "place_en": "Paxos",
+     "lat": 39.2,
+     "lon": 20.167,
+     "coord_src": "A: en.wikipedia Paxos",
+     "who": "Athenagoras Eleutheriou",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "Athenagoras Eleutheriuo argued that Paxos was Homeric Ithaca.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "юго-запад Испании, дельта Гуадалете у Кадиса",
+     "place_en": "south-west Spain, Guadalete delta near Cadiz",
+     "lat": 36.5,
+     "lon": -6.2,
+     "coord_src": "K: Cadiz area, approx.",
+     "who": "Theophile Cailleux (1878)",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "located Ithaca in south-west Spain, in the delta of the Guadalete, near Cádiz.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Балтика",
+     "place_en": "Baltic",
+     "lat": null,
+     "lon": null,
+     "coord_src": "none: page gives no point",
+     "who": "Felice Vinci",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "Felice Vinci has suggested that many Homeric places can be identified in the geographic landscape of the Baltic.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Фаял, Азорские острова",
+     "place_en": "Faial, Azores",
+     "lat": 38.58,
+     "lon": -28.7,
+     "coord_src": "K: Faial, approx.",
+     "who": "Manolis Koutlis",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "Manolis Koutlis placed Ithaca on Faial, in the Azores.",
+     "quote_checked": true
+    },
+    {
+     "place_ru": "Итаки не было (вымысел)",
+     "place_en": "no Ithaca at all (imaginary)",
+     "lat": null,
+     "lon": null,
+     "coord_src": "none",
+     "who": "Eratosthenes (reported by Strabo)",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+     "quote": "believed that there was no Ithaca—i.e., that it was entirely an imaginary invention of Homer's.",
+     "quote_checked": true
+    }
+   ],
+   "why": "The ru Итака states only that 'отождествление гомеровской Итаки с исторически существующей остаётся спорным' and mentions acropoleis at Aetos and Stavros: not a palace claim, so Stavros is not listed as a separate version. Page says the Bittlestone team later recanted the 'Strabo's channel' part and that the theory is not generally accepted. Several quotes contain a typographic dash (em dash) exactly as on the page."
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Aeaea",
+  "https://en.wikipedia.org/wiki/Aeolia_(mythical_island)",
+  "https://en.wikipedia.org/wiki/Charybdis",
+  "https://en.wikipedia.org/wiki/Cicones",
+  "https://en.wikipedia.org/wiki/Cyclopes",
+  "https://en.wikipedia.org/wiki/Djerba",
+  "https://en.wikipedia.org/wiki/Gavdos",
+  "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+  "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+  "https://en.wikipedia.org/wiki/Ismaros",
+  "https://en.wikipedia.org/wiki/Laestrygonians",
+  "https://en.wikipedia.org/wiki/Lake_Avernus",
+  "https://en.wikipedia.org/wiki/Lotophagi",
+  "https://en.wikipedia.org/wiki/Nekromanteion",
+  "https://en.wikipedia.org/wiki/Ogygia",
+  "https://en.wikipedia.org/wiki/Scheria",
+  "https://en.wikipedia.org/wiki/Scylla",
+  "https://en.wikipedia.org/wiki/Sirenum_scopuli",
+  "https://en.wikipedia.org/wiki/Thrinacia",
+  "https://en.wikipedia.org/wiki/Troy",
+  "https://ru.wikipedia.org/wiki/Итака",
+  "https://ru.wikipedia.org/wiki/Киконы",
+  "https://ru.wikipedia.org/wiki/Кумы",
+  "https://ru.wikipedia.org/wiki/Лестригоны",
+  "https://ru.wikipedia.org/wiki/Лотофаги",
+  "https://ru.wikipedia.org/wiki/Огигия",
+  "https://ru.wikipedia.org/wiki/Сирены",
+  "https://ru.wikipedia.org/wiki/Схерия",
+  "https://ru.wikipedia.org/wiki/Сцилла",
+  "https://ru.wikipedia.org/wiki/Тринакия",
+  "https://ru.wikipedia.org/wiki/Троя",
+  "https://ru.wikipedia.org/wiki/Харибда",
+  "https://ru.wikipedia.org/wiki/Циклопы",
+  "https://ru.wikipedia.org/wiki/Эолийские_острова",
+  "https://ru.wikipedia.org/wiki/Ээя"
+ ],
+ "note": "quote_checked = quote found verbatim in the plain-text extract (whitespace-normalised) of the url page, fetched 2026-12-21 via the MediaWiki API. coord_src: 'A:' = coordinates from the Wikipedia article of the place via API; 'K:' = approximate, own knowledge (not from a page); 'none' = no point."
+}
