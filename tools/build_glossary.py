@@ -18,7 +18,8 @@ def who(a):
 src = f"{ROOT}/crawl/out/glossary.jsonl"
 out, dropped, noimg = [], 0, 0
 extra = f"{ROOT}/crawl/out/glossary-extra.jsonl"  # terms written by hand (not rebuilt by glossary_compose.py)
-lines = [l for f in (src, extra) if os.path.exists(f) for l in open(f, encoding="utf-8")]
+coins = f"{ROOT}/crawl/out/coins-glossary.jsonl"  # coins of the books (tools/build_money.py): they replace the older coin terms of the same id
+lines = [l for f in (src, extra, coins) if os.path.exists(f) for l in open(f, encoding="utf-8")]
 for line in lines:
     if not line.strip():
         continue
@@ -36,6 +37,8 @@ for line in lines:
     t["stems"] = stems
     if r.get("journeys"):
         t["journeys"] = r["journeys"]
+    if r.get("coin"):
+        t["coin"] = True
     if r.get("book_example"):
         t["book_example"] = r["book_example"]
     o = r.get("origin") or {}
@@ -53,6 +56,7 @@ for line in lines:
                       "page": im["page"], "title": im.get("title"), "author": who(im["author"]), "year": im.get("year"), "licence": im["license"]}
     else:
         noimg += 1
+    out = [x for x in out if x["id"] != t["id"]]  # a later file wins
     out.append(t)
 OPEN = re.compile(r"^https://(www\.artic\.edu/(artworks|iiif)/|(openaccess-api\.)?clevelandart\.org/|openaccess-cdn\.clevelandart\.org/|www\.metmuseum\.org/|images\.metmuseum\.org/|www\.harvardartmuseums\.org/collections/|nrs\.harvard\.edu/)")
 

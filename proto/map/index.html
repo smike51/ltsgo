@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css?v=57">
+<link rel="stylesheet" href="money.css?v=1">
 </head>
 <body>
 <div id="map" aria-label="Карта путешествия"></div>
@@ -19,6 +20,7 @@
     <div class="by" id="b-by">—</div>
     <button class="ghost alldocs" id="b-about" type="button" hidden>О книге, авторе и команде</button>
     <button class="ghost alldocs" id="b-docs" type="button" hidden>Документы экспедиции</button>
+    <button class="ghost alldocs" id="b-money" type="button" hidden>Сколько это стоило: монеты и цены</button>
   </div>
 
   <article class="stop onway" id="leg" hidden></article>
@@ -103,5 +105,6 @@
 
 <script src="https://unpkg.com/maplibre-gl@5.1.0/dist/maplibre-gl.js"></script>
 <script src="app.js?v=76"></script>
+<script src="money.js?v=2"></script>
 </body>
 </html>

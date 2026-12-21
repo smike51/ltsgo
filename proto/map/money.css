@@ -1,0 +1,24 @@
+/* «Сколько это стоило»: coins and prices of the books (money.js) */
+.price{border-bottom:1px dotted currentColor;cursor:help;white-space:normal}
+.price:hover,.price:focus{background:rgba(196,140,40,.16);outline:none}
+.price .pr-now{font:600 .72em/1 var(--f-mono);color:#8a5a12;white-space:nowrap;margin-left:4px}
+.price .pr-now::before{content:"("}.price .pr-now::after{content:" сегодня)"}
+.money-list button small{display:block;color:var(--muted);font-size:.74rem;margin-top:2px}
+#s-money-box .ghost{margin-top:6px}
+.money-sec .coinrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.money-sec .coinrow button{width:84px;padding:4px;border:1px solid var(--line);background:none;cursor:pointer;text-align:center}
+.money-sec .coinrow img{width:72px;height:72px;object-fit:contain;display:block;margin:0 auto 3px}
+.money-sec .coinrow small{font-size:.66rem;line-height:1.15;display:block}
+.pg.money .coin{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.pg.money .coin-ims figure{margin:0 0 8px;cursor:zoom-in}
+.pg.money .coin-ims img{width:100%;max-height:150px;object-fit:contain;border:1px solid var(--line);background:#fff;display:block}
+.pg.money .coin p{margin:0 0 8px}
+.pg.money .coin dl{margin:6px 0 8px}
+.pg.money .pr{padding:10px 0;border-bottom:1px solid var(--line)}
+.pg.money .pr blockquote{margin:6px 0}
+.pg.money .pr table{border-collapse:collapse;font-size:.82rem}
+.pg.money .pr td{padding:2px 14px 2px 0;vertical-align:top}
+.pg.money .pr td:nth-child(2){color:var(--muted);font-family:var(--f-mono)}
+.pg.money .hit{background:rgba(196,140,40,.12);outline:2px solid rgba(196,140,40,.5);outline-offset:4px}
+.pg.money .pr .pr-now{display:none}
+@media (max-width:700px){.pg.money .coin{grid-template-columns:1fr}}
