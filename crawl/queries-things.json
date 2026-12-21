@@ -1,0 +1,10 @@
+{
+  "storm-photo": ["tall ship storm", "sailing ship heavy seas", "Kruzenshtern storm", "Sedov barque storm waves", "square rigger rough sea", "brig storm waves photo"],
+  "cabin-museum": ["Fregatten Jylland cabin", "Fregatten Jylland interior", "USS Constellation 1854 captain's cabin", "HMS Trincomalee cabin", "HMS Trincomalee wardroom", "HMS Warrior 1860 wardroom", "HMS Victory great cabin", "USS Constitution wardroom", "Shtandart frigate interior", "Star of India saloon"],
+  "guns-ship": ["Fregatten Jylland gun deck", "USS Constellation gun deck", "HMS Trincomalee gun deck", "HMS Victory gun deck", "carronade ship", "naval cannon 1850 museum", "Russian naval gun 19th century museum"],
+  "guns-fort": ["18th century cannon fortress", "Prussian field gun 1780", "French artillery Gribeauval cannon", "Swiss cannon 18th century museum", "bronze cannon 1780 museum"],
+  "muskets-1789": ["Charleville musket 1777", "Brown Bess musket", "Potsdam musket 1740", "flintlock musket 18th century museum", "Russian musket 1780"],
+  "muskets-1850": ["Russian percussion musket 1845", "Tanegashima matchlock gun", "Japanese matchlock samurai", "Enfield 1853 rifle musket", "Chinese matchlock Qing"],
+  "soldiers-1789": ["Knötel Prussian infantry 1789", "Prussian grenadier 18th century uniform", "Gardes françaises 1789", "Garde nationale 1789 uniform", "Swiss Guards 1792 uniform", "Russian infantry uniform 1786 Viskovatov", "Saxon army uniform 1790"],
+  "soldiers-1850": ["Russian naval uniform 1850s", "Russian sailor 1855", "Viskovatov Russian navy uniform", "samurai photograph 1860s Beato", "Japanese guard samurai 1854", "Qing soldiers 1850s", "Royal Marines 1850s uniform", "Cossack Siberia 19th century"]
+}

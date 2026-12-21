@@ -168,7 +168,9 @@ def enrich(root=ROOT):
                 s["city"] = {k: c.get(k) for k in ("year", "kind_then", "state_then", "ruler_then", "population_then", "summary_ru", "wiki_url")}
                 s["city"]["facts"] = [{k: f.get(k) for k in ("text_ru", "source_url", "source_title", "quote")} for f in c["facts"]]
                 nc += 1
-            s["media"] = media.get(s.get("wikidata") or "name:" + s["name"], [])[:6]
+            ml = media.get(s.get("wikidata") or "name:" + s["name"], [])
+            # up to 6 pictures of the time, then up to 3 photos of today (crawl/out/city-media/now-*.jsonl, era "now")
+            s["media"] = [m for m in ml if m.get("era") != "now"][:6] + [m for m in ml if m.get("era") == "now"][:3]
             nm += bool(s["media"])
         # 4. a stop with no quotes of its own got the first quotes of its chapter (the schooner "Vostok" at Amga):
         #    take instead the sentences of that chapter which name the place, nearest after its date line

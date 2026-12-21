@@ -75,7 +75,9 @@ def pic(im):
 # scene themes (crawl/out/scene-images.jsonl): no definition, several period pictures for the events of the way
 # place-images-<place>.jsonl: photos of the places of one stretch of the way (the Oberland walk), shown first;
 # "bbox" [w, s, e, n] keeps a theme to the legs that end inside it
-sc = [f"{ROOT}/crawl/out/scene-images.jsonl"] + sorted(glob.glob(f"{ROOT}/crawl/out/place-images-*.jsonl"))
+# theme-images-<set>.jsonl: more themes of things (storm photos, cabins, guns, muskets, uniforms: tools/pick_things.py)
+sc = ([f"{ROOT}/crawl/out/scene-images.jsonl"] + sorted(glob.glob(f"{ROOT}/crawl/out/place-images-*.jsonl"))
+      + sorted(glob.glob(f"{ROOT}/crawl/out/theme-images-*.jsonl")))
 ns = ni = 0
 for line in (l for f in sc if os.path.exists(f) for l in open(f, encoding="utf-8")):
     if not line.strip():
