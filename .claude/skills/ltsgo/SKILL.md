@@ -224,6 +224,10 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   82 заметки на 29 стоянках (Delpher, ILN, «Монитёр»); заметка с полем `event` показывается и в карточке события (раздел «Газеты тех дней»,
   `evNewsHtml`, app.js v76) — так видны и 11 заметок «Паллады» без стоянки (Симода, Петропавловск). Данные `crawl/out/newspapers/<book>.jsonl` и `<book>-themes.jsonl` -> `py -3 -I -X utf8 tools/build_newspapers.py` ->
   `proto/map/data/newspapers.json`; поиск и проверка цитат — `tools/newspapers/` и `research/newspapers.md`. Даты Карамзина — старый стиль (+11).
+- **Трактиры и гостиницы (20.12, на сайте, app.js v74):** на странице места раздел «Путешественнику того времени: где <автор> жил и ел» —
+  80 заведений (Карамзин 57 на 43 стоянках, Гончаров 23 на 17): цитата с §, адрес тогда, судьба дома (8 стоят, 5 работают, 6 нет,
+  остальное не установлено), источники. `crawl/inns-seed.json` + `crawl/out/inns/_web/*.jsonl` -> `tools/build_inns.py` ->
+  `crawl/out/inns/<book>.jsonl` -> `enrich_stops.py` (`stop.inns`) -> `innsHtml`. Предложения, не проверены; отчёт `research/inns.md`.
 - **Лендинг (10.12, на сайте):** основной язык русский (текст в разметке, `<html lang="ru">`), английский — перевод `T.en` в `landing.js`,
   кнопка EN; на английском Карамзин не назван.
   Страница Гончарова — профиль `goncharov` (портрет — его кадр из группового снимка Левицкого 1856, PD, копия `data/people/img/goncharov.jpg`).
