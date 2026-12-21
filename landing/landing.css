@@ -125,7 +125,7 @@ figcaption{font:400 .64rem/1.35 var(--f-mono);color:var(--muted);margin-top:4px;
 .thumbs.mini img{height:64px}
 
 /* book choice and contact form */
-.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px}
+.bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:24px}
 .book{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);padding:22px;color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}
 .book:hover,.book:focus-visible{border-color:var(--gold);transform:translateY(-2px)}
 .book h3{margin:4px 0 0}

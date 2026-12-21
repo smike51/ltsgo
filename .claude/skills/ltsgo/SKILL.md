@@ -100,7 +100,7 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   мелкие места и пешие линии, маршрут из любого источника (идеи в PROJECT_PLAN).
 - **Заморожено/нет:** ИИ-оживление и озвучка (только задел), монетизация, туры.
 - Старт — две книги (15.11): Карамзин и Гончаров; первая волна дальше: Марко Поло, Ибн Баттута, Клавихо, Верн + Нелли Блай, Стивенсон.
-- **Марко Поло (21.12, ветка `claude/infallible-moore-0e474e`, не выложено):** журнал `polo-1271`, адрес `/polo/`, граница `world_1279`.
+- **Марко Поло (21.12, на сайте: https://history.ltsgo.ru/polo/, третья карточка на лендинге, `landing.css?v=14`, `landing.js?v=23`):** журнал `polo-1271`, адрес `/polo/`, граница `world_1279`.
   Факты пути — из оригинала F (франко-итальянский, изд. 1824, OCR: `tools/polo_f_to_text.py` -> `texts/marco-polo/original/passages-f.jsonl`),
   читателю — русский Минаева (`tools/minaev_polo_to_text.py` -> `passages.jsonl`; нет глав CC–CCIX). Главы I–CCXXXII общие, `§` один.
   Стоянки — `kb/staging/marco-polo/route/stops-spec.json` (54, якоря `ru_q` и `f_q`, отождествления в `ident`) ->
