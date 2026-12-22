@@ -247,7 +247,8 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   80 заведений (Карамзин 57 на 43 стоянках, Гончаров 23 на 17): цитата с §, адрес тогда, судьба дома (8 стоят, 5 работают, 6 нет,
   остальное не установлено), источники. `crawl/inns-seed.json` + `crawl/out/inns/_web/*.jsonl` -> `tools/build_inns.py` ->
   `crawl/out/inns/<book>.jsonl` -> `enrich_stops.py` (`stop.inns`) -> `innsHtml`. Предложения, не проверены; отчёт `research/inns.md`.
-- **Проверка на «Одиссее» (21.12, ветка `claude/upbeat-lalande-045e95`, не на сайте):** журнал `homer-odyssey` (`/odyssey/`), текст —
+- **«Одиссея» (21–22.12, на сайте с 22.12, `/odyssey/`, четвёртая карточка на лендинге; выложено из ветки `claude/upbeat-lalande-045e95`, в `main` ещё не влито —
+  до слияния не выкладывать из `main`: «Одиссея» пропадёт):** журнал `homer-odyssey` (`/odyssey/`), текст —
   греческий оригинал (Murray 1919, Perseus), § = песнь.стих; параллельно Жуковский `passages.ru.jsonl` (стих в стих). 20 стоянок по
   античной традиции (`approx`, «вероятно»), путь морем, 11 страниц героев. Что движку не подходит (порядок рассказа ≠ порядок пути,
   нет дат до н. э., города 1850 г., один язык текста) — `research/odyssey-check.md`. Сборка одной книги: `build_proto_data.py --only <journey>`.
@@ -257,7 +258,7 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   -> `texts/<book>/audio/times/<песнь>.json`. Картины — отбор руками `tools/odyssey_pictures.py` -> `city-media/odyssey-paintings.jsonl` (62)
   и `portraits.json` (11). Возврат на уже пройденное место — `back: {text, para}` у ноги в `leg_fix.json` (ключ `key#2`): читатель видит
   «↩ Возвращение…» с причиной и §; без этого обратный путь выглядит ошибкой карты (замечание владельца 22.12). Порядок: `odyssey_stage.py` -> `odyssey_pictures.py` -> `odyssey_people.py` -> `build_people.py` -> `build_proto_data.py --only`.
-- **Значок по книге и событию (22.12, ветка `claude/upbeat-lalande-045e95`, app.js v81, не на сайте):** поле `mark` у ноги в `leg_fix.json` — файл
+- **Значок по книге и событию (22.12, на сайте, app.js v81):** поле `mark` у ноги в `leg_fix.json` — файл
   `img/markers/<mark>.svg` вместо общего корабля, `mark_stop` — другой значок на самой стоянке. «Одиссея» (`MARK` в `odyssey_stage.py`):
   `greek`, в бурю `greek-storm`, у сирен `greek-sirens`, на обломках `wreck`, плот `raft`, корабль феаков `greek-sleep`. Марко Поло: `nave`,
   `galley` (гл. XII), `junk` (четыре мачты, гл. XIX). Рисует `tools/build_markers.py`, вид — `research/markers-books.png`. Караван у Поло остался
