@@ -1,0 +1,201 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "andkhoy",
+ "year": 1404,
+ "lead": "Оазисный город на краю туркменских песков, откуда был родом чакатайский провожатый посольства. Здесь Клавихо отметил, что Персия кончилась и началась земля таджиков, а вокруг города увидел сады, виноградники и водопроводы.",
+ "ident": {
+  "text": "Клавихо называет город Анкой; Ле Стрейндж в переводе 1928 года читает это как Андхуй. Имя почти не изменилось, и место ложится на дорогу: от Мургаба посольство идёт на восток к Балху, а Андхой стоит в 100 километрах западнее Балха, на кромке пустыни.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Кому принадлежал город",
+   "text": "В конце XIV века Андхой получил в удел Мир Саид Барака, духовный наставник Тимура. В XV веке город оставался у его потомков. Барака был настолько близок правителю, что похоронен рядом с ним в самаркандской усыпальнице Гур-Эмир. Клавихо об этом хозяине города не пишет: для него Андхой прежде всего родина провожатого.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Посольство приехало во вторник вечером и осталось до четверга, 14 августа. Гостей щедро кормили, поили местным вином, подарили парчовый халат и лошадь. Город стоит на равнине, и на две лиги вокруг тянутся сады, виноградники, дома и водопроводы. Язык здесь, по его словам, уже немного отличается от персидского, а земля зовётся таджикской.",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Кочевники вокруг",
+   "text": "За городом начинались палатки чакатаев. Клавихо объясняет их положение: они пасут стада где хотят, не платят податей и за это служат Тимуру на войне. В поход они берут с собой жён, детей и весь скот. Женщины везут младенцев в колыбелях перед собой на седле и скачут не хуже, чем без них.",
+   "src": [
+    8,
+    9
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Расстояние до Балха по прямой на запад",
+   "value": "около 100 км",
+   "src": [
+    2
+   ]
+  },
+  {
+   "label": "Сады вокруг города",
+   "value": "на две лиги (по Клавихо)",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "конец XIV века",
+   "text": "Город отдан в удел Мир Саиду Бараке, наставнику Тимура.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "12–14 августа 1404",
+   "text": "Кастильское посольство в Андхое.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "У Ле Стрейнджа город посольства назван Андхуем; это родина провожатого, присланного Тимуром.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a town which is known as Andkhuy. This v/as the native place of [Mira- bozar] the noble whom Timur had sent to be our escort."
+  },
+  {
+   "n": 2,
+   "text_ru": "Город стоит между отрогами Паропамиза и Оксом, в 100 км западнее Балха, на краю туркменской пустыни.",
+   "source_url": "https://en.wikipedia.org/wiki/Andkhoy_(city)",
+   "source_title": "Wikipedia: Andkhoy (city)",
+   "quote": "stands between the northern spurs of the Paropamise and the Oxus; it is 100 km. due west of Balkh, on the edge of the Turkmen desert."
+  },
+  {
+   "n": 3,
+   "text_ru": "В конце XIV века Андхой получил в удел Мир Саид Барака; в XV веке город остался у его потомков.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B4%D1%85%D0%BE%D0%B9",
+   "source_title": "Википедия: Андхой",
+   "quote": "В конце XIV века духовный наставник Тамерлана Мир Саид Барака получает в удел город Андхой. Город и в XV веке остается во власти его потомков."
+  },
+  {
+   "n": 4,
+   "text_ru": "Саид Барака, наставник Тимура, похоронен с ним в Гур-Эмире.",
+   "source_url": "https://en.wikipedia.org/wiki/Timur",
+   "source_title": "Wikipedia: Timur",
+   "quote": "Sayyid Baraka, a leader from Balkh who is buried alongside Timur in Gur-e-Amir."
+  },
+  {
+   "n": 5,
+   "text_ru": "В Андхое посольство приняли с почётом и оставалось там со вторника по четверг 14 августа.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "At Andkhuy they received us with all honour and we remained here from Tuesday the day of our arrival till Thursday the 14th of August."
+  },
+  {
+   "n": 6,
+   "text_ru": "Город стоит на равнине, на две лиги вокруг — сады, виноградники и селения на орошаемой земле.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "lies in a plain and for two leagues all round it are seen orchards and vineyards with many hamlets, for all this land is fully irrigated with water courses."
+  },
+  {
+   "n": 7,
+   "text_ru": "По словам Клавихо, город лежит уже за пределами Персии, в земле таджиков, и язык здесь немного другой.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "beyond the frontiers of Persia, being already of the Tajik Country,5 and here the language spoken differs somewhat from the common Persian"
+  },
+  {
+   "n": 8,
+   "text_ru": "Чакатаи свободны от повинностей и податей и служат Тимуру на войне.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The clansmen are free of all burdens, and pay no government taxes"
+  },
+  {
+   "n": 9,
+   "text_ru": "Чакатаи не расстаются с жёнами, детьми и стадами даже в походе.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "none of these Chagatays, when on the march with the hoSt, ever separate from their women and children or from their herds and flocks."
+  },
+  {
+   "n": 101,
+   "text_ru": "Посольству в Андхое подавали много вина, которое там делают, и подарили халаты из парчи и лошадь.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "wine of which much is made here was liberally set before us : further they presented us each with robes of [gold embroidered] kincob, further a horse."
+  },
+  {
+   "n": 102,
+   "text_ru": "Местность вокруг Андхоя считалась нездоровой: пески, солоноватая вода, мухи и скорпионы.",
+   "source_url": "https://en.wikipedia.org/wiki/Andkhoy_(city)",
+   "source_title": "Wikipedia: Andkhoy (city)",
+   "quote": "The tract in which Andkhoy stands is fertile, but proverbially unhealthy; the Persians accounted it as \"a Hell upon Earth\" due to its scorching sands, brackish water, flies, and scorpions."
+  },
+  {
+   "n": 103,
+   "text_ru": "Андхой — город на севере Афганистана в провинции Фарьяб.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B4%D1%85%D0%BE%D0%B9",
+   "source_title": "Википедия: Андхой",
+   "quote": "Находится в провинции (вилаяте) Фарьяб"
+  },
+  {
+   "n": 104,
+   "text_ru": "В Андхое издревле делают туркменские ковры и обрабатывают каракуль.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B4%D1%85%D0%BE%D0%B9",
+   "source_title": "Википедия: Андхой",
+   "quote": "В Андхое издревле развито производство текинских ковров и грубых шерстяных тканей, обработка каракуля."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B4%D1%85%D0%BE%D0%B9",
+ "status": "proposal",
+ "why": "Сведений о самом Андхое начала XV века почти нет: кроме Клавихо только строка об уделе Мир Саида Бараки. Крепость, базар и медресе известны по описаниям XVII века и сюда не перенесены. | Лицо места: Оценка «нездоровое место» из статьи не привязана к XV веку (вероятно, XVII–XIX вв.) — в тексте это оговорено.",
+ "famous": {
+  "text": "Город на орошаемой равнине посреди сухой степи. Во времена посольства его держали потомки наставника Тимура. Клавихо запомнил вино, сады и водопроводы.",
+  "src": [
+   3,
+   6,
+   101
+  ]
+ },
+ "danger": {
+  "text": "Место славилось нездоровым: палящие пески, солоноватая вода, мухи и скорпионы. Это оценка более поздних времён, но земля и климат те же.",
+  "src": [
+   102
+  ]
+ },
+ "interest": {
+  "text": "Мясо и вина здесь подавали вдоволь, а в дорогу гостям дали парчовые халаты и лошадь. Вокруг — виноградники и бахчевая, садовая округа, за ней стойбища чакатаев с верблюдами и колыбелями на сёдлах.",
+  "src": [
+   6,
+   101
+  ]
+ },
+ "today": {
+  "text": "Андхой — город на севере Афганистана, в провинции Фарьяб, недалеко от границы с Туркменистаном; здесь ткут ковры.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Андхой лежал на прямой дороге к Амударье, а провожатый посольства был отсюда родом. Два дня гостей угощали, потом они поехали дальше, догоняя войско Тимура по ночам из-за жары."
+ },
+ "tagline": "Оазис с вином и садами на краю песков"
+}

@@ -1,0 +1,295 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "sinop",
+ "year": 1404,
+ "lead": "Главная гавань владений Исфендияра на мысу, выдвинутом в Чёрное море. Здесь посольство ждало вестей о Тимуре, а самого хозяина не застало: тот собирал войско.",
+ "ident": {
+  "text": "«Синополи» — древняя Синопа, нынешний Синоп: имя и место на пути вдоль берега не оставляют сомнений.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город на мысу",
+   "text": "Синоп лежит на полуострове с перешейком, в самом узком месте Чёрного моря, и имеет две гавани. Отсюда ближе всего до Крыма. Весь мыс обнесён крепостью, выросшей ещё в античности. Турецким город стал окончательно в 1265 году, а с 1322 года им владели Джандарогуллары.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Власть и война",
+   "text": "Хозяином был Исфендияр. В дни стоянки он находился в Кастамоне, в трёх днях пути, и собирал, по словам послов, почти сорок тысяч человек против сына Баязида Сулеймана. Причина простая: Баязид лишил его отца жизни и земель, а Тимур после победы вернул владения сыну. С тех пор Исфендияр платил дань Тимуру, и это сердило османского принца.",
+   "src": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Торговля",
+   "text": "Порт вёл дела с генуэзцами и венецианцами, а главным вывозным товаром бейлика была медная руда. При Исфендияре расцвела и его столица Кастамону, где собирались учёные люди.",
+   "src": [
+    12,
+    13,
+    14
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Войско Исфендияра (по слухам, дошедшим до посольства)",
+   "value": "почти 40 000",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1265",
+   "text": "Синоп окончательно переходит к туркам.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1391",
+   "text": "При нападении Баязида гибнет отец Исфендияра.",
+   "src": [
+    15
+   ]
+  },
+  {
+   "date": "1402",
+   "text": "Исфендияр признаёт власть Тимура.",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Город лежит на мысу в самом узком месте Чёрного моря, у него две гавани, отсюда близок путь в Крым.",
+   "source_url": "https://en.wikipedia.org/wiki/Sinop,_Turkey",
+   "source_title": "Wikipedia: Sinop, Turkey",
+   "quote": "It has two harbors and is located along the southern shore of the Black Sea, near the shortest crossing to the Crimea."
+  },
+  {
+   "n": 2,
+   "text_ru": "Крепость охватывает полуостров и перешеек; нынешних размеров достигла при понтийском царе Митридате IV.",
+   "source_url": "https://en.wikipedia.org/wiki/Sinop,_Turkey",
+   "source_title": "Wikipedia: Sinop, Turkey",
+   "quote": "Sinop Fortress (Sinop Kalesi) is a fortification surrounding the peninsula and the isthmus of Sinop."
+  },
+  {
+   "n": 3,
+   "text_ru": "С 1265 года город оставался в турецких руках.",
+   "source_url": "https://en.wikipedia.org/wiki/Sinop,_Turkey",
+   "source_title": "Wikipedia: Sinop, Turkey",
+   "quote": "returned to Turkish control in 1265, where it has remained since"
+  },
+  {
+   "n": 4,
+   "text_ru": "С 1322 по 1461 год городом владели Джандарогуллары.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%BE%D0%BF",
+   "source_title": "Википедия: Синоп",
+   "quote": "Джандарогуллары (1322 - 1461 гг.)"
+  },
+  {
+   "n": 5,
+   "text_ru": "Синоп принадлежал Исфендияру.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "This  city  belongs  to  Isfandiyár"
+  },
+  {
+   "n": 6,
+   "text_ru": "Владетель был в Кастамони, в трёх днях пути.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "he  being  away  at  a  city  three  days  distant  from  Sinope"
+  },
+  {
+   "n": 7,
+   "text_ru": "Там он собирал около сорока тысяч воинов.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "assembling  there  some  40,000  troops"
+  },
+  {
+   "n": 8,
+   "text_ru": "Войско готовилось против принца Сулеймана, сына покойного султана.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "to  make  war  againát"
+  },
+  {
+   "n": 9,
+   "text_ru": "Баязид когда-то казнил отца Исфендияра и отнял его земли, а Тимур их вернул.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "death  the  father  of  Isfandiyár"
+  },
+  {
+   "n": 10,
+   "text_ru": "Тимур, свергнув Баязида, вернул Исфендияру все земли.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "had  given  back  all  these  lands  once  more  to  Isfandiyár"
+  },
+  {
+   "n": 11,
+   "text_ru": "Исфендияр после 1402 года признал власть Тимура.",
+   "source_url": "https://en.wikipedia.org/wiki/Candar_dynasty",
+   "source_title": "Wikipedia: Candar dynasty",
+   "quote": "İsfendiyar recognized the authority of their Khan, Timur"
+  },
+  {
+   "n": 12,
+   "text_ru": "Торговля шла через порт Синопа с генуэзцами и венецианцами.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%84%D0%B5%D0%BD%D0%B4%D0%B8%D1%8F%D1%80-%D0%B1%D0%B5%D0%B9",
+   "source_title": "Википедия: Исфендияр-бей",
+   "quote": "Торговлю вели через порт Синопа с генуэзцами и венецианцами."
+  },
+  {
+   "n": 13,
+   "text_ru": "Через Синоп торговали с генуэзцами и венецианцами, главным вывозным товаром была медная руда.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%84%D0%B5%D0%BD%D0%B4%D0%B8%D1%8F%D1%80-%D0%B1%D0%B5%D0%B9",
+   "source_title": "Википедия: Исфендияр-бей",
+   "quote": "Самым важным экспортным товаром была медная руда."
+  },
+  {
+   "n": 14,
+   "text_ru": "При Исфендияре Кастамону стал центром науки и искусства.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%84%D0%B5%D0%BD%D0%B4%D0%B8%D1%8F%D1%80-%D0%B1%D0%B5%D0%B9",
+   "source_title": "Википедия: Исфендияр-бей",
+   "quote": "В этот период Кастамону стал центром науки и искусства."
+  },
+  {
+   "n": 15,
+   "text_ru": "Отец Исфендияра погиб при нападении Баязида в 1391 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Candar_dynasty",
+   "source_title": "Wikipedia: Candar dynasty",
+   "quote": "which saw the death of Süleyman II"
+  },
+  {
+   "n": 101,
+   "text_ru": "Город лежит на мысу в самом узком месте Чёрного моря, у него две гавани, отсюда близок путь в Крым.",
+   "source_url": "https://en.wikipedia.org/wiki/Sinop,_Turkey",
+   "source_title": "Wikipedia: Sinop, Turkey",
+   "quote": "It has two harbors and is located along the southern shore of the Black Sea, near the shortest crossing to the Crimea."
+  },
+  {
+   "n": 102,
+   "text_ru": "Синоп — родина философа Диогена.",
+   "source_url": "https://en.wikipedia.org/wiki/Sinop,_Turkey",
+   "source_title": "Wikipedia: Sinop, Turkey",
+   "quote": "it was the birthplace of Diogenes"
+  },
+  {
+   "n": 103,
+   "text_ru": "Крепость охватывает полуостров и перешеек; нынешних размеров достигла при понтийском царе Митридате IV.",
+   "source_url": "https://en.wikipedia.org/wiki/Sinop,_Turkey",
+   "source_title": "Wikipedia: Sinop, Turkey",
+   "quote": "Sinop Fortress (Sinop Kalesi) is a fortification surrounding the peninsula and the isthmus of Sinop."
+  },
+  {
+   "n": 104,
+   "text_ru": "Синоп принадлежал Исфендияру.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "This  city  belongs  to  Isfandiyár"
+  },
+  {
+   "n": 105,
+   "text_ru": "Там он собирал около сорока тысяч воинов.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "assembling  there  some  40,000  troops"
+  },
+  {
+   "n": 106,
+   "text_ru": "Войско готовилось против принца Сулеймана, сына покойного султана.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "to  make  war  againát"
+  },
+  {
+   "n": 107,
+   "text_ru": "Торговля шла через порт Синопа с генуэзцами и венецианцами.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%84%D0%B5%D0%BD%D0%B4%D0%B8%D1%8F%D1%80-%D0%B1%D0%B5%D0%B9",
+   "source_title": "Википедия: Исфендияр-бей",
+   "quote": "Торговлю вели через порт Синопа с генуэзцами и венецианцами."
+  },
+  {
+   "n": 108,
+   "text_ru": "Через Синоп торговали с генуэзцами и венецианцами, главным вывозным товаром была медная руда.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%84%D0%B5%D0%BD%D0%B4%D0%B8%D1%8F%D1%80-%D0%B1%D0%B5%D0%B9",
+   "source_title": "Википедия: Исфендияр-бей",
+   "quote": "Самым важным экспортным товаром была медная руда."
+  },
+  {
+   "n": 109,
+   "text_ru": "Сегодня Синоп — центр одноимённой провинции.",
+   "source_url": "https://en.wikipedia.org/wiki/Sinop,_Turkey",
+   "source_title": "Wikipedia: Sinop, Turkey",
+   "quote": "It is the seat of Sinop Province and Sinop District."
+  },
+  {
+   "n": 110,
+   "text_ru": "В городе есть археологический музей, основанный в 1941 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Sinop,_Turkey",
+   "source_title": "Wikipedia: Sinop, Turkey",
+   "quote": "Sinop Archaeological Museum (Sinop Arkeoloji Müzesi) is a 1941-established archaeological museum"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%BE%D0%BF",
+ "status": "proposal",
+ "why": "Число войска — слух из книги. Торговля медью описана для всего долгого правления Исфендияра, не именно для 1404 года. | Лицо места: Что именно посольство делало в городе пять дней, книга не рассказывает.",
+ "famous": {
+  "text": "Синоп — древний порт с двумя гаванями на полуострове и крепостью вокруг него. Здесь родился философ Диоген. Во времена посольства это город эмира Исфендияра.",
+  "src": [
+   101,
+   102,
+   103,
+   104
+  ]
+ },
+ "danger": {
+  "text": "Край стоял на пороге войны: Исфендияр собирал большое войско против сына Баязида.",
+  "src": [
+   105,
+   106
+  ]
+ },
+ "interest": {
+  "text": "Порт торговал с итальянцами, и главным товаром бейлика была медь.",
+  "src": [
+   107,
+   108
+  ]
+ },
+ "today": {
+  "text": "Синоп — центр провинции с археологическим музеем.",
+  "src": [
+   109,
+   110
+  ]
+ },
+ "why_here": {
+  "text": "Послы очень хотели застать Исфендияра: от него они ждали верных сведений, где Тимур и как ехать по суше. Его не было, и 31 марта — 5 апреля они провели в гавани без него.",
+  "para": "§ 58.1",
+  "quote": "А посланники очень желали застать его там, чтоб получить от него верные сведения о том, где находится царь, и чтоб он дал им совет, как ехать землею."
+ },
+ "tagline": "Гавань на мысу, родина Диогена и порт эмира — вассала Тимура"
+}

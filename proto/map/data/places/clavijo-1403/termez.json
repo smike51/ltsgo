@@ -1,0 +1,293 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "termez",
+ "year": 1404,
+ "lead": "Ворота в Самаркандское царство: большой торговый город за Амударьёй, без стен, в садах и каналах. Здесь стояла стража, которая всех впускала и мало кого выпускала. Посольство перешло реку 21 августа 1404 года по недостроенному наплавному мосту и лодками.",
+ "ident": {
+  "text": "Книга называет город Термитом, а реку — Виадме; у Ле Стрейнджа это Тирмиз и Аб-и-Аму, то есть Амударья. Переправа здесь же, где и сейчас стоит Термез; старый город лежал у самой реки, в нескольких километрах западнее нынешнего.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Река и граница",
+   "text": "Клавихо описывает реку шириной около лиги, быструю и мутную, которая поднимается с апреля четыре месяца подряд. Прошлым паводком, говорили ему, она снесла часть селения. Впадает она, по его словам, в море Баку — и это не выдумка: с XIII по конец XVI века часть вод Амударьи действительно уходила в Каспий по руслу Узбоя. Здесь же он помещает битву Александра Македонского с индийским царём Пором. На деле она произошла в 326 году до нашей эры на реке Гидасп, в нынешнем пакистанском Пенджабе.",
+   "src": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Застава наоборот",
+   "text": "Тимур наводил на реке мост на лодках и после своей переправы велел его разбирать. Переехать из Самаркандских земель на юг можно было только с грамотой, где сказано, откуда и куда человек едет. Въезжающих не спрашивали. Клавихо объясняет причину: царь пригнал в свою страну множество пленных и бездомных и не хотел, чтобы они разбежались. По рассказам, так добавилось не меньше ста тысяч душ.",
+   "src": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Город",
+   "text": "Термит поразил послов размером: от въезда до квартиры ехали так долго, что приехали раздосадованные, всё мимо площадей и улиц с товаром. Стен у города не было. За семьдесят лет до них Ибн Баттута видел здесь красивые здания, базары, каналы, виноград и айву. Власть Тимуридов в Термезе опиралась на местную знать — сайидов, считавших себя потомками Пророка.",
+   "src": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "title": "На торговой дороге",
+   "text": "Термез был одной из главных переправ через Амударью и числился среди самых известных городов Мавераннахра. Через него шли караваны из Китая и из Индии. Им пользовались и послы с запада, ехавшие к Тимуру. Здесь же их встретил царский гонец с вопросом, как они доехали, а в городе послам поднесли шёлковое платье.",
+   "src": [
+    13,
+    14,
+    15,
+    18
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Ширина реки у переправы",
+   "value": "около лиги (по Клавихо)",
+   "src": [
+    3
+   ]
+  },
+  {
+   "label": "Подъём воды",
+   "value": "четыре месяца с апреля",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Переселённые в Самаркандскую землю",
+   "value": "сто тысяч и больше (по рассказам)",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1220",
+   "text": "Войска Чингисхана разрушают Термез.",
+   "src": [
+    16
+   ]
+  },
+  {
+   "date": "около 1333",
+   "text": "Ибн Баттута видит отстроенный город.",
+   "src": [
+    11
+   ]
+  },
+  {
+   "date": "21–22 августа 1404",
+   "text": "Посольство переправляется и гостит в Термите.",
+   "src": [
+    15,
+    17
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Клавихо: вечером того же четверга приехали в большой город Тирмиз.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "that evening came on to a great city there which is called Tirmiz."
+  },
+  {
+   "n": 2,
+   "text_ru": "Древний Термез лежал в нескольких километрах западнее нынешнего, на берегу Амударьи.",
+   "source_url": "https://en.wikipedia.org/wiki/Termez",
+   "source_title": "Wikipedia: Termez",
+   "quote": "Old Termez, located a few kilometers west of the modern city along the Amu Darya river"
+  },
+  {
+   "n": 3,
+   "text_ru": "Река здесь шириной в лигу и очень быстрая, воды мутные.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "It is here a league in breadth and the current is extremely áfrong. The river traverses a great plain and its waters are muddy."
+  },
+  {
+   "n": 4,
+   "text_ru": "С апреля река поднимается четыре месяца подряд.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "But when the month of April is come the Stream begins to rise, and for the next four months the flood continues to increase,"
+  },
+  {
+   "n": 5,
+   "text_ru": "С XIII по конец XVI века Амударья впадала и в Арал, и в Каспий по Узбою.",
+   "source_url": "https://en.wikipedia.org/wiki/Amu_Darya",
+   "source_title": "Wikipedia: Amu Darya",
+   "quote": "most recently from the 13th century to the late 16th century – the Amu Darya emptied into both the Aral and the Caspian Seas, reaching the latter via a large distributary called the Uzboy River."
+  },
+  {
+   "n": 6,
+   "text_ru": "Битва с Пором была в 326 году до н. э. на реке Гидасп в Пенджабе.",
+   "source_url": "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes",
+   "source_title": "Wikipedia: Battle of the Hydaspes",
+   "quote": "in May of 326 BC. It took place on the banks of the Hydaspes River in what is now the Punjab province of Pakistan"
+  },
+  {
+   "n": 7,
+   "text_ru": "Переправившись, Тимур приказывал разбирать лодочный мост.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "as soon as he himself has passed over the river the bridge is ordered to be broken up;"
+  },
+  {
+   "n": 8,
+   "text_ru": "Никого не выпускали из Самаркандской земли на юг без пропуска, а въезжали без него.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "But none may be given passage from the province of Samarqand to go into the lands to the south of the river unless he have been granted a permit and warrant."
+  },
+  {
+   "n": 9,
+   "text_ru": "По рассказам, население Самаркандской земли так увеличили до ста тысяч душ и больше.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the population of the Samarqand territory had been increased lately by him so as now to number 100,000 souls or perhaps more."
+  },
+  {
+   "n": 10,
+   "text_ru": "Город очень велик и многолюден, стен и укреплений у него нет.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "This city of Tirmiz where we now found ourselves is very large and very populous: it has no wall round it nor is it fortified."
+  },
+  {
+   "n": 11,
+   "text_ru": "Ибн Баттута около 1333 года: большой город с красивыми зданиями и базарами, с каналами, виноградом и айвой.",
+   "source_url": "https://en.wikipedia.org/wiki/Termez",
+   "source_title": "Wikipedia: Termez",
+   "quote": "reached Tirmidh [Termez], a large town with fine buildings and bazaars and traversed by canals. It abounds in grapes and quinces of an exquisite flavour"
+  },
+  {
+   "n": 12,
+   "text_ru": "Тимуриды владели Термезом при поддержке местных сайидов.",
+   "source_url": "https://en.wikipedia.org/wiki/Termez",
+   "source_title": "Wikipedia: Termez",
+   "quote": "The restored Termez soon came under the rule of Tamerlane's Timurid Empire with the backing of the Tirmidh Sayyids, a local religious aristocracy claiming descent from Muhammad through Sayyid Ali Akbar."
+  },
+  {
+   "n": 13,
+   "text_ru": "Термез был одной из главных переправ через Амударью и из самых известных городов Мавераннахра.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BC%D0%B5%D0%B7",
+   "source_title": "Википедия: Термез",
+   "quote": "Термез как одна из главных переправ через Амударью на международной торговой трассе входил в число наиболее известных городов Мавераннахра."
+  },
+  {
+   "n": 14,
+   "text_ru": "Караваны и западные послы к Тимуру обычно шли через Термез.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BC%D0%B5%D0%B7",
+   "source_title": "Википедия: Термез",
+   "quote": "Торговые караваны и послы из западных стран, следовавшие в Мавераннахр в период правления Амира Темура, также обычно шли через Термез."
+  },
+  {
+   "n": 15,
+   "text_ru": "Навстречу послам прибыл всадник от Тимура справиться о дороге и здоровье.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there arrived from Timur and sent especially to meet us a messenger on horseback, who brought us gracious words of greeting from his Highness,"
+  },
+  {
+   "n": 16,
+   "text_ru": "В 1220 году Термез разрушен войсками Чингисхана.",
+   "source_url": "https://en.wikipedia.org/wiki/Termez",
+   "source_title": "Wikipedia: Termez",
+   "quote": "In 1220 after a two-day siege, the city was destroyed by the troops of Genghis Khan."
+  },
+  {
+   "n": 18,
+   "text_ru": "В Тирмизе послам поднесли почётное платье из шёлковой ткани.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "they presented us with a robe of honour made of silken cloth."
+  },
+  {
+   "n": 17,
+   "text_ru": "В пятницу 22 августа после обеда посольство выехало из Тирмиза.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "On Friday the 2 2nd of August having dined we departed from Tirmiz"
+  },
+  {
+   "n": 101,
+   "text_ru": "За рекой начинается Самаркандская провинция.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The province of Samarqand begins from the north bank of the Oxus"
+  },
+  {
+   "n": 102,
+   "text_ru": "Прошлым летом река поднялась так, что едва не смыла селение.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the river had risen so high, going beyond its usual flood level, that a village that Stood two thirds of a league distant from its usual bank and Strand had been almost swept away by its waters"
+  },
+  {
+   "n": 103,
+   "text_ru": "В Тирмизе на площадях выставляли всякий товар.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "and squares innumerable, all densely populated, where goods of all kinds were exposed for sale."
+  },
+  {
+   "n": 104,
+   "text_ru": "Термез — столица Сурхандарьинской области, попасть сюда можно и через пограничный переход Хайратон.",
+   "source_url": "https://en.wikipedia.org/wiki/Termez",
+   "source_title": "Wikipedia: Termez",
+   "quote": "Termez is the capital of Surxondaryo Region in southern Uzbekistan."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BC%D0%B5%D0%B7",
+ "status": "proposal",
+ "why": "Монгольский язык и письмо Самарканда, о которых пишет Клавихо, не разбирались (у Ле Стрейнджа: на деле это тюркский чагатайский). | Лицо места: Что именно продавали на базарах Термеза в 1404 году, источники не говорят.",
+ "famous": {
+  "text": "Большой торговый город на северном берегу Амударьи. Через него шли караваны из Китая и Индии. Отсюда для путника с юга начиналось царство Самаркандское.",
+  "src": [
+   13,
+   101
+  ]
+ },
+ "danger": {
+  "text": "Опасной была сама река: быстрая, в паводок выходящая из берегов. А для пригнанных Тимуром людей опаснее была стража у лодок: назад не выпускали.",
+  "src": [
+   3,
+   102,
+   8
+  ]
+ },
+ "interest": {
+  "text": "На площадях и людных улицах торговали всякой всячиной. Послов кормили, снабдили всем нужным и поднесли платье из шёлковой ткани.",
+  "src": [
+   103
+  ]
+ },
+ "today": {
+  "text": "Термез — главный город Сурхандарьинской области Узбекистана; рядом пограничный переход Хайратон в Афганистан.",
+  "src": [
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Термез был главной переправой на пути к Самарканду. Здесь послы перешли реку — частью по наплавному мосту, частью на лодках — и встретили гонца Тимура.",
+  "para": "§ 103.1",
+  "quote": "по этому мосту перешли и посланники"
+ },
+ "tagline": "Переправа через Амударью, где выпускали только по грамоте"
+}

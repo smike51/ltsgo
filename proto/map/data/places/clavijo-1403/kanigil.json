@@ -1,0 +1,309 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "kanigil",
+ "year": 1404,
+ "lead": "Осенью 1404 года луг у реки под Самаркандом превратился в город из десятков тысяч шатров: Тимур праздновал свадьбы внуков. Здесь пировали, торговали, смотрели на слонов — и тут же вешали чиновников и наказывали купцов.",
+ "ident": {
+  "text": "Клавихо луг по имени не называет: у него это равнина у реки, где стояла «орда», то есть царский стан. Имя «Канигуль» вынесено в заголовок главы русского издания 1881 года; Ле Стрейндж в квадратных скобках поясняет, что река — Зарафшан. Где именно стояли шатры, точно не известно, поэтому точка на карте приблизительная.",
+  "src": [
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город из шатров",
+   "text": "Царь велел орде прийти с пастбищ, лежавших за садами, и встать на равнине. Каждый род знал своё место, поэтому стан вырастал без суеты, улицами вокруг царской ставки. Шатры были двух родов: одни держались на столбах и растяжках, другие обходились без верёвок — их стены и купол плели из тонких жердей, как у киргизской кибитки. Всего Клавихо насчитал от сорока до пятидесяти тысяч палаток, не считая тех, что стояли по окрестным садам и лугам.",
+   "src": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "title": "Павильоны и ограды",
+   "text": "Жилища царской семьи прятались за матерчатыми стенами — Клавихо называет такую ограду «салапарда», персидское «сарапарде». Внутри стояли шатры жён, каждый со своими тканями и украшениями, а пиры для гостей шли под огромным павильоном на двенадцати столбах. Главной из жён была Великая Ханым, Сарай-Мульк, дочь Казан-хана, замужем за Тимуром с 1367 года. Посланников водили по этим оградам как по дворцам.",
+   "src": [
+    3,
+    19,
+    5
+   ]
+  },
+  {
+   "title": "Пиры и свадьбы",
+   "text": "Праздники тянулись неделями: пир давал то царь, то Ханым, то Ханзаде, невестка Тимура. Мясо — конину и баранину — тащили к столам на больших кожах, пили вино и напиток из кобыльего молока, и трезвый гость выглядел обидчиком. Повод был семейный: по словам придворного историка Али Йезди, женили сразу шестерых внуков Тимура, среди них Улугбека и его брата Ибрагим-султана. А за праздником уже маячила война: двухсоттысячная армия выступила на Китай 27 ноября.",
+   "src": [
+    17,
+    18,
+    6
+   ]
+  },
+  {
+   "title": "Торговцы на лугу",
+   "text": "Купцам, менялам, ювелирам, портным, поварам и башмачникам приказали выйти из Самарканда и торговать здесь. Город опустел, а в стане у каждого ремесла появилась своя улица. Мясники и повара разносили жареное и варёное, пекари месили тесто у горящих печей, продавали ячмень и фрукты. Были даже бани с железными ваннами и горячей водой. Каждый цех вдобавок готовил представление и обходил с ним лагерь.",
+   "src": [
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Суд и казни",
+   "text": "Среди лавок по приказу Тимура встали виселицы. Первым повесили Дину, главного градоначальника Самарканда: пока царь почти семь лет воевал, тот злоупотреблял властью и притеснял людей. Досталось и тем, кто за него просил, и смотрителю казённых табунов. Мясников, башмачников и других торговцев карали за дороговизну, и горожане ворчали, что их выманили на луг, чтобы обобрать. Знатных, пишет Клавихо, здесь вешают, а простым рубят голову — и это считается позором.",
+   "src": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "title": "Слоны",
+   "text": "Четырнадцать слонов, раскрашенных зелёным, красным и другими цветами, носили на спинах беседки с людьми и флагами. Они гонялись за конными и пешими так, что земля дрожала. Клавихо, видевший их вблизи, описал всё: хобот, клыки, железный прут вожатого, то, как зверь подбирает вещь с земли и подаёт наверх. Это были живые трофеи индийского похода и одновременно оружие: на клыки в бою надевали кольца с клинками.",
+   "src": [
+    15,
+    16,
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Шатров в стане",
+   "value": "40–50 тысяч по оценке Клавихо",
+   "src": [
+    1
+   ]
+  },
+  {
+   "label": "Боевых слонов на празднике",
+   "value": "14",
+   "src": [
+    15
+   ]
+  },
+  {
+   "label": "Женихов-внуков",
+   "value": "6 (по Али Йезди)",
+   "src": [
+    17
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "6 октября 1404",
+   "text": "Первый большой пир в стане, куда привезли посланников (по книге).",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "27 ноября 1404",
+   "text": "Армия Тимура выступает на Китай.",
+   "src": [
+    18
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Клавихо оценивал ставку в 40–50 тысяч шатров.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there might be reckoned to be from forty 273 T THE EMBASSY OF CLAVIJO to fifty thousand tents, a moSt magnificent sight to see"
+  },
+  {
+   "n": 2,
+   "text_ru": "Орде было велено собраться с пастбищ за садами и поставить шатры на равнине, где каждый род занимал своё место.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "for he had commanded the assem¬ bling of the great Horde, which hitherto and till-nowRad been out in camp in the pastures beyond the orchard lands round and about the city."
+  },
+  {
+   "n": 3,
+   "text_ru": "Для праздника поставили множество новых шатров, большей частью на берегу реки (Ле Стрейндж добавляет: Зарафшан).",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "eredled an innumerable number of extra tents all very beautiful to see, and for the moál part these were erefted on the bank beside the river [Zarafshán]."
+  },
+  {
+   "n": 4,
+   "text_ru": "Шатры были двух видов: на столбах с растяжками и без верёвок, на переплетённых тонких жердях, как киргизские кибитки.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The tents were of two kinds, one raised on poles with guy-ropes, the other kind not braced with ropes but having thin poles interlacing thruáf between the material of the tent walls, as is the case with the Kirgiz kibitkas of the present day."
+  },
+  {
+   "n": 5,
+   "text_ru": "Сарапарде по-персидски — завеса; так называли огороженное полотнищами пространство, где восседает государь или живут его жёны.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Sarápardeh means in Persian a Curtain or Veil, but in its technical sense is the Enclosure (curtained round) where the monarch sits"
+  },
+  {
+   "n": 6,
+   "text_ru": "Перед Тимуром на пиру стояло до трёхсот кувшинов вина.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Stood on the ground as many as three hundred wine"
+  },
+  {
+   "n": 7,
+   "text_ru": "Когда слонов заставляют сражаться, к клыкам прикрепляют большие железные кольца с клинками.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "they make their elephants fight they attach a large iron"
+  },
+  {
+   "n": 8,
+   "text_ru": "В лагере продавали жареное и варёное мясо, ячмень, фрукты и хлеб из походных печей; у каждого ремесла была своя улица.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we saw the butchers and cooks who passed to and fro selling their roaSt and boiled meats, while others purveyed barley and fruit, while bakers with their ovens alight"
+  },
+  {
+   "n": 9,
+   "text_ru": "В лагере работали бани: при шатрах стояли деревянные кабины с железными ваннами и котлами для горячей воды.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there were baths and bathers established in the camp, who pitching their tents had built wooden cabins adjacent each with its iron bath that is supplied with hot water"
+  },
+  {
+   "n": 10,
+   "text_ru": "Ремесленникам и торговцам Самарканда велели перебраться с товарами в лагерь, так что город остался без них.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "all the craftsmen and tradesmen migrated from the city to the camp bringing with them their goods and wares to sell."
+  },
+  {
+   "n": 11,
+   "text_ru": "Каждое ремесло должно было устроить своё представление и ходить с ним по орде.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there was set up an exhibition or separate show to display their skill in the matter in hand, and these shows perambulated throughout the whole of the Horde for the entertainment of the people."
+  },
+  {
+   "n": 12,
+   "text_ru": "Там, где стояли торговцы, Тимур велел поставить большие виселицы.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Timur had commanded that great gallows should be set up."
+  },
+  {
+   "n": 13,
+   "text_ru": "Первым повесили главного градоначальника Самарканда по имени Дина: он злоупотреблял властью, пока Тимур был в походе.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "this man had betrayed his tru£t using his office to misgovern and oppress the people."
+  },
+  {
+   "n": 14,
+   "text_ru": "Купцов и башмачников наказали за завышенные цены, и торговцы решили, что их выманили из города, чтобы обобрать.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "had lately been ordered out from Samarqand city and established in the camp of the Horde, to deem that this had only been done the better to rob them of their livelihood."
+  },
+  {
+   "n": 15,
+   "text_ru": "Перед Тимуром показывали четырнадцать слонов с беседками на спинах.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the elephants were brought forward, fourteen in number."
+  },
+  {
+   "n": 16,
+   "text_ru": "Слонов раскрашивали в зелёный, красный и другие цвета и заставляли делать трюки.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "they brought out his elephants, their hides painted with green and red and other colours, each with its caStle [or howdah] on its back, and these elephants were made to perform many tricks."
+  },
+  {
+   "n": 17,
+   "text_ru": "По Али Йезди, эти пиры устроили в честь свадеб шести внуков Тимура, в том числе Улугбека и Ибрагим-султана.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "these feaff ings, at which the Spanish envoys were now taking part, had been arranged by Timur to celebrate the nuptials of six of his grandsons, namely Ulugh Beg and Ibráhím Sultán the sons of Sháh Rukh,"
+  },
+  {
+   "n": 18,
+   "text_ru": "Самаркандский праздник пришёлся на время, когда Тимур готовил поход на Китай; армия выступила 27 ноября 1404 года.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BC%D0%B5%D1%80%D0%BB%D0%B0%D0%BD",
+   "source_title": "Википедия: Тамерлан",
+   "quote": "Он собрал большую двухсоттысячную армию, вместе с которой выдвинулся в поход 27 ноября 1404 года."
+  },
+  {
+   "n": 19,
+   "text_ru": "Великая Ханым, Сарай-Мульк, дочь Казан-хана, была женой Тимура с 1367 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Timur",
+   "source_title": "Wikipedia: Timur",
+   "quote": "Saray Mulk Khanum (m. 1367), widow of Amir Husayn, and daughter of Qazan Khan"
+  },
+  {
+   "n": 101,
+   "text_ru": "Главным чудом стана был царский павильон в своей ограде, окружённый полотняными стенами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "But the glory of the camp was the State Pavilion of Timur, a huge composite tent ¿landing in its Enclosure, a wide area surrounded by canvas walls"
+  },
+  {
+   "n": 102,
+   "text_ru": "Тимур объявил, что на празднике будет и казнить преступников.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "he also intended to give a warning and example of those who had offended him and done evil deeds"
+  },
+  {
+   "n": 103,
+   "text_ru": "Знатного казнят повешением, простолюдина обезглавливают.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "if the culprit be a person of rank to put him to death by hanging, but if he be but a man of the people they behead him"
+  },
+  {
+   "n": 104,
+   "text_ru": "В стане продавали жареное и варёное мясо, ячмень и фрукты.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "selling their roaSt and boiled meats, while others purveyed barley and fruit"
+  },
+  {
+   "n": 105,
+   "text_ru": "В стане были бани с горячей водой.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there were baths and bathers established in the camp"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4",
+ "why": "Отдельной статьи о луге нет; названия «Канигиль» нет ни в скачанных статьях, ни в распознанном тексте Ле Стрейнджа — только в заголовке издания 1881 года. Село Конигиль из черновика источником не подтверждено и в текст не взято. Даты отдельных пиров надо проверить: Ле Стрейндж сам замечает путаницу в числах октября. Подробности павильона, оград, пиров и слонов — по самой книге. | Лицо места: Правило про стражу за бочками — только по книге, факт 102 его не подтверждает дословно.",
+ "status": "proposal",
+ "famous": {
+  "text": "Здесь стоял самый, пожалуй, подробно описанный праздничный стан Тимура. Шёлковые ограды с башенками, павильон, на который нельзя было смотреть без удивления, шатры жён с позолоченными птицами на куполах — Клавихо перечислил всё, вплоть до числа столбов.",
+  "src": [
+   101
+  ]
+ },
+ "danger": {
+  "text": "Праздник был и судилищем: виселицы стояли прямо среди лавок. За рядом винных бочек вокруг большого павильона конная стража стреляла из луков и била дубинами всякого, кто подходил.",
+  "src": [
+   102,
+   103
+  ]
+ },
+ "interest": {
+  "text": "Мясо, жареное и варёное, хлеб из походных печей, фрукты; бани с горячей водой; представления ремесленников и слоны. Посланникам наливали вино из рук жён царя.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Послов Энрике III звали на пиры Тимура: с 6 октября они день за днём приезжали в стан из сада, где жили. Здесь их сажали среди послов других стран, угощали и показывали шатры.",
+  "para": "§ 116.1",
+  "quote": "В этот день посланников привезли туда, где стояла орда. Приехавши, они увидали много прекрасных палаток, из которых большая часть стояла на берегу реки"
+ },
+ "tagline": "Стан Тимура: десятки тысяч шатров, свадьбы внуков и слоны"
+}

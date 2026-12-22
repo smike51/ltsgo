@@ -1,0 +1,241 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "balkh",
+ "year": 1404,
+ "lead": "Древняя «мать городов», дважды разорённая — Чингисханом и Тимуром — и всё ещё большая. Клавихо въехал 18 августа 1404 года через громадный пробитый вал и увидел хлопковые поля там, где когда-то был город.",
+ "ident": {
+  "text": "Имя книга называет прямо: в английском переводе это Балх, и стоит он там, где и должен, — между Андхоем и переправой у Термеза. Развалины древнего города видны и сегодня близ Мазари-Шарифа.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Три кольца",
+   "text": "Клавихо описывает Балх как город в трёх оградах. Снаружи широкий земляной вал, по верху которого тридцать шагов; он уже проломан во многих местах. Между валом и первой внутренней стеной никто не живёт, там растят хлопок. Дальше дома стоят редко, и только в самом внутреннем круге люди живут тесно. Стены там, в отличие от открытых соседних городов, крепкие и целые.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "После двух разгромов",
+   "text": "В 1220 году Чингисхан разграбил Балх, перебил жителей и снёс всё, что могло защищаться. Ибн Баттута около 1333 года видел одни руины, хотя мечети и медресе ещё стояли. Отстраивать город начали в 1338 году. В 1389 году его взял Тимур и разрушил цитадель; заново её поднял уже его сын Шахрух в 1407 году, через три года после посольства.",
+   "src": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Чей город",
+   "text": "В 1392 году Тимур создал для внука Пир-Мухаммеда удел, куда вошли и Кандагар, и Кабул, и Балх. Столицей удела сначала был Кандагар, потом Газни. Сам Пир-Мухаммед перебрался в Балх лишь в 1405 году. Этого внука посольство потом встретит при дворе под титулом царя Индии.",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Ширина внешнего вала поверху",
+   "value": "около 30 шагов",
+   "src": [
+    3
+   ]
+  },
+  {
+   "label": "Кольца укреплений",
+   "value": "три",
+   "src": [
+    3,
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1220",
+   "text": "Балх разрушен Чингисханом.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1389",
+   "text": "Город взят Тимуром, цитадель разрушена.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "18–19 августа 1404",
+   "text": "Посольство в Балхе.",
+   "src": [
+    12
+   ]
+  },
+  {
+   "date": "1407",
+   "text": "Шахрух восстанавливает цитадель.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Клавихо: в понедельник 18 августа приехали в город Балх.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "by the Monday morning which was the 1 8th of Auguáf had come to the city of Balkh.7"
+  },
+  {
+   "n": 2,
+   "text_ru": "Руины Балха, «матери городов», видны близ нынешнего Мазари-Шарифа.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The ruins of Balkh “the Mother of Cities” are to be seen near the modern shrine of Mizár-i-Sharíf"
+  },
+  {
+   "n": 3,
+   "text_ru": "Город окружён широким земляным валом шириной поверху тридцать шагов.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "surrounded by a broad rampart of earth which along the top measures thirty paces across."
+  },
+  {
+   "n": 4,
+   "text_ru": "Вал местами проломан, а сам город заключён в две стены, одну внутри другой.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "is now breached in many places, but inside this laáf the city proper is enclosed by two walls, one within the other,"
+  },
+  {
+   "n": 5,
+   "text_ru": "Между валом и первой стеной никто не живёт — там поля хлопка.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "is not occupied by any houses and no one lives here, the ground being divided up into fields where cotton is grown."
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1220 году Чингисхан разграбил Балх, перебил жителей и снёс укрепления.",
+   "source_url": "https://en.wikipedia.org/wiki/Balkh",
+   "source_title": "Wikipedia: Balkh",
+   "quote": "In 1220 during the Mongol invasion of the Khwarazmian Empire, Genghis Khan sacked Balkh, massacred its inhabitants and levelled all the buildings capable of defence"
+  },
+  {
+   "n": 7,
+   "text_ru": "Ибн Баттута около 1333 года видел город в развалинах.",
+   "source_url": "https://en.wikipedia.org/wiki/Balkh",
+   "source_title": "Wikipedia: Balkh",
+   "quote": "For when Ibn Battuta visited Balkh around 1333 during the rule of the Kartids, who were Tajik vassals of the Persia-based Mongol Ilkhanate until 1335, he described it as a city still in ruins:"
+  },
+  {
+   "n": 8,
+   "text_ru": "Тимур взял Балх в 1389 году и разрушил цитадель; Шахрух восстановил её в 1407-м.",
+   "source_url": "https://en.wikipedia.org/wiki/Balkh",
+   "source_title": "Wikipedia: Balkh",
+   "quote": "It was captured by Tamerlane in 1389 and its citadel was destroyed, but Shah Rukh, his successor, rebuilt the citadel in 1407."
+  },
+  {
+   "n": 9,
+   "text_ru": "В 1392 году Балх вошёл в удел, созданный Тимуром для внука Пир-Мухаммеда.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D1%85_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+   "source_title": "Википедия: Балх (город)",
+   "quote": "Город был включён наряду с Кандагаром, Кабулом, Забулом, Тохаристаном и Хутталяном в созданное Тимуром в 1392 году, для внука Пир-Мухаммеда, удельное владение."
+  },
+  {
+   "n": 10,
+   "text_ru": "Центром удела был Кандагар, затем Газни, а в 1405 году Пир-Мухаммед сделал столицей Балх.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D1%85_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+   "source_title": "Википедия: Балх (город)",
+   "quote": "Центром владения первоначально был Кандагар, затем Газни, а в 1405 году Пир-Мухаммед перебрался в Балх"
+  },
+  {
+   "n": 11,
+   "text_ru": "Пир-Мухаммеда при дворе звали царём Индии.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Pir Muhammad, who was the Prince already spoken of as being the King of India"
+  },
+  {
+   "n": 12,
+   "text_ru": "Посольство уехало из Балха во вторник.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "We left Balkh on the Tuesday"
+  },
+  {
+   "n": 13,
+   "text_ru": "Город был восстановлен не раньше 1338 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Balkh",
+   "source_title": "Wikipedia: Balkh",
+   "quote": "It was not reconstructed until 1338."
+  },
+  {
+   "n": 101,
+   "text_ru": "До монгольского завоевания Балх был одним из богатейших городов Хорасана и прежней силы не вернул.",
+   "source_url": "https://en.wikipedia.org/wiki/Balkh",
+   "source_title": "Wikipedia: Balkh",
+   "quote": "Prior to the Mongol conquest, Balkh was one of the richest cities in Khorasan. It suffered severely due to the Mongol invasion in the 13th century and never recovered its former status"
+  },
+  {
+   "n": 102,
+   "text_ru": "Марко Поло назвал Балх благородным городом и большим средоточием учёности.",
+   "source_url": "https://en.wikipedia.org/wiki/Balkh",
+   "source_title": "Wikipedia: Balkh",
+   "quote": "Marco Polo described Balkh as"
+  },
+  {
+   "n": 103,
+   "text_ru": "Послам дали вдоволь припасов и отличного вина, лошадь и халат.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "They treated us with much honour in Balkh providing us amply with provisions and excellent wine."
+  },
+  {
+   "n": 104,
+   "text_ru": "Сегодня город — большей частью развалины; один из немногих памятников — Зелёная мечеть.",
+   "source_url": "https://en.wikipedia.org/wiki/Balkh",
+   "source_title": "Wikipedia: Balkh",
+   "quote": "Most of the town now consists of ruined buildings, situated some 12 km from the right bank of the seasonally flowing Balkh River, at an elevation of about 365 m. The Green Mosque of Balkh is one of the few surviving monuments."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D1%85_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+ "status": "proposal",
+ "why": "Даты восстановления расходятся: русская статья говорит, что Балх начали поднимать уже с 1230-х, английская — что не раньше 1338 года. Коронация Тимура в Балхе и квартал для евреев по устному преданию не взяты. | Лицо места: Что именно растили и чем торговали в Балхе в 1404 году, кроме хлопка, источники не говорят.",
+ "famous": {
+  "text": "Один из самых богатых городов Хорасана до монголов, прежняя столица Бактрии. Марко Поло называл его благородным городом и местом великой учёности. Былого значения он уже не вернул.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "interest": {
+  "text": "Послов щедро снабдили припасами и хорошим вином, подарили лошадь и парчовый халат. Смотреть было на что: проломанный вал в тридцать шагов и хлопковые поля внутри городской черты.",
+  "src": [
+   103,
+   3,
+   5
+  ]
+ },
+ "today": {
+  "text": "От старого Балха остались главным образом руины; из немногих памятников — Зелёная мечеть.",
+  "src": [
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Балх был последним большим городом Хорасана перед Амударьей. Посольство пробыло здесь сутки, получило припасы и подарки и во вторник поехало к переправе.",
+  "para": "§ 101.1",
+  "quote": "Это очень большой город, окруженный очень широким земляным валом, так что в ширину вала было около тридцати шагов: но этот вал был проломан в нескольких местах."
+ },
+ "tagline": "«Мать городов» за тремя кольцами стен"
+}

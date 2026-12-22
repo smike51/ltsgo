@@ -1,0 +1,239 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "ispir",
+ "year": 1405,
+ "lead": "Город на Чорохе, столица местного мусульманского владетеля, куда посольство завернуло по обязанности — отвезти письмо. Земля гористая, но, по словам послов, изобильная.",
+ "ident": {
+  "text": "Замок «Висер» и город «Аспир» книга ставит рядом; Аспир — это Испир, старинный Спер на реке Чорох. Ле Стрейндж в указателе читает так же. Дата «пятница, двенадцатого» в русском тексте неверна: в переводе Ле Стрейнджа стоит одиннадцатое.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Земля и власть",
+   "text": "Испир стоит на Чорохе. Здесь веками сменялись армянские, грузинские и сельджукские хозяева; в XIV веке край принадлежал Грузии, а после её распада отошёл грузинским атабегам из рода Джакели. Клавихо застал в городе мусульманского правителя по имени Пиахакабеа; русская Википедия предполагает, что это был атабег из Джакели.",
+   "src": [
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Тревожное время",
+   "text": "Окрестности были взбудоражены набегами: по переводу Ле Стрейнджа, люди сгоняли стада под стены замка Висер, спасаясь от Кара-Юсуфа. Соседнее Самцхе, где правили те же Джакели, в 1394 и 1399 годах разоряли войска Тимура.",
+   "src": [
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Мулла, державший замок Висер, накормил послов обедом. Оттуда их проводник повёз письмо к владетелю Испира. Посольство поднесло ему два платья из золотой парчи, отобедало и получило человека, который должен был довести их до земель трапезундского императора.",
+   "src": [
+    10,
+    11,
+    12
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Подарки владетелю",
+   "value": "два парчовых платья",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "XIII век",
+   "text": "В крепости строят мечеть.",
+   "src": [
+    13
+   ]
+  },
+  {
+   "date": "1405, 12 сентября",
+   "text": "Приём у владетеля Испира.",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Город Испир стоит на реке Чорох.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0spir",
+   "source_title": "Wikipedia: İspir",
+   "quote": "It is on the Çoruh River."
+  },
+  {
+   "n": 2,
+   "text_ru": "Испир в древности и средневековье входил в область Спер.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BF%D0%B8%D1%80",
+   "source_title": "Википедия: Испир",
+   "quote": "Испир, расположенный в среднем течении реки Чорох, входил в состав одноимённой области Спер."
+  },
+  {
+   "n": 3,
+   "text_ru": "Замок Висер держал мусульманин-мулла; туда послы пришли в пятницу (у Ле Стрейнджа — 11 сентября).",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "of the name of Vicer, held by a Moslem governor who was a Mulla"
+  },
+  {
+   "n": 4,
+   "text_ru": "Монголы взяли город в 1242 году, потом Грузия вернула его при Георгии V, затем он перешёл к атабегам Джакели.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0spir",
+   "source_title": "Wikipedia: İspir",
+   "quote": "was regained by Georgian Kingdom during the reign of George V the Brilliant (1314–1346)"
+  },
+  {
+   "n": 5,
+   "text_ru": "Грузинские князья Джакели чеканили в Испире монету.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BF%D0%B8%D1%80",
+   "source_title": "Википедия: Испир",
+   "quote": "Грузинские князья Самцхе-Саатабаго из рода Джакели чеканили свою монету в Испире."
+  },
+  {
+   "n": 6,
+   "text_ru": "Владетеля Испира звали Пиахакабеа, земли его богаты, хотя гористы.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "and his lands were very fertile and rich, in spite of this province being an extremely hilly country."
+  },
+  {
+   "n": 7,
+   "text_ru": "Клавихо нашёл город в руках мусульманского атабега, вероятно грузина из Джакели.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BF%D0%B8%D1%80",
+   "source_title": "Википедия: Испир",
+   "quote": "обнаружил его в руках мусульманского атабега, который, вероятно, был грузином Джакели."
+  },
+  {
+   "n": 8,
+   "text_ru": "Округа в смятении из-за набегов Кара-Юсуфа, люди собрались под стенами замка со стадами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "all the country round about was in confusion by reason of the raids of Qara Yúsuf"
+  },
+  {
+   "n": 9,
+   "text_ru": "Самцхе разоряли войска Тимура в 1394 и 1399 годах.",
+   "source_url": "https://en.wikipedia.org/wiki/Samtskhe-Saatabago",
+   "source_title": "Wikipedia: Samtskhe-Saatabago",
+   "quote": "In 1394, he dispatched four generals to the province of Samtskhe"
+  },
+  {
+   "n": 10,
+   "text_ru": "Проводник вёз письмо владетелю Испира от наместника Ани.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "carried letters for him from his maáter the governor of Ani."
+  },
+  {
+   "n": 11,
+   "text_ru": "Поднесли два платья из золотой парчи и обедали у него.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "offering him a gift of two robes of kincob [gold cloth], and we afterwards dined with him."
+  },
+  {
+   "n": 12,
+   "text_ru": "Владетель дал проводника до трапезундских земель.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "he provided us with a guide who should see us across his frontier into the country of the Emperor of Trebizond"
+  },
+  {
+   "n": 13,
+   "text_ru": "Мечеть в цитадели построена в первой четверти XIII века.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0spir",
+   "source_title": "Wikipedia: İspir",
+   "quote": "He built a mosque in the citadel which still survives."
+  },
+  {
+   "n": 101,
+   "text_ru": "Город был центром области Спер, на Чорохе.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BF%D0%B8%D1%80",
+   "source_title": "Википедия: Испир",
+   "quote": "входил в состав одноимённой области Спер."
+  },
+  {
+   "n": 102,
+   "text_ru": "В средневековой Армении край славился золотыми рудниками.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0spir",
+   "source_title": "Wikipedia: İspir",
+   "quote": "was famous for its gold mines."
+  },
+  {
+   "n": 103,
+   "text_ru": "Население со стадами укрывалось под стенами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "come in under the caátle walls, with their herds, to obtain shelter from rapine."
+  },
+  {
+   "n": 104,
+   "text_ru": "Земля владетеля очень плодородна и богата.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "very fertile and rich"
+  },
+  {
+   "n": 105,
+   "text_ru": "Испир — город и район провинции Эрзурум.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BF%D0%B8%D1%80",
+   "source_title": "Википедия: Испир",
+   "quote": "город и район в провинции Эрзурум (Турция)."
+  },
+  {
+   "n": 106,
+   "text_ru": "Достопримечательности — цитадель, мечеть и церковь в ней.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0spir",
+   "source_title": "Wikipedia: İspir",
+   "quote": "Historic sights in the town are the citadel, a mosque and a church in the citadel"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BF%D0%B8%D1%80",
+ "status": "proposal",
+ "why": "Где стоял замок Висер, неизвестно. Мечеть датирована по статье (1201–1225). Вера и происхождение владетеля — предположение. День приёма: в русском переводе суббота после «пятницы, двенадцатого». | Лицо места: Золото — о временах средневековой Армении, не о 1405 годе; в тексте так и сказано.",
+ "famous": {
+  "text": "Испир — старый центр области Спер в долине Чороха. Под властью средневековой Армении эти места славились золотыми рудниками.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Набеги туркмен Кара-Юсуфа: население сбегалось со стадами под защиту замков.",
+  "src": [
+   103
+  ]
+ },
+ "interest": {
+  "text": "Обед у владетеля; в земле его, по книге, много мяса, хотя всюду горы.",
+  "src": [
+   104
+  ]
+ },
+ "today": {
+  "text": "Испир — город и район в провинции Эрзурум; в нём сохранились цитадель и мечеть в ней.",
+  "src": [
+   105,
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Заезд ради письма: проводник вёз послание наместника Ани местному князю. Отсюда послов повели к владениям Трапезунда.",
+  "para": "§ 156.1",
+  "quote": "Дорога, по которой они ехали от Таркона до сих пор, была гористая и усеяна холмами."
+ },
+ "tagline": "Крепость на Чорохе между Грузией и Трапезундом"
+}

@@ -1,0 +1,222 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "khoy",
+ "year": 1404,
+ "lead": "Город садов и каналов на рубеже Армении и Персии, населённый в основном армянами. Здесь в июне 1404 года посольство встретило египтян с жирафом, а в августе 1405-го вернулось уже в пору смуты.",
+ "ident": {
+  "text": "Имя города не менялось: «Хой» книги — нынешний Хой в иранском Азербайджане, на равнине с садами по дороге от Маку к озеру Урмия.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Граница Армении и Персии",
+   "text": "Хой лежит на равнине среди садов и полей, изрезанных каналами, и обнесён стеной из обожжённого кирпича с башнями и бойницами. Здесь, по Клавихо, кончается Верхняя Армения и начинается Персия, но армян в городе по-прежнему много. Всей этой западной Персией тогда управлял внук Тимура Омар-мирза.",
+   "src": [
+    1,
+    2,
+    12
+   ]
+  },
+  {
+   "title": "Египтяне и жираф",
+   "text": "В городе испанцы нашли посла султана Фараджа, который вёз Тимуру подарки: шесть страусов и жирафа. Султан, проигравший Тимуру под Дамаском в 1401 году, искал мира. Клавихо описал невиданного зверя подробно: ноги спереди длиннее, чем сзади, шея достаёт до верхушек деревьев. Отсюда оба посольства шли вместе до самого Самарканда, и жираф проделал весь путь пешком.",
+   "src": [
+    3,
+    4,
+    5,
+    13,
+    8,
+    9,
+    10,
+    7
+   ]
+  },
+  {
+   "title": "Возвращение в 1405 году",
+   "text": "В августе 1405 года, после смерти Тимура, посольство вновь прошло через Хой. Здесь узнали, что туркменский рыцарь Караотоман восстал и пошёл на Эрзинджан. Дорогу через Маку пришлось оставить и взять левее, к югу. Книга называет вождя Караотоманом, а Ле Стрейндж считает, что это Кара Юсуф.",
+   "src": [
+    11,
+    14
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Дары султана из книги",
+   "value": "6 страусов и 1 жираф",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1401",
+   "text": "Мамлюки проигрывают Тимуру под Дамаском",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "июнь 1404",
+   "text": "Послы Кастилии и Египта встречаются в Хое",
+   "src": [
+    3,
+    10
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Клавихо: город стоит на равнине, обнесён кирпичной стеной с башнями.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The city of Khoy itself is defended by a wall of baked- bricks, with many towers and barbicans:"
+  },
+  {
+   "n": 2,
+   "text_ru": "Клавихо: здесь кончается Верхняя Армения и начинается Персия, а жители по большей части армяне.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the province of Upper Armenia has its limit, the frontier into Persia being passed here, but in Khoy itself the population for the mod part is of the Armenian race."
+  },
+  {
+   "n": 3,
+   "text_ru": "Клавихо застал здесь посла египетского султана к Тимуру с двадцатью всадниками и пятнадцатью верблюдами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "an ambassador sent to Timur, from [Násir-ad-Dín Faraj the Mamlúk] Sultan of Egypt, who was voyaging with twenty horsemen, and fifteen camels."
+  },
+  {
+   "n": 4,
+   "text_ru": "Клавихо: среди даров были шесть страусов и жираф.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Among these presents were counted six oálriches brought hither from Egypt, also a beaáf called a Jornufa [namely a Giraffe]"
+  },
+  {
+   "n": 5,
+   "text_ru": "Клавихо: шея жирафа так длинна, что он достаёт листья с высоких деревьев.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The animal reaches so high when it extends its neck that it can overtop any wall, even one with six or seven coping ¿Iones in the height, and when it wishes to eat it can ¿fretch up to the branches of any high tree, and only of green leaves is its food."
+  },
+  {
+   "n": 6,
+   "text_ru": "Ле Стрейндж: Язди называет египетского посланника Мангали Бугаем; жираф и страусы дошли до Самарканда.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Ali of Yezd gives the name of the Egyptian envoy as Manghali Bugay,"
+  },
+  {
+   "n": 7,
+   "text_ru": "Ле Стрейндж: жираф должен был пройти пешком от Каира до Самарканда, больше 3000 миль.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "but the giraffe muff have walked all the way from Cairo to Samarqand, a diffance of more than 3,000 miles."
+  },
+  {
+   "n": 8,
+   "text_ru": "Египтом тогда правил султан Фарадж ибн Баркук (1399–1412).",
+   "source_url": "https://en.wikipedia.org/wiki/An-Nasir_Faraj",
+   "source_title": "Wikipedia: An-Nasir Faraj",
+   "quote": "was the second Circassian Burji sultan of the Mamluk Sultanate, reigning from 1399 to 1412 with a brief interruption in 1405."
+  },
+  {
+   "n": 9,
+   "text_ru": "В 1401 году мамлюки проиграли Тимуру под Дамаском, и Фарадж отступил в Каир.",
+   "source_url": "https://en.wikipedia.org/wiki/An-Nasir_Faraj",
+   "source_title": "Wikipedia: An-Nasir Faraj",
+   "quote": "In January 1401, the Mamluk army was defeated outside Damascus, and Faraj retreated to Cairo."
+  },
+  {
+   "n": 10,
+   "text_ru": "Ле Стрейндж: египетское посольство шло вместе с испанцами от самого Хоя до Самарканда.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The Egyptian Embassy travelled onward with the Spaniards all the way from Khoy to Samar qand"
+  },
+  {
+   "n": 11,
+   "text_ru": "Клавихо: в Хое узнали, что бывший вассал Тимура, туркменский вождь, восстал.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a certain Turkoman chief whose name was Qara Yúsuf,2 who had aforetime been a vassal of Timur but now had come out in rebellion."
+  },
+  {
+   "n": 13,
+   "text_ru": "Клавихо: передние ноги жирафа гораздо длиннее задних, а копыта раздвоены, как у быка.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Its forelegs are very much longer than the hind legs, and its hoofs are divided like those of cattle."
+  },
+  {
+   "n": 14,
+   "text_ru": "Ле Стрейндж: названный в книге Караотоман — это, по его мнению, Кара Юсуф, вождь Кара-Коюнлу.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "In the text incorrectly given as gara Othman — “ Caraotoman.” This gara Yusuf was the Turkoman chief"
+  },
+  {
+   "n": 12,
+   "text_ru": "С 1404 года власть в Тебризе и окрестностях принадлежала Омар-мирзе, внуку Тимура.",
+   "source_url": "https://en.wikipedia.org/wiki/Abu_Bakr_Mirza_(Timurid)",
+   "source_title": "Wikipedia: Abu Bakr Mirza (Timurid)",
+   "quote": "Abu Bakr Mirza fought his brother Mirza Umar who had been in charge of Tabriz since 1403–04."
+  },
+  {
+   "n": 101,
+   "text_ru": "Клавихо: в Хое лошадей достать было нельзя, за ними послали в стоявшие вокруг войска.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "city of Khoy no horses for our journey could be pro¬ cured, hence orders had been sent out to the troops ¿lationed round and about,"
+  },
+  {
+   "n": 102,
+   "text_ru": "Хой расположен в Иране, к северу от озера Урмия.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%B9_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+   "source_title": "Википедия: Хой (город)",
+   "quote": "Хой (,, курд. Xoy), Гер — город на северо-западе Ирана, в провинции Западный Азербайджан севернее озера Урмия."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%B9_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+ "status": "proposal",
+ "why": "Ле Стрейндж приводит по Язди девять страусов, Клавихо — шесть. Имя восставшего в 1405 году спорно: Караотоман (Кара Осман) по книге, Кара Юсуф по Ле Стрейнджу. | Лицо места: Что покупали и ели, источника нет.",
+ "famous": {
+  "text": "Хой запомнился встречей: египетские послы везли Тимуру жирафа, которого испанцы увидели впервые.",
+  "src": [
+   4,
+   5
+  ]
+ },
+ "danger": {
+  "text": "Спокойствие кончилось со смертью Тимура: в 1405 году дорогу на запад перекрыла война.",
+  "src": [
+   11
+  ]
+ },
+ "interest": {
+  "text": "Смотреть ходили на заморского зверя; в самом городе лошадей не нашлось, и их пригнали из проходившего войска.",
+  "src": [
+   5,
+   101
+  ]
+ },
+ "today": {
+  "text": "Хой — город на северо-западе Ирана, к северу от озера Урмия.",
+  "src": [
+   102
+  ]
+ },
+ "why_here": {
+  "text": "В Хое посольство стояло с четверга по воскресенье и дальше шло вместе с египтянами.",
+  "para": "§ 80.1",
+  "quote": "одно животное, которое называется жирафа"
+ },
+ "tagline": "Здесь испанцы впервые увидели жирафа"
+}

@@ -1,0 +1,164 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "yoros",
+ "year": 1403,
+ "lead": "Два замка друг против друга у выхода из Босфора в Чёрное море. Греческий уже разрушен, турецкий занят гарнизоном — так выглядит пролив, за который спорили византийцы, турки и генуэзцы.",
+ "ident": {
+  "text": "Клавихо называет оба замка «Гироль»; Ле Стрейндж считает это турецким «караул», то есть сторожевой пост. Точка поставлена у крепости Йорос на азиатском берегу: она стоит у самого выхода в море, и в 1403 году её держали турки. Это вероятное, а не доказанное отождествление.",
+  "src": [
+   1,
+   2,
+   6
+  ]
+ },
+ "sections": [
+  {
+   "title": "Замок на пути",
+   "text": "В 1403 году крепость на азиатском берегу была османской уже двенадцать лет: Баязид занял её, когда готовил осаду Константинополя. Византийцы в 1399 году пытались вернуть замок, но только сожгли деревню под ним. Генуэзцам он достался позже, в 1414 году, — отсюда нынешнее прозвище «Генуэзский», которое ко времени Клавихо не относится.",
+   "src": [
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Замки стояли на двух холмах у моря. Кроме них он заметил башню прямо в воде и ещё одну на скале под турецким замком, соединённую с ним стеной. Ему объяснили, что от башни к башне тянули цепь и не пропускали судно, пока оно не заплатит пошлину; он говорит об этом в прошедшем времени, как о порядке греческих времён. К вечеру подошли к самому морю и встали на ночь.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1391",
+   "text": "замок берёт Баязид I",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1399",
+   "text": "неудачная попытка византийцев",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1414",
+   "text": "крепость переходит к генуэзцам",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "«Гироль» Клавихо Ле Стрейндж выводит из турецкого «караул» — стража",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "“ Guirol”  is  evidently  “ Qaraol ”  the  Turkish  for  a \nGuard  or  Watch"
+  },
+  {
+   "n": 2,
+   "text_ru": "Замок Йорос стоит над слиянием Босфора и Чёрного моря",
+   "source_url": "https://en.wikipedia.org/wiki/Yoros_Castle",
+   "source_title": "Wikipedia: Yoros Castle",
+   "quote": "stands above the confluence of the Bosphorus and the Black Sea"
+  },
+  {
+   "n": 3,
+   "text_ru": "Между двумя берегами можно было протянуть тяжёлую цепь, запиравшую пролив",
+   "source_url": "https://en.wikipedia.org/wiki/Yoros_Castle",
+   "source_title": "Wikipedia: Yoros Castle",
+   "quote": "A massive chain could be extended between these two points"
+  },
+  {
+   "n": 4,
+   "text_ru": "Баязид I взял замок в 1391 году, готовя осаду Константинополя",
+   "source_url": "https://en.wikipedia.org/wiki/Yoros_Castle",
+   "source_title": "Wikipedia: Yoros Castle",
+   "quote": "Sultan Bayezid I took the castle again in 1391 while preparing for his siege of Constantinople"
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1399 году византийцы пытались отбить Йорос; сгорела деревня Анадолу-Кавагы",
+   "source_url": "https://en.wikipedia.org/wiki/Yoros_Castle",
+   "source_title": "Wikipedia: Yoros Castle",
+   "quote": "The attack failed, but the village of Anadolu Kavağı was burned to the ground."
+  },
+  {
+   "n": 6,
+   "text_ru": "Османы держали крепость с 1391 по 1414 год и уступили её генуэзцам",
+   "source_url": "https://en.wikipedia.org/wiki/Yoros_Castle",
+   "source_title": "Wikipedia: Yoros Castle",
+   "quote": "The Ottomans held the fortress from 1391–1414, losing it to the Genoese in 1414."
+  },
+  {
+   "n": 7,
+   "text_ru": "Прозвище «Генуэзский замок» крепость получила по позднейшему владению генуэзцев",
+   "source_url": "https://en.wikipedia.org/wiki/Yoros_Castle",
+   "source_title": "Wikipedia: Yoros Castle",
+   "quote": "It is commonly referred to as the Genoese Castle"
+  },
+  {
+   "n": 8,
+   "text_ru": "Руины крепости и стен сохранились",
+   "source_url": "https://en.wikipedia.org/wiki/Yoros_Castle",
+   "source_title": "Wikipedia: Yoros Castle",
+   "quote": "The ruins of the citadel and its surrounding walls still exist"
+  },
+  {
+   "n": 101,
+   "text_ru": "Византийцы, генуэзцы и османы веками воевали за эту крепость",
+   "source_url": "https://en.wikipedia.org/wiki/Yoros_Castle",
+   "source_title": "Wikipedia: Yoros Castle",
+   "quote": "The Byzantines, Genoese and Ottomans fought over this castle for centuries."
+  },
+  {
+   "n": 102,
+   "text_ru": "Попытка 1399 года кончилась сожжением деревни",
+   "source_url": "https://en.wikipedia.org/wiki/Yoros_Castle",
+   "source_title": "Wikipedia: Yoros Castle",
+   "quote": "In 1399 the Byzantines attempted to take back Yoros Castle."
+  },
+  {
+   "n": 103,
+   "text_ru": "Замок и деревня — популярная поездка на день из центра Стамбула",
+   "source_url": "https://en.wikipedia.org/wiki/Yoros_Castle",
+   "source_title": "Wikipedia: Yoros Castle",
+   "quote": "make a popular day trip from the centre of Istanbul."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Yoros_Castle",
+ "status": "proposal",
+ "why": "Не доказано, что турецкий «Гироль» — именно Йорос; где стояли башни с цепью, не установлено. | Лицо места: Торговли и быта у замков книга не описывает.",
+ "famous": {
+  "text": "Это горло пролива, где берега удобно держать под стражей и брать пошлину. Здесь стояли крепости и, по преданию о порядках греков, натягивалась цепь.",
+  "src": [
+   101
+  ]
+ },
+ "danger": {
+  "text": "За крепость воевали, а деревню под ней недавно сожгли. Для генуэзского судна с послами это был чужой, турецкий берег.",
+  "src": [
+   102
+  ]
+ },
+ "today": {
+  "text": "Развалины Йороса над деревней Анадолу-Кавагы — обычная загородная поездка из Стамбула.",
+  "src": [
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Галеота прошла между замками по дороге из Перы и заночевала у начала Чёрного моря.",
+  "para": "§ 51.1",
+  "quote": "Греческий разрушен и не обитаем, а Турецкий населен."
+ },
+ "tagline": "Замки у ворот Чёрного моря"
+}

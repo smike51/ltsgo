@@ -1,0 +1,226 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "places": [
+  {
+   "key": "gibraltar",
+   "name": "Гибралтар и Танжер",
+   "name_then": "Гибралтар, Танхар, Сеута",
+   "kind": "пролив",
+   "lat": 36.0,
+   "lon": -5.55,
+   "leg": "malaga",
+   "rel": "passed"
+  },
+  {
+   "key": "mallorca",
+   "name": "Мальорка и Кабрера",
+   "name_then": "Маборка",
+   "kind": "остров",
+   "lat": 39.35,
+   "lon": 2.95,
+   "leg": "bonifacio",
+   "rel": "passed"
+  },
+  {
+   "key": "ponza",
+   "name": "Понца",
+   "name_then": "Понса",
+   "kind": "остров",
+   "lat": 40.9,
+   "lon": 12.96,
+   "leg": "gaeta",
+   "rel": "passed"
+  },
+  {
+   "key": "amalfi",
+   "name": "Амальфи",
+   "name_then": "Мальфа",
+   "kind": "город",
+   "lat": 40.634,
+   "lon": 14.602,
+   "leg": "lipari",
+   "rel": "passed"
+  },
+  {
+   "key": "etna",
+   "name": "Этна",
+   "name_then": "Монджибле",
+   "kind": "вулкан",
+   "lat": 37.75,
+   "lon": 15.0,
+   "leg": "modon",
+   "rel": "passed"
+  },
+  {
+   "key": "milos",
+   "name": "Милос и Антимилос",
+   "name_then": "Нилло и Антенилло",
+   "kind": "остров",
+   "lat": 36.7,
+   "lon": 24.42,
+   "leg": "rhodes",
+   "rel": "passed"
+  },
+  {
+   "key": "naxos",
+   "name": "Наксос",
+   "name_then": "Нехиа",
+   "kind": "остров",
+   "lat": 37.05,
+   "lon": 25.5,
+   "leg": "rhodes",
+   "rel": "passed"
+  },
+  {
+   "key": "samos",
+   "name": "Самос",
+   "name_then": "Хамо",
+   "kind": "остров",
+   "lat": 37.73,
+   "lon": 26.8,
+   "leg": "chios",
+   "rel": "passed"
+  },
+  {
+   "key": "troy",
+   "name": "Троя",
+   "name_then": "Троя",
+   "kind": "развалины",
+   "lat": 39.957,
+   "lon": 26.239,
+   "leg": "tenedos",
+   "rel": "passed"
+  },
+  {
+   "key": "athos",
+   "name": "Афон",
+   "name_then": "Монтестон",
+   "kind": "гора",
+   "lat": 40.158,
+   "lon": 24.327,
+   "leg": "gallipoli",
+   "rel": "passed"
+  },
+  {
+   "key": "thessaloniki",
+   "name": "Салоники",
+   "name_then": "Салоники",
+   "kind": "город",
+   "lat": 40.64,
+   "lon": 22.944,
+   "leg": "mytilene",
+   "rel": "told"
+  },
+  {
+   "key": "ararat",
+   "name": "Арарат",
+   "name_then": "гора Ноева ковчега",
+   "kind": "гора",
+   "lat": 39.7,
+   "lon": 44.3,
+   "leg": "surmari",
+   "rel": "passed"
+  },
+  {
+   "key": "alinja",
+   "name": "Алинджа",
+   "name_then": "Алинга",
+   "kind": "крепость",
+   "lat": 39.2,
+   "lon": 45.69,
+   "leg": "khoy",
+   "rel": "told"
+  },
+  {
+   "key": "ankara",
+   "name": "Анкара, место битвы 1402 года",
+   "name_then": "Ангури",
+   "kind": "поле битвы",
+   "lat": 39.95,
+   "lon": 32.88,
+   "leg": "erzincan",
+   "rel": "told"
+  },
+  {
+   "key": "damascus",
+   "name": "Дамаск",
+   "name_then": "Дамаск",
+   "kind": "город",
+   "lat": 33.51,
+   "lon": 36.29,
+   "leg": "erzincan",
+   "rel": "told"
+  },
+  {
+   "key": "hormuz",
+   "name": "Ормуз",
+   "name_then": "Ормуз",
+   "kind": "остров и порт",
+   "lat": 27.06,
+   "lon": 56.46,
+   "leg": "soltaniyeh",
+   "rel": "told"
+  },
+  {
+   "key": "gilan",
+   "name": "Гилян и Каспийское море",
+   "name_then": "Гилян, море Баку",
+   "kind": "страна",
+   "lat": 37.3,
+   "lon": 49.6,
+   "leg": "soltaniyeh",
+   "rel": "told"
+  },
+  {
+   "key": "baghdad",
+   "name": "Багдад",
+   "name_then": "Балдак",
+   "kind": "город",
+   "lat": 33.33,
+   "lon": 44.4,
+   "leg": "soltaniyeh",
+   "rel": "told"
+  },
+  {
+   "key": "derbent",
+   "name": "Дербент",
+   "name_then": "Железные ворота возле Дербента",
+   "kind": "крепость",
+   "lat": 42.057,
+   "lon": 48.289,
+   "leg": "irongates",
+   "rel": "told"
+  },
+  {
+   "key": "badakhshan",
+   "name": "Бадахшан",
+   "name_then": "Балахия и Акиви",
+   "kind": "страна",
+   "lat": 37.1,
+   "lon": 70.6,
+   "leg": "kanigil",
+   "rel": "told"
+  },
+  {
+   "key": "china",
+   "name": "Китай и Ханбалык",
+   "name_then": "Катай, Камбалу",
+   "kind": "страна",
+   "lat": 39.9,
+   "lon": 116.4,
+   "leg": "samarkand",
+   "rel": "told"
+  },
+  {
+   "key": "caffa",
+   "name": "Кафа (Феодосия)",
+   "name_then": "Кафа",
+   "kind": "город",
+   "lat": 45.03,
+   "lon": 35.38,
+   "leg": "samarkand#2",
+   "rel": "told"
+  }
+ ]
+}

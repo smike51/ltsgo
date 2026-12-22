@@ -1,0 +1,269 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "tabriz",
+ "year": 1404,
+ "lead": "Огромный торговый город без стен между двумя горными хребтами, с водой в каналах, базарами и изразцовыми мечетями. Им правит семья Тимура: в 1392 году он взял Тебриз и посадил здесь сына. Посольство видит город трижды — в 1404 и дважды в 1405 году.",
+ "ident": {
+  "text": "Отождествлять почти нечего: у Клавихо это «Тавриз», а на обратном пути «Турис» — близко к старой европейской форме Tauris. Сходятся и подробности: долина между хребтами, дворец джелаирского султана Увейса, дорога на Султанию.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Кто правит",
+   "text": "Тимур захватил Тебриз в 1392 году и отдал его в управление сыну Миран-шаху. К приезду кастильцев тот уже смещён: в 1399 году отец лишил его владений. По словам Клавихо, от имени царя городом ведает «деррога», родственник Тимура, а Персия отдана внуку завоевателя, Омару. Для самого посольства этот порядок оборачивается по-разному: в 1404 году им дают лошадей и почести, в 1405-м, после смерти Тимура, отбирают вещи.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Базар и товары",
+   "text": "Клавихо ходит по улицам с лавками и по большим торговым дворам со множеством дверей, которые сравнивает с испанскими алькасериями. Здесь продают шёлковые и бумажные ткани, тафту, шёлк и жемчуг, отдельно — духи и мази, за которыми приходят сами женщины, закутанные в белые покрывала. На площадях торгуют готовым мясом и плодами, а в жару горожане пьют воду со льдом из расставленных кувшинов. Жителей, говорит посол, прежде было больше, но и теперь не меньше двухсот тысяч домов. Это явное преувеличение: современные справки называют для XV века двести тысяч человек, а не домов.",
+   "src": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Его поражают мечети в изразцах, лазури и золоте и бани, лучше которых, как ему кажется, нет на свете. Самое большое здание — дом султана Увейса с двадцатью тысячами покоев; по объяснению Клавихо, его имя значит «дом удачи». Увейс Джелаирид умер в 1374 году, за тридцать лет до приезда посольства. Многие другие прекрасные дома уже разрушены: их велел сломать Миран-шах. Посол записывает и городские рассказы — о генуэзских купцах, которых Увейс будто бы казнил за попытку построить замок, и о сухом дереве, предвещающем крещение города.",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Возвращение в 1405 году",
+   "text": "На обратном пути посольство застревает в Тебризе надолго. Тимур умер, и его наследники делят страну с оружием в руках. В апреле у кастильцев забирают оружие, деньги, лошадей и платье — якобы на сохранение. В августе внук Тимура Омар принимает их в стане близ Виана и отпускает, но перед самым отъездом городские власти снова отнимают часть тканей. Уже в 1406 году Тебриз захватил туркменский вождь Кара Юсуф.",
+   "src": [
+    12,
+    13
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Население в XV веке, по современной справке",
+   "value": "около 200 000 человек",
+   "src": [
+    8
+   ]
+  },
+  {
+   "label": "По словам Клавихо",
+   "value": "не меньше 200 000 домов",
+   "src": [
+    7
+   ]
+  },
+  {
+   "label": "Стоянка на пути туда",
+   "value": "девять дней",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1374",
+   "text": "Умирает султан Увейс Джелаирид, строитель дворца, который показывают послам.",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1392",
+   "text": "Тимур берёт Тебриз и отдаёт его сыну Миран-шаху.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1399",
+   "text": "Миран-шах смещён отцом.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1406",
+   "text": "Город захватывает Кара Юсуф из Кара-Коюнлу.",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "«Тавриз» Клавихо — это Тебриз; форма Tauris употреблялась и прежде.",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Tabriz — Wikipedia",
+   "quote": "changed the name of the city from Shahistan to Tauris"
+  },
+  {
+   "n": 2,
+   "text_ru": "Ле Стрейндж отождествляет названия Tabriz и Tauris книги.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Tabriz  (Tauris),  9,  1 51,  309,  323"
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1392 году Тимур разорил Тебриз и поставил правителем сына Миран-шаха.",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Tabriz — Wikipedia",
+   "quote": "Tabriz was sacked by Timur in 1392, and he invested his son, Miranshah, as governor of the city."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1399 году Миран-шах был лишён своих земель.",
+   "source_url": "https://en.wikipedia.org/wiki/Miran_Shah",
+   "source_title": "Miran Shah — Wikipedia",
+   "quote": "Instead, Miran Shah was deposed from his lands and assigned to Timur's own retinue"
+  },
+  {
+   "n": 5,
+   "text_ru": "Наместник Тебриза, по Клавихо, — родственник Тимура с титулом даруги.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "governor  of  Tabriz  is  a  relative  of  Timur  and  they"
+  },
+  {
+   "n": 6,
+   "text_ru": "Город очень торговый: в нём ежедневно идёт богатая торговля.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "commerce  daily  flourishes  here."
+  },
+  {
+   "n": 7,
+   "text_ru": "Клавихо насчитывает в городе не меньше 200 000 домохозяев.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "200,000  householders  within  the  city"
+  },
+  {
+   "n": 8,
+   "text_ru": "Население Тебриза в XV веке оценивают в 200 000 человек.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B1%D1%80%D0%B8%D0%B7",
+   "source_title": "Тебриз — Википедия",
+   "quote": "В XV веке население города составляло 200 000 человек."
+  },
+  {
+   "n": 9,
+   "text_ru": "Султан Увейс из династии Джелаиридов умер в 1374 году.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Sultan  Oveys  the  Jalair  Íl-Khán  who  died  in  1374"
+  },
+  {
+   "n": 10,
+   "text_ru": "Дворец Увейса называется Давлат-хана, «дом удачи».",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The  place  is  now  known  as  the  Dawlat"
+  },
+  {
+   "n": 11,
+   "text_ru": "Многие красивые здания недавно снесены по приказу Миран-шаха.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "many  have  of  late  been  pulled  down  by  order"
+  },
+  {
+   "n": 12,
+   "text_ru": "После смерти Тимура в 1405 году началась война за наследство.",
+   "source_url": "https://en.wikipedia.org/wiki/Miran_Shah",
+   "source_title": "Miran Shah — Wikipedia",
+   "quote": "Following Timur's death in 1405, Miran Shah became embroiled in the ensuing war of succession"
+  },
+  {
+   "n": 13,
+   "text_ru": "В 1406 году Кара Юсуф разбил Тимуридов и взял Тебриз.",
+   "source_url": "https://en.wikipedia.org/wiki/Miran_Shah",
+   "source_title": "Miran Shah — Wikipedia",
+   "quote": "In 1406, Qara Yusuf defeated the Timurids at the Battle of Nakhchivan and captured Tabriz."
+  },
+  {
+   "n": 14,
+   "text_ru": "Посольство провело в Тебризе девять дней.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "We  remained  in  Tabriz  for"
+  },
+  {
+   "n": 101,
+   "text_ru": "При Газан-хане Тебриз стал главным административным центром державы ильханов.",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Tabriz — Wikipedia",
+   "quote": "Ghazan Khan made it the chief administrative centre of an empire stretching from Anatolia to the Oxus River"
+  },
+  {
+   "n": 102,
+   "text_ru": "Город не раз опустошали землетрясения.",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Tabriz — Wikipedia",
+   "quote": "Tabriz was devastated by several earthquakes during its history"
+  },
+  {
+   "n": 103,
+   "text_ru": "Население современного Тебриза — более 1,5 миллиона.",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Tabriz — Wikipedia",
+   "quote": "The 2016 census measured the population of the city as 1,558,693 people"
+  },
+  {
+   "n": 104,
+   "text_ru": "Большой базар Тебриза — объект Всемирного наследия.",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Tabriz — Wikipedia",
+   "quote": "the grand Bazaar of Tabriz, which is designated a World Heritage Site"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B1%D1%80%D0%B8%D0%B7",
+ "status": "proposal",
+ "why": "Цифра в 200 000 человек взята из русской Википедии без первоисточника. Какие именно мечети видел Клавихо, не установлено. | Лицо места: Ссылки на факты 6, 10, 12 — из страницы места.",
+ "famous": {
+  "text": "Один из главных торговых городов Востока. Ильханы делали его своей столицей, а при Газан-хане отсюда управляли землями от Анатолии до Амударьи. Базар, мечети в изразцах и вода, разведённая по улицам, — то, что запоминают гости.",
+  "src": [
+   101,
+   6
+  ]
+ },
+ "danger": {
+  "text": "В 1405 году город опасен сменой власти: у послов отбирают оружие и имущество, вокруг спорят войска наследников Тимура. Тебриз стоит и в сейсмическом поясе — за свою историю он не раз был разрушен землетрясениями.",
+  "src": [
+   12,
+   102
+  ]
+ },
+ "interest": {
+  "text": "Шёлк, тафта, жемчуг, духи и мази в торговых дворах; на площадях — варёное мясо и фрукты, в жару — вода со льдом. Посмотреть стоило дворец Увейса, мечети и бани.",
+  "src": [
+   6,
+   10
+  ]
+ },
+ "today": {
+  "text": "Крупнейший город северо-запада Ирана, свыше полутора миллионов жителей; его Большой базар внесён в список Всемирного наследия.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Посольство идёт в Самарканд: в 1404 году отдыхает здесь девять дней и получает царских подменных лошадей. В 1405-м, на обратном пути, ждёт в Тебризе позволения уехать и лишается части имущества.",
+  "para": "§ 82.1",
+  "quote": "Этот город очень велик и очень богат деньгами и товаром, который в нем покупается и продается каждый день."
+ },
+ "tagline": "Великий базар Персии: шёлк, жемчуг, изразцовые мечети и бани"
+}

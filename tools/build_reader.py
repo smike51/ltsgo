@@ -12,6 +12,7 @@ BOOKS = {  # journey -> text folder
     'karamzin-1789': 'karamzin-letters',
     'goncharov-1852': 'goncharov-pallada',
     'polo-1271': 'marco-polo',
+    'clavijo-1403': 'clavijo-samarkand',
     'homer-odyssey': 'homer-odyssey',
 }
 PARA = re.compile(r'§\s*(\d+)\.(\d+)')
@@ -28,6 +29,8 @@ SRC = {  # what the reader is told about the text (from texts/<book>/SOURCE.md)
                           'http://az.lib.ru/g/goncharow_i_a/text_0082.shtml'],
     'marco-polo': ['Перевод И. П. Минаева (изд. 1902, под ред. В. В. Бартольда); главы CC–CCIX в переводе нет. Примечания позднейших изданий не берём.',
                    'https://ru.wikisource.org/wiki/Книга_о_разнообразии_мира_(Поло;_Минаев)'],
+    'clavijo-samarkand': ['Перевод под редакцией И. И. Срезневского, СПб., 1881 (Сборник Отделения русского языка и словесности, т. 28, № 1), в современной орфографии; текст распознан со скана. Испанский текст — оттуда же, по изданию 1782 года, распознан со скана и не вычитан.',
+                          'https://commons.wikimedia.org/wiki/File:Сборник_ОРЯиС-28-1881-Toronto.pdf'],
     'homer-odyssey': ['Перевод В. А. Жуковского; оригинал — издание A. T. Murray, 1919 (Perseus Digital Library). Номера — стихи оригинала.',
                       'https://www.perseus.tufts.edu/'],
 }
@@ -66,6 +69,10 @@ for J in index:
         shift = par.get('shift') or {}
         if isinstance(shift, str):
             shift = ast.literal_eval(shift)
+    # prose with the original paragraph by paragraph: texts/<book>/original/reader.json {file, lang, by}
+    rp = os.path.join(root, 'texts', folder, 'original', 'reader.json')
+    OC = json.load(open(rp, encoding='utf-8')) if os.path.exists(rp) else None
+    OT = {x['seq']: [' '.join(t.split()) for t in x['body'].split('\n\n')] for x in load(os.path.join(root, 'texts', folder, 'original', OC['file']))} if OC else {}
     TEXT = {x['seq']: [' '.join(t.split()) for t in x['body'].split('\n\n')] for x in P}
     # stops by §: where the map quotes this place
     j = json.load(open(os.path.join(root, 'proto', 'map', 'data', jk + '.json'), encoding='utf-8'))
@@ -101,11 +108,13 @@ for J in index:
             body = {'seq': seq, 'heading': ch['heading'], 'paras': tr, 'orig': paras, 'lang': 'grc'}
         else:
             body = {'seq': seq, 'heading': ch['heading'], 'part': ch['part'], 'paras': paras}
+            if OC:
+                body.update({'orig': OT.get(seq, []), 'lang': OC['lang']})
         ch['n'] = len(paras)
         chapters.append(ch)
         write(os.path.join(out, jk, f'{seq}.json'), body)
     meta = {'journey': jk, 'slug': J.get('slug'), 'title': J.get('title_ru'), 'author': J.get('author_ru'), 'years': J.get('years'),
-            'poem': poem, 'unit': 'стих' if poem else 'абзац', 'by': 'пер. В. А. Жуковского' if poem else '',
+            'poem': poem, 'unit': 'стих' if poem else 'абзац', 'by': 'пер. В. А. Жуковского' if poem else (OC or {}).get('by', ''), **({'orig': True} if OC else {}),
             'source': source_note(folder)[0], 'source_url': source_note(folder)[1], 'chapters': chapters, 'stops': stops}
     write(os.path.join(out, jk + '.json'), meta)
     print(jk, len(chapters), 'chapters,', sum(c['n'] for c in chapters), 'paragraphs,', len(stops), 'stop marks')

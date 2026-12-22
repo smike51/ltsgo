@@ -1,0 +1,203 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "firuzkuh",
+ "year": 1404,
+ "lead": "Крепость на одинокой скале в горах Эльбурса. Посольство пришло сюда 14 июля 1404 года, примерно через две недели после того, как Тимур взял замок после месячной осады.",
+ "ident": {
+  "text": "Клавихо называет замок «Перескоте» и описывает крепость на отдельно стоящей скале с тремя поясами стен и рекой у подножия. Английский переводчик Ле Стрейндж читает это место как Фирузкух; город с таким именем стоит в горах Эльбурса, и здесь же вспоминают похвалу Клавихо его цитадели.",
+  "src": [
+   1,
+   9
+  ]
+ },
+ "sections": [
+  {
+   "title": "Крепость в три яруса",
+   "text": "Скала поднимается над равниной и не касается соседних гор. Внизу её охватывала стена с башнями, за которой лежал город. Выше по склону шла вторая стена, ещё выше третья, и между двумя верхними тоже стояли дома. Венчала всё внутренняя крепость с множеством башен. В ней бил обильный источник, а к нижним стенам можно было попасть только по подъёмным мостам через реку.",
+   "src": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Осада",
+   "text": "Замок держал один из военачальников Тимура, долго пользовавшийся его милостью. Потом Тимур разгневался и велел отправить его под стражей в Самарканд, но гарнизон захватил самого посланного офицера. Тимур явился к стенам сам и стоял под ними тридцать дней. Ле Стрейндж пересказывает конец так: защитники бежали ночью, выдав мятежного начальника. В русском переводе иначе: жители сдались, а бежал ночью сам владетель.",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Вести от Тимура",
+   "text": "Здесь послы узнали, что Тимур проехал мимо всего дней двенадцать назад и спешит в Самарканд. Он велел им следовать за ним без задержки и обещал принять в своей столице. Уехали они уже на другой день, до рассвета, и два дня шли по крутым горам без единого селения.",
+   "src": [
+    2,
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Осада",
+   "value": "30 дней",
+   "src": [
+    7
+   ]
+  },
+  {
+   "label": "Пояса укреплений",
+   "value": "три, один над другим",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "июнь 1404",
+   "text": "Тимур осаждает замок и берёт его",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "14 июля 1404",
+   "text": "Посольство приходит в Фирузкух",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "15 июля 1404",
+   "text": "Уходит до рассвета в сторону Дамгана",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "14 июля 1404 года в полдень посольство достигло замка Фирузкух.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Monday  which  was  the  14th  of  July  at midday  we  reached  the  caátle  which  is  known  as Fírúzkúh."
+  },
+  {
+   "n": 2,
+   "text_ru": "Тимур прошёл мимо крепости лишь дней двенадцать назад.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Timur  had passed  by  this  fort  only  some  twelve  days  previously"
+  },
+  {
+   "n": 3,
+   "text_ru": "Крепость венчает высоту, отделённую от соседних гор.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "for  the  fortress  crowns  a height  that  rises  above  the  plain  entirely  detached from  the  neighbouring  hills."
+  },
+  {
+   "n": 4,
+   "text_ru": "Три пояса укреплений, один выше другого.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "it  is  defended by  three  separate  fortifications  each  one  rising  above the  one  below."
+  },
+  {
+   "n": 5,
+   "text_ru": "В крепости есть обильный источник.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a copious  spring  of  water  gushing  forth,  sufficient  to supply  all  its  people"
+  },
+  {
+   "n": 6,
+   "text_ru": "К нижним стенам ведут только подъёмные мосты через реку.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "crossed  by  drawbridges  that  alone  give access  to  the  lower  walls  of  the  fort  and  the  township."
+  },
+  {
+   "n": 7,
+   "text_ru": "Тимур сам явился под стены и осаждал крепость тридцать дней.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Timur  hearing  of these  doings  had  forthwith  appeared  in  person  before its  gates,  during  thirty  days"
+  },
+  {
+   "n": 8,
+   "text_ru": "По переводу Ле Стрейнджа, гарнизон бежал ночью, выдав мятежного командира.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "had  made  their  escape  by night,  having  given  up  their  rebel  commander  to Timur."
+  },
+  {
+   "n": 9,
+   "text_ru": "Клавихо при Тимуре хвалил концентрическую цитадель Фирузкуха.",
+   "source_url": "https://en.wikipedia.org/wiki/Firuzkuh",
+   "source_title": "Wikipedia: Firuzkuh",
+   "quote": "During the reign of Timur, Ruy González de Clavijo praised the town's concentric citadel and suggested that it could resist any assault."
+  },
+  {
+   "n": 10,
+   "text_ru": "15 июля посольство выехало из Фирузкуха.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "On  Tuesday  the  15th  of  July  we  left  Fírúzkúh"
+  },
+  {
+   "n": 101,
+   "text_ru": "Говорили, что Фирузкух нельзя взять приступом.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "It  is  said  that  Fírúzkúh  was  so  Strong  a place  that  none  could  carry  it  by  assault"
+  },
+  {
+   "n": 102,
+   "text_ru": "Фирузкух — город в провинции Тегеран.",
+   "source_url": "https://en.wikipedia.org/wiki/Firuzkuh",
+   "source_title": "Wikipedia: Firuzkuh",
+   "quote": "is a city in the Central District of Firuzkuh County, Tehran province, Iran"
+  },
+  {
+   "n": 103,
+   "text_ru": "Климат прохладный и ветреный.",
+   "source_url": "https://en.wikipedia.org/wiki/Firuzkuh",
+   "source_title": "Wikipedia: Firuzkuh",
+   "quote": "The city has a relatively cool and windy climate."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Firuzkuh",
+ "status": "proposal",
+ "why": "Имя «Перескоте» с названием Фирузкух по звучанию не связано: отождествление держится на описании и дороге. Независимых от книги сведений об осаде 1404 года не найдено; статья о городе очень краткая. Владетеля Ле Стрейндж называет Искандер-шейхом, по хронике Тимура; это не проверено. | Лицо места: Раздел о покупках и еде пуст: книга и источники об этом молчат.",
+ "famous": {
+  "text": "Крепость на одинокой скале, где стены поднимаются друг над другом тремя поясами. Считалось, что при достаточном гарнизоне взять её приступом нельзя.",
+  "src": [
+   101,
+   4
+  ]
+ },
+ "danger": {
+  "text": "Война здесь только что кончилась: незадолго до приезда послов Тимур месяц осаждал замок.",
+  "src": [
+   7
+  ]
+ },
+ "today": {
+  "text": "Фирузкух сейчас — город в провинции Тегеран, центр одноимённого шахрестана; его знают прохладным ветреным климатом и природой вокруг.",
+  "src": [
+   102,
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Крепость лежала на дороге вслед за Тимуром. Послы, многие уже больные, узнали здесь, что он ушёл вперёд и ждёт их в Самарканде.",
+  "para": "§ 90.1",
+  "quote": "Этот замок так крепок, что в него невозможно было бы войдти, если бы он не сдался"
+ },
+ "tagline": "Замок в три яруса на скале, только что взятый Тимуром"
+}

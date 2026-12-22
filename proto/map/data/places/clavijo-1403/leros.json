@@ -1,0 +1,205 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "leros",
+ "year": 1403,
+ "lead": "Небольшой остров родосского ордена с высоким замком и греческим населением. Посольство укрылось в его порту 11 сентября 1403 года от противного ветра и услышало о свежих набегах с турецкого берега.",
+ "ident": {
+  "text": "В книге остров назван Берро. Ле Стрейндж в переводе читает это имя как Лерос (итальянцы звали его Леро): остров принадлежал Родосу, на нём был сильный замок рыцарей и гавань, где брали воду. Оговорка Ле Стрейнджа про остров Фарин к северу от Патмоса относится не к Берро, а к соседнему острову Форно в той же цепочке.",
+  "src": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "sections": [
+  {
+   "title": "Замок и город",
+   "text": "Замок стоял высоко и был очень крепким; дома городка лепились вокруг него и выглядели неважно. Управлял островом рыцарь, присланный с Родоса, а жили здесь греки. Орден занял и укрепил Лерос в 1309 году; считают, что крепость могла вырасти на византийской основе.",
+   "src": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Соседи из Палатии",
+   "text": "Главной бедой были турки из Палатии — так называли город на месте древнего Милета. Они причинили острову большой ущерб. Незадолго до захода посольства пришла турецкая галеота: угнали скот, а людей, жавших хлеб, увезли в плен.",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Что было дальше",
+   "text": "Замок выдержал и более поздние удары: в 1505 году османский адмирал Кемаль-реис осаждал его с большим флотом и взять не смог. Под властью ордена остров оставался до конца 1522 года, когда по договору с султаном Сулейманом перешёл к османам.",
+   "src": [
+    12,
+    13
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1309",
+   "text": "рыцари святого Иоанна занимают и укрепляют Лерос",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "11–13 сентября 1403",
+   "text": "посольство стоит в порту и берёт воду",
+   "src": [
+    14
+   ]
+  },
+  {
+   "date": "1505",
+   "text": "османский флот осаждает замок и уходит ни с чем",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Остров Лерос принадлежал Родосу.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "of  the  lordship  of  Rhodes  which  is \ncalled  Leros"
+  },
+  {
+   "n": 2,
+   "text_ru": "Итальянское имя Лероса — Леро.",
+   "source_url": "https://en.wikipedia.org/wiki/Leros",
+   "source_title": "Wikipedia: Leros",
+   "quote": "also called Lero (from the Italian language)"
+  },
+  {
+   "n": 3,
+   "text_ru": "Эль-Форно, соседний остров: возможно, Фармакусса к востоку от Лероса или Фарин севернее Патмоса.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "El  Forno  may  be  Pharmakussa  to  the  eastward  of \nLeros,  or  it  might  be  Pharin  lying  to  the  north  of  Patmos."
+  },
+  {
+   "n": 4,
+   "text_ru": "В порту острова бросили якорь и взяли воду.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "in  the  port  of  this  island,  where  later  we  took  in  water."
+  },
+  {
+   "n": 5,
+   "text_ru": "На Леросе был город с очень крепким высоким замком, окружённым домами в плохом состоянии.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there  is  a  city  with  a  very  Strong \ncaStle,  high  built,  the  same  surrounded  by  the  houses \nof  the  town,  but  these  are  ill  conditioned."
+  },
+  {
+   "n": 6,
+   "text_ru": "Командовал родосский рыцарь, население греческое.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "is  under  command  of  a  Knight  from  Rhodes,  and  the \npopulation  is  Greek."
+  },
+  {
+   "n": 7,
+   "text_ru": "В 1309 году рыцари святого Иоанна заняли и укрепили Лерос.",
+   "source_url": "https://en.wikipedia.org/wiki/Leros",
+   "source_title": "Wikipedia: Leros",
+   "quote": "In the year 1309, the Knights of St John seized and fortified Leros."
+  },
+  {
+   "n": 8,
+   "text_ru": "Замок рыцарей, возможно, построен на византийской крепости.",
+   "source_url": "https://en.wikipedia.org/wiki/Leros",
+   "source_title": "Wikipedia: Leros",
+   "quote": "its imposing medieval castle of the Knights of Saint John possibly built on a Byzantine fortress."
+  },
+  {
+   "n": 9,
+   "text_ru": "Турки из Новой Палатии недавно сильно разорили остров.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The  Turks,  raiding  from  New \nPalatia,  have  lately  done  much  damage  in  the  island"
+  },
+  {
+   "n": 10,
+   "text_ru": "Палатия — древний Милет.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Palatia  is  the  ancient  Miletus  visited  by  St  Paul"
+  },
+  {
+   "n": 11,
+   "text_ru": "Команда турецкой галеоты угнала скот и увезла в плен жнецов.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "They  kidnapped  too  the  men  who  were  harvesting  the \ncorn,  taking  them  prisoners  to  Palatia."
+  },
+  {
+   "n": 12,
+   "text_ru": "В 1505 году Кемаль-реис осаждал замок и не взял.",
+   "source_url": "https://en.wikipedia.org/wiki/Leros",
+   "source_title": "Wikipedia: Leros",
+   "quote": "In 1505, the Ottoman admiral Kemal Reis, with three galleys and seventeen other warships, besieged the castle but could not capture it."
+  },
+  {
+   "n": 13,
+   "text_ru": "24 декабря 1522 года Лерос по договору перешёл к османам.",
+   "source_url": "https://en.wikipedia.org/wiki/Leros",
+   "source_title": "Wikipedia: Leros",
+   "quote": "Finally, on 24 December 1522, following the siege of Rhodes, a treaty was signed between Sultan Suleiman and the Grand Master of the Knights"
+  },
+  {
+   "n": 14,
+   "text_ru": "Якорь бросили во вторник, сняться смогли в четверг.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "On  Thursday \nwe  made  sail  from  Leros"
+  },
+  {
+   "n": 101,
+   "text_ru": "Фукидид отмечал значение заливов и гаваней Лероса.",
+   "source_url": "https://en.wikipedia.org/wiki/Leros",
+   "source_title": "Wikipedia: Leros",
+   "quote": "Thucydides stressed the special importance of the bays and the harbours of Leros"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%80%D0%BE%D1%81",
+ "status": "proposal",
+ "why": "Ле Стрейндж прямо называет Берро Леросом в переводе; его оговорка «или Фарин» (прим. к с. 47) — про Эль-Форно, а не про Берро: черновой ident во входе ошибочен. Год набега: по испанскому «aquel año», у Ле Стрейнджа — «в прошлом году». | Лицо места: О хозяйстве и торговле острова около 1403 года источников нет; год набега — см. страницу места.",
+ "numbers": [],
+ "famous": {
+  "text": "Лерос держали родосские рыцари, и главным на острове был их замок на высоте. Ещё в древности остров ценили за заливы и гавани.",
+  "src": [
+   101,
+   5
+  ]
+ },
+ "danger": {
+  "text": "С турецкого берега приходили за скотом и людьми: самым опасным временем оказалась жатва.",
+  "src": [
+   9,
+   11
+  ]
+ },
+ "today": {
+  "text": "Средневековый замок рыцарей по-прежнему остаётся приметой острова.",
+  "src": [
+   8
+  ]
+ },
+ "why_here": {
+  "text": "Ветер снова был противный, и, чтобы не потерять пройденное, посольство стало на якорь в порту и пополнило запас воды.",
+  "para": "§ 22.1",
+  "quote": "чтобы не потерять того, что уже было пройдено, они приблизились и бросили якорь в порте острова и запаслись водою"
+ },
+ "tagline": "Высокий рыцарский замок над бедными домами и набеги с материка"
+}

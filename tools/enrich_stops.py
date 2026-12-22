@@ -11,6 +11,7 @@ import glob, json, os, re, sys, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOURNEYS = {"karamzin-1789": ("karamzin-letters", "karamzin"), "goncharov-1852": ("goncharov-pallada", "goncharov"),
             "polo-1271": ("marco-polo", "polo"),
+            "clavijo-1403": ("clavijo-samarkand", "clavijo"),
             "homer-odyssey": ("homer-odyssey", "homer")}
 ONLY = [x for x in os.environ.get("LTSGO_ONLY", "").split(",") if x]
 _mp = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "kb", "staging", "_shared", "modern-names.json")

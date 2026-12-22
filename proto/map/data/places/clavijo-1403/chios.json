@@ -1,0 +1,293 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "chios",
+ "year": 1403,
+ "lead": "Генуэзский остров под самым турецким берегом, богатый смолой мастикового дерева. Посольство было здесь дважды: по дороге на восток в сентябре 1403 года и на обратном пути в ноябре 1405-го.",
+ "ident": {
+  "text": "Имя острова в книге то же, что и теперь. Приметы совпадают: генуэзская власть, близкий материк и смола, которую собирают с деревьев, — мастика, по которой Хиос знают до сих пор.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город",
+   "text": "Клавихо нашёл город небольшим и лежащим плоско у моря, с двумя предместьями, садами и виноградниками. Несмотря на равнину, он был хорошо защищён стеной со многими башнями. Замок в нынешнем городе строили главным образом при генуэзцах и османах. Турецкий берег отсюда виден как на ладони.",
+   "src": [
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Власть компании",
+   "text": "Островом управляла не столько Генуя, сколько компания её кредиторов — Маона, созданная после захвата Хиоса в 1346–1347 годах; в ней главенствовал род Джустиниани. Компания получала доходы с острова и платила за это Генуе ежегодную дань. Латинян было немного: в 1395 году меньше десятой части населения. Они жили в основном в городе и не стесняли веру греков.",
+   "src": [
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Мастика и торговля",
+   "text": "Главным богатством была мастика: генуэзцы держали в руках торговлю ею, а заодно квасцами, солью и смолой. Деревни, где её собирали, на юге острова строили как крепости — с укреплёнными воротами и узкими улицами против пиратов. Зерном, вином, маслом и тканями латиняне торговали вместе с местными жителями.",
+   "src": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "title": "Что услышало посольство",
+   "text": "Пока искали корабль, пришла весть о смерти старшего сына побеждённого Тимуром султана и о войне остальных братьев за царство. Осенью 1403 года османская держава и правда была расколота: сын Баязида Сулейман заключал в тот год в Галлиполи договор с византийцами.",
+   "src": [
+    15,
+    16
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Окружность острова, по книге",
+   "value": "около 120 миль",
+   "src": [
+    17
+   ]
+  },
+  {
+   "label": "Латиняне в 1395 году",
+   "value": "меньше 10% населения",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1346–1347",
+   "text": "генуэзский флот берёт Хиос; складывается Маона",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "18–30 сентября 1403",
+   "text": "посольство ждёт корабля и уходит на маленьком кастильском судне",
+   "src": [
+    18
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Город и остров принадлежали генуэзцам.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "and  it  belongs  to  the  Genoese."
+  },
+  {
+   "n": 2,
+   "text_ru": "С деревьев, называемых лентиск, собирают смолу мастику.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "as  the  lentisc  tree,  the  gum  mastic  is  found."
+  },
+  {
+   "n": 3,
+   "text_ru": "Хиос известен вывозом мастики; прозвище — «мастичный остров».",
+   "source_url": "https://en.wikipedia.org/wiki/Chios",
+   "source_title": "Wikipedia: Chios",
+   "quote": "Chios is notable for its exports of mastic gum"
+  },
+  {
+   "n": 4,
+   "text_ru": "Город стоит на равнине у моря, с двумя предместьями.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Chios  town  is  built  on  a  plain  by  the  sea,  and  it  possesses \ntwo  suburbs"
+  },
+  {
+   "n": 5,
+   "text_ru": "Вокруг много садов и виноградников.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there  are  round  and  about  many  orchard \nlands  and  vineyards."
+  },
+  {
+   "n": 6,
+   "text_ru": "Замок строили главным образом при генуэзцах и османах.",
+   "source_url": "https://en.wikipedia.org/wiki/Chios",
+   "source_title": "Wikipedia: Chios",
+   "quote": "was principally constructed during the time of Genoese and Ottoman rule"
+  },
+  {
+   "n": 7,
+   "text_ru": "Турецкий материк отчётливо виден с острова.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "over  again¿l  Chios,  lying  clearly  in  sight."
+  },
+  {
+   "n": 8,
+   "text_ru": "Соглашение 26 февраля 1347 года образовало Маону Хиоса из кредиторов коммуны.",
+   "source_url": "https://en.wikipedia.org/wiki/Maona_of_Chios_and_Phocaea",
+   "source_title": "Wikipedia: Maona of Chios and Phocaea",
+   "quote": "This association took the name of Maona of Chios."
+  },
+  {
+   "n": 9,
+   "text_ru": "Маону возглавлял род Джустиниани.",
+   "source_url": "https://en.wikipedia.org/wiki/Chios",
+   "source_title": "Wikipedia: Chios",
+   "quote": "The Maona was controlled by the Giustiniani family."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1395 году латиняне составляли менее 10% населения.",
+   "source_url": "https://en.wikipedia.org/wiki/Chios",
+   "source_title": "Wikipedia: Chios",
+   "quote": "being heavily outnumbered (less than 10% of the population in 1395)"
+  },
+  {
+   "n": 11,
+   "text_ru": "Латиняне оставались в основном в городе и давали полную свободу веры.",
+   "source_url": "https://en.wikipedia.org/wiki/Chios",
+   "source_title": "Wikipedia: Chios",
+   "quote": "remaining largely in the town and allowing full religious freedom."
+  },
+  {
+   "n": 12,
+   "text_ru": "Генуэзцы держали торговлю мастикой, квасцами, солью и смолой.",
+   "source_url": "https://en.wikipedia.org/wiki/Chios",
+   "source_title": "Wikipedia: Chios",
+   "quote": "controlled the trade-posts and warehouses, in particular the trade of mastic, alum, salt and pitch."
+  },
+  {
+   "n": 13,
+   "text_ru": "Мастичные деревни XIV–XVI веков укреплялись против пиратов.",
+   "source_url": "https://en.wikipedia.org/wiki/Chios",
+   "source_title": "Wikipedia: Chios",
+   "quote": "carefully designed layout with fortified gates and narrow streets to protect against the frequent raids by marauding pirates."
+  },
+  {
+   "n": 14,
+   "text_ru": "Зерно, вино, масло и ткани торговали совместно с местными.",
+   "source_url": "https://en.wikipedia.org/wiki/Chios",
+   "source_title": "Wikipedia: Chios",
+   "quote": "Other trades such as grain, wine oil and cloth and most professions were run jointly with the locals."
+  },
+  {
+   "n": 15,
+   "text_ru": "На Хиосе узнали о смерти старшего сына султана и о войне младших братьев.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "His  younger  brothers  all  were  now  waging  civil"
+  },
+  {
+   "n": 16,
+   "text_ru": "Сулейман Челеби в 1403 году подписал Галлиполийский договор с регентом Иоанном VII.",
+   "source_url": "https://en.wikipedia.org/wiki/S%C3%BCleyman_%C3%87elebi",
+   "source_title": "Wikipedia: Süleyman Çelebi",
+   "quote": "He signed the Treaty of Gallipoli with the Byzantine regent John VII Palaiologos in 1403."
+  },
+  {
+   "n": 17,
+   "text_ru": "Окружность острова около 120 миль.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "size  Chios  may  measure  one  hundred  and  twenty  miles \nin  circuit."
+  },
+  {
+   "n": 18,
+   "text_ru": "30 сентября нашёлся маленький испанский корабль.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "small  Spanish  ship  was  found  made  ready  for  sea"
+  },
+  {
+   "n": 101,
+   "text_ru": "Мастику по традиции производят на Хиосе.",
+   "source_url": "https://en.wikipedia.org/wiki/Mastic_(plant_resin)",
+   "source_title": "Wikipedia: Mastic (plant resin)",
+   "quote": "being traditionally produced on the island of Chios"
+  },
+  {
+   "n": 102,
+   "text_ru": "Хиосскую мастику применяли как лекарство 2500 лет.",
+   "source_url": "https://en.wikipedia.org/wiki/Mastic_(plant_resin)",
+   "source_title": "Wikipedia: Mastic (plant resin)",
+   "quote": "Chios mastic has been used as a traditional medicine over the last 2,500 years."
+  },
+  {
+   "n": 103,
+   "text_ru": "На остров часто нападали пираты, а к 1302–1303 годам — турецкие флоты.",
+   "source_url": "https://en.wikipedia.org/wiki/Chios",
+   "source_title": "Wikipedia: Chios",
+   "quote": "At this time the island was frequently attacked by pirates, and by 1302–1303 was a target for the renewed Turkish fleets."
+  },
+  {
+   "n": 104,
+   "text_ru": "При Джустиниани торговля ожила, остров процветал.",
+   "source_url": "https://en.wikipedia.org/wiki/Maona_of_Chios_and_Phocaea",
+   "source_title": "Wikipedia: Maona of Chios and Phocaea",
+   "quote": "during these years (1346–1566), the trade revived and the island enjoyed huge prosperity."
+  },
+  {
+   "n": 105,
+   "text_ru": "Хиос был базой балканской работорговли.",
+   "source_url": "https://en.wikipedia.org/wiki/Maona_of_Chios_and_Phocaea",
+   "source_title": "Wikipedia: Maona of Chios and Phocaea",
+   "quote": "Chios was a base of the traffic of the Balkan slave trade"
+  },
+  {
+   "n": 106,
+   "text_ru": "Название «Хиосская мастика» защищено в ЕС.",
+   "source_url": "https://en.wikipedia.org/wiki/Mastic_(plant_resin)",
+   "source_title": "Wikipedia: Mastic (plant resin)",
+   "quote": "The designation \"Masticha Chiou\" (\"Khios mastic\") is protected by a European Union protected designation of origin (PDO)."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%BE%D1%81",
+ "status": "proposal",
+ "why": "Чья смерть названа в книге, неясно: Сулейман, старший из соперничавших братьев, тогда был жив; Ле Стрейндж вставляет имя Исы, погибшего позже. Весть, видимо, неточна. Мастичные деревни датированы XIV–XVI веками без уточнения. | Лицо места: Слово «слёзы Хиоса» и работорговля — из общих статей, без привязки к самому 1403 году. Второе посещение 1405 года в книге описано одной фразой.",
+ "famous": {
+  "text": "Хиос знали по мастике — прозрачной смоле мастикового дерева, которую по традиции добывают именно здесь. Её жевали и использовали как лекарство с древности. Торговлю ею держали генуэзцы.",
+  "src": [
+   101,
+   102,
+   12
+  ]
+ },
+ "danger": {
+  "text": "Остров часто тревожили пираты, а с начала XIV века — и турецкие флоты. Деревни прятали за стенами.",
+  "src": [
+   103,
+   13
+  ]
+ },
+ "interest": {
+  "text": "При Маоне торговля ожила, и остров разбогател. Тёмная сторона этого рынка — торговля невольниками с Балкан, шедшая через Хиос.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "today": {
+  "text": "Хиос — греческий остров; его мастика защищена в Евросоюзе как продукт с указанием происхождения.",
+  "src": [
+   106
+  ]
+ },
+ "why_here": {
+  "text": "На пути туда посольство двенадцать дней ждало корабля на восток и уехало на маленьком судне генуэзца Бокиры де Марты. В 1405 году, уже возвращаясь, оно снова пришло сюда на генуэзских карракках из Перы.",
+  "para": "§ 24.1",
+  "quote": "Посланники хотели тотчас же уехать с Хиоса, но не нашли готового корабля"
+ },
+ "tagline": "Мастика с лентисковых деревьев и генуэзская компания у турецкого берега"
+}

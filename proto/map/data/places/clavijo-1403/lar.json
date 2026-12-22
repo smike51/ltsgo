@@ -1,0 +1,204 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "lar",
+ "year": 1404,
+ "lead": "Высокогорный луг у реки между голыми хребтами к югу от Демавенда, где летом стоит орда: около трёх тысяч палаток. Здесь посольство гостит у зятя Тимура и теряет одного из соколов, которых везло царю.",
+ "ident": {
+  "text": "«Горы Кар» в переводе — испорченное название: Ле Стрейндж считает, что это опечатка вместо Lar, и узнаёт знаменитую долину с форелевой рекой на южном склоне Демавенда. Сходятся луг у реки, окружающие горы и положение в двух переходах от Тегерана.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Долина под Демавендом",
+   "text": "Река Лар течёт по горам Эльбурса и впадает в Хераз. Над долиной стоит Демавенд, спящий вулкан высотой 5610 метров, высшая точка Ирана. Клавихо о вулкане не говорит: он замечает безлесные горы и луг, очень приятный в летнюю пору.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Кто здесь стоит",
+   "text": "Князя Клавихо называет Сулеман-мирзой: это эмир Сулейман-шах, которого незадолго до того поставили управлять округой Рея. Он женат на дочери Тимура. При нём лежит больной внук царя Султан Ахмед-мирза — по Ле Стрейнджу, семнадцатилетний сын покойного Омар-шейха.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Пир и сокол",
+   "text": "Кастильцы прибывают 10 июля 1404 года вместе с египетским послом. На пиру подают жареную конину и варёные конские почки. Князь осматривает подарки, чтобы отправить их царю вперёд, и даёт царских лошадей и верблюдов, а Руи Гонсалесу дарит иноходца с убранным седлом. Внук Тимура просит одного из охотничьих соколов, посланных королём; послы возражают, но сокола приходится отдать. Им объясняют, что юноша — храбрец: в битве с турецким султаном он сорвал шлем и бросился в бой.",
+   "src": [
+    8,
+    11,
+    12,
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Палаток в стане, по Клавихо",
+   "value": "около 3000",
+   "src": [
+    10
+   ]
+  },
+  {
+   "label": "Высота Демавенда",
+   "value": "5610 м",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "10 июля 1404",
+   "text": "Посольство приезжает в стан Сулейман-шаха.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Ле Стрейндж: в тексте опечатка «Car» вместо Lar.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "In  the  text  misprinted  as  Car:"
+  },
+  {
+   "n": 2,
+   "text_ru": "Это долина и форелевая река на южном склоне Демавенда.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "and  trout  dream  on  the  southern  flank  of  Mount  Demavend."
+  },
+  {
+   "n": 3,
+   "text_ru": "Река Лар течёт через Эльбурс и впадает в Хераз.",
+   "source_url": "https://en.wikipedia.org/wiki/Lar_River",
+   "source_title": "Lar River — Wikipedia",
+   "quote": "It flows through the Alborz mountain range, and is a tributary of the Haraz River."
+  },
+  {
+   "n": 4,
+   "text_ru": "Демавенд — высшая вершина Ирана, 5610 м.",
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Damavand",
+   "source_title": "Mount Damavand — Wikipedia",
+   "quote": "It is the highest peak in Iran and Western Asia, the highest volcano in Asia"
+  },
+  {
+   "n": 5,
+   "text_ru": "Демавенд — спящий стратовулкан высотой 5610 метров.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BC%D0%B0%D0%B2%D0%B5%D0%BD%D0%B4",
+   "source_title": "Демавенд — Википедия",
+   "quote": "Достигает 5610 метров над уровнем моря"
+  },
+  {
+   "n": 6,
+   "text_ru": "Сулейман-шах незадолго до того был назначен правителем округи Рея.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "About  this  time  he  had \nbeen  made  governor  of  the  Ray"
+  },
+  {
+   "n": 7,
+   "text_ru": "Султан Ахмед-мирза — юноша семнадцати лет, сын покойного Омар-шейха.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "was  a  youth  of  seventeen"
+  },
+  {
+   "n": 8,
+   "text_ru": "10 июля посольство встретило людей князя, стоявшего рядом с ордой.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "us  that  their  master  the  Prince  was  now  near  by  in"
+  },
+  {
+   "n": 9,
+   "text_ru": "Сулейман-шах — племянник Тимура, которому тот поручал расследование о Миран-шахе.",
+   "source_url": "https://en.wikipedia.org/wiki/Miran_Shah",
+   "source_title": "Miran Shah — Wikipedia",
+   "quote": "Timur sent a detachment of troops under his nephew Sulaiman Shah to investigate his concerns."
+  },
+  {
+   "n": 10,
+   "text_ru": "В стане было около трёх тысяч палаток.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "three  thousand"
+  },
+  {
+   "n": 11,
+   "text_ru": "Гостям прислали жареную конину и варёное.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "roaát  horse  flesh  and  boiled"
+  },
+  {
+   "n": 12,
+   "text_ru": "Руи Гонсалесу подарили коня-иноходца.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "This  was  an  ambling  hack"
+  },
+  {
+   "n": 101,
+   "text_ru": "Князь принял послов перед палаткой и угостил.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "us  that  their  master  the  Prince  was  now  near  by  in"
+  },
+  {
+   "n": 102,
+   "text_ru": "Национальный парк Лар лежит у подножия Демавенда.",
+   "source_url": "https://en.wikipedia.org/wiki/Lar_National_Park",
+   "source_title": "Lar National Park — Wikipedia",
+   "quote": "The 30000 ha park is in the Central Alborz mountain range, at the foot of Mount Damavand."
+  },
+  {
+   "n": 103,
+   "text_ru": "В парке находятся плотина и водохранилище Лар.",
+   "source_url": "https://en.wikipedia.org/wiki/Lar_National_Park",
+   "source_title": "Lar National Park — Wikipedia",
+   "quote": "The Lar Dam and reservoir is located within the park."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Lar_River",
+ "status": "proposal",
+ "why": "Точное место стана в долине неизвестно. Сулейман-шаха книга называет зятем Тимура, английская Википедия — племянником; одно другому не мешает, но не сверено. | Лицо места: Ссылки на факты 2 и 4 — из страницы места.",
+ "famous": {
+  "text": "Горная долина с форелевой рекой у подножия высшей вершины Ирана. Летом здесь стоит кочевой стан в тысячи палаток.",
+  "src": [
+   2,
+   4
+  ]
+ },
+ "interest": {
+  "text": "Пир с кониной и конскими почками, подарки: камокановые платья и конь-иноходец.",
+  "src": [
+   101
+  ]
+ },
+ "today": {
+  "text": "Долина входит в национальный парк Лар у подножия Демавенда; здесь построены плотина и водохранилище.",
+  "src": [
+   102,
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Царь велел посольству явиться к правителю Рея. Здесь осматривают и отправляют вперёд подарки, дают лошадей и верблюдов — и забирают сокола.",
+  "para": "§ 89.2",
+  "quote": "место, на котором они его застали, был луг на берегу реки между безлесными горами. Это место было очень приятно в такое время."
+ },
+ "tagline": "Летняя орда на лугу под Демавендом"
+}

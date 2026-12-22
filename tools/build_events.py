@@ -14,7 +14,7 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BOOKS = {'goncharov-1852': 'goncharov-pallada', 'karamzin-1789': 'karamzin-letters', 'polo-1271': 'marco-polo'}
+BOOKS = {'goncharov-1852': 'goncharov-pallada', 'karamzin-1789': 'karamzin-letters', 'polo-1271': 'marco-polo', 'clavijo-1403': 'clavijo-samarkand'}
 
 
 def norm(s):

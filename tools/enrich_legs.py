@@ -11,6 +11,7 @@ import json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOURNEYS = {"karamzin-1789": "karamzin-letters", "goncharov-1852": "goncharov-pallada", "polo-1271": "marco-polo",
+            "clavijo-1403": "clavijo-samarkand",
             "homer-odyssey": "homer-odyssey"}
 ONLY = [x for x in os.environ.get("LTSGO_ONLY", "").split(",") if x]  # LTSGO_ONLY=polo-1271: only these journeys
 norm = lambda s: " ".join((s or "").split())

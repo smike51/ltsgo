@@ -1,0 +1,122 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "tasuj",
+ "year": 1404,
+ "lead": "Людное селение в садах на берегу солёного озера Урмия. Посольство было здесь в полдень 9 июня 1404 года.",
+ "ident": {
+  "text": "В печатном тексте стоит «Каза». Ле Стрейндж считает это опиской вместо «Таза», то есть Тасудж: буквы C и T в издании путали. Озеро у порога это подтверждает.",
+  "src": [
+   1,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Сады и озеро",
+   "text": "Клавихо называет Казу большим городом на равнине среди воды и садов. Перед ним лежит озеро с солёной водой, которое он оценивает в сто миль в окружности, с тремя островами. Это Урмия.",
+   "src": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Следы войны",
+   "text": "Уже к вечеру посольство доехало до места, где многое лежало в развалинах. Местные говорили, что город разорил Тохтамыш, который в 1384–1385 годах ходил сюда набегом. Там селились армяне.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Окружность озера по Клавихо",
+   "value": "около 100 миль",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Ле Стрейндж: «Каза» почти наверняка ошибка вместо «Таза», то есть Тассудж, известный город этих мест.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "In the text given as “ Caza ” almoSt certainly a mis¬ reading for “Taza” which would be for Tassuj (otherwise Taruj) a well-known city"
+  },
+  {
+   "n": 2,
+   "text_ru": "Клавихо: большое селение на равнине, в садах, орошаемых множеством ручьёв.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a very populous fine township of the name of Tassuj,1 which lies in a plain and is surrounded by many orchards, that are irrigated by numerous ¿freams."
+  },
+  {
+   "n": 3,
+   "text_ru": "Клавихо: оно стоит на берегу солёного озера около ста миль в окружности, с тремя островами, один из них обитаем.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "borders of the salt lake [of Urúmiyah' the circuit of which may measure a hundred miles, anc. in this lake are three islands one of which is inhabited."
+  },
+  {
+   "n": 4,
+   "text_ru": "Урмия — бессточное солёное озеро в Иранском Азербайджане.",
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Urmia",
+   "source_title": "Wikipedia: Lake Urmia",
+   "quote": "Lake Urmia is an endorheic salt lake in Iran."
+  },
+  {
+   "n": 5,
+   "text_ru": "Клавихо: следующий ночлег, Кузе-Кунан, был большим местом, но по большей части лежал в развалинах; говорили, что его разрушил Тохтамыш.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a hamlet called Kúzah Kunán which had been a large place, but mo¿l of it now in ruins: they say it was Toktamish, the Tartar Emperor who de¿lroyed this town,"
+  },
+  {
+   "n": 6,
+   "text_ru": "Тохтамыш зимой 1384–1385 года вторгся в джалаирский Азербайджан.",
+   "source_url": "https://en.wikipedia.org/wiki/Tokhtamysh",
+   "source_title": "Wikipedia: Tokhtamysh",
+   "quote": "during the winter of 1384–1385, invading Jalayirid Azerbaijan."
+  },
+  {
+   "n": 101,
+   "text_ru": "Тасудж — город в шахрестане Шебестер провинции Восточный Азербайджан.",
+   "source_url": "https://en.wikipedia.org/wiki/Tasuj",
+   "source_title": "Wikipedia: Tasuj",
+   "quote": "Tasuj District in Shabestar County, East Azerbaijan province"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Tasuj",
+ "status": "proposal",
+ "why": "Отождествление — поправка Ле Стрейнджа к названию. О самом Тасудже в XV веке источников, кроме книги, нет. | Лицо места: Опасностей здесь источники не называют.",
+ "famous": {
+  "text": "Селение было известно садами и соседством с большим солёным озером.",
+  "src": [
+   2,
+   3
+  ]
+ },
+ "interest": {
+  "text": "Смотреть было на озеро с островами, из которых один населён.",
+  "src": [
+   3
+  ]
+ },
+ "today": {
+  "text": "Тасудж — город в остане Восточный Азербайджан в Иране.",
+  "src": [
+   101
+  ]
+ },
+ "why_here": {
+  "text": "Посольство остановилось здесь днём и в тот же вечер ушло на ночлег дальше, в Кузе-Кунан.",
+  "para": "§ 81.1",
+  "quote": "Перед этим городом лежит озеро соленой воды, вокруг которого будет сто миль"
+ },
+ "tagline": "Сады на берегу солёного озера Урмия"
+}

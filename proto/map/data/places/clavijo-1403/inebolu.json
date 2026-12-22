@@ -1,0 +1,166 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "inebolu",
+ "year": 1404,
+ "lead": "Турецкий замок на крутом берегу, мимо которого галиот прошёл в шторм и тумане в Страстную субботу. Пристать не удалось.",
+ "ident": {
+  "text": "«Нинополи» — греческий Ионополь, из которого выросло и турецкое Инеболу. Замок по книге стоял на берегу после стоянки «Два Замка», в пути к Синопу, как и нынешний город.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Берег и замок",
+   "text": "Берег здесь узкий и крутой, горы подходят почти к самой воде. Турецкий замок Нинополи посольство увидело только с моря. Развалины укреплений сохранились в городе и теперь: стены самого старого тянулись от реки через холм. Которое из них видел Клавихо, сказать нельзя.",
+   "src": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Как прошли мимо",
+   "text": "С утра стоял густой туман, потом задул сильный ветер и пошли большие волны. На корабле не знали, близко ли земля, и боялись бури. К полудню поравнялись с замком и хотели там укрыться, но гавани не было, и галиот снова ушёл в море.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Город звался Абонутейхом, во II веке стал Ионополем, потом это имя превратилось в Инеболу.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0nebolu",
+   "source_title": "Wikipedia: İnebolu",
+   "quote": "the name \"Ionopolis\" metamorphosed to \"Inepolis\", and then to \"İnebolu\""
+  },
+  {
+   "n": 2,
+   "text_ru": "Берег здесь узкий и крутой, над ним поднимаются горы Кюре.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0nebolu",
+   "source_title": "Wikipedia: İnebolu",
+   "quote": "rise above the coastline, which is narrow and steep"
+  },
+  {
+   "n": 3,
+   "text_ru": "Замок Инеболи, принадлежавший туркам.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the  caátle  that  is  called  Ineboli  which  belongs"
+  },
+  {
+   "n": 4,
+   "text_ru": "От старины в Инеболу остались главным образом развалины трёх укреплений.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0nebolu",
+   "source_title": "Wikipedia: İnebolu",
+   "quote": "other than the ruins of its first, second and third fortifications"
+  },
+  {
+   "n": 5,
+   "text_ru": "Стены первой крепости тянулись от реки через холм Абас.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0nebolu",
+   "source_title": "Wikipedia: İnebolu",
+   "quote": "The east wall of the castle extends from the İnebolu River, over the Abas hill"
+  },
+  {
+   "n": 6,
+   "text_ru": "Поднялся ветер, море взволновалось, и на корабле боялись за него.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we  feared  for  our  ship"
+  },
+  {
+   "n": 7,
+   "text_ru": "Послы хотели стать на якорь, но не смогли и ушли в море.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "We  would  now  fain  have  come  in  to"
+  },
+  {
+   "n": 101,
+   "text_ru": "Город звался Абонутейхом, во II веке стал Ионополем, потом это имя превратилось в Инеболу.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0nebolu",
+   "source_title": "Wikipedia: İnebolu",
+   "quote": "the name \"Ionopolis\" metamorphosed to \"Inepolis\", and then to \"İnebolu\""
+  },
+  {
+   "n": 102,
+   "text_ru": "От старины в Инеболу остались главным образом развалины трёх укреплений.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0nebolu",
+   "source_title": "Wikipedia: İnebolu",
+   "quote": "other than the ruins of its first, second and third fortifications"
+  },
+  {
+   "n": 103,
+   "text_ru": "Берег здесь узкий и крутой, над ним поднимаются горы Кюре.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0nebolu",
+   "source_title": "Wikipedia: İnebolu",
+   "quote": "rise above the coastline, which is narrow and steep"
+  },
+  {
+   "n": 104,
+   "text_ru": "Поднялся ветер, море взволновалось, и на корабле боялись за него.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we  feared  for  our  ship"
+  },
+  {
+   "n": 105,
+   "text_ru": "Послы хотели стать на якорь, но не смогли и ушли в море.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "We  would  now  fain  have  come  in  to"
+  },
+  {
+   "n": 106,
+   "text_ru": "Сегодня это город и район провинции Кастамону.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0nebolu",
+   "source_title": "Wikipedia: İnebolu",
+   "quote": "İnebolu is a town and district of the Kastamonu Province"
+  },
+  {
+   "n": 107,
+   "text_ru": "Лесные богатства и сейчас важны для города.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%B0nebolu",
+   "source_title": "Wikipedia: İnebolu",
+   "quote": "Forestry is important in İnebolu."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/%C4%B0nebolu",
+ "status": "proposal",
+ "why": "Источников о самом замке начала XV века нет: статья о городе говорит об укреплениях без дат. Сюжет опирается на книгу. | Лицо места: Что покупали или ели у замка, источники не говорят: посольство не сходило на берег.",
+ "famous": {
+  "text": "Имя города идёт от античного Ионополя. На крутом берегу остались развалины нескольких укреплений.",
+  "src": [
+   101,
+   102,
+   103
+  ]
+ },
+ "danger": {
+  "text": "Опасность посольству здесь принесла погода: туман, сильный ветер и отсутствие гавани.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "today": {
+  "text": "Инеболу — город провинции Кастамону, где по-прежнему важен лес.",
+  "src": [
+   106,
+   107
+  ]
+ },
+ "why_here": {
+  "text": "Клавихо здесь не высаживался: галиот хотел укрыться у замка, не смог и пошёл дальше в тумане.",
+  "para": "§ 56.1",
+  "quote": "и после полудня поровнялись с замком, который называется Нинополи, и принадлежит Турции"
+ },
+ "tagline": "Замок в тумане, у которого не нашлось пристанища"
+}

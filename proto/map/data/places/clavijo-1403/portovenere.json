@@ -1,0 +1,129 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "portovenere",
+ "year": 1406,
+ "lead": "Укреплённый городок Генуи на мысу у входа в залив Специи. Мимо него посольство прошло в первые дни 1406 года, почти добравшись до Генуи.",
+ "ident": {
+  "text": "«Веане» книги — по-видимому, Портовенере: по-испански порт назван Veane, он лежит на пути от Пьомбино к Генуе, и в имени угадывается вторая половина названия. Это наше предположение: Ле Стрейндж имя не объясняет.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Генуэзская крепость",
+   "text": "Городок перешёл к Генуэзской республике в начале XII века. Уже в 1113 году упоминается замок, в 1161-м поставили стены, а крепость Дориа осталась образцом генуэзской военной архитектуры. Церковь на мысу пострадала от пожара 1340 года.",
+   "src": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Море и город",
+   "text": "Клавихо об этом месте пишет только, что в субботу они были напротив порта и что с этого рейда на другой день дошли до Генуи. Местные жители с 1399 года чтят икону Белой Мадонны, которую носят по улицам.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1340",
+   "text": "Пожар повреждает церковь на мысу.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1399",
+   "text": "Начало почитания Белой Мадонны (17 августа).",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Порт называется у Клавихо Veane.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "off the harbour of Veane"
+  },
+  {
+   "n": 2,
+   "text_ru": "Город перешёл к Генуе в начале XII века.",
+   "source_url": "https://en.wikipedia.org/wiki/Porto_Venere",
+   "source_title": "Wikipedia: Porto Venere",
+   "quote": "passing to Republic of Genoa in the early 12th century"
+  },
+  {
+   "n": 3,
+   "text_ru": "Первые сведения о замке — 1113 год, стены поставлены в 1161-м.",
+   "source_url": "https://en.wikipedia.org/wiki/Porto_Venere",
+   "source_title": "Wikipedia: Porto Venere",
+   "quote": "First indications of the existence of a castle date from 1113, and in 1161 the walls were erected."
+  },
+  {
+   "n": 4,
+   "text_ru": "Церковь пострадала от пожара 1340 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Porto_Venere",
+   "source_title": "Wikipedia: Porto Venere",
+   "quote": "The church was damaged by a fire in 1340"
+  },
+  {
+   "n": 5,
+   "text_ru": "С этого рейда вышли и в воскресенье достигли Генуи.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "to the port of Genoa"
+  },
+  {
+   "n": 6,
+   "text_ru": "17 августа 1399 года связано с иконой Белой Мадонны, которую носят в процессии.",
+   "source_url": "https://en.wikipedia.org/wiki/Porto_Venere",
+   "source_title": "Wikipedia: Porto Venere",
+   "quote": "the icon of the Virgin Mary (17 August 1399) is carried in procession"
+  },
+  {
+   "n": 101,
+   "text_ru": "Замок Дориа — пример генуэзской военной архитектуры.",
+   "source_url": "https://en.wikipedia.org/wiki/Porto_Venere",
+   "source_title": "Wikipedia: Porto Venere",
+   "quote": "The Doria Castle, an example of Genoese military architecture."
+  },
+  {
+   "n": 102,
+   "text_ru": "В 1997 году Портовенере и Чинкве-Терре включены в список ЮНЕСКО.",
+   "source_url": "https://en.wikipedia.org/wiki/Porto_Venere",
+   "source_title": "Wikipedia: Porto Venere",
+   "quote": "In 1997 Porto Venere and the villages of Cinque Terre were designated by UNESCO as a World Heritage Site."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Porto_Venere",
+ "status": "proposal",
+ "why": "Отождествление предположительное; перевод 1881 года говорит «у порта», остановка не очевидна.",
+ "famous": {
+  "text": "Замок и стены на скалистом мысу: Генуя держала здесь свой опорный пункт на восточном краю Лигурии.",
+  "src": [
+   101
+  ]
+ },
+ "today": {
+  "text": "Портовенере входит в список всемирного наследия ЮНЕСКО вместе с деревнями Чинкве-Терре.",
+  "src": [
+   102
+  ]
+ },
+ "why_here": {
+  "text": "Последняя точка перед Генуей: в субботу, 2 января 1406 года, корабль был здесь, а в воскресенье пришёл в генуэзскую гавань.",
+  "para": "§ 159.2",
+  "quote": "оттуда они отправились и в следующую субботу были у порта Веане"
+ },
+ "tagline": "Крепость Генуи у входа в залив Специи"
+}

@@ -38,7 +38,7 @@ button{font:inherit;color:inherit}
 
 /* the page */
 .page{max-width:44rem;margin:0 auto;padding:28px 20px 80px 52px;outline:none}
-.page.poem.with-orig{max-width:64rem}
+.page.poem.with-orig,.page.prose2.with-orig{max-width:64rem}
 .loading{color:var(--muted)}
 .chead{margin:8px 0 26px}
 .chead .part{font:500 .7rem/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}

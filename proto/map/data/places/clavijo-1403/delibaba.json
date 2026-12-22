@@ -1,0 +1,124 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "delibaba",
+ "year": 1404,
+ "lead": "Деревня дервишей, которой владел их старшина. Посольство провело здесь воскресенье 25 мая 1404 года и увидело обитель с рогами над входом.",
+ "ident": {
+  "text": "Ле Стрейндж считает «Делиларкент» нынешней Дели-Бабой. Имя, по Клавихо, значит «селенье сумасшедших»: так называли живших здесь отшельников. Точка на карте приблизительная.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Деревня отшельников",
+   "text": "Деревней владел старшина дервишей, которого все считали святым. Крестьяне со всей округи несли милостыню и приходили на богомолье, а больные, по рассказам, здесь выздоравливали. Тимур, проходя этими местами, остановился именно у него.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Отшельники брили головы и бороды и ходили почти раздетыми в жару и в холод. Днём и ночью они пели под бубны. Над входом в их жилище висело чёрное шерстяное знамя с полумесяцем, а под ним рога оленей, козлов и баранов. Клавихо называет их «кашиками»; Ле Стрейндж объясняет это слово как «священник», применённое здесь к дервишу.",
+   "src": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Кто это мог быть",
+   "text": "По обычаям эти люди похожи на каландаров, странствующих нищих дервишей, которые брили бороды и ходили ватагами с барабанами. Это наше сопоставление: ни Клавихо, ни Ле Стрейндж этого братства не называют.",
+   "src": [
+    7,
+    8
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Ле Стрейндж: «Делиларкент» — это нынешняя Дели-Баба.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "and Delilárkent is the present Deli Bábá."
+  },
+  {
+   "n": 2,
+   "text_ru": "Клавихо: название значит «деревня безумцев», потому что живут здесь мусульманские отшельники-дервиши.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Delilárkent a name which signified “ the Village of the Madmen,” for those who inhabit this place are all hermits of the Moslem creed [being Dervishes] who here have the name of Kashish"
+  },
+  {
+   "n": 3,
+   "text_ru": "Клавихо: крестьяне со всей округи ходят к ним на богомолье, а больные выздоравливают.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The Moslem peasants from all the country round come in pilgrimage hither to visit these holy men, and forsooth those who are sick regain their health."
+  },
+  {
+   "n": 4,
+   "text_ru": "Клавихо: Тимур, проходя здесь, жил у старшего дервиша.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "When Timur lately passed through this place he took up his lodging living with this chief Dervish while he ¿fayed here."
+  },
+  {
+   "n": 5,
+   "text_ru": "Клавихо: дервиши бреют бороды и головы и ходят почти нагими.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "These Dervishes shave their beards and their heads and go almo¿f naked."
+  },
+  {
+   "n": 6,
+   "text_ru": "Клавихо: над входом в обитель — знамя из чёрной шерсти с полумесяцем, под ним рога оленей, козлов и баранов.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Over the gate of their hermitage is seen a banner of black woollen tassels with a moon-shaped ornament above: below this are arranged in a row the horns of deer and goats and rams,"
+  },
+  {
+   "n": 7,
+   "text_ru": "Каландары, странствующие дервиши, брили брови и бороды, носили странную одежду, жили милостыней и ходили толпами с флагами и барабанами.",
+   "source_url": "https://en.wikipedia.org/wiki/Qalandariyya",
+   "source_title": "Wikipedia: Qalandariyya",
+   "quote": "Thus they shaved their eyebrows and beards, wore strange clothing, led an errant life, living off the charity of the local populations. They had no (or very few) zawiyas and wandered about in bands accompanied by flags, drums, and strange music."
+  },
+  {
+   "n": 8,
+   "text_ru": "Каландария возникла не позднее начала XI века в Хорасане и Средней Азии и широко разошлась по Востоку.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D0%B8%D1%8F",
+   "source_title": "Википедия: Каландария",
+   "quote": "Движение Каландария возникло не позднее начала XI в. в Хорасане и Средней Азии под влиянием учения маламатия."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D0%B8%D1%8F",
+ "status": "proposal",
+ "why": "Сопоставление с каландарами — наше. Точка приблизительная. | Лицо места: Сегодняшняя Делибаба в доступных статьях не описана.",
+ "famous": {
+  "text": "Деревню знали по святому старшине отшельников: к нему шли молиться и лечиться, и Тимур у него останавливался.",
+  "src": [
+   3,
+   4
+  ]
+ },
+ "interest": {
+  "text": "Смотреть было на что: бритые полунагие дервиши, пение под бубны и рога над дверями обители.",
+  "src": [
+   5,
+   6
+  ]
+ },
+ "why_here": {
+  "text": "Посольство заночевало здесь по пути от Эрзурума к Араксу и на следующий день вышло к реке.",
+  "para": "§ 74.1",
+  "quote": "ночевали в одном селеньи называющемся Делуларкент, что значит селенье сумасшедших"
+ },
+ "tagline": "Обитель дервишей, где ночевал сам Тимур"
+}

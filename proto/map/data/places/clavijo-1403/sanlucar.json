@@ -1,0 +1,160 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "sanlucar",
+ "year": 1406,
+ "lead": "Морские ворота Севильи в устье Гвадалквивира. Здесь в первых числах марта 1406 года посольство после почти трёх лет странствий сошло на кастильскую землю.",
+ "ident": {
+  "text": "«Сан Лукар» книги — Санлукар-де-Баррамеда: порт на левом берегу устья, откуда путь лежал прямо к Севилье, куда послы и направились.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город сеньоров",
+   "text": "У мавров город отнял Альфонсо X, а в 1297 году его получил Алонсо Перес де Гусман. Так побережье оказалось в руках дома Медина-Сидония. В XV веке Санлукар вырос в один из важных портов, связывавших атлантический берег со Средиземным морем.",
+   "src": [
+    3,
+    4,
+    5,
+    8
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Ничего не описано: после месяца в бурном море, хуже которого за всё путешествие не было, послы сошли на берег и сразу отправились в Севилью. Дата в книге вызывает сомнения: 1 марта 1406 года было понедельником, а не воскресеньем, и Ле Стрейндж читает здесь 7 марта.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1264",
+   "text": "Альфонсо X отнимает Санлукар у мавров.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1297",
+   "text": "Город переходит к Алонсо Пересу де Гусману.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Санлукар лежит на левом берегу устья Гвадалквивира.",
+   "source_url": "https://en.wikipedia.org/wiki/Sanl%C3%BAcar_de_Barrameda",
+   "source_title": "Wikipedia: Sanlúcar de Barrameda",
+   "quote": "is located on the left bank at the mouth of the Guadalquivir River"
+  },
+  {
+   "n": 2,
+   "text_ru": "Из Санлукара посольство отправилось в Севилью.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "and went up to the city of Seville"
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1264 году Альфонсо X отнял город у мавров.",
+   "source_url": "https://en.wikipedia.org/wiki/Sanl%C3%BAcar_de_Barrameda",
+   "source_title": "Wikipedia: Sanlúcar de Barrameda",
+   "quote": "In 1264, after Sanlúcar de Barrameda was seized from the Moors by King Alfonso X of Castile"
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1297 году город пожалован Алонсо Пересу де Гусману.",
+   "source_url": "https://en.wikipedia.org/wiki/Sanl%C3%BAcar_de_Barrameda",
+   "source_title": "Wikipedia: Sanlúcar de Barrameda",
+   "quote": "The town of San Lucar was granted to the Spanish nobleman Alonso Pérez de Guzmán in 1297."
+  },
+  {
+   "n": 5,
+   "text_ru": "В XV–XVI веках Санлукар стал одним из важнейших портов между атлантическим берегом и Средиземным морем.",
+   "source_url": "https://en.wikipedia.org/wiki/Sanl%C3%BAcar_de_Barrameda",
+   "source_title": "Wikipedia: Sanlúcar de Barrameda",
+   "quote": "during the 15th and 16th centuries one of the most important ports for trade connecting the Atlantic coast with the Mediterranean"
+  },
+  {
+   "n": 6,
+   "text_ru": "Буря по пути из Генуи была хуже всех прежних.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "worse even"
+  },
+  {
+   "n": 7,
+   "text_ru": "1 марта 1406 года было понедельником, поэтому дата в книге ошибочна.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "but the iát of March was a Monday"
+  },
+  {
+   "n": 8,
+   "text_ru": "Андалусское побережье в позднем Средневековье держал дом Медина-Сидония.",
+   "source_url": "https://en.wikipedia.org/wiki/Seville",
+   "source_title": "Wikipedia: Seville",
+   "quote": "the Andalusian coastline being largely under the seigneurial control of the House of Medina Sidonia"
+  },
+  {
+   "n": 101,
+   "text_ru": "Санлукар — устье Гвадалквивира.",
+   "source_url": "https://en.wikipedia.org/wiki/Sanl%C3%BAcar_de_Barrameda",
+   "source_title": "Wikipedia: Sanlúcar de Barrameda",
+   "quote": "at the mouth of the Guadalquivir River"
+  },
+  {
+   "n": 102,
+   "text_ru": "Порт Севильи — речной, в 80 км от океана.",
+   "source_url": "https://en.wikipedia.org/wiki/Seville",
+   "source_title": "Wikipedia: Seville",
+   "quote": "The Port of Seville, located about 80 km from the Atlantic Ocean"
+  },
+  {
+   "n": 103,
+   "text_ru": "Санлукар — один из трёх городов «треугольника хереса».",
+   "source_url": "https://en.wikipedia.org/wiki/Sanl%C3%BAcar_de_Barrameda",
+   "source_title": "Wikipedia: Sanlúcar de Barrameda",
+   "quote": "is one of the three original towns forming the"
+  },
+  {
+   "n": 104,
+   "text_ru": "Здесь проводят старейшие в Испании конные скачки.",
+   "source_url": "https://en.wikipedia.org/wiki/Sanl%C3%BAcar_de_Barrameda",
+   "source_title": "Wikipedia: Sanlúcar de Barrameda",
+   "quote": "is also home to the oldest horse races in Spain"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Sanl%C3%BAcar_de_Barrameda",
+ "status": "proposal",
+ "why": "Дата: 1 марта по тексту, 7 марта по Ле Стрейнджу (воскресенье). Во входе 1406-03-01. | Лицо места: Облик города в 1406 году неизвестен.",
+ "famous": {
+  "text": "Санлукар стоит там, где река из Севильи впадает в океан: всякий корабль, шедший к Севилье, проходил здесь.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "today": {
+  "text": "Санлукар — андалусский город провинции Кадис, известный хересом и скачками по пляжу.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Конец морского пути: отсюда посольство двинулось в Севилью, а затем к королю в Алькала-де-Энарес.",
+  "para": "§ 159.4",
+  "quote": "Они пробыли в дороге с первого февраля, когда выехали из Генуи, до воскресенья, первого марта, когда прибыли в Сан Лукар"
+ },
+ "tagline": "Порт в устье Гвадалквивира, где посольство вернулось домой"
+}

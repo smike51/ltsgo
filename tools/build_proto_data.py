@@ -38,6 +38,8 @@ JOURNEYS = {
                       "author_ru": "Гомер", "years": "около XII в. до н. э.", "borders": "world_bc1000"},
     "polo-1271": {"book": "marco-polo", "short": "polo", "slug": "polo", "title_ru": "Книга о разнообразии мира",
                   "author_ru": "Марко Поло", "years": "1271–1295", "borders": "world_1279"},
+    "clavijo-1403": {"book": "clavijo-samarkand", "short": "clavijo", "slug": "clavijo", "title_ru": "Дневник путешествия ко двору Тимура в Самарканд",
+                     "author_ru": "Руи Гонсалес де Клавихо", "years": "1403–1406", "borders": "world_1400"},
 }
 # LTSGO_ONLY=polo-1271 (comma list): rebuild only these journeys; the others' data files stay as they are
 # (on a machine without searoute a full run would redraw their sea legs as straight lines)
@@ -238,7 +240,7 @@ def main():
             ps = passages.get(pf, {})
             stops.append({
                 "key": s["place_key"], "name": e["name"].get("ru") or e["name"].get("en"),
-                "name_then": next((n["name"] for n in e.get("names_then") or [] if n.get("lang") == "ru"), None),  # as the author wrote it
+                "name_then": s.get("name_then") or next((n["name"] for n in e.get("names_then") or [] if n.get("lang") == "ru"), None),  # as the author wrote it
                 "name_en": e["name"].get("en"), "lat": s.get("route_lat", e["lat"]), "lon": s.get("route_lon", e["lon"]),  # route point overrides place (river mouth)
                 "wikidata": e.get("wikidata"), "kind": s.get("kind"),
                 "arrived": s.get("arrived"), "date_in_text": s.get("date_in_text"),
@@ -249,6 +251,7 @@ def main():
                 # a book in its original language: whole passages, the original and the translation (tools/parallel.py)
                 **({"passages": [q["parallel"] for q in own if q.get("parallel")]} if any(q.get("parallel") for q in own) else {}),
                 **({"date_in_text_tr": s["date_in_text_tr"]} if s.get("date_in_text_tr") else {}),
+                **({"departed": s["departed"]} if s.get("show_departed") and s.get("departed") else {}),
                 "_off": rl.find_offset(nb.get(pf, ""), s.get("date_in_text")),
                 "media": media.get(e.get("wikidata"), [])[:4],
                 "preservation": e.get("preservation"), "now": now.get(s["place_key"], [])[:3],

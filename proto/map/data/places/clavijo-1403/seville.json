@@ -1,0 +1,186 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "seville",
+ "year": 1406,
+ "lead": "Крупнейший город христианской Андалусии, речной порт на Гвадалквивире. Посольство прошло через него по дороге к королю.",
+ "ident": {
+  "text": "Имя то же; это нынешняя Севилья, куда из устья реки поднимались корабли и люди.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город",
+   "text": "К позднему Средневековью Севилья стала самым большим по населению, хозяйству и деньгам городом христианской Андалусии. За полтора века до посольства, в 1248 году, её взял Фердинанд III. Король Педро I построил тут мудехарский дворец Алькасар на месте мавританской цитадели.",
+   "src": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Вера и беды",
+   "text": "Здесь в 1391 году начались погромы, перекинувшиеся на всю Кастилию и Арагон: синагоги обратили в церкви, многих евреев убили или принудили креститься. С 1401 года на месте главной мечети возводили огромный готический собор — при посольстве это была ещё стройка.",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Книга лишь называет город: из Санлукара посольство отправилось в Севилью, а оттуда ехало на север, к королю в Алькала-де-Энарес. Описывать родную землю читателям Клавихо не стал.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1248",
+   "text": "Фердинанд III берёт Севилью.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1391",
+   "text": "Погром, с которого начинается волна по Кастилии и Арагону.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1401",
+   "text": "Начинают строить новый собор.",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Из Санлукара путники пошли в Севилью.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "went up to the city of Seville"
+  },
+  {
+   "n": 2,
+   "text_ru": "В позднем Средневековье Севилья — крупнейший город христианской Андалусии.",
+   "source_url": "https://en.wikipedia.org/wiki/Seville",
+   "source_title": "Wikipedia: Seville",
+   "quote": "Seville had become the largest demographic, economic and financial centre of Christian Andalusia in the late Middle Ages"
+  },
+  {
+   "n": 3,
+   "text_ru": "Город взят Фердинандом III 22 ноября 1248 года.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B2%D0%B8%D0%BB%D1%8C%D1%8F",
+   "source_title": "Википедия: Севилья",
+   "quote": "22 ноября 1248 года войска Фердинанда III Кастильского после полуторамесячной осады взяли Севилью"
+  },
+  {
+   "n": 4,
+   "text_ru": "Алькасар построен в 1350–1369 годах как мудехарская переделка мавританской цитадели.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B2%D0%B8%D0%BB%D1%8C%D1%8F",
+   "source_title": "Википедия: Севилья",
+   "quote": "был построен в 1350—1369 гг. и представляет собой мудехарскую переделку"
+  },
+  {
+   "n": 5,
+   "text_ru": "В Севилье в 1391 году начались антиеврейские погромы.",
+   "source_url": "https://en.wikipedia.org/wiki/Seville",
+   "source_title": "Wikipedia: Seville",
+   "quote": "Seville was the starting point of the 1391 anti-Jewish massacres"
+  },
+  {
+   "n": 6,
+   "text_ru": "После погрома синагоги превратили в церкви.",
+   "source_url": "https://en.wikipedia.org/wiki/Seville",
+   "source_title": "Wikipedia: Seville",
+   "quote": "all of Seville's synagogues were seized and converted into churches"
+  },
+  {
+   "n": 7,
+   "text_ru": "Собор строили с 1401 года на месте бывшей мечети.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B2%D0%B8%D0%BB%D1%8C%D1%8F",
+   "source_title": "Википедия: Севилья",
+   "quote": "построенный в 1401—1519 гг. на месте бывшей мечети"
+  },
+  {
+   "n": 8,
+   "text_ru": "Из Севильи послы прибыли к королю в Алькала-де-Энарес.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "finally reached Alcalá de"
+  },
+  {
+   "n": 101,
+   "text_ru": "Единственный речной порт Испании.",
+   "source_url": "https://en.wikipedia.org/wiki/Seville",
+   "source_title": "Wikipedia: Seville",
+   "quote": "The Port of Seville, located about 80 km from the Atlantic Ocean, is the only river harbour in Spain."
+  },
+  {
+   "n": 102,
+   "text_ru": "Крупнейший город христианской Андалусии.",
+   "source_url": "https://en.wikipedia.org/wiki/Seville",
+   "source_title": "Wikipedia: Seville",
+   "quote": "the largest demographic, economic and financial centre of Christian Andalusia"
+  },
+  {
+   "n": 103,
+   "text_ru": "Алькасар — дворец-крепость XIV века.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B2%D0%B8%D0%BB%D1%8C%D1%8F",
+   "source_title": "Википедия: Севилья",
+   "quote": "был построен в 1350—1369 гг."
+  },
+  {
+   "n": 104,
+   "text_ru": "Собор начали строить после 1401 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Seville",
+   "source_title": "Wikipedia: Seville",
+   "quote": "begun after 1401"
+  },
+  {
+   "n": 105,
+   "text_ru": "Алькасар, собор и Архив Индий — объекты ЮНЕСКО.",
+   "source_url": "https://en.wikipedia.org/wiki/Seville",
+   "source_title": "Wikipedia: Seville",
+   "quote": "a UNESCO World Heritage Site comprising three buildings: the Alcázar palace complex, the Cathedral and the General Archive of the Indies"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B2%D0%B8%D0%BB%D1%8C%D1%8F",
+ "status": "proposal",
+ "why": "Сколько пробыли в Севилье, неизвестно.",
+ "famous": {
+  "text": "Речной порт, куда поднимались морские корабли, и самый большой и богатый город кастильской Андалусии.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "interest": {
+  "text": "Смотреть было на дворец Алькасар и на стройку громадного собора.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "today": {
+  "text": "Севилья — столица Андалусии; Алькасар, собор и Архив Индий входят в список всемирного наследия.",
+  "src": [
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Проездом: из устья Гвадалквивира сюда, а отсюда к королю.",
+  "para": "§ 159.4",
+  "quote": "вышли на землю и оттуда отправились в город Севилью"
+ },
+ "tagline": "Большой речной город Андалусии, где строили новый собор"
+}

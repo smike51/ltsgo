@@ -1,0 +1,239 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "finogia",
+ "year": 1403,
+ "lead": "Крохотный скалистый остров у турецкого берега, почти целиком занятый генуэзским замком. Здесь в ноябре 1403 года буря разбила стоявшую рядом карраку и чуть не погубила посольство.",
+ "ident": {
+  "text": "Ле Стрейндж считает Финогию островом Кирпен в бухте Кефкен. Сходится всё: маленький остров в двух милях от берега, замок во всю его площадь и порт Карпи в шести милях. На острове и теперь видны стены генуэзского времени.",
+  "src": [
+   1,
+   5
+  ]
+ },
+ "sections": [
+  {
+   "title": "Что это за остров",
+   "text": "Клочок земли в двадцать один гектар, вытянутый в длину. Древние греки и византийцы звали его Дафнусией и Тиниасом; в византийское время тут была даже своя епископия. В XIV веке остров переходил от турок к византийцам, одно время им владели генуэзцы. Клавихо называет его Генуэзской Финогией и пишет, что никто на нём не живёт, а замок так велик, как весь остров.",
+   "src": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    14
+   ]
+  },
+  {
+   "title": "Засада на венецианцев",
+   "text": "Шла война Генуи с Венецией: в октябре венецианцы разбили генуэзский флот у Модона. Община Перы выслала в Чёрное море две вооружённые карраки, чтобы перехватить венецианские суда, шедшие с товаром из Таны и ещё не знавшие о войне. Одна из них и стояла у Финогии. Галеота послов пристала рядом под вечер 14 ноября.",
+   "src": [
+    9,
+    11
+   ]
+  },
+  {
+   "title": "Буря",
+   "text": "В пятницу дул противный ветер, а к полуночи поднялся шторм. Галеота бросила два якоря, её несло на скалы; волны перекатывались через борт, открылась течь. Карраку сорвало и разбило об остров, люди спаслись на лодке, всё имущество пропало. Послы на рассвете поймали ветер, подняли паруса и выбросились на турецкий берег: галеота развалилась, но подарки, которые слал король, успели снести на землю. Опытные матросы говорили, что за двенадцать лет плавания такой бури не видели.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "title": "Что было потом",
+   "text": "Замок на острове пережил византийцев и генуэзцев: его стены видны до сих пор, как и колодцы с цистернами для дождевой воды. После падения Константинополя остров стал турецким. В марте 1404 года, выйдя в море снова, послы поравнялись с Финогией под вечер и останавливаться не захотели.",
+   "src": [
+    5,
+    8
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Площадь острова",
+   "value": "21 гектар",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1310-е — 1328",
+   "text": "остров у османов, затем снова у византийцев",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "7 октября 1403",
+   "text": "Модонский бой между Венецией и Генуей",
+   "src": [
+    11
+   ]
+  },
+  {
+   "date": "1453",
+   "text": "остров переходит к османам",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Финогия — это остров Кирпен в бухте Кефкен; там же порт, где была древняя Кальпа",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Finogia  is  Kirpen  Island  in  the  Bay  of  Kefken,  where \nlies  the  port  of  Kirpen"
+  },
+  {
+   "n": 2,
+   "text_ru": "Остров лежит у черноморского берега Турции, недалеко от деревни Джебеджи округа Кандыра",
+   "source_url": "https://en.wikipedia.org/wiki/Kefken_Island",
+   "source_title": "Wikipedia: Kefken Island",
+   "quote": "lies off the Black Sea coast of Turkey, a short boat ride from the mainland village of Cebeci"
+  },
+  {
+   "n": 3,
+   "text_ru": "Площадь острова — 21 гектар, в длину он примерно вчетверо больше, чем в ширину",
+   "source_url": "https://en.wikipedia.org/wiki/Kefken_Island",
+   "source_title": "Wikipedia: Kefken Island",
+   "quote": "It has an area of 21 hectares, and is about four times as long as it is broad."
+  },
+  {
+   "n": 4,
+   "text_ru": "В греческое, римское и византийское время остров звался Дафнусия или Тиниас",
+   "source_url": "https://en.wikipedia.org/wiki/Kefken_Island",
+   "source_title": "Wikipedia: Kefken Island",
+   "quote": "the island was called Daphnusia"
+  },
+  {
+   "n": 5,
+   "text_ru": "На острове видны стены крепости эллинистического и генуэзского времени, колодцы и цистерны",
+   "source_url": "https://en.wikipedia.org/wiki/Kefken_Island",
+   "source_title": "Wikipedia: Kefken Island",
+   "quote": "Walls of a fortress of the Hellenistic and Genoese periods can be seen and some wells and rain-water cisterns."
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1310-х остров захватили османы, в 1328 году вернули византийцы",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D1%84%D0%BA%D0%B5%D0%BD",
+   "source_title": "Википедия: Кефкен",
+   "quote": "В 1310-е годы захвачен османским полководцем Акчакоджа-беем, но в 1328 году возвращён византийцами."
+  },
+  {
+   "n": 7,
+   "text_ru": "Некоторое время островом владели генуэзцы",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D1%84%D0%BA%D0%B5%D0%BD",
+   "source_title": "Википедия: Кефкен",
+   "quote": "Некоторое время был во владении генуэзцев."
+  },
+  {
+   "n": 8,
+   "text_ru": "После 1453 года остров перешёл к Османской империи",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D1%84%D0%BA%D0%B5%D0%BD",
+   "source_title": "Википедия: Кефкен",
+   "quote": "после падения Константинополя в 1453 году остров перешёл в подчинение к Османской империи."
+  },
+  {
+   "n": 9,
+   "text_ru": "Власти Перы недавно отправили в Чёрное море две вооружённые карраки, чтобы перехватить венецианцев из Таны",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "lately despatched to cruise in the Black Sea two fully \narmed carracks"
+  },
+  {
+   "n": 10,
+   "text_ru": "Английский перевод: гавань Финогии — ненадёжная стоянка",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "This  harbour  of  Finogia  not  being \na  very  safe  anchorage"
+  },
+  {
+   "n": 11,
+   "text_ru": "7 октября 1403 года венецианцы разбили генуэзцев Бусико при Модоне",
+   "source_url": "https://en.wikipedia.org/wiki/Jean_II_Le_Maingre",
+   "source_title": "Wikipedia: Jean II Le Maingre",
+   "quote": "he was defeated by the Venetians at the Battle of Modon on 7 October 1403."
+  },
+  {
+   "n": 12,
+   "text_ru": "Сегодня от острова идут длинные молы, образующие безопасную гавань",
+   "source_url": "https://en.wikipedia.org/wiki/Kefken_Island",
+   "source_title": "Wikipedia: Kefken Island",
+   "quote": "Long breakwaters extend out from the island, forming a safe harbour for ships."
+  },
+  {
+   "n": 13,
+   "text_ru": "Маяк на острове горит с 1 января 1879 года",
+   "source_url": "https://en.wikipedia.org/wiki/Kefken_Island",
+   "source_title": "Wikipedia: Kefken Island",
+   "quote": "A lighthouse dating from 1 January 1879 has a range of 14 nautical miles"
+  },
+  {
+   "n": 14,
+   "text_ru": "На острове существовала епископия",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D1%84%D0%BA%D0%B5%D0%BD",
+   "source_title": "Википедия: Кефкен",
+   "quote": "На острове существовало епископство"
+  },
+  {
+   "n": 101,
+   "text_ru": "На острове стояли крепости эллинистического и генуэзского времени",
+   "source_url": "https://en.wikipedia.org/wiki/Kefken_Island",
+   "source_title": "Wikipedia: Kefken Island",
+   "quote": "Walls of a fortress of the Hellenistic and Genoese periods can be seen"
+  },
+  {
+   "n": 102,
+   "text_ru": "Гавань не считалась надёжной стоянкой",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "This  harbour  of  Finogia  not  being \na  very  safe  anchorage"
+  },
+  {
+   "n": 103,
+   "text_ru": "Молы образуют безопасную гавань",
+   "source_url": "https://en.wikipedia.org/wiki/Kefken_Island",
+   "source_title": "Wikipedia: Kefken Island",
+   "quote": "Long breakwaters extend out from the island, forming a safe harbour for ships."
+  },
+  {
+   "n": 104,
+   "text_ru": "На острове маяк 1879 года и два малых на молах",
+   "source_url": "https://en.wikipedia.org/wiki/Kefken_Island",
+   "source_title": "Wikipedia: Kefken Island",
+   "quote": "there is a smaller lighthouse on each of the two breakwaters."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D1%84%D0%BA%D0%B5%D0%BD",
+ "status": "proposal",
+ "why": "Когда именно остров принадлежал генуэзцам и был ли там гарнизон в 1403 году, источники не говорят; подробности бури — только по книге. | Лицо места: Что здесь ели и покупали, источники не говорят.",
+ "famous": {
+  "text": "Маленький остров с крепостью и гаванью, удобный для засады на торговые суда. Для этой книги он прежде всего место самой страшной бури на пути к Тимуру.",
+  "src": [
+   101
+  ]
+ },
+ "danger": {
+  "text": "Гавань плохо укрывала от ветра. В ту ночь каррака разбилась об остров, а галеота погибла у турецкого берега. На суше грозила другая беда: спутника-посла Тимура пришлось переодеть христианином.",
+  "src": [
+   102
+  ]
+ },
+ "today": {
+  "text": "Это остров Кефкен у побережья округа Кандыра: молы, гавань и маяк.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Послы зашли сюда по пути в Трапезунд, переждать противный ветер.",
+  "para": "§ 52.1",
+  "quote": "Этот остров Финогия маленький и необитаемый остров, и на нем не живет никто; есть на нем замок, такой большой, как весь остров сам."
+ },
+ "tagline": "Остров-замок, у которого послы едва не утонули"
+}

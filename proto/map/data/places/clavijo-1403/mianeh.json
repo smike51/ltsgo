@@ -1,0 +1,123 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "mianeh",
+ "year": 1404,
+ "lead": "Селенье в долине на полдороге между Тебризом и Султанией, у ворот Азербайджана. Здесь держат царских лошадей, и посольство получает свежих, чтобы скакать всю ночь.",
+ "ident": {
+  "text": "Имя почти не изменилось: «Миана» у Клавихо — нынешний Миане. Клавихо сам поясняет его как «пол-дороги», и город действительно стоит на старом пути между Тебризом и внутренним Ираном.",
+  "src": [
+   1,
+   2,
+   5
+  ]
+ },
+ "sections": [
+  {
+   "title": "Дорога и место",
+   "text": "Миане лежит в долине примерно в 187 километрах к юго-востоку от Тебриза. С древности это был пограничный город на важной дороге в Азербайджан. Клавихо называет его то городом, то селеньем и о самом месте почти ничего не сообщает.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Царская почта",
+   "text": "Интереснее порядок, который здесь работает. От Тебриза до Самарканда Тимур держал подменных лошадей на станциях, где-то по сотне, где-то по двести, чтобы гонцы ехали днём и ночью. Обычай старше самого Тимура: такую почту с запасными лошадьми, пищей и кровом широко развернули монголы. В Миане посольству дают вдоволь свежих коней, и оно сразу уходит в ночь, потому что сын царя Миран-шах ждёт гостей.",
+   "src": [
+    4,
+    5
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "До Тебриза",
+   "value": "около 187 км",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Клавихо записал это название как Miyanah (Миана).",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "of  Miyanah:  Wednesday  we  came  on  and  slept  at"
+  },
+  {
+   "n": 2,
+   "text_ru": "Миане с древности был пограничным городом на важном пути между Ираком и Азербайджаном.",
+   "source_url": "https://en.wikipedia.org/wiki/Mianeh,_East_Azerbaijan",
+   "source_title": "Mianeh, East Azerbaijan — Wikipedia",
+   "quote": "during antiquity was a frontier city for a key travel route between Iraq and Azerbaijan"
+  },
+  {
+   "n": 3,
+   "text_ru": "Миане стоит в долине, примерно в 187 км к юго-востоку от Тебриза.",
+   "source_url": "https://en.wikipedia.org/wiki/Mianeh,_East_Azerbaijan",
+   "source_title": "Mianeh, East Azerbaijan — Wikipedia",
+   "quote": "approximately 187 km southeast of East Azerbaijan's largest city and capital, Tabriz"
+  },
+  {
+   "n": 4,
+   "text_ru": "От Тебриза до Самарканда Тимур держал подменных лошадей наготове.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "from  Tabriz  all  the  distance  to  Samarqand  Timur"
+  },
+  {
+   "n": 5,
+   "text_ru": "Название Миана Клавихо объясняет по-персидски как «полпути».",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a  village  called  Miyánah,  and  this  name  in  Persian  has"
+  },
+  {
+   "n": 6,
+   "text_ru": "Монгольская почта держала на станциях пищу, кров и запасных лошадей.",
+   "source_url": "https://en.wikipedia.org/wiki/Yam_(route)",
+   "source_title": "Yam (route) — Wikipedia",
+   "quote": "Relay stations provided food, shelter and spare horses for Mongol army messengers."
+  },
+  {
+   "n": 101,
+   "text_ru": "Миане называют воротами иранского Азербайджана.",
+   "source_url": "https://en.wikipedia.org/wiki/Mianeh,_East_Azerbaijan",
+   "source_title": "Mianeh, East Azerbaijan — Wikipedia",
+   "quote": "Mianeh is known as the gateway to Iranian Azerbaijan."
+  },
+  {
+   "n": 102,
+   "text_ru": "По переписи 2016 года в городе 98 973 жителя.",
+   "source_url": "https://en.wikipedia.org/wiki/Mianeh,_East_Azerbaijan",
+   "source_title": "Mianeh, East Azerbaijan — Wikipedia",
+   "quote": "The 2016 census measured the population of the city as 98,973 people"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Mianeh,_East_Azerbaijan",
+ "status": "proposal",
+ "why": "О самом Миане 1404 года, кроме книги, ничего нет. Толкование имени «пол-дороги» принадлежит Клавихо, отдельным источником не проверено. | Лицо места: Мало источников.",
+ "famous": {
+  "text": "Ворота иранского Азербайджана: долина на старой дороге, по которой идут из Тебриза вглубь страны.",
+  "src": [
+   101,
+   2
+  ]
+ },
+ "today": {
+  "text": "Город в провинции Восточный Азербайджан, около ста тысяч жителей.",
+  "src": [
+   102
+  ]
+ },
+ "why_here": {
+  "text": "Миане — очередная станция царской дороги. 23 июня 1404 года посольство проводит здесь день и к ночи уезжает на свежих лошадях к Миран-шаху.",
+  "para": "§ 84.1",
+  "quote": "приехали к одному городу, который называется Миана, т. е. пол-дороги"
+ },
+ "tagline": "Полдороги: свежие царские кони и ночная скачка"
+}

@@ -1,0 +1,662 @@
+{
+ "Abhar": {
+  "wikidata": "Q643359",
+  "enwiki": "Abhar",
+  "ruwiki": "Абхар",
+  "lat": 36.1467,
+  "lon": 49.2181
+ },
+ "Abiward": {
+  "wikidata": "Q2821653",
+  "enwiki": "Abiward",
+  "ruwiki": "Абиверд",
+  "lat": 37.3911,
+  "lon": 59.5667
+ },
+ "Akçaabat": {
+  "wikidata": "Q424661",
+  "enwiki": "Akçaabat",
+  "ruwiki": null,
+  "lat": 41.0211,
+  "lon": 39.5714
+ },
+ "Alcalá de Henares": {
+  "wikidata": "Q46940",
+  "enwiki": "Alcalá de Henares",
+  "ruwiki": "Алькала-де-Энарес",
+  "lat": 40.4818,
+  "lon": -3.3643
+ },
+ "Amasra": {
+  "wikidata": "Q455458",
+  "enwiki": "Amasra",
+  "ruwiki": "Амасра",
+  "lat": 41.7464,
+  "lon": 32.3864
+ },
+ "Andkhoy (city)": {
+  "wikidata": "Q1054127",
+  "enwiki": "Andkhoy (city)",
+  "ruwiki": "Андхой",
+  "lat": 36.95,
+  "lon": 65.1167
+ },
+ "Ani": {
+  "wikidata": "Q546010",
+  "enwiki": "Ani",
+  "ruwiki": "Ани (город)",
+  "lat": 40.5075,
+  "lon": 43.5728
+ },
+ "Balkh": {
+  "wikidata": "Q182159",
+  "enwiki": "Balkh",
+  "ruwiki": "Балх (город)",
+  "lat": 36.7581,
+  "lon": 66.8989
+ },
+ "Bastam": {
+  "wikidata": "Q720677",
+  "enwiki": "Bastam",
+  "ruwiki": null,
+  "lat": 36.4853,
+  "lon": 54.9997
+ },
+ "Beylagan (city)": {
+  "wikidata": "Q642164",
+  "enwiki": "Beylagan (city)",
+  "ruwiki": "Бейлаган",
+  "lat": 39.7692,
+  "lon": 47.6156
+ },
+ "Bostanabad": {
+  "wikidata": "Q2717320",
+  "enwiki": "Bostanabad",
+  "ruwiki": null,
+  "lat": 37.85,
+  "lon": 46.8333
+ },
+ "Bukhara": {
+  "wikidata": "Q5764",
+  "enwiki": "Bukhara",
+  "ruwiki": "Бухара",
+  "lat": 39.7747,
+  "lon": 64.4286
+ },
+ "Chios": {
+  "wikidata": "Q160483",
+  "enwiki": "Chios",
+  "ruwiki": "Хиос",
+  "lat": 38.4,
+  "lon": 26.0167
+ },
+ "Constantinople": {
+  "wikidata": "Q16869",
+  "enwiki": "Constantinople",
+  "ruwiki": "Константинополь",
+  "lat": 41.0122,
+  "lon": 28.976
+ },
+ "Corsica": {
+  "wikidata": "Q14112",
+  "enwiki": "Corsica",
+  "ruwiki": "Корсика",
+  "lat": 42.15,
+  "lon": 9.0833
+ },
+ "Damghan": {
+  "wikidata": "Q720053",
+  "enwiki": "Damghan",
+  "ruwiki": "Дамган",
+  "lat": 36.1681,
+  "lon": 54.3481
+ },
+ "Doğubayazıt": {
+  "wikidata": "Q849535",
+  "enwiki": "Doğubayazıt",
+  "ruwiki": "Догубаязит",
+  "lat": 39.55,
+  "lon": 44.0833
+ },
+ "Eleşkirt": {
+  "wikidata": "Q918800",
+  "enwiki": "Eleşkirt",
+  "ruwiki": "Элешкирт",
+  "lat": 39.798,
+  "lon": 42.6757
+ },
+ "Erzincan": {
+  "wikidata": "Q136217",
+  "enwiki": "Erzincan",
+  "ruwiki": "Эрзинджан",
+  "lat": 39.7464,
+  "lon": 39.4914
+ },
+ "Erzurum": {
+  "wikidata": "Q122803",
+  "enwiki": "Erzurum",
+  "ruwiki": "Эрзурум",
+  "lat": 39.9097,
+  "lon": 41.2756
+ },
+ "Esfarayen": {
+  "wikidata": "Q42284",
+  "enwiki": "Esfarayen",
+  "ruwiki": "Эсферайен",
+  "lat": 37.0764,
+  "lon": 57.51
+ },
+ "Fatsa": {
+  "wikidata": "Q375020",
+  "enwiki": "Fatsa",
+  "ruwiki": "Фатса",
+  "lat": 41.0222,
+  "lon": 37.4919
+ },
+ "Firuzkuh": {
+  "wikidata": "Q1026069",
+  "enwiki": "Firuzkuh",
+  "ruwiki": null,
+  "lat": 35.7569,
+  "lon": 52.7739
+ },
+ "Gaeta": {
+  "wikidata": "Q128089",
+  "enwiki": "Gaeta",
+  "ruwiki": "Гаэта",
+  "lat": 41.2167,
+  "lon": 13.5667
+ },
+ "Galata": {
+  "wikidata": "Q501817",
+  "enwiki": "Galata",
+  "ruwiki": "Галата",
+  "lat": 41.0228,
+  "lon": 28.9736
+ },
+ "Gelibolu": {
+  "wikidata": "Q216907",
+  "enwiki": "Gelibolu",
+  "ruwiki": "Гелиболу",
+  "lat": 40.4139,
+  "lon": 26.6703
+ },
+ "Genoa": {
+  "wikidata": "Q1449",
+  "enwiki": "Genoa",
+  "ruwiki": "Генуя",
+  "lat": 44.4072,
+  "lon": 8.9339
+ },
+ "Giresun": {
+  "wikidata": "Q201095",
+  "enwiki": "Giresun",
+  "ruwiki": "Гиресун",
+  "lat": 40.9,
+  "lon": 38.4167
+ },
+ "Hemşin": {
+  "wikidata": "Q1025138",
+  "enwiki": "Hemşin",
+  "ruwiki": "Амшен",
+  "lat": 41.0456,
+  "lon": 40.9008
+ },
+ "Iron Gate (Central Asia)": {
+  "wikidata": "Q3399252",
+  "enwiki": "Iron Gate (Central Asia)",
+  "ruwiki": "Железные Ворота (Согдиана)",
+  "lat": 38.2216,
+  "lon": 66.9068
+ },
+ "Iğdır": {
+  "wikidata": "Q483331",
+  "enwiki": "Iğdır",
+  "ruwiki": "Ыгдыр",
+  "lat": 39.9237,
+  "lon": 44.045
+ },
+ "Jajarm": {
+  "wikidata": "Q720034",
+  "enwiki": "Jajarm",
+  "ruwiki": null,
+  "lat": 36.9547,
+  "lon": 56.3733
+ },
+ "Karadeniz Ereğli": {
+  "wikidata": "Q1012887",
+  "enwiki": "Karadeniz Ereğli",
+  "ruwiki": "Эрегли (Зонгулдак)",
+  "lat": 41.2796,
+  "lon": 31.423
+ },
+ "Kefken Island": {
+  "wikidata": "Q6047559",
+  "enwiki": "Kefken Island",
+  "ruwiki": "Кефкен",
+  "lat": 41.2161,
+  "lon": 30.2608
+ },
+ "Khoy": {
+  "wikidata": "Q605105",
+  "enwiki": "Khoy",
+  "ruwiki": "Хой (город)",
+  "lat": 38.5517,
+  "lon": 44.9595
+ },
+ "Lar National Park": {
+  "wikidata": "Q6488503",
+  "enwiki": "Lar National Park",
+  "ruwiki": null,
+  "lat": 35.9851,
+  "lon": 51.9791
+ },
+ "Maku, Iran": {
+  "wikidata": "Q720318",
+  "enwiki": "Maku, Iran",
+  "ruwiki": "Маку (город)",
+  "lat": 39.2906,
+  "lon": 44.4583
+ },
+ "Mashhad": {
+  "wikidata": "Q121157",
+  "enwiki": "Mashhad",
+  "ruwiki": "Мешхед",
+  "lat": 36.2975,
+  "lon": 59.6059
+ },
+ "Maçka": {
+  "wikidata": "Q938562",
+  "enwiki": "Maçka",
+  "ruwiki": "Мачка",
+  "lat": 40.812,
+  "lon": 39.6127
+ },
+ "Mianeh": {
+  "wikidata": "Q6827646",
+  "enwiki": "Mianeh",
+  "ruwiki": null,
+  "lat": null,
+  "lon": null
+ },
+ "Nishapur": {
+  "wikidata": "Q131350",
+  "enwiki": "Nishapur",
+  "ruwiki": "Нишапур",
+  "lat": 36.2133,
+  "lon": 58.7958
+ },
+ "Pasinler": {
+  "wikidata": "Q2744950",
+  "enwiki": "Pasinler",
+  "ruwiki": "Пасинлер",
+  "lat": 39.9822,
+  "lon": 41.6831
+ },
+ "Piombino": {
+  "wikidata": "Q157824",
+  "enwiki": "Piombino",
+  "ruwiki": "Пьомбино",
+  "lat": 42.9348,
+  "lon": 10.5221
+ },
+ "Porto Venere": {
+  "wikidata": "Q188315",
+  "enwiki": "Porto Venere",
+  "ruwiki": "Портовенере",
+  "lat": 44.05,
+  "lon": 9.8333
+ },
+ "Qazvin": {
+  "wikidata": "Q181578",
+  "enwiki": "Qazvin",
+  "ruwiki": "Казвин",
+  "lat": 36.2854,
+  "lon": 50.0041
+ },
+ "Quchan": {
+  "wikidata": "Q765793",
+  "enwiki": "Quchan",
+  "ruwiki": "Кучан",
+  "lat": 37.1061,
+  "lon": 58.5094
+ },
+ "Ray, Iran": {
+  "wikidata": "Q636188",
+  "enwiki": "Ray, Iran",
+  "ruwiki": "Рей (город)",
+  "lat": 35.5975,
+  "lon": 51.4344
+ },
+ "Sagezabad": {
+  "wikidata": "Q2421146",
+  "enwiki": "Sagezabad",
+  "ruwiki": null,
+  "lat": 35.7731,
+  "lon": 49.9378
+ },
+ "Samarkand": {
+  "wikidata": "Q5753",
+  "enwiki": "Samarkand",
+  "ruwiki": "Самарканд",
+  "lat": 39.6547,
+  "lon": 66.9758
+ },
+ "Samsun": {
+  "wikidata": "Q160450",
+  "enwiki": "Samsun",
+  "ruwiki": "Самсун",
+  "lat": 41.2867,
+  "lon": 36.33
+ },
+ "Sanlúcar de Barrameda": {
+  "wikidata": "Q210887",
+  "enwiki": "Sanlúcar de Barrameda",
+  "ruwiki": "Санлукар-де-Баррамеда",
+  "lat": 36.7789,
+  "lon": -6.3539
+ },
+ "Sarakhs": {
+  "wikidata": "Q765536",
+  "enwiki": "Sarakhs",
+  "ruwiki": "Серахс (Иран)",
+  "lat": 36.545,
+  "lon": 61.1578
+ },
+ "Savona": {
+  "wikidata": "Q13320",
+  "enwiki": "Savona",
+  "ruwiki": "Савона",
+  "lat": 44.3081,
+  "lon": 8.4811
+ },
+ "Semnan, Iran": {
+  "wikidata": "Q203045",
+  "enwiki": "Semnan, Iran",
+  "ruwiki": "Семнан",
+  "lat": 35.5833,
+  "lon": 53.3833
+ },
+ "Seville": {
+  "wikidata": "Q8717",
+  "enwiki": "Seville",
+  "ruwiki": "Севилья",
+  "lat": 37.3886,
+  "lon": -5.995
+ },
+ "Shahrisabz": {
+  "wikidata": "Q569766",
+  "enwiki": "Shahrisabz",
+  "ruwiki": "Шахрисабз",
+  "lat": 39.05,
+  "lon": 66.8333
+ },
+ "Sheberghan": {
+  "wikidata": "Q838954",
+  "enwiki": "Sheberghan",
+  "ruwiki": "Шибарган",
+  "lat": 36.665,
+  "lon": 65.752
+ },
+ "Sinop, Turkey": {
+  "wikidata": "Q599416",
+  "enwiki": "Sinop, Turkey",
+  "ruwiki": "Синоп",
+  "lat": 42.0267,
+  "lon": 35.1511
+ },
+ "Soltaniyeh": {
+  "wikidata": "Q4531",
+  "enwiki": "Soltaniyeh",
+  "ruwiki": "Сольтание",
+  "lat": 36.4347,
+  "lon": 48.7975
+ },
+ "Sürmene": {
+  "wikidata": "Q1011964",
+  "enwiki": "Sürmene",
+  "ruwiki": "Сюрмене",
+  "lat": 40.9128,
+  "lon": 40.1135
+ },
+ "Tabriz": {
+  "wikidata": "Q80053",
+  "enwiki": "Tabriz",
+  "ruwiki": "Тебриз",
+  "lat": 38.0739,
+  "lon": 46.2961
+ },
+ "Tarabya": {
+  "wikidata": "Q2143550",
+  "enwiki": "Tarabya",
+  "ruwiki": "Тарабья",
+  "lat": 41.1386,
+  "lon": 29.0528
+ },
+ "Tehran": {
+  "wikidata": "Q3616",
+  "enwiki": "Tehran",
+  "ruwiki": "Тегеран",
+  "lat": 35.6889,
+  "lon": 51.3897
+ },
+ "Termez": {
+  "wikidata": "Q491879",
+  "enwiki": "Termez",
+  "ruwiki": "Термез",
+  "lat": 37.2242,
+  "lon": 67.2783
+ },
+ "Tirebolu": {
+  "wikidata": "Q996077",
+  "enwiki": "Tirebolu",
+  "ruwiki": "Тиреболу",
+  "lat": 41.0069,
+  "lon": 38.8139
+ },
+ "Tortum": {
+  "wikidata": "Q1004551",
+  "enwiki": "Tortum",
+  "ruwiki": "Тортум",
+  "lat": 40.2969,
+  "lon": 41.5508
+ },
+ "Trabzon": {
+  "wikidata": "Q45301",
+  "enwiki": "Trabzon",
+  "ruwiki": "Трабзон",
+  "lat": 41.005,
+  "lon": 39.7225
+ },
+ "Tus, Iran": {
+  "wikidata": "Q681427",
+  "enwiki": "Tus, Iran",
+  "ruwiki": "Тус",
+  "lat": 36.4861,
+  "lon": 59.5176
+ },
+ "Tuzluca": {
+  "wikidata": "Q1000871",
+  "enwiki": "Tuzluca",
+  "ruwiki": "Тузлуджа",
+  "lat": 40.0402,
+  "lon": 43.6638
+ },
+ "Türkmenabat": {
+  "wikidata": "Q487684",
+  "enwiki": "Türkmenabat",
+  "ruwiki": "Туркменабад",
+  "lat": 39.1,
+  "lon": 63.5667
+ },
+ "Varamin": {
+  "wikidata": "Q518985",
+  "enwiki": "Varamin",
+  "ruwiki": "Верамин",
+  "lat": 35.3242,
+  "lon": 51.6458
+ },
+ "Yoros Castle": {
+  "wikidata": "Q1015617",
+  "enwiki": "Yoros Castle",
+  "ruwiki": "Йорос",
+  "lat": 41.1786,
+  "lon": 29.0944
+ },
+ "Zanjan, Iran": {
+  "wikidata": "Q146699",
+  "enwiki": "Zanjan, Iran",
+  "ruwiki": "Зенджан",
+  "lat": 36.6667,
+  "lon": 48.4833
+ },
+ "Zigana Pass": {
+  "wikidata": "Q4812403",
+  "enwiki": "Zigana Pass",
+  "ruwiki": "Зигана (перевал)",
+  "lat": 40.649,
+  "lon": 39.3928
+ },
+ "Çatalzeytin": {
+  "wikidata": "Q2252011",
+  "enwiki": "Çatalzeytin",
+  "ruwiki": null,
+  "lat": 41.9544,
+  "lon": 34.2128
+ },
+ "Ünye": {
+  "wikidata": "Q334985",
+  "enwiki": "Ünye",
+  "ruwiki": "Унье",
+  "lat": 41.1271,
+  "lon": 37.2882
+ },
+ "Ýolöten": {
+  "wikidata": "Q2985985",
+  "enwiki": "Ýolöten",
+  "ruwiki": "Ёлётен",
+  "lat": 37.3014,
+  "lon": 62.3586
+ },
+ "İnebolu": {
+  "wikidata": "Q282654",
+  "enwiki": "İnebolu",
+  "ruwiki": null,
+  "lat": 41.9781,
+  "lon": 33.7614
+ },
+ "İspir": {
+  "wikidata": "Q344273",
+  "enwiki": "İspir",
+  "ruwiki": "Испир",
+  "lat": 40.4831,
+  "lon": 40.9983
+ },
+ "Kerpe": null,
+ "Tasuj, East Azerbaijan": null,
+ "Bonifacio, Corse-du-Sud": {
+  "wikidata": "Q204051",
+  "enwiki": "Bonifacio, Corse-du-Sud",
+  "ruwiki": "Бонифачо",
+  "lat": 41.3881,
+  "lon": 9.1606
+ },
+ "Cádiz": {
+  "wikidata": "Q15682",
+  "enwiki": "Cádiz",
+  "ruwiki": "Кадис",
+  "lat": 36.535,
+  "lon": -6.2975
+ },
+ "El Puerto de Santa María": {
+  "wikidata": "Q203040",
+  "enwiki": "El Puerto de Santa María",
+  "ruwiki": "Эль-Пуэрто-де-Санта-Мария",
+  "lat": 36.6015,
+  "lon": -6.2381
+ },
+ "Ibiza": {
+  "wikidata": "Q52631",
+  "enwiki": "Ibiza",
+  "ruwiki": "Ивиса",
+  "lat": 38.98,
+  "lon": 1.43
+ },
+ "Kos": {
+  "wikidata": "Q187027",
+  "enwiki": "Kos",
+  "ruwiki": "Кос",
+  "lat": 36.8153,
+  "lon": 27.1103
+ },
+ "Leros": {
+  "wikidata": "Q426893",
+  "enwiki": "Leros",
+  "ruwiki": "Лерос",
+  "lat": 37.1467,
+  "lon": 26.8419
+ },
+ "Lipari": {
+  "wikidata": "Q496389",
+  "enwiki": "Lipari",
+  "ruwiki": null,
+  "lat": 38.4673,
+  "lon": 14.9554
+ },
+ "Messina": {
+  "wikidata": "Q13666",
+  "enwiki": "Messina",
+  "ruwiki": "Мессина",
+  "lat": 38.1936,
+  "lon": 15.5542
+ },
+ "Methoni, Messenia": {
+  "wikidata": "Q998805",
+  "enwiki": "Methoni, Messenia",
+  "ruwiki": "Метони (Месиния)",
+  "lat": 36.8217,
+  "lon": 21.7069
+ },
+ "Mianeh, East Azerbaijan": {
+  "wikidata": "Q720392",
+  "enwiki": "Mianeh, East Azerbaijan",
+  "ruwiki": null,
+  "lat": 37.4284,
+  "lon": 47.7058
+ },
+ "Mytilene": {
+  "wikidata": "Q189059",
+  "enwiki": "Mytilene",
+  "ruwiki": "Митилини",
+  "lat": 39.1047,
+  "lon": 26.5536
+ },
+ "Málaga": {
+  "wikidata": "Q8851",
+  "enwiki": "Málaga",
+  "ruwiki": "Малага",
+  "lat": 36.7167,
+  "lon": -4.4167
+ },
+ "Rhodes (city)": {
+  "wikidata": "Q188731",
+  "enwiki": "Rhodes (city)",
+  "ruwiki": "Родос (город)",
+  "lat": 36.4333,
+  "lon": 28.2167
+ },
+ "Tasuj": {
+  "wikidata": "Q932150",
+  "enwiki": "Tasuj",
+  "ruwiki": null,
+  "lat": 38.3169,
+  "lon": 45.3592
+ },
+ "Tenedos": {
+  "wikidata": "Q211817",
+  "enwiki": "Tenedos",
+  "ruwiki": "Бозджаада",
+  "lat": 39.8167,
+  "lon": 26.05
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "genoa",
+ "year": 1406,
+ "lead": "Одна из великих морских республик Запада, которой в эти годы правил французский наместник. Клавихо увидел город прекрасных домов, садов и башен.",
+ "ident": {
+  "text": "Генуя книги — нынешняя Генуя, имя не менялось. Сходится и подход с моря: лигурийский берег, сплошь застроенный домами с садами.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Власть",
+   "text": "С 1394 по 1409 год Генуя признавала власть французского короля. С 1401 года ею управлял маршал Бусико, поначалу к полному удовлетворению горожан; он командовал и генуэзскими галерами. Республика переживала спад после долгой войны с Венецией, окончившейся поражением, но оставалась одной из богатых морских держав.",
+   "src": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Гавань и корабли",
+   "text": "Генуя владела колониями от Корсики до Крыма, островами Лесбос и Хиос; домой посольство плыло на генуэзских карраках, пришедших из Каффы. Жила республика дальней морской торговлей и пошлинами с неё. Здесь же выросло морское страхование: первый известный полис составлен в 1343 году, первое постановление о нём — 1369-го.",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Деньги",
+   "text": "Как раз в эти годы генуэзские кредиторы государства объединились в банк Святого Георгия: он основан в 1407 году и в 1408-м получил право открыть публичный банк. Двойную бухгалтерию коммунальные казначеи применяли уже с 1340 года.",
+   "src": [
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "На шесть лиг перед городом берег покрыт красивыми домами, садами и цветниками. Сам город хорошо построен, и почти в каждом доме есть башня. Из Генуи послы съездили в Савону к папе, а 1 февраля 1406 года отплыли в Кастилию на корабле мисера Биенбосо Барберо и попали в самую свирепую бурю всего путешествия.",
+   "src": [
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Берег с садами перед городом",
+   "value": "около шести лиг",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1394–1409",
+   "text": "Генуя под властью Франции.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1401",
+   "text": "Маршал Бусико назначен правителем города.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1407",
+   "text": "Основан банк Святого Георгия.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Берег перед городом на шесть лиг застроен домами с садами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "full six leagues before coming to that city"
+  },
+  {
+   "n": 2,
+   "text_ru": "С 1394 по 1409 год Генуя была под французской властью.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Genoa",
+   "source_title": "Wikipedia: Republic of Genoa",
+   "quote": "After a brief period of French domination from 1394 to 1409"
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1401 году правителем Генуи стал маршал Бусико.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "made Governor of the town to the entire satisfaction of the Genoese"
+  },
+  {
+   "n": 4,
+   "text_ru": "После войны с Венецией (1379–1381) Генуя пошла на спад.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Genoa",
+   "source_title": "Wikipedia: Republic of Genoa",
+   "quote": "Genoa went into decline"
+  },
+  {
+   "n": 5,
+   "text_ru": "Колонии Генуи включали Корсику, южный Крым, Лесбос и Хиос.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Genoa",
+   "source_title": "Wikipedia: Republic of Genoa",
+   "quote": "including Corsica from 1347 to 1768, Monaco, Southern Crimea from 1266 to 1475, and the islands of Lesbos and Chios"
+  },
+  {
+   "n": 6,
+   "text_ru": "Хозяйство республики держалось на дальней морской торговле и пошлинах с неё.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Genoa",
+   "source_title": "Wikipedia: Republic of Genoa",
+   "quote": "rested on long-distance maritime trade and on the taxation of that trade"
+  },
+  {
+   "n": 7,
+   "text_ru": "Первый известный страховой полис составлен в Генуе в 1343 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Genoa",
+   "source_title": "Wikipedia: Republic of Genoa",
+   "quote": "The first insurance policy known to date was drawn up in Genoa by the notary Tommaso Casanova on 18 March 1343."
+  },
+  {
+   "n": 8,
+   "text_ru": "Банк Святого Георгия основан в 1407 году, в 1408-м получил право открыть публичный банк.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Genoa",
+   "source_title": "Wikipedia: Republic of Genoa",
+   "quote": "In 1408 the Casa di San Giorgio, the body of the state's creditors founded the year before, was authorised to open a public bank"
+  },
+  {
+   "n": 9,
+   "text_ru": "Книга казначеев коммуны 1340 года — старейший пример двойной записи в государственных счетах.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Genoa",
+   "source_title": "Wikipedia: Republic of Genoa",
+   "quote": "dates from 1340 and is kept in double entry"
+  },
+  {
+   "n": 10,
+   "text_ru": "Город полон великолепных дворцов, почти над каждым домом башня.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "above almoát every house of"
+  },
+  {
+   "n": 11,
+   "text_ru": "Из Генуи поехали в Савону к папе, затем отплыли в Кастилию.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "went over to Savona"
+  },
+  {
+   "n": 101,
+   "text_ru": "С XII по XV век Генуя играла ведущую роль в торговле Европы и слыла из богатейших городов.",
+   "source_url": "https://en.wikipedia.org/wiki/Genoa",
+   "source_title": "Wikipedia: Genoa",
+   "quote": "becoming one of the largest naval powers of the continent and considered among the wealthiest cities in the world"
+  },
+  {
+   "n": 102,
+   "text_ru": "Генуя XV века, по-видимому, была неспокойна.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Genoa",
+   "source_title": "Wikipedia: Republic of Genoa",
+   "quote": "Genoa in the 15th century seems to have been tumultuous"
+  },
+  {
+   "n": 103,
+   "text_ru": "Корабль из Генуи в Кастилию попал в бурю хуже всех прежних.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "beset with slorm and contrary winds"
+  },
+  {
+   "n": 104,
+   "text_ru": "Берег перед городом полон садов и домов.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "set with houses ¿landing in beautiful orchards and fine"
+  },
+  {
+   "n": 105,
+   "text_ru": "Генуя — самый загруженный порт Италии.",
+   "source_url": "https://en.wikipedia.org/wiki/Genoa",
+   "source_title": "Wikipedia: Genoa",
+   "quote": "it is the busiest port in Italy"
+  },
+  {
+   "n": 106,
+   "text_ru": "Исторический центр Генуи — один из крупнейших и плотнейших средневековых в Европе.",
+   "source_url": "https://en.wikipedia.org/wiki/Genoa",
+   "source_title": "Wikipedia: Genoa",
+   "quote": "one of the largest and most densely populated medieval centres in Europe"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BD%D1%83%D1%8F",
+ "status": "proposal",
+ "why": "Во входе даты 3 января и 1 февраля 1406; Ле Стрейндж считает дату прибытия в Сан-Лукар (1 марта) ошибочной.",
+ "famous": {
+  "text": "Генуя — одна из крупнейших морских держав Средневековья: её корабли ходили от Испании до Крыма, а среди европейских городов она слыла из самых богатых.",
+  "src": [
+   101
+  ]
+ },
+ "danger": {
+  "text": "Жил город, по-видимому, неспокойно, а на море зимой караулили бури.",
+  "src": [
+   102,
+   103
+  ]
+ },
+ "interest": {
+  "text": "Смотреть было на сады по берегу, дворцы и лес башен над крышами.",
+  "src": [
+   104
+  ]
+ },
+ "today": {
+  "text": "Генуя — столица Лигурии и самый загруженный порт Италии; старый город — один из самых больших и плотных средневековых центров Европы.",
+  "src": [
+   105,
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Генуя — конечный порт карраков, на которых послы плыли из Перы, и отсюда начался последний переход домой.",
+  "para": "§ 159.3",
+  "quote": "Город очень хорошо построен; в нем есть красивые дома, и почти в каждом доме башня."
+ },
+ "tagline": "Морская республика башен, карраков и банков под французским наместником"
+}

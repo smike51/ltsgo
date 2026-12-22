@@ -1,0 +1,166 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "tus",
+ "year": 1404,
+ "lead": "Древний город Фирдоуси в полудне пути от Мешхеда. Здесь посольство запаслось провизией и свежими лошадьми перед пустыней.",
+ "ident": {
+  "text": "Имя «Буело» на Тус не похоже. Ле Стрейндж ставит сюда Тус по расстоянию — полдня от Мешхеда по дороге на восток. Есть серьёзное возражение: Клавихо называет город самым людным после Султании, а Тус был разгромлен в 1389 году и, по мнению историков, после этого заброшен. Отождествление надо считать спорным.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Великое прошлое",
+   "text": "Тус был одним из главных городов Хорасана. Здесь родились поэт Фирдоуси и богослов аль-Газали. Монголы разорили город в 1220-х годах, потом его отстроили. В 1389 году после долгой осады его взял Миран-шах, сын Тимура, и перебил тысячи жителей.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Если это Тус, то жизнь вернулась в него заметно быстрее, чем принято думать: посол нашёл приятное, здоровое и очень населённое место. Городские власти собирали для гостей мясо и овёс. Впереди лежали пятьдесят лиг пустой земли, поэтому выехали на свежих конях уже к ночи.",
+   "src": [
+    2,
+    6,
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Пустыня впереди, по Клавихо",
+   "value": "50 лиг",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1220-е",
+   "text": "Монгольские разорения; в 1239 году город восстанавливают",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1389",
+   "text": "Миран-шах берёт и разрушает Тус",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "31 июля 1404",
+   "text": "Посольство обедает и уезжает к ночи",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Ле Стрейндж: «Буело» — это Тус.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "“  Buelo  ”  mu¿t  ¿land  for  the  city  of  Tus"
+  },
+  {
+   "n": 2,
+   "text_ru": "Город людней всех, встреченных после Султании.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "it  has  a  greater population  than  any  other  place  that  we  had  come  to since  leaving  Sultáníyah."
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1389 году Тус взят, разорён, убиты 10 000 жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/Mashhad",
+   "source_title": "Wikipedia: Mashhad",
+   "quote": "Tus was stormed after a siege of several months, sacked and left a heap of ruins; 10,000 inhabitants were massacred."
+  },
+  {
+   "n": 4,
+   "text_ru": "После монгольского разгрома Тус отстроен в 1239 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Tus,_Iran",
+   "source_title": "Wikipedia: Tus, Iran",
+   "quote": "Tus was rebuilt in 1239 under the governorship of Kuerguez."
+  },
+  {
+   "n": 5,
+   "text_ru": "Родной город Фирдоуси.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%81",
+   "source_title": "Википедия: Тус",
+   "quote": "Город известен как место рождения и смерти выдающегося персидского поэта Фирдоуси"
+  },
+  {
+   "n": 6,
+   "text_ru": "Власти собирали провизию для людей и лошадей.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the  authorities were  engaged  in  getting  together  provisions  of  food for  man  and  beaát"
+  },
+  {
+   "n": 7,
+   "text_ru": "Впереди пятьдесят лиг без жилья.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there  are neither  inhabitants  nor  habitations  for  the space  of  fifty  leagues."
+  },
+  {
+   "n": 101,
+   "text_ru": "Уроженец Туса — аль-Газали.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%81",
+   "source_title": "Википедия: Тус",
+   "quote": "один из основателей суфизма — Абу Хамид аль-Газали"
+  },
+  {
+   "n": 102,
+   "text_ru": "Мавзолей Фирдоуси 1934 года господствует над городом.",
+   "source_url": "https://en.wikipedia.org/wiki/Tus,_Iran",
+   "source_title": "Wikipedia: Tus, Iran",
+   "quote": "whose mausoleum, built in 1934 in time for the millennium of his birth, dominates the town."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%81",
+ "status": "proposal",
+ "why": "Главная трудность: людный город у Клавихо против сведений о запустении Туса после 1389 года. Возможно, «Буело» — другой населённый пункт округи; это не проверено. | Лицо места: Всё о городе годится лишь при условии, что «Буело» — это Тус.",
+ "famous": {
+  "text": "Тус знаменит прежде всего Фирдоуси, автором «Шахнаме»: здесь он родился и умер. Отсюда же родом аль-Газали.",
+  "src": [
+   5,
+   101
+  ]
+ },
+ "danger": {
+  "text": "За городом начинался долгий переход по пустой земле без жилья.",
+  "src": [
+   7
+  ]
+ },
+ "interest": {
+  "text": "Перед дорогой гостей накормили, а для пути припасли мясо и овёс.",
+  "src": [
+   6
+  ]
+ },
+ "today": {
+  "text": "Тус лежит близ Мешхеда; над ним поднимается мавзолей Фирдоуси, построенный в 1934 году.",
+  "src": [
+   102
+  ]
+ },
+ "why_here": {
+  "text": "Это место сборов перед пустыней: пообедать, взять припасы и свежих лошадей.",
+  "para": "§ 96.3",
+  "quote": "Этот город очень здоровое место и населен лучше всех, какие им попадались по дороге"
+ },
+ "tagline": "Город Фирдоуси и последняя стоянка перед пустыней"
+}

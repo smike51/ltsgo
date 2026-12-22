@@ -1,0 +1,658 @@
+{
+ "_about": "People per stop for Clavijo, set by hand and applied by tools/enrich_stops.py: \"surface\" stands word for word in the chapter passage_seq. The key without a number takes the first visit.",
+ "ruy-clavijo": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Рюи Гонзалеса",
+    "stop": "puerto"
+   },
+   {
+    "passage_seq": 67,
+    "surface": "Рюи",
+    "stop": "erzincan"
+   },
+   {
+    "passage_seq": 67,
+    "surface": "Рюи Гонзалес",
+    "stop": "erzincan"
+   },
+   {
+    "passage_seq": 90,
+    "surface": "Рюи Гонзалес",
+    "stop": "firuzkuh"
+   },
+   {
+    "passage_seq": 110,
+    "surface": "посланники",
+    "stop": "dilkusha"
+   },
+   {
+    "passage_seq": 118,
+    "surface": "Гонзалесом",
+    "stop": "kanigil"
+   },
+   {
+    "passage_seq": 148,
+    "surface": "посланники",
+    "stop": "tabriz"
+   },
+   {
+    "passage_seq": 159,
+    "surface": "посланники",
+    "stop": "alcala"
+   }
+  ]
+ },
+ "alfonso-paez": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Альфонса",
+    "stop": "puerto"
+   },
+   {
+    "passage_seq": 90,
+    "surface": "Магистр",
+    "stop": "firuzkuh"
+   },
+   {
+    "passage_seq": 104,
+    "surface": "Альфонса",
+    "stop": "irongates"
+   },
+   {
+    "passage_seq": 110,
+    "surface": "магистр",
+    "stop": "dilkusha"
+   }
+  ]
+ },
+ "gomez-de-salazar": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Гомеса",
+    "stop": "puerto"
+   },
+   {
+    "passage_seq": 90,
+    "surface": "Гомес",
+    "stop": "firuzkuh"
+   },
+   {
+    "passage_seq": 93,
+    "surface": "Гомес",
+    "stop": "nishapur"
+   },
+   {
+    "passage_seq": 95,
+    "surface": "Гомес",
+    "stop": "nishapur"
+   }
+  ]
+ },
+ "hajji-muhammad": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "посланникам",
+    "stop": "puerto"
+   },
+   {
+    "passage_seq": 52,
+    "surface": "Тамурбека",
+    "stop": "finogia"
+   },
+   {
+    "passage_seq": 54,
+    "surface": "посол",
+    "stop": "pera"
+   },
+   {
+    "passage_seq": 110,
+    "surface": "по Кастильски",
+    "stop": "dilkusha"
+   }
+  ]
+ },
+ "enrique-iii": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Кастилии",
+    "stop": "puerto"
+   },
+   {
+    "passage_seq": 159,
+    "surface": "Кастильскому",
+    "stop": "alcala"
+   }
+  ]
+ },
+ "ladislaus-naples": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 9,
+    "surface": "Лансалого",
+    "stop": "gaeta"
+   }
+  ]
+ },
+ "benedict-xiii": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 159,
+    "surface": "папа",
+    "stop": "savona"
+   }
+  ]
+ },
+ "naillac": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 17,
+    "surface": "великий магистр",
+    "stop": "rhodes"
+   }
+  ]
+ },
+ "boucicaut": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 17,
+    "surface": "Бучикате",
+    "stop": "rhodes"
+   },
+   {
+    "passage_seq": 26,
+    "surface": "Бучикате",
+    "stop": "mytilene"
+   },
+   {
+    "passage_seq": 40,
+    "surface": "Бучикате",
+    "stop": "pera"
+   }
+  ]
+ },
+ "francesco-gattilusio": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 25,
+    "surface": "Хуан",
+    "stop": "mytilene"
+   }
+  ]
+ },
+ "john-vii": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 26,
+    "surface": "молодой император",
+    "stop": "mytilene"
+   },
+   {
+    "passage_seq": 45,
+    "surface": "император",
+    "stop": "constantinople"
+   }
+  ]
+ },
+ "manuel-ii": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 32,
+    "surface": "император",
+    "stop": "constantinople"
+   }
+  ]
+ },
+ "hilario-doria": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 33,
+    "surface": "Иларио",
+    "stop": "constantinople"
+   }
+  ]
+ },
+ "isfendiyar": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 57,
+    "surface": "Еспандиару",
+    "stop": "ginolu"
+   },
+   {
+    "passage_seq": 58,
+    "surface": "Еспандиару",
+    "stop": "sinop"
+   }
+  ]
+ },
+ "suleyman-celebi": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 59,
+    "surface": "Челеби",
+    "stop": "samsun"
+   },
+   {
+    "passage_seq": 30,
+    "surface": "Агалали",
+    "stop": "gallipoli"
+   }
+  ]
+ },
+ "manuel-iii-trebizond": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 60,
+    "surface": "Германоли",
+    "stop": "trebizond"
+   }
+  ]
+ },
+ "alexios-iv-trebizond": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 60,
+    "surface": "Келекс",
+    "stop": "trebizond"
+   }
+  ]
+ },
+ "leo-kabazites": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 64,
+    "surface": "Кабасика",
+    "stop": "zigana"
+   }
+  ]
+ },
+ "mutahharten": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 66,
+    "surface": "Заратан",
+    "stop": "erzincan"
+   },
+   {
+    "passage_seq": 67,
+    "surface": "Питалибет",
+    "stop": "erzincan"
+   }
+  ]
+ },
+ "bayezid": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 70,
+    "surface": "Турок",
+    "stop": "erzincan"
+   },
+   {
+    "passage_seq": 58,
+    "surface": "Балзет",
+    "stop": "sinop"
+   }
+  ]
+ },
+ "nur-ad-din-maku": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 78,
+    "surface": "Норадину",
+    "stop": "maku"
+   }
+  ]
+ },
+ "egypt-envoy": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 80,
+    "surface": "посланники",
+    "stop": "khoy"
+   },
+   {
+    "passage_seq": 97,
+    "surface": "Вавилонского",
+    "stop": "mashhad"
+   },
+   {
+    "passage_seq": 110,
+    "surface": "султана",
+    "stop": "dilkusha"
+   }
+  ]
+ },
+ "ahmad-jalayir": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 79,
+    "surface": "Амад",
+    "stop": "khoy"
+   },
+   {
+    "passage_seq": 82,
+    "surface": "Вайс",
+    "stop": "tabriz"
+   }
+  ]
+ },
+ "miran-shah": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 85,
+    "surface": "Миаша",
+    "stop": "soltaniyeh"
+   },
+   {
+    "passage_seq": 86,
+    "surface": "Миаша",
+    "stop": "soltaniyeh"
+   }
+  ]
+ },
+ "sulayman-mirza": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 89,
+    "surface": "Мирасса",
+    "stop": "lar"
+   }
+  ]
+ },
+ "timur": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 77,
+    "surface": "Тамурбек",
+    "stop": "bayazit"
+   },
+   {
+    "passage_seq": 106,
+    "surface": "Тамурбека",
+    "stop": "kesh"
+   },
+   {
+    "passage_seq": 110,
+    "surface": "Тамурбека",
+    "stop": "dilkusha"
+   },
+   {
+    "passage_seq": 118,
+    "surface": "царь",
+    "stop": "kanigil"
+   },
+   {
+    "passage_seq": 127,
+    "surface": "царь",
+    "stop": "samarkand"
+   }
+  ]
+ },
+ "jahan-shah": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 106,
+    "surface": "Япса",
+    "stop": "kesh"
+   },
+   {
+    "passage_seq": 139,
+    "surface": "Джанса",
+    "stop": "samarkand"
+   },
+   {
+    "passage_seq": 146,
+    "surface": "Джанса",
+    "stop": "karabakh"
+   }
+  ]
+ },
+ "khanzada": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 118,
+    "surface": "Хансада",
+    "stop": "kanigil"
+   }
+  ]
+ },
+ "khalil-sultan": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 118,
+    "surface": "Караль",
+    "stop": "kanigil"
+   },
+   {
+    "passage_seq": 147,
+    "surface": "Кариль",
+    "stop": "samarkand"
+   }
+  ]
+ },
+ "saray-mulk": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 122,
+    "surface": "Каньо",
+    "stop": "kanigil"
+   },
+   {
+    "passage_seq": 106,
+    "surface": "Каньо",
+    "stop": "kesh"
+   }
+  ]
+ },
+ "tuman-aga": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 122,
+    "surface": "Кинчикано",
+    "stop": "kanigil"
+   }
+  ]
+ },
+ "pir-muhammad": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 120,
+    "surface": "Пир",
+    "stop": "kanigil"
+   },
+   {
+    "passage_seq": 130,
+    "surface": "Пир",
+    "stop": "samarkand"
+   }
+  ]
+ },
+ "muhammad-sultan": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 127,
+    "surface": "Махомада",
+    "stop": "samarkand"
+   }
+  ]
+ },
+ "shah-malik": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 110,
+    "surface": "Шамелак",
+    "stop": "dilkusha"
+   },
+   {
+    "passage_seq": 127,
+    "surface": "Шамелак",
+    "stop": "samarkand"
+   }
+  ]
+ },
+ "shah-rukh": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 96,
+    "surface": "Шахарок",
+    "stop": "mashhad"
+   },
+   {
+    "passage_seq": 147,
+    "surface": "Харок",
+    "stop": "karabakh"
+   }
+  ]
+ },
+ "tokhtamysh": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 81,
+    "surface": "Корамишь",
+    "stop": "tabriz"
+   },
+   {
+    "passage_seq": 138,
+    "surface": "Тотамиша",
+    "stop": "samarkand"
+   }
+  ]
+ },
+ "edigu": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 138,
+    "surface": "Едигуй",
+    "stop": "samarkand"
+   }
+  ]
+ },
+ "yongle": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 110,
+    "surface": "Чуйсхан",
+    "stop": "dilkusha"
+   },
+   {
+    "passage_seq": 134,
+    "surface": "Катайский",
+    "stop": "samarkand"
+   }
+  ]
+ },
+ "omar-mirza": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 78,
+    "surface": "Омар",
+    "stop": "maku"
+   },
+   {
+    "passage_seq": 145,
+    "surface": "Омара",
+    "stop": "karabakh"
+   },
+   {
+    "passage_seq": 151,
+    "surface": "Омар",
+    "stop": "tabriz"
+   },
+   {
+    "passage_seq": 148,
+    "surface": "Омар",
+    "stop": "tabriz"
+   }
+  ]
+ },
+ "abu-bakr-mirza": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 86,
+    "surface": "Абоакер",
+    "stop": "soltaniyeh"
+   },
+   {
+    "passage_seq": 147,
+    "surface": "Абобакером",
+    "stop": "karabakh"
+   }
+  ]
+ },
+ "george-vii": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 76,
+    "surface": "Сорсом",
+    "stop": "surmari"
+   },
+   {
+    "passage_seq": 149,
+    "surface": "Гаргании",
+    "stop": "tabriz"
+   }
+  ]
+ },
+ "qara-osman": {
+  "why": "По книге: названное место в главе.",
+  "add": [
+   {
+    "passage_seq": 153,
+    "surface": "Караотоман",
+    "stop": "khoy"
+   },
+   {
+    "passage_seq": 154,
+    "surface": "Караотоман",
+    "stop": "alashkert"
+   }
+  ]
+ }
+}

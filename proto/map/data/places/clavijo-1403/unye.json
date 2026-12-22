@@ -1,0 +1,188 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "unye",
+ "year": 1404,
+ "lead": "Маленький греческий город под скалой, где море само приносило железо: кузницы стояли прямо у гавани. Сюда посольство зашло, спасаясь от противного ветра.",
+ "ident": {
+  "text": "«Хинио» — древняя Ойноя, турецкое Унье. Имя и место на пути между Самсуном и Гиресуном сходятся.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город и замок",
+   "text": "Над гаванью на скале лежал маленький город, населённый греками. Повыше, на соседней горе, стоял замок, где, по рассказам, жило около трёхсот турок. Ещё в 1290-х крепость здесь строил трапезундский император, а в середине XIV века край захватили турки.",
+   "src": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Железный песок",
+   "text": "У берега дымили кузницы. Море выбрасывало мелкий чёрный песок, его собирали и делали из него железо — редкий промысел, который Клавихо заметил и записал.",
+   "src": [
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Кто хозяин",
+   "text": "Книга называет господином греческого вельможу Меласено, платившего дань Тимуру. Это перекликается с известными Мелиссинами из Ойнеи. Английская Википедия считает, что их власть около 1403 года пала под ударом отряда Тимура, но посольство в апреле 1404 года ещё называет Меласено хозяином. Та же статья об Унье относит город в эти годы к туркменскому эмирату Хаджиэмироглу.",
+   "src": [
+    7,
+    8,
+    9
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1290-е",
+   "text": "Построена крепость.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1347–1348",
+   "text": "Турки берут Ойнайон.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Имя менялось так: греческая Ойноя, Ойнайон, Унье.",
+   "source_url": "https://en.wikipedia.org/wiki/%C3%9Cnye",
+   "source_title": "Wikipedia: Ünye",
+   "quote": "evolved from the Greek Oinoe through Oinaion, Unieh"
+  },
+  {
+   "n": 2,
+   "text_ru": "Замок на холме недавно построен, и при нём живёт около трёхсот турок.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "colony  of"
+  },
+  {
+   "n": 3,
+   "text_ru": "Крепость Унье построил в 1290-х годах трапезундский император Иоанн II.",
+   "source_url": "https://en.wikipedia.org/wiki/%C3%9Cnye",
+   "source_title": "Wikipedia: Ünye",
+   "quote": "During the 1290s, the Ünye fortress was built by the Trebizond emperor Ioanni"
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1347–1348 годах, в пору смуты, турки захватили Ойнайон.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Wikipedia: Empire of Trebizond",
+   "quote": "The Turks took advantage of the weakness of the empire, conquering Oinaion"
+  },
+  {
+   "n": 5,
+   "text_ru": "У самого берега стояли кузницы.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "were  smithies"
+  },
+  {
+   "n": 6,
+   "text_ru": "Море выбрасывало мелкий чёрный песок, из него выбирали крупицы и делали железные бруски.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "fine  black  sand"
+  },
+  {
+   "n": 7,
+   "text_ru": "Город и замок принадлежали греческому вельможе Меласено, платившему дань Тимуру.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "goes  by  the  name  of  Melaseno"
+  },
+  {
+   "n": 8,
+   "text_ru": "По одной версии, часть войска Тимура около 1403 года разорила этот край и тем разрушила власть Мелиссина в Ойнее.",
+   "source_url": "https://en.wikipedia.org/wiki/Manuel_III_of_Trebizond",
+   "source_title": "Wikipedia: Manuel III of Trebizond",
+   "quote": "the rule of Melissenos at Oinaion was destroyed"
+  },
+  {
+   "n": 9,
+   "text_ru": "С 1346 по 1461 год город входил в эмират Хаджиэмироглу.",
+   "source_url": "https://en.wikipedia.org/wiki/%C3%9Cnye",
+   "source_title": "Wikipedia: Ünye",
+   "quote": "Emirate of Hacıemiroğlu between 1297-1302 and 1346–1461."
+  },
+  {
+   "n": 101,
+   "text_ru": "Крепость Унье построил в 1290-х годах трапезундский император Иоанн II.",
+   "source_url": "https://en.wikipedia.org/wiki/%C3%9Cnye",
+   "source_title": "Wikipedia: Ünye",
+   "quote": "During the 1290s, the Ünye fortress was built by the Trebizond emperor Ioanni"
+  },
+  {
+   "n": 102,
+   "text_ru": "Море выбрасывало мелкий чёрный песок, из него выбирали крупицы и делали железные бруски.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "fine  black  sand"
+  },
+  {
+   "n": 103,
+   "text_ru": "У самого берега стояли кузницы.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "were  smithies"
+  },
+  {
+   "n": 104,
+   "text_ru": "Сегодня это небольшой город на берегу бухты в иле Орду.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BD%D1%8C%D0%B5",
+   "source_title": "Википедия: Унье",
+   "quote": "маленький город в иле Орду Турции, расположенный на берегу естественной бухты"
+  },
+  {
+   "n": 105,
+   "text_ru": "В начале XX века жители занимались в основном фундуком.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BD%D1%8C%D0%B5",
+   "source_title": "Википедия: Унье",
+   "quote": "выращиванием и торговлей фундука"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/%C3%9Cnye",
+ "status": "proposal",
+ "why": "Власть Мелиссина в 1404 году и эмират Хаджиэмироглу источники датируют по-разному; противоречие не разрешено. | Лицо места: Об опасностях книга здесь не говорит.",
+ "famous": {
+  "text": "Город был известен крепостью, а путешественники запомнили кузницы, работавшие на морском песке.",
+  "src": [
+   101,
+   102,
+   103
+  ]
+ },
+ "interest": {
+  "text": "Посмотреть было на что: как из выброшенного морем чёрного песка получают железные бруски.",
+  "src": [
+   102
+  ]
+ },
+ "today": {
+  "text": "Унье — город на берегу естественной бухты; в начале XX века он кормился фундуком.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Галиот зашёл сюда 7 апреля около полудня из-за противного ветра и ушёл на следующий день.",
+  "para": "§ 59.1",
+  "quote": "в этом месте море выбрасывало мелкий черный песок, его собирали и делали из него железо"
+ },
+ "tagline": "Кузницы у моря и железо из чёрного песка"
+}

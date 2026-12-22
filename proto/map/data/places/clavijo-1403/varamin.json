@@ -1,0 +1,286 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "varamin",
+ "year": 1405,
+ "lead": "Большой город в земле Рея, наполовину опустевший: без стен, со свежими по тем временам мечетью и башней-гробницей монгольской эпохи. Здесь послы нашли своих больных, оставленных на пути в Самарканд.",
+ "ident": {
+  "text": "«Ватами» книги — Верамин: Ле Стрейндж читает это имя так и в переводе пишет Veramin. Клавихо сам помещает город в землю Рей; большой почти пустой город к югу от Тегерана подходит, а английская Википедия прямо относит рассказ Клавихо о запустении к Верамину.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Возвышение и упадок",
+   "text": "До 1220-х годов Верамин был земледельческой округой Рея. Монголы разорили Рей, люди оттуда переселялись, и при ильханах Верамин вырос в настоящий город. На рубеже XIV–XV веков пришёл упадок, который связывают с нашествиями войск Тимура. В 1405 году Клавихо увидел город большой, но по большей части пустой.",
+   "src": [
+    4,
+    5,
+    6,
+    3
+   ]
+  },
+  {
+   "title": "Мечеть и башня",
+   "text": "Послы въезжали в город, где стояли постройки, которым было меньше ста пятидесяти лет. Соборную мечеть закончили в 1322 году при ильхане Абу Саиде: двор с четырьмя айванами, кирпич, а на входе — синяя и голубая глазурь. Круглая башня-гробница Ала ад-Дина с коническим куполом построена в 1289 году, гробница имамзаде Яхьи, известная изразцами, — в 1307-м. При первых Тимуридах мечеть немного подновили, а крупный ремонт при Шахрухе случился уже после проезда послов.",
+   "src": [
+    7,
+    8,
+    15,
+    9,
+    10,
+    11,
+    3
+   ]
+  },
+  {
+   "title": "Власть",
+   "text": "Городом и округой распоряжались люди из дома Тимура. Клавихо называет двоих: зятя государя «Кумалешу мирзу» и знатного рыцаря «Башамбека»; Ле Стрейндж читает эти имена как Сулейман-мирза и Баба-шейх. Оба приняли под опеку заболевших спутников посольства и на обратном пути угощали послов обедами.",
+   "src": [
+    12,
+    13
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Из пяти дней здесь он запомнил прежде всего людей. Оставленные больные выжили, кроме двоих, и ни в чём не нуждались. В воскресенье обедали у зятя царя, в понедельник у Баба-шейха; им дали лошадей, и во вторник посольство уехало.",
+   "src": [
+    13,
+    14
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Мечеть закончена",
+   "value": "1322",
+   "src": [
+    7
+   ]
+  },
+  {
+   "label": "Стоянка посольства",
+   "value": "23–27 января 1405",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1289",
+   "text": "Башня-гробница Ала ад-Дина.",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1307",
+   "text": "Гробница имамзаде Яхьи.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1322",
+   "text": "Закончена соборная мечеть.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1405, 23 января",
+   "text": "Послы приходят в полупустой город.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Ле Стрейндж называет город Верамином и помещает его в округ Рей.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we reached the city which is called Veramin,"
+  },
+  {
+   "n": 2,
+   "text_ru": "Город очень обширен, но большинство домов нежилые, стены нет.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "very considerable extent but mod of its houses are no longer inhabited. There was no wall surrounding it"
+  },
+  {
+   "n": 3,
+   "text_ru": "Клавихо в 1405 году описал город как по большей части заброшенный; при ранних Тимуридах мечеть немного восстановили.",
+   "source_url": "https://en.wikipedia.org/wiki/Varamin",
+   "source_title": "Wikipedia: Varamin",
+   "quote": "In 1405, Ruy González de Clavijo described the city as mostly deserted, although during early Timurid rule, a minor restoration was applied to the Jameh mosque"
+  },
+  {
+   "n": 4,
+   "text_ru": "До 1220-х Верамин был сельским центром Рея.",
+   "source_url": "https://en.wikipedia.org/wiki/Varamin",
+   "source_title": "Wikipedia: Varamin",
+   "quote": "Until 1220s, Varamin was an agricultural center of Ray."
+  },
+  {
+   "n": 5,
+   "text_ru": "После разорения Рея монголами Верамин при ильханах стал городом.",
+   "source_url": "https://en.wikipedia.org/wiki/Varamin",
+   "source_title": "Wikipedia: Varamin",
+   "quote": "The raiding of Ray by the invading Mongols caused a flux of migration and economical growth during Mongol Ilkhanid rule."
+  },
+  {
+   "n": 6,
+   "text_ru": "Упадок начался из-за нашествий войск Тимура.",
+   "source_url": "https://en.wikipedia.org/wiki/Varamin",
+   "source_title": "Wikipedia: Varamin",
+   "quote": "Varamin started to decline due to Timurid Empire armies' invasions."
+  },
+  {
+   "n": 7,
+   "text_ru": "Мечеть построена в 1322 году по приказу Абу Саида.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%8F%D1%82%D0%BD%D0%B8%D1%87%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%B2_%D0%92%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%D0%BD%D0%B5",
+   "source_title": "Википедия: Пятничная мечеть в Верамине",
+   "quote": "Мечеть построена в 1322 году по приказу Абу-Саида Бахадур-хана"
+  },
+  {
+   "n": 8,
+   "text_ru": "Двор с четырьмя айванами и богатые орнаменты.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%8F%D1%82%D0%BD%D0%B8%D1%87%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%B2_%D0%92%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%D0%BD%D0%B5",
+   "source_title": "Википедия: Пятничная мечеть в Верамине",
+   "quote": "объединяет двор с четырьмя айванами, богатые орнаменты"
+  },
+  {
+   "n": 9,
+   "text_ru": "Башня Ала ад-Дина построена в 1289 году как гробница местного правителя.",
+   "source_url": "https://en.wikipedia.org/wiki/Varamin",
+   "source_title": "Wikipedia: Varamin",
+   "quote": "A cylindrical tomb with a conic dome was built in 1289 over a local ruler's grave."
+  },
+  {
+   "n": 10,
+   "text_ru": "Гробница имамзаде Яхьи построена в 1307 году и славится изразцами.",
+   "source_url": "https://en.wikipedia.org/wiki/Varamin",
+   "source_title": "Wikipedia: Varamin",
+   "quote": "The tomb of a descendant of Muhammad in the city, famed for its tile-works. The tomb was constructed in 1307."
+  },
+  {
+   "n": 11,
+   "text_ru": "Мечеть обновили в 1436 году при Шахрухе.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%D0%BD",
+   "source_title": "Википедия: Верамин",
+   "quote": "обновлению она была подвергнута в 1436 г., при правлении Мирзы-Шахруха"
+  },
+  {
+   "n": 12,
+   "text_ru": "Зять Тимура Сулейман-мирза и вельможа Баба-шейх приняли больных посольства.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "His name was Bábá Sheykh and Timur’s son-in-law was called Sulaymán Mirza."
+  },
+  {
+   "n": 13,
+   "text_ru": "Больные нашлись здоровыми, кроме двоих умерших.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we found our people safe and now sound in health, except only for two of their number who had died of the sickness."
+  },
+  {
+   "n": 14,
+   "text_ru": "В воскресенье обедали у зятя царя, в понедельник у Баба-шейха, во вторник уехали.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "On Sunday the following day we took dinner with Timur’s son-in-law, while on Monday we had the like entertainment from Bábá Sheykh."
+  },
+  {
+   "n": 15,
+   "text_ru": "Входной айван мечети украшен глазурованной терракотой тёмно-синего и голубого цветов; в убранстве есть гипс.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%8F%D1%82%D0%BD%D0%B8%D1%87%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%B2_%D0%92%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%D0%BD%D0%B5",
+   "source_title": "Википедия: Пятничная мечеть в Верамине",
+   "quote": "Входной айван украшен глазурованною терракотой тёмно-синего и голубого цветов"
+  },
+  {
+   "n": 101,
+   "text_ru": "Большинство значительных памятников города — времени ильханов.",
+   "source_url": "https://en.wikipedia.org/wiki/Varamin",
+   "source_title": "Wikipedia: Varamin",
+   "quote": "Varamin became an urban center and most of the significant historical monuments of this city belong to this period."
+  },
+  {
+   "n": 102,
+   "text_ru": "Упадок связывают с войсками Тимура.",
+   "source_url": "https://en.wikipedia.org/wiki/Varamin",
+   "source_title": "Wikipedia: Varamin",
+   "quote": "Varamin started to decline due to Timurid Empire armies' invasions."
+  },
+  {
+   "n": 103,
+   "text_ru": "Двое из оставленных больных умерли.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "two of their number who had died of the sickness."
+  },
+  {
+   "n": 104,
+   "text_ru": "Вельможи угощали послов.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we took dinner with Timur’s son-in-law"
+  },
+  {
+   "n": 105,
+   "text_ru": "Верамин — город в провинции Тегеран.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%D0%BD",
+   "source_title": "Википедия: Верамин",
+   "quote": "Верамин — город на севере Ирана в провинции Тегеран"
+  },
+  {
+   "n": 106,
+   "text_ru": "Мечеть восстановили в наши дни.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%8F%D1%82%D0%BD%D0%B8%D1%87%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%B2_%D0%92%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%D0%BD%D0%B5",
+   "source_title": "Википедия: Пятничная мечеть в Верамине",
+   "quote": "реставрирована в 2000-х годах"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Varamin",
+ "status": "proposal",
+ "why": "Зелёно-голубые изразцы и резной гипс — по русской статье о мечети; в тексте названы кирпич, гипс и голубые изразцы, отдельного факта на материалы нет. Имя «Баба-шейх» в русском переводе — «Башамбек». Связь упадка с Тимуром — утверждение статьи без подробностей. | Лицо места: Русская статья помещает Верамин юго-западнее Тегерана; по карте он юго-восточнее — стоит проверить.",
+ "famous": {
+  "text": "Верамин поднялся при монгольских ильханах: соборная мечеть, башня-гробница и изразцовая гробница имамзаде Яхьи — всё оттуда. К приезду послов расцвет уже кончился.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Болезнь: по пути в Самарканд посольство оставило здесь захворавших людей, и двое из них умерли.",
+  "src": [
+   103
+  ]
+ },
+ "interest": {
+  "text": "Обеды у двух вельмож — вот что досталось послам в Верамине. О местных товарах книга молчит.",
+  "src": [
+   104
+  ]
+ },
+ "today": {
+  "text": "Верамин — город в провинции Тегеран, юго-восточнее столицы; его соборная мечеть отреставрирована.",
+  "src": [
+   105,
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Нужно было забрать оставленных спутников и получить свежих лошадей. С 23 по 27 января послы были гостями местных правителей.",
+  "para": "§ 143.1",
+  "quote": "город был очень велик, но не окружен стеной и большая часть его была пуста."
+ },
+ "tagline": "Город мечети и изразцов, опустевший при Тимуридах"
+}

@@ -1,0 +1,190 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "fatsa",
+ "year": 1404,
+ "lead": "Гавань с пустым замком на скале. Посольство укрылось здесь от ветра и услышало, что несколько лет назад замок разграбили генуэзцы.",
+ "ident": {
+  "text": "Это предположение. Ле Стрейндж считает «Леону» опиской вместо Пулиман, турецкого имени древнего Полемония, а Полемоний лежал у нынешней Фатсы. Само слово «Леона» с Фатсой не связано.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Замок на скале",
+   "text": "У гавани на скале над самым морем стоял замок, и в нём никого не было. Послам объяснили, что года четыре назад его разграбили генуэзцы. Это удивляет меньше, чем кажется: итальянцы торговали на этом берегу давно, и Фатса числилась у них среди важных портов.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Чей берег",
+   "text": "Округой владел турецкий господин Арзамир: по слухам, десять тысяч конников и дань Тимуру. Ещё в XIII веке Фатса была трапезундской, а с середины XIV века здесь селились мусульмане.",
+   "src": [
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Примечание Ле Стрейнджа: «Леона», по-видимому, описка вместо Пулиман — турецкого имени деревни на месте древнего Полемония.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "appears  to  be  a  clerical  error  for"
+  },
+  {
+   "n": 2,
+   "text_ru": "Древнейшее известное имя города — Полемонион, по царю Полемону I Понтийскому.",
+   "source_url": "https://en.wikipedia.org/wiki/Fatsa",
+   "source_title": "Wikipedia: Fatsa",
+   "quote": "The oldest recorded name of the town is Polemonion"
+  },
+  {
+   "n": 3,
+   "text_ru": "Замок на скалистом мысу стоял пустой.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "crowning  a  rocky  promontory,  but  now  abandoned"
+  },
+  {
+   "n": 4,
+   "text_ru": "Года четыре назад, как рассказали, генуэзцы разграбили это место.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the  Genoese  had  come  and  raided  this  place"
+  },
+  {
+   "n": 5,
+   "text_ru": "В XIII–XIV веках генуэзцы держали на этом берегу фактории, и Фатса стала одной из важнейших.",
+   "source_url": "https://en.wikipedia.org/wiki/Fatsa",
+   "source_title": "Wikipedia: Fatsa",
+   "quote": "Fatsa became one of the most important of these ports."
+  },
+  {
+   "n": 6,
+   "text_ru": "Вся округа принадлежала турецкому владетелю Арзамиру.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Turkish  lord  whose  name  is  Arzamir"
+  },
+  {
+   "n": 7,
+   "text_ru": "Говорили, что у Арзамира десять тысяч всадников или больше и что он платит дань Тимуру.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "10,000  or  more"
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1204 году Фатса вошла в Трапезундскую империю.",
+   "source_url": "https://en.wikipedia.org/wiki/Fatsa",
+   "source_title": "Wikipedia: Fatsa",
+   "quote": "Fatsa became a part of the Empire of Trebizond in 1204."
+  },
+  {
+   "n": 9,
+   "text_ru": "Мусульманские переселенцы пришли сюда в середине XIV века.",
+   "source_url": "https://en.wikipedia.org/wiki/Fatsa",
+   "source_title": "Wikipedia: Fatsa",
+   "quote": "Muslim settlers arrived at Fatsa in the middle of the 14th Century"
+  },
+  {
+   "n": 101,
+   "text_ru": "Древнейшее известное имя города — Полемонион, по царю Полемону I Понтийскому.",
+   "source_url": "https://en.wikipedia.org/wiki/Fatsa",
+   "source_title": "Wikipedia: Fatsa",
+   "quote": "The oldest recorded name of the town is Polemonion"
+  },
+  {
+   "n": 102,
+   "text_ru": "В XIII–XIV веках генуэзцы держали на этом берегу фактории, и Фатса стала одной из важнейших.",
+   "source_url": "https://en.wikipedia.org/wiki/Fatsa",
+   "source_title": "Wikipedia: Fatsa",
+   "quote": "Fatsa became one of the most important of these ports."
+  },
+  {
+   "n": 103,
+   "text_ru": "С того времени на берегу стоит каменный склад.",
+   "source_url": "https://en.wikipedia.org/wiki/Fatsa",
+   "source_title": "Wikipedia: Fatsa",
+   "quote": "There is a stone warehouse on the shore built in this period."
+  },
+  {
+   "n": 104,
+   "text_ru": "Года четыре назад, как рассказали, генуэзцы разграбили это место.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the  Genoese  had  come  and  raided  this  place"
+  },
+  {
+   "n": 105,
+   "text_ru": "Вся округа принадлежала турецкому владетелю Арзамиру.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Turkish  lord  whose  name  is  Arzamir"
+  },
+  {
+   "n": 106,
+   "text_ru": "Говорили, что у Арзамира десять тысяч всадников или больше и что он платит дань Тимуру.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "10,000  or  more"
+  },
+  {
+   "n": 107,
+   "text_ru": "В гавани Фатсы и в соседнем Боламане стоят рыбачьи флотилии.",
+   "source_url": "https://en.wikipedia.org/wiki/Fatsa",
+   "source_title": "Wikipedia: Fatsa",
+   "quote": "There are fishing fleets harboured at the port in Fatsa"
+  },
+  {
+   "n": 108,
+   "text_ru": "В 4 км от города, в Боламане, стоит замок.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D1%82%D1%81%D0%B0",
+   "source_title": "Википедия: Фатса",
+   "quote": "Боламанский замок — сооружение на территории поселения Боламан в 4 км от города Фатса."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Fatsa",
+ "status": "proposal",
+ "why": "Отождествление «Леоны» предположительное. Кто такой Арзамир, по нашим источникам не установлено; год генуэзского набега известен только со слов. | Лицо места: Что здесь можно было купить, источники не говорят.",
+ "famous": {
+  "text": "Город вырос из древнего Полемония, названного по понтийскому царю. Генуэзцы держали здесь торговое место и каменный склад.",
+  "src": [
+   101,
+   102,
+   103
+  ]
+ },
+ "danger": {
+  "text": "Берег был неспокоен: замок у гавани пустовал после генуэзского набега, а округой владел эмир с большой конницей.",
+  "src": [
+   104,
+   105,
+   106
+  ]
+ },
+ "today": {
+  "text": "В Фатсе и соседнем Боламане стоят рыбачьи суда, а в Боламане есть замок.",
+  "src": [
+   107,
+   108
+  ]
+ },
+ "why_here": {
+  "text": "Противный ветер загнал галиот сюда 8 апреля; в тот же день посольство отплыло дальше.",
+  "para": "§ 59.1",
+  "quote": "он был необитаем; говорят, тому назад года четыре, Генуэзцы ограбили его"
+ },
+ "tagline": "Разграбленный замок над гаванью древнего Полемония"
+}

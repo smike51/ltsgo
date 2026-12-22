@@ -1,0 +1,271 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "ani",
+ "year": 1405,
+ "lead": "Бывшая столица армянских царей, давно пережившая расцвет: послы вышли к ней после четырёх дней пустыни и увидели неприступный замок с чагатайским наместником.",
+ "ident": {
+  "text": "«Аумиан» книги Ле Стрейндж читает как Ани: греки звали этот город Анион. Указатель русского издания 1881 года предлагал Карс, но со знаком вопроса. В пользу Ани говорят рассказ о трёх столицах Армении и путь на север от Алашкерта; замок на скале тоже похож на городище над ущельем.",
+  "src": [
+   1,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Ани стоит на треугольном мысу: с востока его защищает ущелье Ахуряна, с запада — долина Цахкоцадзор. Замок, в который поднялись послы, стоял на высоте, в три кольца крепких стен, с обильным источником внутри. Припасов и средств обороны там хватало.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Что осталось от столицы",
+   "text": "В 1236 году монголы взяли Ани и перебили множество жителей. Землетрясение 1319 года обрушило купол собора, а торговые пути уходили в стороны; от этих ударов город не оправился. И всё же жизнь не прекратилась: после ильханов здесь чеканили монету сменявшие друг друга монгольские династии.",
+   "src": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Новые хозяева",
+   "text": "В 1380-х годах Ани взял Тимур. К 1405 году, по словам Клавихо, город держал чагатаец: землю Тимур пожаловал некоему Дулади-беку, а послов принимал его сын, оставленный наместником. После смерти Тимура Ани досталось туркменам Кара-Коюнлу.",
+   "src": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Послы пришли в субботу 5 сентября и в понедельник поднялись в замок. Наместнику поднесли платье из золотой парчи и объяснили, что попали в трудное положение. Тот подтвердил: прямую дорогу держит Кара-Юсуф. Ради кастильского короля и памяти Тимура он дал проводника, а турецких послов отправил другим путём.",
+   "src": [
+    13,
+    14,
+    15
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Высота городища",
+   "value": "около 1340 м",
+   "src": [
+    16
+   ]
+  },
+  {
+   "label": "Стен вокруг замка",
+   "value": "три",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1236",
+   "text": "Монголы берут и разоряют Ани.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1319",
+   "text": "Землетрясение, рухнул купол собора.",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "date": "1380-е",
+   "text": "Город берёт Тимур.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1405, 5–8 сентября",
+   "text": "Посольство в Ани.",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Греки называли город Анион, Клавихо пишет «Аумиан»; это древняя столица Армении.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Ani, which the Greeks called Anion (Clavijo writes Aumian), was the ancient capital of Armenia"
+  },
+  {
+   "n": 3,
+   "text_ru": "Городище — треугольный мыс между ущельем Ахуряна и долиной.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "protected on its eastern side by the ravine of the Akhurian River and on its western side by the Bostanlar, or Tsaghkotsadzor, valley."
+  },
+  {
+   "n": 4,
+   "text_ru": "Замок на высоте, в трёх кольцах стен.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "encircled by three concentric walls very strongly built."
+  },
+  {
+   "n": 5,
+   "text_ru": "Внутри замка обильный источник и припасы.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Within the caátle court was an abun¬ dant spring of water"
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1236 году монголы взяли город и перебили много жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "but in 1236 they captured and sacked the city, massacring large numbers of its population."
+  },
+  {
+   "n": 7,
+   "text_ru": "Ани не оправился от землетрясения 1319 года и смещения торговых путей.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "Ani never recovered from a devastating 1319 earthquake and, more significantly, from the shifting of regional trade routes"
+  },
+  {
+   "n": 8,
+   "text_ru": "Купол собора обрушился в 1319 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "The cathedral is a domed basilica (the dome collapsed in 1319)."
+  },
+  {
+   "n": 9,
+   "text_ru": "После ильханов монгольские группировки чеканили в Ани монету.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "various Mongol factions vied for power, successively occupying Zakarid Armenia and minting their coinage in Ani"
+  },
+  {
+   "n": 10,
+   "text_ru": "Тимур взял Ани в 1380-х.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "Tamerlane captured Ani in the 1380s."
+  },
+  {
+   "n": 11,
+   "text_ru": "Тимур пожаловал эту землю Дулади-беку; его сын был наместником отца.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "was therefore Rationed here as his father’s lieutenant"
+  },
+  {
+   "n": 12,
+   "text_ru": "После смерти Тимура городом завладели Кара-Коюнлу.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "On his death the Kara Koyunlu gained control and made Ani their capital"
+  },
+  {
+   "n": 13,
+   "text_ru": "5 сентября добрались до Ани, в понедельник поднялись в замок.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "on Saturday the 5th of September at laSf reached Ani city in safety."
+  },
+  {
+   "n": 14,
+   "text_ru": "Наместнику поднесли платье из золотой парчи.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we offered as a present a robe of kincob [gold brocade]"
+  },
+  {
+   "n": 15,
+   "text_ru": "Наместник обещал надёжного проводника.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "he would provide us with a sure guide"
+  },
+  {
+   "n": 16,
+   "text_ru": "Высота городища около 1340 м.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "The site is at an elevation of around 1340 m."
+  },
+  {
+   "n": 101,
+   "text_ru": "Для армян Ани — зримый символ былого величия.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "Ani is one of the most visible and 'tangible' symbols of past Armenian greatness"
+  },
+  {
+   "n": 102,
+   "text_ru": "Город не оправился от землетрясения 1319 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "Ani never recovered from a devastating 1319 earthquake"
+  },
+  {
+   "n": 103,
+   "text_ru": "Люди Кара-Юсуфа занимали дорогу в землях Эрзинджана.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "his men occupying the road that we had intended to pass"
+  },
+  {
+   "n": 104,
+   "text_ru": "По реке у городища идёт закрытая ныне граница Турции и Армении.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "forms part of the currently closed border between Turkey and Armenia."
+  },
+  {
+   "n": 105,
+   "text_ru": "В 2016 году внесён в список всемирного наследия.",
+   "source_url": "https://en.wikipedia.org/wiki/Ani",
+   "source_title": "Wikipedia: Ani",
+   "quote": "In 2016, it was added onto the UNESCO World Heritage List."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B8_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+ "status": "proposal",
+ "why": "Википедия расходится в том, был ли город заброшен после 1319 года (русская статья) или жил дальше (английская); взят второй вариант с монетами. Что Кара-Коюнлу «сделали Ани столицей» — только английская статья, в тексте не повторено. | Лицо места: О жизни города при чагатайском наместнике, кроме замка, ничего не известно.",
+ "famous": {
+  "text": "Ани — былая столица армянского царства, по величию своему ставшая для армян символом. К 1405 году слава осталась в прошлом: город пережил монгольский разгром и землетрясение.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Туркменское войско перерезало дорогу на Эрзинджан, по которой собиралось ехать посольство.",
+  "src": [
+   103
+  ]
+ },
+ "today": {
+  "text": "Ани — городище в Турции у закрытой границы с Арменией; с 2016 года в списке ЮНЕСКО.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Убежище и поворот маршрута: здесь послы получили проводника и ушли к морю через Грузию, оставив прежнюю дорогу слева.",
+  "para": "§ 155.1",
+  "quote": "Этот Аумианский замок стоял неприступно на высокой скале и был окружен тремя оградами, одной за другой."
+ },
+ "tagline": "Древняя столица Армении на краю ущелья"
+}

@@ -65,9 +65,9 @@ function hash(s) { let h = 0; for (const c of s || '') h = (h * 31 + c.charCodeA
 /* ---------- dates ---------- */
 function parseDate(s) { const m = /^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/.exec(s || ''); return m && {y: +m[1], m: m[2] ? +m[2] : null, d: m[3] ? +m[3] : null}; }
 function fmt(p) { return p.d ? `${p.d} ${MONTHS[p.m - 1]} ${p.y}` : p.m ? `${MONTHS_NOM[p.m - 1]} ${p.y}` : `${p.y}`; }
-function toGreg(p) { // Julian → Gregorian (+11 days in the 18th c. up to 28.02.1800, +12 after)
+function toGreg(p) { // Julian → Gregorian (+9 days in the 15th c., +11 in the 18th up to 28.02.1800, +12 after)
   if (!p.d) return null;
-  const add = (p.y < 1800 || (p.y === 1800 && p.m <= 2)) ? 11 : 12;
+  const y = p.m <= 2 ? p.y - 1 : p.y, c = Math.floor(y / 100), add = c - Math.floor(c / 4) - 2;
   const dt = new Date(Date.UTC(p.y, p.m - 1, p.d + add));
   return {y: dt.getUTCFullYear(), m: dt.getUTCMonth() + 1, d: dt.getUTCDate()};
 }
@@ -508,7 +508,7 @@ function renderLeg(k) {  // k = index of the stop the leg arrives at; null = bac
   box.replaceChildren(el('span', {class: 'eyebrow'}, `В пути · переход ${k} из ${st.j.stops.length - 1}`),
     el('h2', {}, `${a.name_then || a.name} → ${b.name_then || b.name}`));
   const dates = [pa && `из: ${fmt(pa)}`, pb && `прибытие: ${fmt(pb)}`].filter(Boolean).join(' · ');
-  if (dates) box.append(el('div', {class: 'dates mono'}, dates + (pa?.d || pb?.d ? ' (ст. ст.)' : '')));
+  if (dates) box.append(el('div', {class: 'dates mono'}, dates + (pa?.d || pb?.d ? (Math.max(pa?.y || 0, pb?.y || 0) < 1582 ? ' (юл.)' : ' (ст. ст.)') : '')));
   box.append(el('div', {class: 'meta'}, [trText(b), `около ${legKm(seg.km)} км`, HOW[b.leg_how]].filter(Boolean).join(' · ')));
   const bk = backEl(b); if (bk) box.append(bk);
   const ex = b.on_way || [];
@@ -548,9 +548,9 @@ function renderStop(i) {
 
   const p = parseDate(s.arrived);
   if (p) {
-    $('s-jul').textContent = fmt(p) + (p.d ? ' (ст. ст.)' : '');
+    $('s-jul').textContent = fmt(p) + (p.d ? p.y < 1582 ? ' (юлианский календарь)' : ' (ст. ст.)' : '') + (s.departed ? `, выехали ${fmt(parseDate(s.departed))}` : '');
     const g = toGreg(p);
-    $('s-greg').textContent = g ? fmt(g) + ' (н. ст.)' : '';
+    $('s-greg').textContent = g ? fmt(g) + (p.y < 1582 ? ' по нынешнему календарю' : ' (н. ст.)') : '';
   } else {
     const a = parseDate(s._after);
     $('s-jul').textContent = a ? `после: ${fmt(a)}` : 'дата не указана';

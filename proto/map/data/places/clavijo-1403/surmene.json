@@ -1,0 +1,201 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "surmene",
+ "year": 1405,
+ "lead": "Маленькая гавань Трапезундской империи к востоку от столицы. Сюда посольство спустилось с гор, потеряв на прибрежной дороге всех вьючных животных.",
+ "ident": {
+  "text": "«Ласурмена» Клавихо — это Сюрмене: в имя вошёл испанский артикль. Так читает и Ле Стрейндж — «Susurmena или Surmeneh». Сходится положение на черноморском берегу на пути из гор в Трапезунд: городок лежит примерно в 40 км восточнее него.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Берег и власть",
+   "text": "Эта земля принадлежала Трапезундской империи, где с 1390 года правил Мануил III. Он стал союзником Тимура. Держава жила дальней транзитной торговлей и вывозом своего — серебра, квасцов, вина и лесных орехов. Само место было известно ещё в древности: у него Ксенофонт и его десять тысяч отравились диким мёдом.",
+   "src": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Горы и леса подходили к самому морю, по каждому дереву вился виноград: из него делали вино, не возделывая и не ухаживая. Жили малыми кучками домов, разбросанными порознь. Дорога оказалась такой скверной, что на ней погибли все животные, какие ещё оставались у путников. Перед этим, в горах Арракиеля, с них взяли часть поклажи за право пройти.",
+   "src": [
+    7,
+    8
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "До Трапезунда",
+   "value": "около 40 км к западу",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1390",
+   "text": "Мануил III становится императором Трапезунда.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1402",
+   "text": "Тимур разбивает Баязида, и наступление османов на время остановлено.",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Ле Стрейндж читает название как «Susurmena или Surmeneh».",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "reached the little port of Susurmena"
+  },
+  {
+   "n": 2,
+   "text_ru": "Сюрмене находится примерно в 40 км к востоку от Трабзона.",
+   "source_url": "https://en.wikipedia.org/wiki/S%C3%BCrmene",
+   "source_title": "Wikipedia: Sürmene",
+   "quote": "is situated some 40 km east of Trabzon"
+  },
+  {
+   "n": 3,
+   "text_ru": "Мануил III был императором Трапезунда с 1390 по 1417 год.",
+   "source_url": "https://en.wikipedia.org/wiki/Manuel_III_of_Trebizond",
+   "source_title": "Wikipedia: Manuel III of Trebizond",
+   "quote": "was Emperor of Trebizond from 20 March, 1390 to his death in 1417"
+  },
+  {
+   "n": 4,
+   "text_ru": "Мануил III вступил в союз с Тимуром.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Wikipedia: Empire of Trebizond",
+   "quote": "had allied himself with Tamerlane"
+  },
+  {
+   "n": 5,
+   "text_ru": "Трапезунд жил транзитной торговлей и вывозом серебра, квасцов, вина и орехов.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Wikipedia: Empire of Trebizond",
+   "quote": "notably Pontic silver, alum, and agricultural goods like wine and hazelnuts"
+  },
+  {
+   "n": 6,
+   "text_ru": "Здесь воины Ксенофонта заболели, поев дикого мёда.",
+   "source_url": "https://en.wikipedia.org/wiki/S%C3%BCrmene",
+   "source_title": "Wikipedia: Sürmene",
+   "quote": "where Xenophon and his Ten Thousand fell sick after eating wild honey"
+  },
+  {
+   "n": 7,
+   "text_ru": "Дикий виноград вился по деревьям, из него делали вино.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "of the wild grapes a wine is made"
+  },
+  {
+   "n": 8,
+   "text_ru": "Тропы были так плохи, что погибли почти все вьючные животные.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the beasts of burden we had with us"
+  },
+  {
+   "n": 9,
+   "text_ru": "Наступление османов было временно остановлено Тимуром при Анкаре в 1402 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Wikipedia: Empire of Trebizond",
+   "quote": "expansion was temporarily checked by Tamerlane at the Battle of Ankara in 1402"
+  },
+  {
+   "n": 101,
+   "text_ru": "Сюрмене лежит к востоку от Трабзона.",
+   "source_url": "https://en.wikipedia.org/wiki/S%C3%BCrmene",
+   "source_title": "Wikipedia: Sürmene",
+   "quote": "is situated some 40 km east of Trabzon"
+  },
+  {
+   "n": 102,
+   "text_ru": "Здесь воины Ксенофонта отравились диким мёдом.",
+   "source_url": "https://en.wikipedia.org/wiki/S%C3%BCrmene",
+   "source_title": "Wikipedia: Sürmene",
+   "quote": "fell sick after eating wild honey"
+  },
+  {
+   "n": 103,
+   "text_ru": "Дороги в этой стране стоили жизни почти всему вьючному скоту.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The paths we had to follow going through this country"
+  },
+  {
+   "n": 104,
+   "text_ru": "Жители гор взяли с послов часть добра за проход.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "as toll for right of passage"
+  },
+  {
+   "n": 105,
+   "text_ru": "Из дикого винограда делали вино.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "of the wild grapes a wine is made"
+  },
+  {
+   "n": 106,
+   "text_ru": "Сюрмене — муниципалитет и район провинции Трабзон.",
+   "source_url": "https://en.wikipedia.org/wiki/S%C3%BCrmene",
+   "source_title": "Wikipedia: Sürmene",
+   "quote": "is a municipality and district of Trabzon Province"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/S%C3%BCrmene",
+ "status": "proposal",
+ "why": "О самой Сюрмене в XV веке источников нет: замок в Кастиле помечен лишь как средневековый, без даты, поэтому не упомянут. | Лицо места: Дата в книге не названа: Сюрмене отнесена к 16 сентября по входу.",
+ "famous": {
+  "text": "Гавань известна главным образом по соседству с Трапезундом и по древнему рассказу о диком мёде, от которого слегли воины Ксенофонта.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Прибрежная дорога была гибельной для вьючного скота, а горные жители по пути требовали плату за проход.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "interest": {
+  "text": "Здесь пили вино из дикого винограда, оплетавшего деревья.",
+  "src": [
+   105
+  ]
+ },
+ "today": {
+  "text": "Сюрмене — город и район в турецкой провинции Трабзон.",
+  "src": [
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Посольство возвращалось из Самарканда и, обходя закрытые дороги, шло горами к Чёрному морю; от Ласурмены берегом добрались до Трапезунда 17 сентября 1405 года.",
+  "para": "§ 157.2",
+  "quote": "Отсюда они шли дурной дорогой до места, которое называется Ласурмена."
+ },
+ "tagline": "Лесной черноморский берег, где вино росло на деревьях само"
+}

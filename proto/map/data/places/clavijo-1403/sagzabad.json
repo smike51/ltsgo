@@ -1,0 +1,107 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "sagzabad",
+ "year": 1404,
+ "lead": "Большое селенье с садами и обилием воды, где посольство ночует 30 июня 1404 года. Уже на следующем переходе начинаются места, разорённые проходом войска.",
+ "ident": {
+  "text": "«Секезана» — Сагзабад, по-персидски Сагзиабад. Ле Стрейндж объясняет искажение так: конечное d в испанском произношении отпадает, а n стоит вместо v или b. Подходит и положение: следующая стоянка после Абхара на пути к Тегерану.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Селенье в округе Казвина",
+   "text": "В XIV веке Хамдаллах Казвини называл Сагзабад одним из главных селений казвинской округи. Место обжито с глубокой древности: к северу от нынешнего города лежат холмы с остатками древних поселений.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Посол отмечает, что селенье очень большое, с водой и садами. На следующий день кастильцы ночуют в замке, брошенном жителями: около месяца назад здесь прошло войско Тимура, кони съели посевы, а шедшие следом разграбили остальное. Оставались только люди при сотне царских лошадей.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Ле Стрейндж: «Ceguesana» стоит вместо Сагзиабада.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Ceguesana  mu¿l  ¿land  for  Sagzíábád"
+  },
+  {
+   "n": 2,
+   "text_ru": "Конечное d, по Ле Стрейнджу, в испанском произношении обычно отпадает.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the  final  d  being  dropped  as  is"
+  },
+  {
+   "n": 3,
+   "text_ru": "Хамдаллах Мустауфи называл Сагзабад одним из главных селений округи Казвина.",
+   "source_url": "https://en.wikipedia.org/wiki/Sagezabad",
+   "source_title": "Sagezabad — Wikipedia",
+   "quote": "The 14th-century author Hamdallah Mustawfi listed Sagezabad as one of the main villages in the territory of Qazvin."
+  },
+  {
+   "n": 4,
+   "text_ru": "К северу от города есть древние поселения.",
+   "source_url": "https://en.wikipedia.org/wiki/Sagezabad",
+   "source_title": "Sagezabad — Wikipedia",
+   "quote": "Significant ancient settlements Tepe Sagzabad, Tepe Ghabristan, and Teppe Zagheh are located in the area just north of Sagezabad."
+  },
+  {
+   "n": 5,
+   "text_ru": "Селенье большое, окружённое орошаемыми садами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "place  surrounded  by  many  well  irrigated  orchards."
+  },
+  {
+   "n": 6,
+   "text_ru": "Войско Тимура незадолго до посольства кормило лошадей неубранным хлебом, затем тыловые разграбили место.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "he  had  allowed"
+  },
+  {
+   "n": 101,
+   "text_ru": "По переписи 2016 года в Сагзабаде 5492 жителя.",
+   "source_url": "https://en.wikipedia.org/wiki/Sagezabad",
+   "source_title": "Sagezabad — Wikipedia",
+   "quote": "The 2016 census measured the population of the city as 5,492 people"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Sagezabad",
+ "status": "proposal",
+ "why": "Сведений о Сагзабаде начала XV века, кроме книги, нет. | Лицо места: Мало источников.",
+ "famous": {
+  "text": "Одно из главных селений казвинской округи, стоящее на древней обжитой земле.",
+  "src": [
+   3,
+   4
+  ]
+ },
+ "today": {
+  "text": "Небольшой город в провинции Казвин, около пяти с половиной тысяч жителей.",
+  "src": [
+   101
+  ]
+ },
+ "why_here": {
+  "text": "Ночлег на царской дороге между Абхаром и Тегераном, 30 июня 1404 года.",
+  "para": "§ 87.2",
+  "quote": "к ночи приехали в селенье, которое называется Секезана: оно было тоже очень большое и в нем было много воды и садов"
+ },
+ "tagline": "Сады и вода перед разорёнными местами"
+}

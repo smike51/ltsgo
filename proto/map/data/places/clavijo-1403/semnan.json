@@ -1,0 +1,255 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "semnan",
+ "year": 1405,
+ "lead": "Людный город без стен под высокой горой, на краю «Мидии» и Персии. Послы добрались до него зимой, обходя заснеженные перевалы по низкой дороге.",
+ "ident": {
+  "text": "«Сенан» книги — Семнан: имя почти то же, и положение сходится. Город стоит у южного подножия Эльбурса, на равнинной дороге, по которой и сегодня идёт почта из Мешхеда в Тегеран, — так объясняет маршрут Ле Стрейндж.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Семнан стоял на равнине у подножия высокой горной цепи и не имел стен. Клавихо называет его очень населённым — редкая похвала на этой дороге, где он то и дело проезжает пустые дома и брошенные замки. Здесь, по его счёту, проходила граница: восточнее — Мидия, западнее — Персия. Нынешний город лежит на конусе выноса речки, на высоте чуть больше 1100 метров.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Вода и город",
+   "text": "Край сухой, и Семнан издавна брал воду из кяризов — подземных водоводов, которых здесь множество. Среди старых построек города — соборная мечеть сельджукского времени с известным минаретом, поставленная на месте зороастрийского святилища огня. К приезду послов город уже пережил и тяжёлое разорение: в XIII веке монголы перебили жителей и сожгли большую его часть.",
+   "src": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Дорога и ремесло",
+   "text": "Семнан всегда был остановкой на торговом пути между Хорасаном и западом страны. Самыми важными промыслами за всю историю города называют ткани и ковры. Что именно продавали здесь зимой 1405 года, ни книга, ни наши источники не говорят.",
+   "src": [
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Посольство пришло сюда в субботу вечером, 17 января, и осталось до понедельника. Следом начался снег: в дороге к маленькому замку его было уже много. Дальше шли между горами, с которых стекало множество ручьёв, и вода во всех оказалась солёной.",
+   "src": [
+    12,
+    13
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Расстояние до Тегерана сегодня",
+   "value": "216 км",
+   "src": [
+    14
+   ]
+  },
+  {
+   "label": "Стоянка посольства",
+   "value": "17–19 января 1405",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1221 (618 г. хиджры)",
+   "text": "Монгольское разорение города.",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1405, 17 января",
+   "text": "Посольство приходит в Семнан.",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Ле Стрейндж: нижняя дорога у подножия гор — нынешняя почтовая из Тегерана в Мешхед через Семнан.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The lower road along the plain at the foot of the mountains is the present poál road from Tehran to Meshed, going by Semnán,"
+  },
+  {
+   "n": 2,
+   "text_ru": "Семнан лежит у южного подножия Эльбурса на высоте 1138 м.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%BD%D0%B0%D0%BD",
+   "source_title": "Википедия: Семнан",
+   "quote": "Семнан расположен на 1 138 метров выше уровня моря у южного подножия гор Эльбурс."
+  },
+  {
+   "n": 3,
+   "text_ru": "Замковая дорога через горы зимой была завалена снегом, и послы взяли левее, по равнине.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "that road had lain through high mountains, which now were deep in snow."
+  },
+  {
+   "n": 4,
+   "text_ru": "Семнан — на равнине под высокой цепью гор, очень населён и без стены.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "under a high range of mountains, it is a very populous town but is protected by no surrounding wall."
+  },
+  {
+   "n": 5,
+   "text_ru": "Город на границе Мидии, западнее начинается Персия.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "This lies on the frontier of Media and to the we¿l thereof is Persia."
+  },
+  {
+   "n": 6,
+   "text_ru": "Город стоит на конусе выноса речки Гольрудбар.",
+   "source_url": "https://en.wikipedia.org/wiki/Semnan,_Iran",
+   "source_title": "Wikipedia: Semnan, Iran",
+   "quote": "The city is on the alluvial fan of the Golrudbar creek in the north-central part of the country"
+  },
+  {
+   "n": 7,
+   "text_ru": "В Семнане много древних кяризов.",
+   "source_url": "https://en.wikipedia.org/wiki/Semnan,_Iran",
+   "source_title": "Wikipedia: Semnan, Iran",
+   "quote": "Semnan has numerous ancient, traditional irrigation systems known as qanat."
+  },
+  {
+   "n": 8,
+   "text_ru": "Соборная мечеть построена сельджуками на месте зороастрийского храма огня, с известным минаретом.",
+   "source_url": "https://en.wikipedia.org/wiki/Semnan,_Iran",
+   "source_title": "Wikipedia: Semnan, Iran",
+   "quote": "built nearly 1,000 years ago by the Seljuq Turks over what used to be an ancient Zoroastrian fire temple."
+  },
+  {
+   "n": 9,
+   "text_ru": "Монголы перебили жителей и сожгли большую часть города.",
+   "source_url": "https://en.wikipedia.org/wiki/Semnan,_Iran",
+   "source_title": "Wikipedia: Semnan, Iran",
+   "quote": "The Mongol hordes massacred the people and burnt much of the city to the ground."
+  },
+  {
+   "n": 10,
+   "text_ru": "Семнан традиционно был важной остановкой на торговых путях.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%BD%D0%B0%D0%BD",
+   "source_title": "Википедия: Семнан",
+   "quote": "Семнан традиционно был важной остановкой в пути на торговых маршрутах"
+  },
+  {
+   "n": 11,
+   "text_ru": "Ткани и ковры — важнейшие промыслы в истории города.",
+   "source_url": "https://en.wikipedia.org/wiki/Semnan,_Iran",
+   "source_title": "Wikipedia: Semnan, Iran",
+   "quote": "The production of textiles and carpets were the most important industries in the history of the city."
+  },
+  {
+   "n": 12,
+   "text_ru": "Пришли в субботу к вечерне, остались до понедельника; во вторник было много снега.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "We remained there till the following Monday, when we journeyed on and slept that night at a small village"
+  },
+  {
+   "n": 13,
+   "text_ru": "Вода в горных ручьях оказалась солёной.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "but we noticed that in all these the water was salt in ta¿le"
+  },
+  {
+   "n": 14,
+   "text_ru": "Семнан в 216 км к востоку от Тегерана.",
+   "source_url": "https://en.wikipedia.org/wiki/Semnan,_Iran",
+   "source_title": "Wikipedia: Semnan, Iran",
+   "quote": "216 km east of Tehran and 640 km west of Mashhad."
+  },
+  {
+   "n": 101,
+   "text_ru": "Семнан — остановка на торговых путях.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%BD%D0%B0%D0%BD",
+   "source_title": "Википедия: Семнан",
+   "quote": "Семнан традиционно был важной остановкой в пути на торговых маршрутах"
+  },
+  {
+   "n": 102,
+   "text_ru": "Очень людный город без стен.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "it is a very populous town but is protected by no surrounding wall."
+  },
+  {
+   "n": 103,
+   "text_ru": "Во вторник на дороге было много снега.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we found much snowr on our road."
+  },
+  {
+   "n": 104,
+   "text_ru": "Вода в ручьях солёная.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the water was salt in ta¿le"
+  },
+  {
+   "n": 105,
+   "text_ru": "Семнан — административный центр остана.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%BD%D0%B0%D0%BD",
+   "source_title": "Википедия: Семнан",
+   "quote": "Административный центр остана Семнан."
+  },
+  {
+   "n": 106,
+   "text_ru": "Город — центр семнанского языка.",
+   "source_url": "https://en.wikipedia.org/wiki/Semnan,_Iran",
+   "source_title": "Wikipedia: Semnan, Iran",
+   "quote": "Semnan is the hub of the Semnani language"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%BD%D0%B0%D0%BD",
+ "status": "proposal",
+ "why": "О Семнане именно 1405 года сведений, кроме слов Клавихо, нет. Мечеть сельджукского времени — по статье Википедии; что послы её видели, не сказано нигде (в тексте — «могли»). Дата монгольского разорения (618 г. х.) переведена как 1221. Ремёсла — «за всю историю», не именно XV век. | Лицо места: О еде и торговле 1405 года источников нет.",
+ "famous": {
+  "text": "Семнан — старая остановка на пути из Хорасана на запад, у южного подножия Эльбурса. У Клавихо он отмечен как рубеж Мидии и Персии и как очень населённое место без стен.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Зима: снег в дороге начался сразу за городом, а горную дорогу послы вовсе обошли. Край засушливый и в другом смысле — вода в ручьях дальше по пути была солёной.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "today": {
+  "text": "Семнан — центр одноимённой провинции Ирана; в нём говорят на своём, семнанском языке.",
+  "src": [
+   105,
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Передышка на обратном пути: с субботы 17 по понедельник 19 января посольство стояло в городе и пошло дальше к Верамину.",
+  "para": "§ 142.7",
+  "quote": "Этот город лежит на равнине, у подножия высокой горы, не окружен оградой и населен очень густо."
+ },
+ "tagline": "Людный город под горой на краю Персии"
+}

@@ -1,0 +1,213 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "surmari",
+ "year": 1404,
+ "lead": "Большой армянский город на Араксе в виду Арарата, уже не раз разорённый. Посольство пришло сюда 29 мая 1404 года; жители уверяли, что это первый город, построенный после потопа.",
+ "ident": {
+  "text": "«Кальмарин» книги Ле Стрейндж отождествляет с Сурмари (Сурмалу) — важным средневековым городом на правом берегу Аракса. Сходится положение: река с одной стороны, глубокая долина и замок у входа с другой. От города осталась деревня и развалины цитадели у границы с Арменией.",
+  "src": [
+   1,
+   3,
+   4,
+   5
+  ]
+ },
+ "sections": [
+  {
+   "title": "Крепость между рекой и ущельем",
+   "text": "Город стоял на равнине над Араксом, а с тыла его огибала глубокая долина, спускавшаяся к реке. Подойти к нему можно было только со стороны реки или через ворота на дне долины. Там стоял замок с высокими башнями и двумя воротами подряд. Внутри, по словам Клавихо, оставалось много замечательных зданий.",
+   "src": [
+    4,
+    5,
+    12
+   ]
+  },
+  {
+   "title": "Разорение",
+   "text": "Жители рассказали, как Тохтамыш два дня и две ночи осаждал город, договорился о дани, выманил половину вооружённых людей в свой поход на Грузию, а потом взял, разграбил и поджёг Сурмари. Перевод 1881 года говорит «восемь лет назад», но набег был около 1386 года, то есть за восемнадцать. Годом позже, по Ле Стрейнджу, город брал и Тимур.",
+   "src": [
+    14,
+    6,
+    7,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Кто здесь жил",
+   "text": "Прежде город населяли в основном армяне. К 1404 году многих христиан отсюда увели, а на их место пришли мусульмане. Край был замирён под рукой Тимура, и посольство всюду получало еду и лошадей.",
+   "src": [
+    8,
+    9
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "До Арарата, по Клавихо",
+   "value": "около шести лиг",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1386",
+   "text": "Набег Тохтамыша на город (дата по Ле Стрейнджу)",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1387",
+   "text": "Город берёт Тимур",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Ле Стрейндж: Сурмари — очень важный средневековый город, от которого осталась деревня Сурмалу на правом берегу Аракса.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Surmari, a very important city during the middle ages : but of which all that remains today is represented by the insignificant Turkish village of Surmalu"
+  },
+  {
+   "n": 2,
+   "text_ru": "Ле Стрейндж: Клавихо, как он полагает, единственный путешественник, описавший Сурмари до окончательного разрушения.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "that important mediaeval city, which Clavijo is, I believe, the only traveller to describe in the age prior to its final deáfrudtion."
+  },
+  {
+   "n": 3,
+   "text_ru": "Развалины средневекового Сурмари с цитаделью, стены которой датируют 1224 годом, стоят у закрытой границы с Арменией.",
+   "source_url": "https://en.wikipedia.org/wiki/I%C4%9Fd%C4%B1r",
+   "source_title": "Wikipedia: Iğdır",
+   "quote": "On a peninsula close to the closed border with Armenia, and currently within a military zone, near the village of, stands the ruins of the medieval city of Surmari, with a citadel whose surviving walls date from 1224."
+  },
+  {
+   "n": 4,
+   "text_ru": "Клавихо: город стоит на равнине у Аракса, а с другой стороны окружён глубокой долиной с крутыми склонами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "This city átands in a plain which on the one hand borders the river Aras, while on the other part is a very deep valley hemmed in on either side by áteep hill sides, but this valley is nowhere broader across than the distance that an arquebus can carry its bolt. Thus, this valley surrounds the city"
+  },
+  {
+   "n": 5,
+   "text_ru": "Клавихо: у входа из долины стоит замок с высокими башнями и двумя воротами одни за другими.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "At this gate átands a caáile with high átrong towers, having two doorways one behind the other."
+  },
+  {
+   "n": 6,
+   "text_ru": "Ле Стрейндж поправляет книгу: Тохтамыш был под городом не за восемь, а за восемнадцать лет — он вторгся в 1386 году.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The text here reads “eight years,” but the date when Toktamish invaded Armenia and Azerbayján was in fa 61 a.h. 787 or a.d. 1386."
+  },
+  {
+   "n": 7,
+   "text_ru": "Клавихо: ворвавшись в город, воины Тохтамыша разграбили его, подожгли дома, проломили стены и перебили множество жителей.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Tartars then set fire to the houses, breaching the city walls in many places and putting to death an immense number of the citizens."
+  },
+  {
+   "n": 8,
+   "text_ru": "Клавихо: раньше жители были большей частью армяне, но многих христиан увели, а город заняли мусульмане.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "for it is a city of Armenia, but of late years many Christians had been deported from this place the Moslems having come in and taken possession,"
+  },
+  {
+   "n": 9,
+   "text_ru": "Клавихо: вся эта страна замирена под властью Тимура, посольству везде давали еду и лошадей.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "for indeed the whole country is now at peace under the rule and government of Timur."
+  },
+  {
+   "n": 10,
+   "text_ru": "По Ле Стрейнджу, в 1387 году город брал и Тимур; ещё раньше его разоряли Алп-Арслан в 1064 и монголы в 1239 году.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "and left in ruins by Alp Arslán in 1064 and the same fate befell the city at the hands of the Mongols in 1239 (M. F. Brosset, Kirakos de Gantzac, p. 129) and laálly by Timur in 1387"
+  },
+  {
+   "n": 11,
+   "text_ru": "Тохтамыш зимой 1384–1385 года вторгся в Азербайджан, увёл добычу и пленных, среди них тысячи армян.",
+   "source_url": "https://en.wikipedia.org/wiki/Tokhtamysh",
+   "source_title": "Wikipedia: Tokhtamysh",
+   "quote": "during the winter of 1384–1385, invading Jalayirid Azerbaijan."
+  },
+  {
+   "n": 14,
+   "text_ru": "Клавихо: заключив мир за дань, Тохтамыш потребовал половину вооружённых горожан в поход на грузинского царя Георгия.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "but he added the demand that one half the armed men of the town should come out to join his forces and march with him againáf the Georgians,"
+  },
+  {
+   "n": 12,
+   "text_ru": "Клавихо: в Сурмари ещё стоит много замечательных зданий.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "In Surmari are Still to be seen many notable and fine buildings."
+  },
+  {
+   "n": 13,
+   "text_ru": "Клавихо: гора Ковчега видна примерно в шести лигах.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "from here at a diáfance of about six leagues was to be descried the great mountain"
+  },
+  {
+   "n": 101,
+   "text_ru": "Клавихо: жители говорили, что город построили сыновья Ноя.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "and those who built it were the sons of Noah."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/I%C4%9Fd%C4%B1r",
+ "status": "proposal",
+ "why": "Рассказ об осаде — предание горожан в пересказе Клавихо; участие Тохтамыша лично и сроки отдельно не проверены. | Лицо места: Что покупали и ели в городе, источника нет.",
+ "famous": {
+  "text": "Сурмари славился крепким положением и преданием о потомках Ноя, будто бы построивших его первым после потопа. Это слова горожан: на деле это крупный средневековый город, не раз разорённый.",
+  "src": [
+   101,
+   1
+  ]
+ },
+ "danger": {
+  "text": "Город пережил несколько погромов: сельджуки, монголы, Тохтамыш и Тимур. Последние удары были на памяти живших тогда людей.",
+  "src": [
+   10,
+   7
+  ]
+ },
+ "interest": {
+  "text": "Из города видна гора, на которой, по преданию, остановился ковчег Ноя.",
+  "src": [
+   13
+  ]
+ },
+ "today": {
+  "text": "Развалины Сурмари лежат в военной зоне у закрытой границы Турции с Арменией.",
+  "src": [
+   3
+  ]
+ },
+ "why_here": {
+  "text": "Здесь посольство остановилось на сутки и выслушало рассказ об осаде.",
+  "para": "§ 76.1",
+  "quote": "Этот город Кальмарин был первый, какой был построен в мире после потопа, и построило его племя Ноя."
+ },
+ "tagline": "«Первый город после потопа» над Араксом"
+}

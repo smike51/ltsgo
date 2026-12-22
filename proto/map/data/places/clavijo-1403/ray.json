@@ -1,0 +1,139 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "ray",
+ "year": 1404,
+ "lead": "Развалины одного из великих городов средневекового Ирана: стоят только башни и мечети. Посольство видит их вечером 8 июля 1404 года по правую руку, не заезжая.",
+ "ident": {
+  "text": "«Шахарипрей» — это Шахр-е Рей, «город Рей», теперь южный округ Большого Тегерана. Клавихо проезжает мимо в двух лигах от Тегерана.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Что здесь было",
+   "text": "Рей был столицей при Буидах и Сельджуках, в XI веке достиг наибольших размеров и славился шёлковым ткачеством. В первой половине XIII века монголы его разрушили. Оправиться город не смог: его место постепенно занял соседний Тегеран. При Тимуридах Рей оставался заброшенным.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Посол пишет, что прежде это был самый большой город во всей стране, а теперь он необитаем. Из построек держатся несколько башен и мечетей. Одна из старых башен, кирпичная башня Тогрула, поставленная в 1140 году, стоит в Рее до сих пор; видел ли посол именно её, неизвестно.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "От Тегерана, по Клавихо",
+   "value": "около двух лиг",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1140",
+   "text": "Построена башня Тогрула.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "XIII в.",
+   "text": "Монголы разрушают Рей.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Шахр-е Рей ныне входит в Большой Тегеран как его 20-й округ.",
+   "source_url": "https://en.wikipedia.org/wiki/Ray,_Iran",
+   "source_title": "Ray, Iran — Wikipedia",
+   "quote": "it has now been absorbed into the metropolitan area of Greater Tehran as the 20th district of municipal Tehran"
+  },
+  {
+   "n": 2,
+   "text_ru": "Через две лиги после Тегерана посольство увидело заброшенный город.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "travelling  about  two  leagues  we  saw  on  our  right"
+  },
+  {
+   "n": 3,
+   "text_ru": "Рей был столицей Сельджуков и тогда достиг наибольших размеров.",
+   "source_url": "https://en.wikipedia.org/wiki/Ray,_Iran",
+   "source_title": "Ray, Iran — Wikipedia",
+   "quote": "Ray became later a capital city of the Seljuk Empire in the 11th century. During this time, the city of Ray was at its greatest expanse."
+  },
+  {
+   "n": 4,
+   "text_ru": "Рей стал замечательным центром шёлкового ткачества.",
+   "source_url": "https://en.wikipedia.org/wiki/Ray,_Iran",
+   "source_title": "Ray, Iran — Wikipedia",
+   "quote": "had become a remarkable center for silk weaving"
+  },
+  {
+   "n": 5,
+   "text_ru": "После монголов город заброшен и при Тимуридах оставался пуст.",
+   "source_url": "https://en.wikipedia.org/wiki/Ray,_Iran",
+   "source_title": "Ray, Iran — Wikipedia",
+   "quote": "Ray remained abandoned throughout the time of the Timurid Empire."
+  },
+  {
+   "n": 6,
+   "text_ru": "По Клавихо, город некогда был крупнейшим в этих краях, а теперь безлюден.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the  pa¿l  the  largeál  town  in  all  these  parts"
+  },
+  {
+   "n": 7,
+   "text_ru": "Башня Тогрула построена в 1140 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Ray,_Iran",
+   "source_title": "Ray, Iran — Wikipedia",
+   "quote": "the 12th-century Tughrul Tower, a brick tower built in 1140"
+  },
+  {
+   "n": 101,
+   "text_ru": "В Рее находится мемориальный комплекс Шах Абдул-Азим.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B9_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+   "source_title": "Рей (город) — Википедия",
+   "quote": "Крупнейшим мусульманским памятником города является мемориальный комплекс Шах Абдул-Азим"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B9_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+ "status": "proposal",
+ "why": "Не установлено, какие именно башни и мечети видел посол. | Лицо места: Ссылки на факты 1, 3, 5 — из страницы места.",
+ "famous": {
+  "text": "Древняя Рага и одна из крупнейших столиц средневекового Ирана. К приезду кастильцев — поле развалин рядом с растущим Тегераном.",
+  "src": [
+   3,
+   5
+  ]
+ },
+ "today": {
+  "text": "Южный округ Большого Тегерана; здесь почитаемое святилище Шах-Абдул-Азима.",
+  "src": [
+   1,
+   101
+  ]
+ },
+ "why_here": {
+  "text": "Рей лежит у дороги из Тегерана в горы: посольство видит его вечером 8 июля, направляясь к стану зятя Тимура.",
+  "para": "§ 88.1",
+  "quote": "показался на правой руке большой город, весь разрушенный; в нем стояло только несколько башен и мечетей"
+ },
+ "tagline": "Великий город Ирана, оставшийся без жителей"
+}

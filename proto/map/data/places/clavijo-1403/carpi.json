@@ -1,0 +1,163 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "carpi",
+ "year": 1403,
+ "lead": "Гавань на турецком берегу, куда после крушения свезли на лошадях людей и королевские подарки. Здесь стояла генуэзская каррака, и она стала для послов спасением.",
+ "ident": {
+  "text": "Клавихо называет порт Карпи и ставит его в шести милях от Финогии. Имя сохранилось в нынешнем Керпе, а Ле Стрейндж соединяет его с древней Кальпой, известной по Ксенофонту. Расстояние и соседство с островом сходятся.",
+  "src": [
+   1,
+   5,
+   6
+  ]
+ },
+ "sections": [
+  {
+   "title": "Старая гавань",
+   "text": "Место было известно морякам задолго до генуэзцев. Древняя Кальпа — портовый город Вифинии, и Ксенофонт, проходивший здесь с десятью тысячами греков, подробно описал мыс с отвесным обрывом, узким перешейком и гаванью под скалой. Там был пляж и пресная вода у самого моря. Что стояло здесь в 1403 году, книга не говорит: она называет порт, деревню и турецкого старшину.",
+   "src": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "На следующий день после крушения, в воскресенье, местные пригнали лошадей и перевезли послов со всем добром в Карпи. Хозяин карраки, мессер Амброзио, принял их и обещал выдать за своих людей. Посла Тамурбека переодели христианином и назвали жителем Перы: иначе, по словам Клавихо, турки убили бы его. Во вторник пришёл старшина деревни и потребовал пошлину за ткани и другие вещи, провезённые по земле его государя.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "title": "Уйти вовремя",
+   "text": "Турки узнали, что гости не генуэзцы, и ждать дальше было нельзя. В тот же вечер подняли паруса и повернули назад, в Перу. Каррака, на которой они уходили, сама стояла тут в засаде на венецианцев.",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "От Финогии",
+   "value": "около 6 миль, по книге",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Финогия — остров Кирпен, а порт Кирпен — древняя Кальпа, описанная Ксенофонтом",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "lies  the  port  of  Kirpen  the  ancient  Calpe  described  by  Xenophon."
+  },
+  {
+   "n": 2,
+   "text_ru": "Кальпа — портовый город древней Вифинии на берегу Чёрного моря",
+   "source_url": "https://en.wikipedia.org/wiki/Calpe_(Bithynia)",
+   "source_title": "Wikipedia: Calpe (Bithynia)",
+   "quote": "was a port city of ancient Bithynia in Asia Minor, on the shore of the Black Sea."
+  },
+  {
+   "n": 3,
+   "text_ru": "Ксенофонт описывает мыс на полпути между Византием и Гераклеей, обрывающийся в море",
+   "source_url": "https://en.wikipedia.org/wiki/Calpe_(Bithynia)",
+   "source_title": "Wikipedia: Calpe (Bithynia)",
+   "quote": "describes it as about halfway between Byzantium and Heraclea Pontica on a promontory"
+  },
+  {
+   "n": 4,
+   "text_ru": "Порт лежит под скалой с западной стороны, там пляж и пресная вода у самого моря",
+   "source_url": "https://en.wikipedia.org/wiki/Calpe_(Bithynia)",
+   "source_title": "Wikipedia: Calpe (Bithynia)",
+   "quote": "The port is under the rock to the west, and has a beach; and close to the sea there is a source of fresh water."
+  },
+  {
+   "n": 5,
+   "text_ru": "Место древней Кальпы — возле нынешнего Керпе",
+   "source_url": "https://en.wikipedia.org/wiki/Calpe_(Bithynia)",
+   "source_title": "Wikipedia: Calpe (Bithynia)",
+   "quote": "Its site is located near Kerpe (or Kirpe) in Asiatic Turkey."
+  },
+  {
+   "n": 6,
+   "text_ru": "В английском переводе: порт Кирпен в шести милях восточнее Финогии, там караулила вторая генуэзская каррака",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "to  the  port  of  Kirpen  some  six  miles  to  the"
+  },
+  {
+   "n": 7,
+   "text_ru": "Власти Перы отправили в Чёрное море две вооружённые карраки против венецианцев",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "lately despatched to cruise in the Black Sea two fully \narmed carracks"
+  },
+  {
+   "n": 8,
+   "text_ru": "Залив Кальпе, или Керпе, обследовали археологи",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D1%84%D0%BA%D0%B5%D0%BD",
+   "source_title": "Википедия: Кефкен",
+   "quote": "прилегающие заливы Кальпе/Керпе и Рое/Кефкен."
+  },
+  {
+   "n": 9,
+   "text_ru": "Кефкен — сегодня квартал в округе Кандыра провинции Коджаэли",
+   "source_url": "https://en.wikipedia.org/wiki/Kefken",
+   "source_title": "Wikipedia: Kefken",
+   "quote": "Kefken is a neighbourhood of the municipality and district of Kandıra, Kocaeli Province, Turkey."
+  },
+  {
+   "n": 101,
+   "text_ru": "Кальпа была портовым городом древней Вифинии",
+   "source_url": "https://en.wikipedia.org/wiki/Calpe_(Bithynia)",
+   "source_title": "Wikipedia: Calpe (Bithynia)",
+   "quote": "was a port city of ancient Bithynia in Asia Minor"
+  },
+  {
+   "n": 102,
+   "text_ru": "В порту Кирпен караулила венецианцев вторая генуэзская каррака",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "was lying in wait for the Venetian merchantmen."
+  },
+  {
+   "n": 103,
+   "text_ru": "Древнее место лежит близ Керпе",
+   "source_url": "https://en.wikipedia.org/wiki/Calpe_(Bithynia)",
+   "source_title": "Wikipedia: Calpe (Bithynia)",
+   "quote": "Its site is located near Kerpe (or Kirpe) in Asiatic Turkey."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Calpe_(Bithynia)",
+ "status": "proposal",
+ "why": "О Керпе XV века нет источников, кроме книги; статья о Кальпе короткая, археология залива не раскрыта. | Лицо места: Торговля и быт Керпе неизвестны.",
+ "famous": {
+  "text": "Это старая стоянка на вифинском берегу, известная ещё древним грекам под именем Кальпы.",
+  "src": [
+   101
+  ]
+ },
+ "danger": {
+  "text": "Берег принадлежал туркам. Здесь послы боялись за вещи и особенно за посла Тимура, которого прятали под чужим платьем.",
+  "src": [
+   102
+  ]
+ },
+ "today": {
+  "text": "Нынешнее Керпе на побережье округа Кандыра.",
+  "src": [
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Сюда посольство перебралось по суше после крушения и отсюда вернулось в Перу.",
+  "para": "§ 52.1",
+  "quote": "перевезли посланников и все что у них было в Карпи, где стояла та каррака"
+ },
+ "tagline": "Гавань, где нашлась спасительная каррака"
+}

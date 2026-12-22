@@ -1,0 +1,242 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "messina",
+ "year": 1403,
+ "lead": "Ворота пролива: маяк на мысу, сильное течение и город, повёрнутый окнами к морю. Войти удалось не сразу — каррака села на мель и потеряла руль.",
+ "ident": {
+  "text": "Город носит то же имя. «Башня Фаро» с фонарём стояла на северо-восточном мысу Сицилии у входа в пролив, где и теперь место зовётся Торре-Фаро, напротив Калабрии.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Власть и народ",
+   "text": "Сицилией тогда правил Мартин Младший из арагонского дома: с 1401 года, после смерти жены, единолично, а на исходе 1402-го женился на Бланке Наваррской. Мессина ещё с восстания 1282 года отошла от анжуйцев и соперничала с Палермо за первенство на острове. То есть посольство переплыло из владений Ладислава в другое государство, под властью арагонского дома.",
+   "src": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Пролив",
+   "text": "Пролив узок: Клавихо считал, что против башни не больше лиги, нынешнее измерение даёт 3,1 км. Приливные течения здесь сильные; в северной части есть водоворот, с которым связывают миф о Харибде. Карраке это стоило дорого: ночью, под лоцманом из Мессины, она села на мель у башни Фаро и лишилась руля. Спас слабый ветер, а утром с приливом вошли в порт.",
+   "src": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Стена с башнями идёт по самому берегу, дома высокие и крепкие, большими окнами на море, главные улицы тянутся вдоль воды. На краю города — склады (у Ле Стрейнджа это верфи), за стенами монастырь Спасителя, где чёрные монахи служат по греческому обряду, внутри — сильный замок. По пути из Мессины показалась гора, которую книга называет Монджибле: это Этна, по-итальянски Монджибелло.",
+   "src": [
+    11,
+    12,
+    13,
+    14
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Ширина пролива в самом узком месте",
+   "value": "3,1 км",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1282",
+   "text": "Мессина присоединяется к восстанию против Карла Анжуйского.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1401",
+   "text": "Мартин Младший становится единоличным королём Сицилии.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "21 июля 1403",
+   "text": "Каррака входит в порт Мессины.",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Башня Фаро на северо-восточном мысу Сицилии напротив Калабрии, ночью на ней горел маяк.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "This  Tower  of  Faro  ¿lands  opposite  across  the\n¿Iraits  to  the  mainland  of  Calabria"
+  },
+  {
+   "n": 2,
+   "text_ru": "Пролив идёт между мысом Пунта-дель-Фаро на Сицилии и Пунта-Пеццо в Калабрии.",
+   "source_url": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+   "source_title": "Wikipedia: Strait of Messina",
+   "quote": "between the eastern tip of Sicily (Punta del Faro) and the western tip of Calabria (Punta Pezzo)"
+  },
+  {
+   "n": 3,
+   "text_ru": "Мартин правил вместе с Марией до её смерти 25 мая 1401 года, затем один.",
+   "source_url": "https://en.wikipedia.org/wiki/Martin_I_of_Sicily",
+   "source_title": "Wikipedia: Martin I of Sicily",
+   "quote": "He ruled Sicily jointly with Maria until her death at Lentini on 25 May 1401."
+  },
+  {
+   "n": 4,
+   "text_ru": "26 декабря 1402 года он лично женился на Бланке Наваррской.",
+   "source_url": "https://en.wikipedia.org/wiki/Martin_I_of_Sicily",
+   "source_title": "Wikipedia: Martin I of Sicily",
+   "quote": "and on 26 December 1402 in person Blanche of Navarre"
+  },
+  {
+   "n": 5,
+   "text_ru": "В апреле 1282 года Мессина примкнула к Сицилийской вечерне и выдержала осаду Карла Анжуйского.",
+   "source_url": "https://en.wikipedia.org/wiki/Messina",
+   "source_title": "Wikipedia: Messina",
+   "quote": "by the end of April 1282 the city joined the revolt of the Sicilian Vespers"
+  },
+  {
+   "n": 6,
+   "text_ru": "С позднего Средневековья город соперничал с Палермо за роль столицы.",
+   "source_url": "https://en.wikipedia.org/wiki/Messina",
+   "source_title": "Wikipedia: Messina",
+   "quote": "when it competed with Palermo for the role of capital of the Kingdom of Sicily."
+  },
+  {
+   "n": 7,
+   "text_ru": "В самом узком месте ширина пролива 3,1 км.",
+   "source_url": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+   "source_title": "Wikipedia: Strait of Messina",
+   "quote": "At its narrowest point, between Torre Faro and Villa San Giovanni, it is 3.1 km wide."
+  },
+  {
+   "n": 8,
+   "text_ru": "В проливе сильные приливные течения.",
+   "source_url": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+   "source_title": "Wikipedia: Strait of Messina",
+   "quote": "The strait has strong tidal currents"
+  },
+  {
+   "n": 9,
+   "text_ru": "Водоворот в северной части связывают со Сциллой и Харибдой.",
+   "source_url": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+   "source_title": "Wikipedia: Strait of Messina",
+   "quote": "a natural whirlpool in the northern portion of the strait have been linked to the Greek legend of Scylla and Charybdis."
+  },
+  {
+   "n": 10,
+   "text_ru": "Каррака села на мель у башни Фаро и потеряла руль, утром с приливом вошла в порт.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the  carrack  ¿truck  taking\nground,  and  the  rudder  became  unshipped  from  its\nbox."
+  },
+  {
+   "n": 11,
+   "text_ru": "Дома высокие, окнами на море; главная улица идёт вдоль берега.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "so  that  the  windows  of  each  house\noverlook  the  sea"
+  },
+  {
+   "n": 12,
+   "text_ru": "В конце города много верфей.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there  are  to  be\nseen  many  dockyards"
+  },
+  {
+   "n": 13,
+   "text_ru": "За городом монастырь Сан-Сальвадор, где служат по греческому обряду.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the  monks  order  their  services  accord¬\ning  to  the  Greek  rite."
+  },
+  {
+   "n": 14,
+   "text_ru": "Этну по-итальянски зовут Монджибелло.",
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Etna",
+   "source_title": "Wikipedia: Mount Etna",
+   "quote": "The volcano is also known as Muncibbeḍḍu in Sicilian and Mongibello in Italian"
+  },
+  {
+   "n": 101,
+   "text_ru": "Лоцман из Мессины вышел провести карраку через пролив.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "pilot,  who  had  come  out  to  us  from  Messina  to  take\nthe  carrack  through  the  ¿traits"
+  },
+  {
+   "n": 102,
+   "text_ru": "Ночью на башне горит маяк, чтобы суда находили проход.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "in  order  that  the  ships  that  go  by  the\n¿Iraits  may  be  able  to  find  the  passage."
+  },
+  {
+   "n": 103,
+   "text_ru": "У мыса всегда сильное течение из пролива.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a\n¿frong  current  that  sets  out  of  the  ¿fraits"
+  },
+  {
+   "n": 104,
+   "text_ru": "Корабль ударился о дно, руль выскочил.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the  rudder  became  unshipped  from  its\nbox."
+  },
+  {
+   "n": 105,
+   "text_ru": "Паромы связывают Мессину с Вилла-Сан-Джованни.",
+   "source_url": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+   "source_title": "Wikipedia: Strait of Messina",
+   "quote": "A ferry service connects Messina on Sicily with the mainland at Villa San Giovanni"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%81%D1%81%D0%B8%D0%BD%D0%B0",
+ "status": "proposal",
+ "why": "Число жителей на 1403 год не найдено (есть только данные 1277 года, за рамками окна). Монастырь Спасителя по независимому источнику не проверен. | Лицо места: О торговле Мессины в 1403 году в дневнике и файлах ничего не взято.",
+ "famous": {
+  "text": "Мессину знали как большую гавань на самом узком месте морского пути. Корабли проводил сюда лоцман из города, а ночью вход показывал фонарь на башне Фаро.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Пролив едва не погубил посольство: при слабом ветре корабль не мог пройти против течения, а ночью сел на мель и потерял руль.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "today": {
+  "text": "Через пролив ходят паромы на материк, в Вилла-Сан-Джованни.",
+  "src": [
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Мессина лежит на пути из Тирренского моря в восточное. Пробыли недолго: вошли, осмотрелись и 22 июля отплыли дальше.",
+  "para": "§ 14.1",
+  "quote": "каррака села на мель и руль выскочил из своего места. Они уже считали себя погибшими"
+ },
+ "tagline": "порт у опасного пролива: маяк, течения и греческие монахи"
+}

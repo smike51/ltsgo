@@ -1,0 +1,1701 @@
+{
+ "journey": "clavijo-1403",
+ "places": [
+  {
+   "key": "gibraltar",
+   "rel": "passed",
+   "tagline": "Горы по обе стороны пролива, совсем близко с борта",
+   "text": "В 1403 году пролив разделял не только материки: на северном берегу за Гибралтар спорили Кастилия, мусульманские государи Гранады и марокканские Мариниды. Около 1375 года город перешёл к Гранаде, и кастильцам он принадлежал снова лишь с 1462 года.\n\nКлавихо перечисляет Танжер, горы Берберии, Тарифу, Химену, Сеуту, Альхесирас, Гибралтар и Марбелью и замечает, что прошли так близко, что всё было видно. Танжер тогда ещё не был португальским: в соседнюю Сеуту португальцы пришли только в 1415 году.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ident": {
+    "text": "Названия книги узнаются без труда; «Танхар» — это Танжер, «Сента» — Сеута, а порядок берегов соответствует проходу через Гибралтарский пролив.",
+    "src": [
+     3
+    ]
+   },
+   "quote": "так близко, что могли очень хорошо видеть эти места, так как все они лежат у подошвы гор пролива",
+   "para": "§ 2.3",
+   "today": {
+    "text": "Гибралтар сегодня — британская заморская территория у южной оконечности Пиренейского полуострова.",
+    "src": [
+     5
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Гибралтар переходил между Насридами, Кастилией и Маринидами.",
+     "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+     "source_title": "Wikipedia: Gibraltar",
+     "quote": "It switched control between the Nasrids, Castilians and Marinids in the Late Middle Ages"
+    },
+    {
+     "n": 2,
+     "text_ru": "Около 1375 года Гранада получила Гибралтар; в 1462 году его взяли кастильцы.",
+     "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+     "source_title": "Wikipedia: Gibraltar",
+     "quote": "In 1462, Gibraltar was captured by Juan Alonso de Guzmán, 1st Duke of Medina Sidonia, from the Emirate of Granada."
+    },
+    {
+     "n": 3,
+     "text_ru": "Корабль прошёл мимо Танжера, Тарифы, Химены, Сеуты, Альхесираса, Гибралтара и Марбельи.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "abreast  of  Tangier,  with  the  mountains  on  the  Barbary"
+    },
+    {
+     "n": 4,
+     "text_ru": "Португальцы взяли Сеуту в 1415 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Tangier",
+     "source_title": "Wikipedia: Tangier",
+     "quote": "by taking Ceuta in retribution for its piracy in 1415"
+    },
+    {
+     "n": 5,
+     "text_ru": "Гибралтар — британская заморская территория.",
+     "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+     "source_title": "Wikipedia: Gibraltar",
+     "quote": "Gibraltar is a British Overseas Territory and city located near the southern tip of the Iberian Peninsula"
+    }
+   ],
+   "wiki_url": "https://en.wikipedia.org/wiki/Gibraltar",
+   "name": "Гибралтар и Танжер",
+   "name_then": "Гибралтар, Танхар, Сеута",
+   "kind": "пролив",
+   "lat": 36.0,
+   "lon": -5.55,
+   "leg": "malaga",
+   "k": 2
+  },
+  {
+   "key": "mallorca",
+   "rel": "passed",
+   "tagline": "Большой остров и крошечная Кабрера с замком",
+   "text": "Мальорка к этому времени почти два века принадлежала короне Арагона: в 1229 году остров отвоевал у мавров король Хайме I. Рядом с южным берегом лежит островок Кабрера.\n\nКорабль прошёл так близко, что Ле Стрейндж в своём переводе пишет о людях, видных на берегу. На следующий день миновали Кабреру с маленьким замком, а дальше слабый ветер задержал посольство у Менорки и впереди был Лионский залив.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ident": {
+    "text": "«Маборка» — Майорка, а Кабрера названа своим нынешним именем: это остров южнее Мальорки.",
+    "src": [
+     2,
+     3
+    ]
+   },
+   "quote": "поровнялись они с одним островом, который называется Кабрерой; на нем есть маленький замок",
+   "para": "§ 5.2",
+   "today": {
+    "text": "Кабрера необитаема и входит в национальный парк.",
+    "src": [
+     5
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Арагонский король Хайме I занял Мальорку в 1229 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Mallorca",
+     "source_title": "Wikipedia: Mallorca",
+     "quote": "King James I of Aragon, also known as James the Conqueror, launched an invasion which landed at Santa Ponça, Mallorca, on 8–9 September 1229"
+    },
+    {
+     "n": 2,
+     "text_ru": "Кабрера — остров у южного берега Мальорки.",
+     "source_url": "https://en.wikipedia.org/wiki/Cabrera,_Balearic_Islands",
+     "source_title": "Wikipedia: Cabrera, Balearic Islands",
+     "quote": "is an island in the Balearic Islands, Spain located in the Mediterranean Sea off the southern coast of Mallorca."
+    },
+    {
+     "n": 3,
+     "text_ru": "На Кабрере есть маленький замок.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "Cabrera,  where  there  is  a  small  ca¿lle."
+    },
+    {
+     "n": 4,
+     "text_ru": "С корабля были отчётливо видны люди на берегу.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "perfeblly  perceive  the  folk  on  the  country-side"
+    },
+    {
+     "n": 5,
+     "text_ru": "Кабрера необитаема; в 1991 году объявлена национальным парком.",
+     "source_url": "https://en.wikipedia.org/wiki/Cabrera,_Balearic_Islands",
+     "source_title": "Wikipedia: Cabrera, Balearic Islands",
+     "quote": "was declared a National Park in April 1991"
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D1%8C%D0%BE%D1%80%D0%BA%D0%B0",
+   "name": "Мальорка и Кабрера",
+   "name_then": "Маборка",
+   "kind": "остров",
+   "lat": 39.35,
+   "lon": 2.95,
+   "leg": "bonifacio",
+   "k": 4
+  },
+  {
+   "key": "ponza",
+   "rel": "passed",
+   "tagline": "Пустой остров с руинами, которые приписывали Вергилию",
+   "text": "Понца в Средние века обезлюдела из-за постоянных набегов сарацин и пиратов. Так что пустой остров в 1403 году не загадка.\n\nКлавихо говорит о двух монастырях и больших красивых зданиях, построенных будто бы Вергилием. Поэт тут ни при чём: в римское время остров был местом ссылки знати, и там стоял дворец для сестры Калигулы, развалины которого видны до сих пор. На материке напротив путешественники видели горы, замок Сан-Феличе и город Террачину.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ident": {
+    "text": "«Понса» — Понца: остров лежит примерно в 33 километрах от мыса Чирчео, где напротив и стоит Сан-Феличе, названный в книге.",
+    "src": [
+     5,
+     6
+    ]
+   },
+   "quote": "есть на нем большие очень хорошие здания, построенные Виргилием",
+   "para": "§ 6.2",
+   "today": {
+    "text": "Понца — часть Италии; в XX веке остров служил местом заключения политических противников Муссолини.",
+    "src": [
+     7
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "В Средние века остров бросили из-за набегов.",
+     "source_url": "https://en.wikipedia.org/wiki/Ponza",
+     "source_title": "Wikipedia: Ponza",
+     "quote": "Ponza was abandoned during the Middle Ages due to constant raids by Saracens and pirates."
+    },
+    {
+     "n": 2,
+     "text_ru": "Здания приписывали поэту Вергилию; на острове было два монастыря.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "many  magnificent  buildings  which  are  attributed  to  the \npoet  Virgil."
+    },
+    {
+     "n": 3,
+     "text_ru": "Римский дворец Юлии Ливиллы, развалины видны.",
+     "source_url": "https://en.wikipedia.org/wiki/Ponza",
+     "source_title": "Wikipedia: Ponza",
+     "quote": "Julia Livilla had a mansion named Palazzo Giulia (Julia's Palace) built specially for her on Ponza. The ruins are still visible."
+    },
+    {
+     "n": 4,
+     "text_ru": "На материке виден замок Сан-Феличе короля Ладислава.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "Here  is  seen  the  caftle  called  San \nFelice  which  belongs  to  king  Ladislas"
+    },
+    {
+     "n": 5,
+     "text_ru": "Понца в 33 км к югу от мыса Чирчео.",
+     "source_url": "https://en.wikipedia.org/wiki/Ponza",
+     "source_title": "Wikipedia: Ponza",
+     "quote": "located 33 km south of Cape Circeo"
+    },
+    {
+     "n": 6,
+     "text_ru": "За островом показался город Террачина.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "town  of  Terracina,  which  same  is  in  the  territory"
+    },
+    {
+     "n": 7,
+     "text_ru": "При фашизме остров был тюрьмой для противников Муссолини.",
+     "source_url": "https://en.wikipedia.org/wiki/Ponza",
+     "source_title": "Wikipedia: Ponza",
+     "quote": "served as a prison for political opponents of Benito Mussolini"
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD%D1%86%D0%B0_(%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2)",
+   "name": "Понца",
+   "name_then": "Понса",
+   "kind": "остров",
+   "lat": 40.9,
+   "lon": 12.96,
+   "leg": "gaeta",
+   "k": 5
+  },
+  {
+   "key": "amalfi",
+   "rel": "passed",
+   "tagline": "Город меж двух гор и два водяных столба",
+   "text": "Амальфи в IX–XII веках был морской республикой и большим торговым портом. Но в 1343 году морская волна разрушила гавань и нижний город, и прежней силы он уже не вернул.\n\nС корабля видели замки на горах. Клавихо записал, что в городе хранится голова святого Андрея. Известно другое: мощи апостола привезли сюда из Константинополя в начале XIII века, и собор и сегодня говорит о части этих мощей; о голове сведений найти не удалось.\n\nВ тот же вечер путешественники увидели, как с неба спустились два «столба дыма» и вода поднялась по ним. Это водяные смерчи: вращающиеся столбы воздуха под облаком. Кажется, что они всасывают море, но большинство воду не поднимает.",
+   "src": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ident": {
+    "text": "«Мальфа» — Амальфи: город между двух гор за мысом Минервы, где почитают святого Андрея.",
+    "src": [
+     8,
+     4
+    ]
+   },
+   "quote": "увидели, как упали с неба точно два столба дыма, которые достигли до моря, и вода поднялась по ним",
+   "para": "§ 11.1",
+   "today": {
+    "text": "Амальфи — небольшой город в Салернском заливе, где живёт менее пяти тысяч человек.",
+    "src": [
+     9
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Амальфи был столицей морской республики в 839 — около 1200 годов.",
+     "source_url": "https://en.wikipedia.org/wiki/Amalfi",
+     "source_title": "Wikipedia: Amalfi",
+     "quote": "an important trading power in the Mediterranean between 839 and around 1200."
+    },
+    {
+     "n": 2,
+     "text_ru": "Цунами 1343 года разрушило порт и нижний город.",
+     "source_url": "https://en.wikipedia.org/wiki/Amalfi",
+     "source_title": "Wikipedia: Amalfi",
+     "quote": "A tsunami in 1343 destroyed the port and lower town, and Amalfi never recovered to anything more than local importance."
+    },
+    {
+     "n": 3,
+     "text_ru": "На горах видны замки.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "On  these  hills  also  may  be \nseen  various  caálles"
+    },
+    {
+     "n": 4,
+     "text_ru": "Мощи святого Андрея привезены из Константинополя после взятия 1204 года.",
+     "source_url": "https://en.wikipedia.org/wiki/Amalfi",
+     "source_title": "Wikipedia: Amalfi",
+     "quote": "In 1206, Saint Andrew's relics were brought to Amalfi from Constantinople"
+    },
+    {
+     "n": 5,
+     "text_ru": "В соборе хранят часть мощей апостола.",
+     "source_url": "https://en.wikipedia.org/wiki/Amalfi",
+     "source_title": "Wikipedia: Amalfi",
+     "quote": "The cathedral contains a tomb in its crypt that it maintains still holds a portion of the relics of the apostle."
+    },
+    {
+     "n": 6,
+     "text_ru": "Водяной смерч — вращающийся столб воздуха над водой под облаком.",
+     "source_url": "https://en.wikipedia.org/wiki/Waterspout",
+     "source_title": "Wikipedia: Waterspout",
+     "quote": "A waterspout is a rotating column of air that occurs over a body of water"
+    },
+    {
+     "n": 7,
+     "text_ru": "Большинство смерчей не всасывает воду.",
+     "source_url": "https://en.wikipedia.org/wiki/Waterspout",
+     "source_title": "Wikipedia: Waterspout",
+     "quote": "Most waterspouts do not suck up water."
+    },
+    {
+     "n": 8,
+     "text_ru": "За мысом Минервы корабль прошёл между двух гор с городом Амальфи.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "paát  two  hills  noticing  between  the  two  a  city \nthat  is  known  as  Amalfi."
+    },
+    {
+     "n": 9,
+     "text_ru": "В Амальфи 4611 жителей.",
+     "source_url": "https://en.wikipedia.org/wiki/Amalfi",
+     "source_title": "Wikipedia: Amalfi",
+     "quote": "It has 4,611 inhabitants."
+    }
+   ],
+   "wiki_url": "https://en.wikipedia.org/wiki/Amalfi",
+   "name": "Амальфи",
+   "name_then": "Мальфа",
+   "kind": "город",
+   "lat": 40.634,
+   "lon": 14.602,
+   "leg": "lipari",
+   "k": 6
+  },
+  {
+   "key": "etna",
+   "rel": "passed",
+   "tagline": "Гора с жерлом: Монджибле по правому борту",
+   "text": "Вулкан Этна стоит на восточном берегу Сицилии, между Мессиной и Катанией. Клавихо называет его Монджибле и говорит об острове, на котором находится отверстие этой горы.\n\nИмя итальянское, Монджибелло: его выводят из романского «монте» и арабского «джебель», то есть «гора-гора». Ле Стрейндж объясняет это так: арабы называли Этну просто «Гора», а сицилийцы потом добавили своё слово. Об извержении в те дни книга не говорит.",
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "ident": {
+    "text": "«Монджибле» — народное имя Этны; корабль шёл из Мессины вдоль Сицилии, и гора была по правую руку.",
+    "src": [
+     4,
+     2
+    ]
+   },
+   "quote": "На правой руке показался остров, на котором находится отверстие Монджибле",
+   "para": "§ 16.2",
+   "today": {
+    "text": "Этна — действующий вулкан; высота на сентябрь 2024 года около 3400 метров и меняется после извержений.",
+    "src": [
+     5
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Этна — действующий вулкан на восточном побережье Сицилии между Мессиной и Катанией.",
+     "source_url": "https://en.wikipedia.org/wiki/Mount_Etna",
+     "source_title": "Wikipedia: Mount Etna",
+     "quote": "is an active stratovolcano on the east coast of Sicily, Italy, in the Metropolitan City of Catania, between the cities of Messina and Catania."
+    },
+    {
+     "n": 2,
+     "text_ru": "Имя Монджибелло производят от романского и арабского слов со значением «гора».",
+     "source_url": "https://en.wikipedia.org/wiki/Mount_Etna",
+     "source_title": "Wikipedia: Mount Etna",
+     "quote": "generally regarded as deriving from the Romance word monte/munti plus the Arabic word jabal"
+    },
+    {
+     "n": 3,
+     "text_ru": "Арабы называли Этну «Гора».",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "wrote  of  Etna  as  El-Jebel  “  the  Mountain.”"
+    },
+    {
+     "n": 4,
+     "text_ru": "Корабль шёл вдоль Сицилии, гора с кратером была по правую руку.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "the  right  hand  the  mountain  and  crater  of"
+    },
+    {
+     "n": 5,
+     "text_ru": "Высота на сентябрь 2024 года 3403 м.",
+     "source_url": "https://en.wikipedia.org/wiki/Mount_Etna",
+     "source_title": "Wikipedia: Mount Etna",
+     "quote": "with a current height (September 2024) of 3403 m, though this varies with summit eruptions."
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%82%D0%BD%D0%B0",
+   "name": "Этна",
+   "name_then": "Монджибле",
+   "kind": "вулкан",
+   "lat": 37.75,
+   "lon": 15.0,
+   "leg": "modon",
+   "k": 8
+  },
+  {
+   "key": "milos",
+   "rel": "passed",
+   "tagline": "Два острова, где стояли в полном штиле",
+   "text": "Милос и соседний Антимилос — южный край Киклад. Милос вулканический остров, а после Четвёртого крестового похода его занял венецианец Марко Санудо, ставший герцогом Наксосским.\n\nКлавихо пишет, что острова прежде входили в герцогство Архипелага, а теперь принадлежат венецианцам и богаты скотом. Два дня корабль не мог сдвинуться: ветра не было. Как именно Милос перешёл от герцогов к венецианцам, выяснить не удалось.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ident": {
+    "text": "«Нилло» и «Антенилло» — Милос и Антимилос: так читает их Ле Стрейндж, а дальше корабль идёт к Наксосу.",
+    "src": [
+     3
+    ]
+   },
+   "quote": "Они прежде принадлежали герцогству Архипелага, а теперь принадлежат Венецианцам, и очень богаты скотом.",
+   "para": "§ 16.3",
+   "today": {
+    "text": "Милос — греческий остров на юго-западе Киклад.",
+    "src": [
+     5
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Милос — вулканический остров, юго-западный в Кикладах.",
+     "source_url": "https://en.wikipedia.org/wiki/Milos",
+     "source_title": "Wikipedia: Milos",
+     "quote": "is a volcanic Greek island in the Aegean Sea, just north of the Sea of Crete."
+    },
+    {
+     "n": 2,
+     "text_ru": "После 1204 года Марко Санудо захватил Милос и стал герцогом Наксосским.",
+     "source_url": "https://en.wikipedia.org/wiki/Milos",
+     "source_title": "Wikipedia: Milos",
+     "quote": "the Venetian Marco Sanudo seized control of Milos and a number of other islands in the Cyclades."
+    },
+    {
+     "n": 3,
+     "text_ru": "Ле Стрейндж читает названия как Милло и Анте-Милло.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "respectively  of  Millo  and  Ante-Millo"
+    },
+    {
+     "n": 4,
+     "text_ru": "Два дня стояли между островами без ветра.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "lay  becalmed  between  these  islands  and  could  make \nno  way"
+    },
+    {
+     "n": 5,
+     "text_ru": "Милос — юго-западный остров Киклад.",
+     "source_url": "https://en.wikipedia.org/wiki/Milos",
+     "source_title": "Wikipedia: Milos",
+     "quote": "It is the southwestern-most of the Cyclades islands."
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D1%81",
+   "name": "Милос и Антимилос",
+   "name_then": "Нилло и Антенилло",
+   "kind": "остров",
+   "lat": 36.7,
+   "lon": 24.42,
+   "leg": "rhodes",
+   "k": 9
+  },
+  {
+   "key": "naxos",
+   "rel": "passed",
+   "tagline": "Столица герцогства Архипелага",
+   "text": "Наксос — самый большой из Киклад и центр герцогства, основанного венецианцами после Четвёртого крестового похода. С 1383 года в нём правил род Криспо, свергнувший наследников Санудо.\n\nКлавихо называет Наксос «очень большим городом» и столицей герцогства — это верно. Положение острова тогда было нелёгким: его разоряли турецкие набеги, а путешественник Буондельмонти около 1420 года уверял, что мужчин не хватает, чтобы взять замуж всех женщин.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ident": {
+    "text": "«Нехиа» — Наксос: итальянцы звали его Нассо, и Ле Стрейндж читает имя так же.",
+    "src": [
+     5,
+     6
+    ]
+   },
+   "quote": "подъехали к другому острову, который называется Нехиа; это очень большой город и столица герцогства",
+   "para": "§ 16.3",
+   "today": {
+    "text": "Наксос — крупнейший остров Киклад, известный наждаком; главный город — Хора.",
+    "src": [
+     7
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Венецианец Марко Санудо занял Наксос в 1205–1207 годах.",
+     "source_url": "https://en.wikipedia.org/wiki/Naxos",
+     "source_title": "Wikipedia: Naxos",
+     "quote": "the Venetian Marco Sanudo conquered Naxos and most of the other Cyclades in 1205–1207."
+    },
+    {
+     "n": 2,
+     "text_ru": "В 1383 году род Криспо сверг наследников Санудо.",
+     "source_url": "https://en.wikipedia.org/wiki/Duchy_of_the_Archipelago",
+     "source_title": "Wikipedia: Duchy of the Archipelago",
+     "quote": "in 1383, the Crispo family led an armed insurrection and overthrew Sanudo's heirs as Dukes of Archipelago."
+    },
+    {
+     "n": 3,
+     "text_ru": "Наксос стал столицей герцогства.",
+     "source_url": "https://en.wikipedia.org/wiki/Naxos",
+     "source_title": "Wikipedia: Naxos",
+     "quote": "Naxos became the seat of Sanudo's realm"
+    },
+    {
+     "n": 4,
+     "text_ru": "Около 1420 года Буондельмонти писал, что на острове не хватает мужчин.",
+     "source_url": "https://en.wikipedia.org/wiki/Naxos",
+     "source_title": "Wikipedia: Naxos",
+     "quote": "Cristoforo Buondelmonti in c. 1420 claimed that there were not enough men to wed the Naxiot women."
+    },
+    {
+     "n": 5,
+     "text_ru": "При венецианцах остров звали Нассо.",
+     "source_url": "https://en.wikipedia.org/wiki/Naxos",
+     "source_title": "Wikipedia: Naxos",
+     "quote": "Under Venetian rule, the island was called by its Italian name, Nasso."
+    },
+    {
+     "n": 6,
+     "text_ru": "Ле Стрейндж читает имя как Наксос, столицу герцогства.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "island  which  is  called  Naxos  and  this  is  of  great  size"
+    },
+    {
+     "n": 7,
+     "text_ru": "Остров славится наждаком.",
+     "source_url": "https://en.wikipedia.org/wiki/Naxos",
+     "source_title": "Wikipedia: Naxos",
+     "quote": "The island is famous as a source of emery"
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BA%D1%81%D0%BE%D1%81",
+   "name": "Наксос",
+   "name_then": "Нехиа",
+   "kind": "остров",
+   "lat": 37.05,
+   "lon": 25.5,
+   "leg": "rhodes",
+   "k": 9
+  },
+  {
+   "key": "samos",
+   "rel": "passed",
+   "tagline": "Большой остров, который книга называет турецким",
+   "text": "Клавихо проходит мимо «большого острова Хамо», населённого турками. Здесь стоит быть осторожным: после XIII века остров разделял судьбу Хиоса и с 1346 года числился за генуэзским родом Джустиниани.\n\nКто на деле жил на Самосе в 1403 году, неизвестно. Известно, что в 1470-х годах из-за пиратов и чумы остров почти опустел. Рядом лежала Икария с 1362 года под Генуей; в книге это, вероятно, остров «Микарса», которым владела женщина с собственной галерой.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ident": {
+    "text": "«Хамо» — Самос: большой остров рядом с Икарией, между Додеканесом и Хиосом.",
+    "src": [
+     5,
+     6
+    ]
+   },
+   "quote": "проехали мимо большого острова, называющегося Хамо и населенного Турками",
+   "para": "§ 22.2",
+   "today": {
+    "text": "Самос — греческий остров, лежащий у самого турецкого берега.",
+    "src": [
+     7
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Остров перешёл к генуэзскому роду Джустиниани (1346–1566).",
+     "source_url": "https://en.wikipedia.org/wiki/Samos",
+     "source_title": "Wikipedia: Samos",
+     "quote": "became property of the Genoese family Giustiniani (1346–1566; 1475 interrupted by an Ottoman period)."
+    },
+    {
+     "n": 2,
+     "text_ru": "В 1475 или 1479/80 году остров был почти покинут из-за пиратства и чумы.",
+     "source_url": "https://en.wikipedia.org/wiki/Samos",
+     "source_title": "Wikipedia: Samos",
+     "quote": "at which time the island was practically abandoned due to the effects of piracy and the plague."
+    },
+    {
+     "n": 3,
+     "text_ru": "Генуя владела Икарией с 1362 года.",
+     "source_url": "https://en.wikipedia.org/wiki/Ikaria",
+     "source_title": "Wikipedia: Ikaria",
+     "quote": "Ikaria was later taken over by the Genoese Republic in 1362"
+    },
+    {
+     "n": 4,
+     "text_ru": "Остров Никария принадлежит даме со своей галерой.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "Lady,  who  possesses  a  galley  to  her \nown  use"
+    },
+    {
+     "n": 5,
+     "text_ru": "Самос — большой остров, населённый турками.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "large \nisland  called  Samos  of  which  the  people  are  Turks"
+    },
+    {
+     "n": 6,
+     "text_ru": "Икария лежит в 19 км к юго-западу от Самоса.",
+     "source_url": "https://en.wikipedia.org/wiki/Ikaria",
+     "source_title": "Wikipedia: Ikaria",
+     "quote": "is a Greek island in the Aegean Sea, 10 nautical miles (19 km) southwest of Samos."
+    },
+    {
+     "n": 7,
+     "text_ru": "Самос лежит у западного берега Турции.",
+     "source_url": "https://en.wikipedia.org/wiki/Samos",
+     "source_title": "Wikipedia: Samos",
+     "quote": "off the coast of western Turkey"
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%BE%D1%81",
+   "name": "Самос",
+   "name_then": "Хамо",
+   "kind": "остров",
+   "lat": 37.73,
+   "lon": 26.8,
+   "leg": "chios",
+   "k": 12
+  },
+  {
+   "key": "thessaloniki",
+   "rel": "told",
+   "tagline": "Город, за который спорили два императора",
+   "text": "Салоники в 1387–1403 годах находились под турками. После разгрома Баязида Тимуром Византия получила город назад: по Галлиполийскому договору 1403 года с Сулейманом, сыном Баязида.\n\nКлавихо рассказывает историю с чужих слов, на Лесбосе: молодой император Иоанн VII и его тесть Гаттилузио ушли с кораблями брать Салоники у дяди, Мануила II, и звали на помощь маршала Бусико. Ссора и правда была, но вскоре её уладили: Иоанн получил Салоники и правил там до своей смерти в 1408 году. Есть и другое объяснение похода: в городе ещё стояли турки, и флот шёл выбивать их, а не отнимать город у дяди.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ident": {
+    "text": "Город в книге назван своим именем; обстоятельства — спор Мануила II и Иоанна VII — совпадают.",
+    "src": [
+     3,
+     4
+    ]
+   },
+   "quote": "тесть и зять вместе отправились оттуда с двумя галерами и пятью галеотами, чтоб взять город Салоники",
+   "para": "§ 26.1",
+   "today": {
+    "text": "Салоники — второй по величине город Греции.",
+    "src": [
+     6
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Город был у османов до 1403 года; вернулся по Галлиполийскому договору с Сулейманом.",
+     "source_url": "https://en.wikipedia.org/wiki/Thessaloniki",
+     "source_title": "Wikipedia: Thessaloniki",
+     "quote": "Thessalonica remained in Ottoman hands until 1403"
+    },
+    {
+     "n": 2,
+     "text_ru": "Иоанн VII и Франческо II в сентябре 1403 года пошли на Салоники, чтобы освободить город от османов.",
+     "source_url": "https://en.wikipedia.org/wiki/John_VII_Palaiologos",
+     "source_title": "Wikipedia: John VII Palaiologos",
+     "quote": "The expedition was not some attempt to seize the city from Manuel's control, but rather to liberate it from the Ottomans"
+    },
+    {
+     "n": 3,
+     "text_ru": "Мануил отослал Иоанна в немилости, вскоре они примирились.",
+     "source_url": "https://en.wikipedia.org/wiki/John_VII_Palaiologos",
+     "source_title": "Wikipedia: John VII Palaiologos",
+     "quote": "This feud proved to be brief, as they were reconciled a few months later"
+    },
+    {
+     "n": 4,
+     "text_ru": "Иоанн VII правил в Салониках до смерти в 1408 году.",
+     "source_url": "https://en.wikipedia.org/wiki/John_VII_Palaiologos",
+     "source_title": "Wikipedia: John VII Palaiologos",
+     "quote": "From 1403 until his death in 1408, John VII thus ruled in Thessalonica"
+    },
+    {
+     "n": 5,
+     "text_ru": "Город захватили османы в 1387 году после осады.",
+     "source_url": "https://en.wikipedia.org/wiki/Thessaloniki",
+     "source_title": "Wikipedia: Thessaloniki",
+     "quote": "itself surrendered after a lengthy siege in 1383–1387"
+    },
+    {
+     "n": 6,
+     "text_ru": "Салоники — второй по численности город Греции.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BB%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8",
+     "source_title": "Википедия: Салоники",
+     "quote": "город в Греции, второй по численности населения"
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BB%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8",
+   "name": "Салоники",
+   "name_then": "Салоники",
+   "kind": "город",
+   "lat": 40.64,
+   "lon": 22.944,
+   "leg": "mytilene",
+   "k": 13
+  },
+  {
+   "key": "troy",
+   "rel": "passed",
+   "tagline": "Стены и башни на берегу против Тенедоса",
+   "text": "Стоя между Тенедосом и материком, путешественники рассматривали, как им объяснили, великую Трою: стены с проломами, башни, остатки дворцов и высокий холм с замком Илионом.\n\nСкорее всего, это был не гомеровский город. Напротив Тенедоса, чуть южнее, лежат развалины Александрии Троадской — большого порта римского времени с окружностью стен около десяти километров; турки звали это место Эски-Стамбул, «Старый город». А Трою археологии — холм Гиссарлык — Клавихо, насколько можно судить, в виду не имел. Зато легенды о царе Приаме, основавшем крепость на Тенедосе, он записал охотно.",
+   "src": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ident": {
+    "text": "Развалины с длинными стенами видны с якорной стоянки у Тенедоса — это, вероятно, Александрия Троадская, которую легко было принять за Трою.",
+    "src": [
+     1,
+     3
+    ]
+   },
+   "quote": "оттуда видны здания этой Трои и куски стен, разрушенных в разных местах",
+   "para": "§ 27.1",
+   "today": {
+    "text": "Гиссарлык, который археологи отождествляют с Троей, открыт для посетителей и включён в список ЮНЕСКО.",
+    "src": [
+     6
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "С якоря были видны постройки и стены, названные Троей.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "from  our  anchorage  we  could  see  the  build¬ \nings  of  the  ancient  city."
+    },
+    {
+     "n": 2,
+     "text_ru": "На высоком холме стоял замок Илион.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "summit  of  which,  it  is  said,  ¿food  the  cattle  known  of \nold  as  Ilion."
+    },
+    {
+     "n": 3,
+     "text_ru": "Александрия Троадская — чуть южнее Тенедоса.",
+     "source_url": "https://en.wikipedia.org/wiki/Alexandria_Troas",
+     "source_title": "Wikipedia: Alexandria Troas",
+     "quote": "is the site of an ancient Greek city situated on the Aegean Sea near the northern tip of Turkey's western coast, the area known historically as Troad, a little south of Tenedos"
+    },
+    {
+     "n": 4,
+     "text_ru": "Окружность стен около десяти километров.",
+     "source_url": "https://en.wikipedia.org/wiki/Alexandria_Troas",
+     "source_title": "Wikipedia: Alexandria Troas",
+     "quote": "They had a circumference of about ten kilometres"
+    },
+    {
+     "n": 5,
+     "text_ru": "Турки звали эти развалины Эски-Стамбул.",
+     "source_url": "https://en.wikipedia.org/wiki/Alexandria_Troas",
+     "source_title": "Wikipedia: Alexandria Troas",
+     "quote": "The ruins of Alexandria Troas came to be known among the Turks as Eski Stambul"
+    },
+    {
+     "n": 6,
+     "text_ru": "Гиссарлык открыт для туристов и включён в список ЮНЕСКО в 1998 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Troy",
+     "source_title": "Wikipedia: Troy",
+     "quote": "also known as Hisarlık, is open to the public as a tourist destination, and was added to the UNESCO World Heritage list in 1998."
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%BE%D1%8F",
+   "name": "Троя",
+   "name_then": "Троя",
+   "kind": "развалины",
+   "lat": 39.957,
+   "lon": 26.239,
+   "leg": "tenedos",
+   "k": 14
+  },
+  {
+   "key": "athos",
+   "rel": "passed",
+   "tagline": "Святая гора, видная с Тенедоса",
+   "text": "Афон — гора и целая страна монастырей на северо-востоке Греции. В XIV веке она переживала расцвет, а с 1312 года находилась под церковной властью Константинопольского патриарха.\n\nКлавихо самой горы вблизи не видел: о порядках на ней ему рассказали греки с купеческого корабля. Они говорили, что туда не пускают женщин и никаких животных женского пола, монахи не едят мяса и ходят в чёрных власяницах. Главный запрет на женщин действует до сих пор; всё ли остальное было именно так, проверить не удалось.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ident": {
+    "text": "«Монтестон» — Афон: высокая гора на греческой стороне, видная с Тенедоса, с греческими монастырями.",
+    "src": [
+     5
+    ]
+   },
+   "quote": "они не допускают туда на женщин, ни собак, ни кошек, и никаких других ручных животных, которые рождают детей",
+   "para": "§ 28.1",
+   "today": {
+    "text": "Афон — самоуправляемое монашеское государство в составе Греции; женщин туда по-прежнему не пускают.",
+    "src": [
+     4,
+     6
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "XIV век — время расцвета Афона.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%84%D0%BE%D0%BD",
+     "source_title": "Википедия: Афон",
+     "quote": "XIV век — это век расцвета Афона, где распространяются идеи исихазма."
+    },
+    {
+     "n": 2,
+     "text_ru": "С 1312 года Афон в юрисдикции Константинопольского патриарха.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%84%D0%BE%D0%BD",
+     "source_title": "Википедия: Афон",
+     "quote": "находящихся в непосредственной церковной юрисдикции Константинопольского патриарха (с 1312 года)."
+    },
+    {
+     "n": 3,
+     "text_ru": "Запрещены домашние животные женского пола.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%84%D0%BE%D0%BD",
+     "source_title": "Википедия: Афон",
+     "quote": "На Афоне запрещены также домашние животные женского пола."
+    },
+    {
+     "n": 4,
+     "text_ru": "Женщинам запрещено входить на Афон.",
+     "source_url": "https://en.wikipedia.org/wiki/Mount_Athos",
+     "source_title": "Wikipedia: Mount Athos",
+     "quote": "women are prohibited from entering the area governed by the monastic community."
+    },
+    {
+     "n": 5,
+     "text_ru": "С высот Тенедоса видна гора Афон.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "a  lofty  mountain  peak  that  is  known  as  Mount  Athos"
+    },
+    {
+     "n": 6,
+     "text_ru": "Гора управляется монашеской общиной.",
+     "source_url": "https://en.wikipedia.org/wiki/Mount_Athos",
+     "source_title": "Wikipedia: Mount Athos",
+     "quote": "are governed as an autonomous region in Greece by the monastic community of Mount Athos"
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%84%D0%BE%D0%BD",
+   "name": "Афон",
+   "name_then": "Монтестон",
+   "kind": "гора",
+   "lat": 40.158,
+   "lon": 24.327,
+   "leg": "gallipoli",
+   "k": 15
+  },
+  {
+   "key": "ankara",
+   "rel": "told",
+   "tagline": "Здесь в 1402 году Тимур разбил и пленил султана Баязида",
+   "text": "Ангури у Клавихо — укреплённый замок, где султан Баязид оставил обоз. По рассказу книги, Тимур ушёл в горы, восемь дней водил противника за собой, вышел обратно на ровную дорогу и захватил этот замок. Турки бросились назад, пришли измученными и проиграли; Баязид попал в плен. Битва произошла 28 июля 1402 года на равнине Чубук под Анкарой. По английской статье о битве, Тимур к тому же отвёл речку, лишив османов воды.\n\nДля Кастилии это не чужая история: при сражении находились послы Энрике III — Пайо де Сотомайор и Эрнан Санчес де Паласуэлос. Тимур принял их с почётом и отправил с ними своего посла, а в ответ король снарядил посольство Клавихо. Победа расколола Османское государство и открыла годы борьбы сыновей Баязида за власть.",
+   "src": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "ident": {
+    "text": "Ангури, или Ангора, — старое имя Анкары; Клавихо называет это место в начале книги и в рассказе о войне с Турком.",
+    "src": [
+     3
+    ]
+   },
+   "quote": "Тут им пришлось сразиться и Турок был побежден и взят в плен, как вы уже слышали.",
+   "para": "§ 70.1",
+   "today": {
+    "text": "Анкара — столица Турции.",
+    "src": [
+     4
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Битва произошла 28 июля 1402 года на равнине Чубук у Анкары.",
+     "source_url": "https://en.wikipedia.org/wiki/Battle_of_Ankara",
+     "source_title": "Википедия: Battle of Ankara",
+     "quote": "was fought on 28 July 1402, at the Çubuk plain near Ankara"
+    },
+    {
+     "n": 2,
+     "text_ru": "Во время битвы Тимур отвёл ручей Чубук, и османская армия осталась без воды.",
+     "source_url": "https://en.wikipedia.org/wiki/Battle_of_Ankara",
+     "source_title": "Википедия: Battle of Ankara",
+     "quote": "was diverted to an off-stream reservoir near the town of Çubuk by Timur, which left the Ottoman army with no water."
+    },
+    {
+     "n": 3,
+     "text_ru": "Название города долго употреблялось в форме Ангора.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%BA%D0%B0%D1%80%D0%B0",
+     "source_title": "Википедия: Анкара",
+     "quote": "Название длительное время употреблялось в форме Ангора"
+    },
+    {
+     "n": 4,
+     "text_ru": "Анкара — столица Турции.",
+     "source_url": "https://en.wikipedia.org/wiki/Ankara",
+     "source_title": "Википедия: Ankara",
+     "quote": "Ankara is the capital city of Turkey."
+    },
+    {
+     "n": 5,
+     "text_ru": "Победа привела к османскому междуцарствию.",
+     "source_url": "https://en.wikipedia.org/wiki/Battle_of_Ankara",
+     "source_title": "Википедия: Battle of Ankara",
+     "quote": "The battle was a major victory for Timur, leading to the Ottoman Interregnum."
+    },
+    {
+     "n": 6,
+     "text_ru": "Уже в 1403 году Ангора снова была под властью османов.",
+     "source_url": "https://en.wikipedia.org/wiki/Ankara",
+     "source_title": "Википедия: Ankara",
+     "quote": "but in 1403 Angora was again under Ottoman control."
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B3%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%B1%D0%B8%D1%82%D0%B2%D0%B0",
+   "name": "Анкара, место битвы 1402 года",
+   "name_then": "Ангури",
+   "kind": "поле битвы",
+   "lat": 39.95,
+   "lon": 32.88,
+   "leg": "erzincan",
+   "k": 38
+  },
+  {
+   "key": "damascus",
+   "rel": "told",
+   "tagline": "Город, откуда Тимур увёл в Самарканд лучших мастеров",
+   "text": "В начале XV века Дамаск принадлежал мамлюкскому султану Египта. В 1400 году Тимур подступил к городу, а в марте 1401 года разграбил его. Из Каира приезжали на переговоры посланцы султана, среди них историк Ибн Халдун, но город это не спасло.\n\nКлавихо Дамаска не видел. Он рассказывает, что Тимур разгневался на жителей за неподчинение и захват его послов, разрушил город, а всех знающих ремесло велел отвести в Самарканд. Последствия посол наблюдал уже своими глазами: в Самарканде он пишет о вывезенных из Дамаска ткачах шёлка, лучных мастерах, стекольщиках и гончарах. Увод множества ремесленников подтверждается и другими сведениями.",
+   "src": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "ident": {
+    "text": "Название в книге то же, что и сегодня.",
+    "src": [
+     4
+    ]
+   },
+   "quote": "Из Дамаска привез он всяких мастеров, каких только мог найти: таких, которые ткут разные шелковые ткани, таких, что делают луки для стрельбы и разное вооружение",
+   "para": "§ 133.1",
+   "today": {
+    "text": "Дамаск — столица и крупнейший город Сирии.",
+    "src": [
+     4
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Тимур разграбил город 17 марта 1401 года.",
+     "source_url": "https://en.wikipedia.org/wiki/Damascus",
+     "source_title": "Википедия: Damascus",
+     "quote": "Timur sacked the city on 17 March 1401."
+    },
+    {
+     "n": 2,
+     "text_ru": "Множество ремесленников увезли в Самарканд.",
+     "source_url": "https://en.wikipedia.org/wiki/Damascus",
+     "source_title": "Википедия: Damascus",
+     "quote": "A huge number of the city's artisans were taken to Timur's capital at Samarkand."
+    },
+    {
+     "n": 3,
+     "text_ru": "Посольство из Каира, включая Ибн Халдуна, вело с Тимуром переговоры.",
+     "source_url": "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1400)",
+     "source_title": "Википедия: Siege of Damascus (1400)",
+     "quote": "the Mamluk sultan dispatched a deputation from Cairo, including Ibn Khaldun, who negotiated with him"
+    },
+    {
+     "n": 4,
+     "text_ru": "Дамаск — столица и крупнейший город Сирии.",
+     "source_url": "https://en.wikipedia.org/wiki/Damascus",
+     "source_title": "Википедия: Damascus",
+     "quote": "Damascus is the capital and largest city of Syria."
+    },
+    {
+     "n": 5,
+     "text_ru": "Тимур начал войну с мамлюкским султаном Египта Фараджем и вторгся в Сирию в 1400 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1400)",
+     "source_title": "Википедия: Siege of Damascus (1400)",
+     "quote": "In 1400, he started a war with the Mamluk sultan of Egypt Nasir-ad-Din Faraj and invaded Mamluk Syria."
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B7%D1%8F%D1%82%D0%B8%D0%B5_%D0%94%D0%B0%D0%BC%D0%B0%D1%81%D0%BA%D0%B0_(1401)",
+   "name": "Дамаск",
+   "name_then": "Дамаск",
+   "kind": "город",
+   "lat": 33.51,
+   "lon": 36.29,
+   "leg": "erzincan",
+   "k": 38
+  },
+  {
+   "key": "ararat",
+   "rel": "passed",
+   "tagline": "Гора Ноева ковчега: посольство прошло у самого подножия",
+   "text": "В мае 1404 года дорога из Сурмари на восток вывела посольство прямо под Арарат. Клавихо описывает гору без деревьев, но с травой и водой, снег на острой вершине и облака, которые почти всегда её прячут. Во время привала у родника под каменным сводом облако сошло, гора открылась и тут же снова скрылась. Рядом он видел вторую вершину пониже и седло между ними, где, как ему говорили, остановился ковчег.\n\nУ подножия лежали развалины большого города; местные называли его первым городом после потопа, построенным Ноем. Ле Стрейндж передаёт предположение, что это остатки древней Артаксаты. Рассказ о ковчеге и Ное — предание. Две вершины, снег и седло Клавихо увидел верно: это вулканический массив из Большого и Малого Арарата.",
+   "src": [
+    3,
+    5,
+    6
+   ],
+   "ident": {
+    "text": "Клавихо прямо называет гору местом Ноева ковчега и описывает две вершины с седлом между ними. Замок Эгида, стоявший у её подошвы, Ле Стрейндж читает как Игдир.",
+    "src": [
+     1,
+     2
+    ]
+   },
+   "quote": "Эта гора была очень острая, и вершина ее была очень высокая и тонкая, и всегда была покрыта снегом и окружена облаками, так что самый верх нельзя было видеть",
+   "para": "§ 77.1",
+   "today": {
+    "text": "Арарат — спящий вулканический массив на востоке Турции, самая высокая вершина страны.",
+    "src": [
+     4
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "В переводе Ле Стрейнджа замок у подножия горы ковчега называется Игдир.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "and  the  name  of  the  place  is  Igdir."
+    },
+    {
+     "n": 2,
+     "text_ru": "Замок стоит у подножия большой горы, названной переводчиком Араратом.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "The  caStle  Stands  at  the  foot  of  the  great  mountain [called  Ararat]  where  the  Ark  of  Noah  came  to  reSt."
+    },
+    {
+     "n": 3,
+     "text_ru": "Ле Стрейндж: развалины считают остатками древней Артаксаты.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "These  remains  are  supposed  to  be  the  ruins  of  the ancient  Artaxata."
+    },
+    {
+     "n": 4,
+     "text_ru": "Арарат — вулканический массив на востоке Турции.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%B0%D1%80%D0%B0%D1%82",
+     "source_title": "Википедия: Арарат",
+     "quote": "вулканический массив на востоке Турции; самая высокая вершина Турции"
+    },
+    {
+     "n": 5,
+     "text_ru": "Массив состоит из двух конусов — Большого и Малого Арарата.",
+     "source_url": "https://en.wikipedia.org/wiki/Mount_Ararat",
+     "source_title": "Википедия: Mount Ararat",
+     "quote": "It consists of two major volcanic cones: Greater Ararat and Little Ararat."
+    },
+    {
+     "n": 6,
+     "text_ru": "В Европе гора называется Араратом со Средних веков, когда её отождествили с библейскими горами Араратскими.",
+     "source_url": "https://en.wikipedia.org/wiki/Mount_Ararat",
+     "source_title": "Википедия: Mount Ararat",
+     "quote": "In Europe, the mountain has been called by the name Ararat since the Middle Ages"
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%B0%D1%80%D0%B0%D1%82",
+   "name": "Арарат",
+   "name_then": "гора Ноева ковчега",
+   "kind": "гора",
+   "lat": 39.7,
+   "lon": 44.3,
+   "leg": "surmari",
+   "k": 43
+  },
+  {
+   "key": "alinja",
+   "rel": "told",
+   "tagline": "Крепость на горе, где султан Ахмед укрывался от Тимура",
+   "text": "2 июня 1404 года, по дороге к Хою, послам показали слева крепость Алинга. Они не поднимались туда и описали то, что было видно и что им рассказали: высокая гора, стены с башнями, внутри виноградники, сады, поля, источники и пастбища, на самом верху замок. Такая крепость могла долго кормить и поить себя.\n\nПо словам Клавихо, здесь укрылся от Тимура султан Ахмед, потерявший свою землю; Тимур осаждал его три года, пока тот не бежал. Осада крепости войсками Тимура и его сына Мираншаха действительно была долгой и упорной, защитникам помогали грузины. Сроки расходятся: одна из статей говорит о четырнадцати годах обороны, и три года книги не следует принимать за точную цифру.",
+   "src": [
+    3,
+    4,
+    5
+   ],
+   "ident": {
+    "text": "Клавихо называет крепость Алинга и помещает её по левую руку от дороги; Ле Стрейндж читает это имя как Аланджик и ставит замок на северной стороне Аракса. Это Алинджа-кала у Джульфы.",
+    "src": [
+     1,
+     2
+    ]
+   },
+   "quote": "Он стоял на высокой горе, окруженной стеной и башнями, а внутри стены было много виноградников, садов и обработанных полей, много воды и пастбищ",
+   "para": "§ 79.1",
+   "today": {
+    "text": "Руины крепости стоят на горе Алинджа недалеко от Джульфы в Азербайджане; в 2014–2015 годах их основательно реставрировали.",
+    "src": [
+     2,
+     6
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Ле Стрейндж называет крепость Алингу Аланджиком.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "which  is  called Alanjik."
+    },
+    {
+     "n": 2,
+     "text_ru": "Крепость стоит на вершине горы Алинджа у города Джульфа в Азербайджане.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B8%D0%BD%D0%B4%D0%B6%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0",
+     "source_title": "Википедия: Алинджакала",
+     "quote": "неподалёку от города Джульфа в Азербайджане, на правом берегу реки Алинджа"
+    },
+    {
+     "n": 3,
+     "text_ru": "Защитники с помощью грузин оборонялись от войск Тимура и Мираншаха.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B8%D0%BD%D0%B4%D0%B6%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0",
+     "source_title": "Википедия: Алинджакала",
+     "quote": "осажденные с помощью грузинских отрядов обороняли крепость от войск Тамерлана и его сына Мираншаха"
+    },
+    {
+     "n": 4,
+     "text_ru": "По английской статье, оборона длилась 14 лет.",
+     "source_url": "https://en.wikipedia.org/wiki/Alinja_Tower",
+     "source_title": "Википедия: Alinja Tower",
+     "quote": "During 14 years, beleaguered soldiers defended the tower from Timur’s army and his son Miran Shah with the help of Georgians."
+    },
+    {
+     "n": 5,
+     "text_ru": "Султан Ахмед, не сумев устоять против Тимура, бежал в Каир.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "who  unable  to  resift  the  Tartars  fled  for  refuge  to  Sultan  Barqúq  at Cairo."
+    },
+    {
+     "n": 6,
+     "text_ru": "Крепость сильно реставрировали в 2014–2015 годах.",
+     "source_url": "https://en.wikipedia.org/wiki/Alinja_Tower",
+     "source_title": "Википедия: Alinja Tower",
+     "quote": "It was heavily restored in 2014–2015."
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B8%D0%BD%D0%B4%D0%B6%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0",
+   "name": "Алинджа",
+   "name_then": "Алинга",
+   "kind": "крепость",
+   "lat": 39.2,
+   "lon": 45.69,
+   "leg": "khoy",
+   "k": 47
+  },
+  {
+   "key": "hormuz",
+   "rel": "told",
+   "tagline": "Островной рынок жемчуга, о котором послы слышали в Султании",
+   "text": "Ормуз в это время — торговый город на маленьком острове у входа в Персидский залив. Раньше он стоял на материке, но около 1300 года перебрался на остров, называвшийся Джарун, и разбогател на перевалочной торговле. У него были свои правители.\n\nКлавихо узнал о нём в Султании, куда из Ормуза везли жемчуг и самоцветы; дорога занимала около шестидесяти дней. Он пишет, что жемчуг свозят в Ормуз для отделки и сверления, что город теперь принадлежит Тимуру и что суда тех морей строят без железа, чтобы их не притянул магнит. Корабли действительно строили без железных гвоздей, но объяснение с магнитом — ходячая легенда, как замечает Ле Стрейндж. Путь из Китая до Ормуза в двадцать дней, о котором говорит книга, тоже с чужих слов и неправдоподобно короток.",
+   "src": [
+    3,
+    5
+   ],
+   "ident": {
+    "text": "Книга называет город тем же именем и связывает его с жемчугом и морской торговлей. Речь идёт уже об островном Ормузе, бывшем Джаруне.",
+    "src": [
+     1,
+     2
+    ]
+   },
+   "quote": "Самое большое количество жемчугу, какое только есть в мире, находится в этом Катайском море; его свозят в город Ормуз чтоб отделать и проткнуть",
+   "para": "§ 85.1",
+   "today": {
+    "text": "Остров Ормуз принадлежит Ирану и лежит в 8 км от побережья.",
+    "src": [
+     4
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Ок. 1300 года ормузские купцы вышли из-под персидского сюзеренитета и перенесли торговлю на остров, где накопили огромные богатства.",
+     "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Hormuz",
+     "source_title": "Википедия: Kingdom of Hormuz",
+     "quote": "Later, in 1300, the Hurmuzî merchants cast off Persian overlordship, and reorganized their entrepot on the island also called Hurmuz and there amassed legendary wealth."
+    },
+    {
+     "n": 2,
+     "text_ru": "В исламское время остров назывался Джарун, а имя Ормуз получил от города на материке.",
+     "source_url": "https://en.wikipedia.org/wiki/Hormuz_Island",
+     "source_title": "Википедия: Hormuz Island",
+     "quote": "as Jarun in the Islamic period, acquired the name of \"Hormuz\" from the important harbour town of Hormuz (Ormus) on the mainland"
+    },
+    {
+     "n": 3,
+     "text_ru": "Рассказ о судах без железа — известная байка, объясняющая устройство восточных кораблей.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "This  is  the  well-known  ¿lory  put  about  to  explain why  ships  in  eaálern  waters  were  built  without  the  use  of  iron."
+    },
+    {
+     "n": 4,
+     "text_ru": "Остров Ормуз принадлежит Ирану, в 8 км от берега.",
+     "source_url": "https://en.wikipedia.org/wiki/Hormuz_Island",
+     "source_title": "Википедия: Hormuz Island",
+     "quote": "8 km off the Iranian coast"
+    },
+    {
+     "n": 5,
+     "text_ru": "В начале XV века Ормуз посещал китайский флот Чжэн Хэ.",
+     "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Hormuz",
+     "source_title": "Википедия: Kingdom of Hormuz",
+     "quote": "In the early 15th century, Hormuz was one the kingdoms that was visited by the Chinese expeditionary fleet commanded by Admiral Zheng He"
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D0%BC%D1%83%D0%B7_(%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2)",
+   "name": "Ормуз",
+   "name_then": "Ормуз",
+   "kind": "остров и порт",
+   "lat": 27.06,
+   "lon": 56.46,
+   "leg": "soltaniyeh",
+   "k": 53
+  },
+  {
+   "key": "gilan",
+   "rel": "told",
+   "tagline": "Шёлковый край у Каспия, виденный только из-за гор",
+   "text": "За безлесными горами слева от дороги из Султании, говорили послам, лежит Гилян, а дальше «море Баку». Гилян уже в XV веке был крупным производителем шёлка: Клавихо пишет, что его везут в Султанию, а оттуда в Сирию, Турцию и Кафу. Восточной частью края, с центром в Лахиджане, с 1370 года правила своя династия сейидов, так что слова книги о покорении Гиляна Тимуром не означают прямого управления.\n\nПро море Клавихо сообщает верно главное: оно не соединяется ни с каким другим — Каспий замкнутый водоём. Про жару сказано наполовину: край субтропический, но ещё и самый дождливый в Иране. Алмазы на каспийских островах — слух, который проверить ему было негде.",
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "ident": {
+    "text": "Гилян и сегодня носит то же имя; «море Баку» книги — Каспийское море, внутреннее и бессточное.",
+    "src": [
+     4
+    ]
+   },
+   "quote": "Есть море Баку, которое находится посреди земли и не соединяется ни с каким другим морем",
+   "para": "§ 86.1",
+   "today": {
+    "text": "Гилян — провинция Ирана с центром в Реште.",
+    "src": [
+     5
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "С XV века Гилян был крупным производителем шёлка.",
+     "source_url": "https://en.wikipedia.org/wiki/Gilan_province",
+     "source_title": "Википедия: Gilan province",
+     "quote": "Gilan was a major producer of silk beginning in the 15th century CE."
+    },
+    {
+     "n": 2,
+     "text_ru": "С 1370 года в восточной части Гиляна было самостоятельное государство сейидов.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BB%D1%8F%D0%BD",
+     "source_title": "Википедия: Гилян",
+     "quote": "С 1370 года до XVI в. в восточной части (Лахиджане) существовало самостоятельное государство Сеидов."
+    },
+    {
+     "n": 3,
+     "text_ru": "Климат Гиляна влажный субтропический, осадков больше всего в Иране.",
+     "source_url": "https://en.wikipedia.org/wiki/Gilan_province",
+     "source_title": "Википедия: Gilan province",
+     "quote": "Gilan has a humid subtropical climate with, by a large margin, the heaviest rainfall in Iran"
+    },
+    {
+     "n": 4,
+     "text_ru": "Каспий — крупнейший на Земле замкнутый водоём.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B5_%D0%BC%D0%BE%D1%80%D0%B5",
+     "source_title": "Википедия: Каспийское море",
+     "quote": "крупнейший на Земле замкнутый водоём"
+    },
+    {
+     "n": 5,
+     "text_ru": "Столица провинции — Решт.",
+     "source_url": "https://en.wikipedia.org/wiki/Gilan_province",
+     "source_title": "Википедия: Gilan province",
+     "quote": "Its capital is the city of Rasht."
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BB%D1%8F%D0%BD",
+   "name": "Гилян и Каспийское море",
+   "name_then": "Гилян, море Баку",
+   "kind": "страна",
+   "lat": 37.3,
+   "lon": 49.6,
+   "leg": "soltaniyeh",
+   "k": 53
+  },
+  {
+   "key": "baghdad",
+   "rel": "told",
+   "tagline": "Разорённый Тимуром город, отданный его внуку",
+   "text": "Багдад начала XV века — бывшая столица султана Ахмеда из династии Джалаиридов. Тимур брал его дважды, в 1393 и 1401 годах; во второй раз после сорокадневной осады жителей перебили за сопротивление, многие постройки погибли.\n\nКлавихо города не видел: от Тавриза и Султании путь посольства шёл в стороне. Он знает, что Тимур отнял Балдак вместе с Алеппо у «султана Вавилонского» и отдал эти земли внуку Абу Бакру, который живёт там с опальным отцом Мираншахом. Книга смешивает владения египетского султана и Джалаиридов: Багдадом правил Ахмед Джалаир, а не Египет. Власть Тимуридов здесь оказалась недолгой: после смерти Тимура Ахмед сумел вернуть город.",
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "ident": {
+    "text": "Балдак, или Балдат, книги — обычное средневековое европейское имя Багдада; Ле Стрейндж толкует его так же.",
+    "src": [
+     4
+    ]
+   },
+   "quote": "После этого Тамурбек завоевал у Султана Вавилонского города Вавилонию и Халап и Балдак, и дал их своему внуку",
+   "para": "§ 86.1",
+   "today": {
+    "text": "Багдад — столица и крупнейший город Ирака.",
+    "src": [
+     5
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "В 1401 году Тимур сорок дней осаждал столицу Джалаиридов и перебил жителей за сопротивление.",
+     "source_url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1401)",
+     "source_title": "Википедия: Siege of Baghdad (1401)",
+     "quote": "besieged the Jalayirid Sultanate capital of Baghdad for forty days and then massacred its inhabitants for resisting."
+    },
+    {
+     "n": 2,
+     "text_ru": "Тимур вторгался в Багдад в конце XIV и начале XV века, многие постройки были уничтожены.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B3%D0%B4%D0%B0%D0%B4",
+     "source_title": "Википедия: Багдад",
+     "quote": "в результате чего многие городские постройки были уничтожены, а ценности разграблены."
+    },
+    {
+     "n": 3,
+     "text_ru": "Позже султан Ахмед Джалаир сумел отвоевать Багдад.",
+     "source_url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1401)",
+     "source_title": "Википедия: Siege of Baghdad (1401)",
+     "quote": "finally managed to recapture the city of Baghdad"
+    },
+    {
+     "n": 4,
+     "text_ru": "Под Baldac и Baidas в указателе Ле Стрейнджа понимается Багдад.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "Baghdad  (Baldac,  Baidas),  344"
+    },
+    {
+     "n": 5,
+     "text_ru": "Багдад — столица и крупнейший город Ирака.",
+     "source_url": "https://en.wikipedia.org/wiki/Baghdad",
+     "source_title": "Википедия: Baghdad",
+     "quote": "Baghdad is the capital and largest city of Iraq."
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B3%D0%B4%D0%B0%D0%B4",
+   "name": "Багдад",
+   "name_then": "Балдак",
+   "kind": "город",
+   "lat": 33.33,
+   "lon": 44.4,
+   "leg": "soltaniyeh",
+   "k": 53
+  },
+  {
+   "key": "derbent",
+   "rel": "told",
+   "tagline": "Ближние Железные ворота между Кавказом и Каспием",
+   "text": "Дербент запирает узкий проход между горами и морем: персидские цари ещё в VI веке поставили здесь крепость и две каменные стены, спускавшиеся к берегу. Арабы и тюрки звали это место Железными воротами. В 1395 году Тимур прошёл здесь на Терек против Тохтамыша и в том же году передал город ширваншаху Ибрагиму, поручив ему охранять проход.\n\nКлавихо сам в Дербенте не был. Он вспоминает его у других Железных ворот, в горах по дороге из Шахрисабза к Амударье, чтобы показать размах владений Тимура: от одних ворот до других полторы тысячи лиг. Расстояние сильно преувеличено, а доход с Дербента шёл Тимуру, самое большее, через вассала.",
+   "src": [
+    2,
+    4,
+    5
+   ],
+   "ident": {
+    "text": "Книга сама называет эти ворота «Железными воротами у Дербента». Ле Стрейндж различает их и среднеазиатские: прикаспийские стоят у города Дербенда на восточном конце Кавказа.",
+    "src": [
+     1
+    ]
+   },
+   "quote": "Тамурбек кроме того владеет другими железными воротами, которые находятся возле Дербента",
+   "para": "§ 104.1",
+   "today": {
+    "text": "Крепостные стены Дербента, спускавшиеся к морю, — главная память об этих воротах.",
+    "src": [
+     3
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Прикаспийские Железные ворота находятся у города Дербенда на восточном конце Кавказского хребта.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "The  Iron Gates  near  the  Caspian,  at  the  eastern  end  of  the  Caucasus  range,  are close  to  the  town  called  Derbend"
+    },
+    {
+     "n": 2,
+     "text_ru": "Хосров I в 479–529 годах заменил сырцовые стены каменными.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B1%D0%B5%D0%BD%D1%82",
+     "source_title": "Википедия: Дербент",
+     "quote": "в 479—529 годах Хосров I Ануширван заменил каменной кладкой их прежние стены из кирпича-сырца."
+    },
+    {
+     "n": 3,
+     "text_ru": "От крепости к морю спускались две стены, перегораживавшие проход.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B1%D0%B5%D0%BD%D1%82",
+     "source_title": "Википедия: Дербент",
+     "quote": "От крепости, расположившейся у подножия горного хребта, к морю спускались две стены"
+    },
+    {
+     "n": 4,
+     "text_ru": "В 1395 году Тимур прошёл через Дербент и разбил золотоордынцев на Тереке.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B1%D0%B5%D0%BD%D1%82",
+     "source_title": "Википедия: Дербент",
+     "quote": "В 1395 году через Дербентский проход Тамерлан вышел в долину Терека"
+    },
+    {
+     "n": 5,
+     "text_ru": "В том же году Тимур передал Дербент ширваншаху Ибрагиму I.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B1%D0%B5%D0%BD%D1%82",
+     "source_title": "Википедия: Дербент",
+     "quote": "В том же году он передал Дербент ширваншаху Ибрагиму I, поручив охрану Дербентского прохода."
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B1%D0%B5%D0%BD%D1%82",
+   "name": "Дербент",
+   "name_then": "Железные ворота возле Дербента",
+   "kind": "крепость",
+   "lat": 42.057,
+   "lon": 48.289,
+   "leg": "irongates",
+   "k": 73
+  },
+  {
+   "key": "china",
+   "rel": "told",
+   "tagline": "Катай глазами купцов каравана, пришедшего в Самарканд",
+   "text": "В 1404 году в Китае правила династия Мин. Император Юнлэ (Чжу Ди) взял престол в 1402 году после трёхлетней войны со своим племянником; столичный дворец в Нанкине тогда горел. Прежний ханский город Ханбалык с 1368 года назывался Бэйпин, а в 1403 году получил имя Пекин, «Северная столица».\n\nКлавихо видел китайского посла на приёме у Тимура: того пересадили ниже кастильцев и назвали посланником разбойника, потому что Тимур отказывался платить дань. От людей, пришедших с караваном примерно в восемьсот верблюдов, послы услышали о Камбалеке: полгода пути, город в двадцать раз больше Тебриза, стоит на берегу моря. Пекин лежит не на берегу, а крещение императора — выдумка, о чём пишет и Ле Стрейндж. Рассказ о трёх братьях и сгоревшем стане, видимо, дальний отголосок войны за престол.\n\nТимур тем временем готовил поход на Китай, но умер в начале 1405 года, не дойдя до него.",
+   "src": [
+    1,
+    2,
+    6,
+    7,
+    8
+   ],
+   "ident": {
+    "text": "Катай — тогдашнее имя Китая, Камбалек — Ханбалык, нынешний Пекин; Ле Стрейндж отождествляет его так же, а «Чуйсхана» считает китайским императором.",
+    "src": [
+     3,
+     4
+    ]
+   },
+   "quote": "От города Самарканда до главного города Катая, который называется Камбалек, самого большого города во всем царстве, шесть месяцев пути",
+   "para": "§ 134.1",
+   "today": {
+    "text": "Пекин — столица Китая на месте Ханбалыка.",
+    "src": [
+     5
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Юнлэ победил после трёх лет войны и объявил себя императором в 1402 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Yongle_Emperor",
+     "source_title": "Википедия: Yongle Emperor",
+     "quote": "After three years of intense fighting, he emerged victorious and declared himself emperor in 1402."
+    },
+    {
+     "n": 2,
+     "text_ru": "Когда войско Чжу Ди подошло к Нанкину, императорский дворец загорелся.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%AE%D0%BD%D0%BB%D1%8D",
+     "source_title": "Википедия: Юнлэ",
+     "quote": "началась паника, императорский дворец загорелся"
+    },
+    {
+     "n": 3,
+     "text_ru": "Cambaluc — это Хан-Балык, нынешний Пекин.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "is  now  Pekin  “  the  Northern  Capital.”"
+    },
+    {
+     "n": 4,
+     "text_ru": "Клавихо называет Чайсханом того императора, которому Тимур не хотел платить прежнюю дань.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "He  is  the  potentate  whom  Clavijo  names  Chayscan  otherwise  Tanguz"
+    },
+    {
+     "n": 5,
+     "text_ru": "Ханбалык — столица империи Юань, нынешний Пекин.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BD%D0%B1%D0%B0%D0%BB%D1%8B%D0%BA",
+     "source_title": "Википедия: Ханбалык",
+     "quote": "название столицы империи Юань, современного Пекина."
+    },
+    {
+     "n": 6,
+     "text_ru": "Имя Пекин дано городу в 1403 году.",
+     "source_url": "https://en.wikipedia.org/wiki/Beijing",
+     "source_title": "Википедия: Beijing",
+     "quote": "The city of Beiping became Beijing (\"Northern Capital\") or Shuntian in 1403."
+    },
+    {
+     "n": 7,
+     "text_ru": "Император Китая христианства не принимал.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "The  emperor  of  China  certainly  never  embraced Christianity"
+    },
+    {
+     "n": 8,
+     "text_ru": "Тимур собирался идти на Катай весной 1405 года, но смерть настигла его в Отраре.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "was  about  to  set  out  to  add  Cathay  to  his  other  dominions  when  death overtook  him  at  Otrar"
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F_%D0%9C%D0%B8%D0%BD",
+   "name": "Китай и Ханбалык",
+   "name_then": "Катай, Камбалу",
+   "kind": "страна",
+   "lat": 39.9,
+   "lon": 116.4,
+   "leg": "samarkand",
+   "k": 77
+  },
+  {
+   "key": "badakhshan",
+   "rel": "told",
+   "tagline": "Горы рубинов и лазури в верховьях Амударьи",
+   "text": "Бадахшан — горная страна в верховьях Амударьи. Отсюда веками шли два знаменитых камня: лазурит из копей Сари-Санг и красные и розовые «рубины балас», само имя которых происходит от Бадахшана. По нынешней минералогии это не рубины, а шпинель.\n\nКлавихо здесь не был, но на празднике под Самаркандом расспросил тех, кто там правил. Владетель «Балахии» рассказал, что камень добывают из скалы, каждый день отламывая по куску, а найденный самородок осторожно обкалывают долотом и шлифуют; к работам Тимур приставил крепкую стражу. Другой князь правил городом «Акиви», где добывают лазурь и находят сапфиры. До обоих мест, по их словам, десять дней пути от Самарканда.",
+   "src": [
+    1,
+    5
+   ],
+   "ident": {
+    "text": "«Балахия» с рубинами соответствует Бадахшану, откуда и слово «балас». Что такое «Акиви», неясно: Ле Стрейндж оставляет это имя неотождествлённым.",
+    "src": [
+     3,
+     4
+    ]
+   },
+   "quote": "берут камень, в котором они находятся, и по немногу обламывают кругом долотом, пока не останется наружу самый рубин",
+   "para": "§ 126.1",
+   "today": {
+    "text": "Копи Сари-Санг в афганском Бадахшане по-прежнему известны одним из лучших в мире лазуритов.",
+    "src": [
+     2
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "Копи на Бадахшанской стороне (ныне Таджикистан) веками были главным источником красной и розовой шпинели.",
+     "source_url": "https://en.wikipedia.org/wiki/Spinel",
+     "source_title": "Википедия: Spinel",
+     "quote": "constituted for centuries the main source for red and pink spinels."
+    },
+    {
+     "n": 2,
+     "text_ru": "Сари-Санг в афганском Бадахшане славится древними копями лазурита, одного из лучших в мире.",
+     "source_url": "https://en.wikipedia.org/wiki/Sar-i_Sang",
+     "source_title": "Википедия: Sar-i Sang",
+     "quote": "famous for its ancient lapis lazuli mines producing some of the world's finest lapis."
+    },
+    {
+     "n": 3,
+     "text_ru": "Слово balas происходит от Balascia, старого имени Бадахшана.",
+     "source_url": "https://en.wikipedia.org/wiki/Spinel",
+     "source_title": "Википедия: Spinel",
+     "quote": "\"Balas\" derives from Balascia, the ancient name for Badakhshan"
+    },
+    {
+     "n": 4,
+     "text_ru": "Ле Стрейндж: какое место скрывается под именем Акиви, неясно.",
+     "source_url": "https://archive.org/details/b31354932",
+     "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+     "quote": "What  place  Aquivi  Stands  for  is  uncertain."
+    },
+    {
+     "n": 5,
+     "text_ru": "Прозрачную красную шпинель называли рубином-балас.",
+     "source_url": "https://en.wikipedia.org/wiki/Spinel",
+     "source_title": "Википедия: Spinel",
+     "quote": "The transparent red spinels were called spinel-rubies or balas rubies."
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B4%D0%B0%D1%85%D1%88%D0%B0%D0%BD",
+   "name": "Бадахшан",
+   "name_then": "Балахия и Акиви",
+   "kind": "страна",
+   "lat": 37.1,
+   "lon": 70.6,
+   "leg": "kanigil",
+   "k": 78
+  },
+  {
+   "key": "caffa",
+   "rel": "told",
+   "tagline": "Генуэзский порт в Крыму, ворота степной торговли",
+   "text": "Кафа — генуэзская колония на крымском берегу и главный порт генуэзцев в Северном Причерноморье. Здесь кончались пути из степи и Азии: торговали многими товарами, и здесь же был один из крупнейших невольничьих рынков Черноморья.\n\nКлавихо в Кафе не был, но она то и дело встречается в его книге. Её купцы каждое лето приезжают за товаром в Султанию, туда идёт гилянский шёлк. Из Кафы шли корабли: один погиб во время бури, застигшей послов, а на обратном пути они встретили две генуэзские карраки, шедшие оттуда в Геную. Пересказывает он и политику: сын Тохтамыша воевал из Кафы против Едигея, тот напал на город, жители заключили мир, а царевич бежал к Тимуру.",
+   "src": [
+    2,
+    3
+   ],
+   "ident": {
+    "text": "Кафа — средневековое имя Феодосии.",
+    "src": [
+     1
+    ]
+   },
+   "quote": "а сын в Кафу, Генуэзский город, который граничит с Татарией",
+   "para": "§ 138.2",
+   "today": {
+    "text": "Феодосия — город на юго-востоке Крыма, на берегу Чёрного моря.",
+    "src": [
+     4
+    ]
+   },
+   "facts": [
+    {
+     "n": 1,
+     "text_ru": "В XIII веке на месте Феодосии возникла генуэзская Кафа, в 1475 году завоёванная османами.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+     "source_title": "Википедия: Феодосия",
+     "quote": "В XIII веке на месте Феодосии было основано генуэзское селение Кафа"
+    },
+    {
+     "n": 2,
+     "text_ru": "Кафа была главным портом и центром генуэзских колоний в Северном Причерноморье.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+     "source_title": "Википедия: Феодосия",
+     "quote": "служил главным портом и центром управления всех генуэзских колоний в Северном Причерноморье."
+    },
+    {
+     "n": 3,
+     "text_ru": "В Кафе был один из крупнейших невольничьих рынков черноморской работорговли.",
+     "source_url": "https://en.wikipedia.org/wiki/Feodosia",
+     "source_title": "Википедия: Feodosia",
+     "quote": "It came to house one of Europe's biggest slave markets of the Black Sea slave trade"
+    },
+    {
+     "n": 4,
+     "text_ru": "Феодосия — город в Крыму на побережье Чёрного моря.",
+     "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+     "source_title": "Википедия: Феодосия",
+     "quote": "Феодосия — город в Крыму, расположенный в юго-восточной части Крымского полуострова на побережье Чёрного моря."
+    }
+   ],
+   "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+   "name": "Кафа (Феодосия)",
+   "name_then": "Кафа",
+   "kind": "город",
+   "lat": 45.03,
+   "lon": 35.38,
+   "leg": "samarkand#2",
+   "k": 79
+  }
+ ]
+}

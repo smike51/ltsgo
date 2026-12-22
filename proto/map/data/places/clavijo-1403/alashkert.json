@@ -1,0 +1,249 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "alashkert",
+ "year": 1405,
+ "lead": "Большой, почти пустой армянский город с разрушенными стенами и замком, где ещё жили люди. Здесь послы узнали, что впереди на дороге стоит туркменское войско, и свернули на Ани.",
+ "ident": {
+  "text": "Имя «Алескинер» и положение на пути из Хоя к Ани ведут к Алашкерту; так читает Ле Стрейндж, но сам оговаривается: точное место ещё предстоит установить. Он предполагает верховья Восточного Евфрата, чуть северо-восточнее Манцикерта. Нынешний Элешкирт — это переименованное селение, а древний Алашкерт стоял там, где теперь деревня Топраккале.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Облик",
+   "text": "Стены, некогда очень широкие и крепкие, лежали в развалинах; замок, хорошо сложенный из камня на растворе, стоял открытый, с проломами. В его покоях ютилось несколько бедняков. Но по всему городу было много хороших каменных домов — видно, что прежде здесь жили богато.",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Долгая история",
+   "text": "Алашкерт — одно из старых армянских поселений; в средневековых источниках он известен и как Вагаршакерт, по имени царя II века. Город бывал у арабов, в IX–XI веках входил в Анийское царство, потом достался туркам; в начале XIII века его на время вернули князья Закаряны.",
+   "src": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Рассказ о трёх братьях",
+   "text": "Послам объяснили разрушение так. Великий армянский царь разделил страну между тремя сыновьями: старшему дал Алашкерт, второму Ани, третьему Эрзурум. Братья передрались и позвали на помощь кто туркмен, кто турок; а те, говоря на одном языке, сговорились, убили всех троих и забрали города. Армянские историки такого царя и его сыновей не упоминают, это местное предание, записанное с чужих слов.",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Во вторник 1 сентября послы остановились здесь пообедать. Тут пришла весть: на их дороге стоит со своим войском туркмен, которого русский перевод называет «Караотоман». Ле Стрейндж считает это ошибкой и видит здесь Кара-Юсуфа, вождя туркмен Кара-Коюнлу. Посольство свернуло к Ани и четыре дня шло по безлюдной земле.",
+   "src": [
+    12,
+    13,
+    14
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Переход до Ани",
+   "value": "4 дня и 4 ночи",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "II век",
+   "text": "Царь Вагаршак; с его именем связывают основание города.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "IX–XI века",
+   "text": "В составе Анийского царства.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1405, 1 сентября",
+   "text": "Посольство обедает в пустом городе и меняет дорогу.",
+   "src": [
+    4,
+    12
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Точное место Алашкерта, по Ле Стрейнджу, ещё не установлено.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The exact position of Alashkert remains to be identified."
+  },
+  {
+   "n": 2,
+   "text_ru": "Он предполагает верхний Восточный Евфрат, немного северо-восточнее Манцикерта.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Alashkert muát have átood on the upper reach of the Eaátern Euphrates"
+  },
+  {
+   "n": 3,
+   "text_ru": "Нынешний Элешкирт получил имя от старого центра долины, теперь деревни Топраккале.",
+   "source_url": "https://en.wikipedia.org/wiki/Ele%C5%9Fkirt",
+   "source_title": "Wikipedia: Eleşkirt",
+   "quote": "Its name is a transference from Alashkert"
+  },
+  {
+   "n": 4,
+   "text_ru": "Город большой, но большинство домов пусты.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a large town, but here too moSt of the houses were empty of their inhabitants."
+  },
+  {
+   "n": 5,
+   "text_ru": "Стены разрушены, замок открыт и в проломах, в нём живут немногие бедняки.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "though a few poor folk were Still inhabiting its chambers"
+  },
+  {
+   "n": 6,
+   "text_ru": "Алашкерт — одно из древних армянских поселений.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D1%88%D0%BA%D0%B8%D1%80%D1%82",
+   "source_title": "Википедия: Элешкирт",
+   "quote": "Алашкерт – одно из древних армянских поселений."
+  },
+  {
+   "n": 7,
+   "text_ru": "Армянские источники относят основание ко II веку, к царю Вагаршу I.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D1%88%D0%BA%D0%B8%D1%80%D1%82",
+   "source_title": "Википедия: Элешкирт",
+   "quote": "город был основан во II веке н. э. царём Вагаршем I."
+  },
+  {
+   "n": 8,
+   "text_ru": "В IX–XI веках город входил в Анийское царство, в начале XIII века его освободили Закаряны.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D1%88%D0%BA%D0%B8%D1%80%D1%82",
+   "source_title": "Википедия: Элешкирт",
+   "quote": "В IX—XI веках входил в состав Анийского царства Багратидов"
+  },
+  {
+   "n": 9,
+   "text_ru": "Царь Великой Армении разделил страну между тремя сыновьями: Алашкерт, Ани, Эрзурум.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "and to his third son Erzerum: these cities aforesaid being the three capital towns of Armenia."
+  },
+  {
+   "n": 10,
+   "text_ru": "Туркмены и турки, говорившие на одном языке, сговорились и взяли город себе.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "came to an under¬ standing to take for themselves that city of Alashkert"
+  },
+  {
+   "n": 11,
+   "text_ru": "Армянские историки об этом царе и сыновьях не говорят.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Armenian hiátorians make no special mention of this king and his three sons"
+  },
+  {
+   "n": 12,
+   "text_ru": "Послы получили верные сведения, что на их дороге стоит Кара-Юсуф со всем войском.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we had sure information that Qara Yúsuf the Turkoman was on that very road"
+  },
+  {
+   "n": 13,
+   "text_ru": "Имя «Карa-Осман» в тексте Ле Стрейндж считает ошибкой вместо Кара-Юсуфа.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "In the text incorrectly given as gara Othman"
+  },
+  {
+   "n": 14,
+   "text_ru": "Четыре дня и ночи шли по пустой земле и 5 сентября достигли Ани.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we journeyed during four days and four nights through an uninhabited barren region"
+  },
+  {
+   "n": 101,
+   "text_ru": "Алашкерт — одно из древних армянских поселений.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D1%88%D0%BA%D0%B8%D1%80%D1%82",
+   "source_title": "Википедия: Элешкирт",
+   "quote": "Алашкерт – одно из древних армянских поселений."
+  },
+  {
+   "n": 102,
+   "text_ru": "В городе много хороших зданий из камня.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there were many fine buildings to be seen throughout the city"
+  },
+  {
+   "n": 103,
+   "text_ru": "Кара-Юсуф был на дороге, которой собирались ехать.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "on that very road by which we now proposed to pass"
+  },
+  {
+   "n": 104,
+   "text_ru": "Элешкирт — город провинции Агры.",
+   "source_url": "https://en.wikipedia.org/wiki/Ele%C5%9Fkirt",
+   "source_title": "Wikipedia: Eleşkirt",
+   "quote": "is a town of Ağrı Province in Turkey."
+  },
+  {
+   "n": 105,
+   "text_ru": "Название перенесено со старого центра долины.",
+   "source_url": "https://en.wikipedia.org/wiki/Ele%C5%9Fkirt",
+   "source_title": "Wikipedia: Eleşkirt",
+   "quote": "Its name is a transference from Alashkert"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Ele%C5%9Fkirt",
+ "status": "proposal",
+ "why": "Точка условна: отождествление Алашкерта не доказано, а старый город — у Топраккале, не в нынешнем Элешкирте. Догадка Ле Стрейнджа, что царь — Левон V (киликийский), не взята. Кто такой противник: Кара-Юсуф — мнение Ле Стрейнджа. | Лицо места: Еда и торговля не упомянуты.",
+ "famous": {
+  "text": "Алашкерт — старое армянское поселение в долине, носившей то же имя. Клавихо застал от него стены в развалинах, замок с проломами и целые кварталы каменных домов почти без жителей.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Впереди на дороге стояли туркмены: ехать прямо было нельзя.",
+  "src": [
+   103
+  ]
+ },
+ "today": {
+  "text": "Элешкирт — город в турецкой провинции Агры; название перенесено на него со старого центра долины.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Обеденная остановка на пути домой. Именно здесь маршрут переломился: вместо прямой дороги послы пошли на Ани.",
+  "para": "§ 155.1",
+  "quote": "приехали в большой город, почти весь пустой, со стеной разрушенной, но бывшей прежде очень крепкою и широкою, строенной из камня."
+ },
+ "tagline": "Пустой город и предание о трёх братьях"
+}

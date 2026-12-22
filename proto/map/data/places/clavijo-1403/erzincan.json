@@ -1,0 +1,263 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "erzincan",
+ "year": 1404,
+ "lead": "Весной 1404 года это богатый торговый город на верхнем Евфрате, в основном армянский и греческий, только что оставшийся без старого эмира. Мутаххартен, чей спор с османским султаном Баязидом привёл сюда Тимура, умер в конце 1403 года, и в городе ещё делят власть.",
+ "ident": {
+  "text": "«Арсинга» — испанская передача армянского и турецкого названия Эрзинджана. Сходится всё: река, которую Клавихо называет Евфратом, равнина среди снежных гор, эмир Заратан — это Мутаххартен, и замок Камаг — крепость Кемах.",
+  "src": [
+   1,
+   7,
+   11
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город у реки",
+   "text": "Город стоит на равнине у Евфрата, кругом горы в снегу, а внизу виноградники, сады и поля. Сам он невелик и обнесён каменной стеной с башнями. Дома под плоскими крышами, и по крышам ходят как по улицам. Кресты, высеченные на стенах, Клавихо принимает за след строителей-армян. Армян здесь было много и раньше: такими видел горожан Ибн Баттута в 1331 году.",
+   "src": [
+    15,
+    16,
+    7,
+    8,
+    12
+   ]
+  },
+  {
+   "title": "Власть после Мутаххартена",
+   "text": "Мутаххартен правил Эрзинджаном четверть века, лавируя между соседями, и в конце концов поставил на Тимура. В 1401 году Баязид взял город и ненадолго пленил эмира. Умер Мутаххартен в конце 1403 года, за несколько месяцев до приезда посольства. Клавихо рассказывает, что власть получил человек по имени Питалибет, которого старый эмир назвал сыном, а племянник эмира это оспаривал. Википедия называет правителем тех лет внука Мутаххартена Яра Али.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Христиане и мечети",
+   "text": "Город был по преимуществу христианским, и это стало поводом для ссоры: мусульмане жаловались Тимуру, что эмир благоволит христианам. По рассказу Клавихо, Тимур велел перебить всех христиан, когда греческий священник отказался менять веру. Мутаххартен выкупил людей за 9000 асперов, но церкви всё равно приказано было снести. Греки и армяне остались здесь большинством.",
+   "src": [
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "title": "Дорога товаров и замок Камах",
+   "text": "Через эти земли шли караваны из Сирии в Турцию, и город богател на торговле. Ключом к долине служила крепость Камах, известная как пограничная твердыня ещё со времён войн Византии с арабами. Из-за неё, по словам Клавихо, и началась распря: Баязид требовал замок, а Мутаххартен соглашался платить дань, но крепость не отдавал. После победы Тимур посадил туда своего человека.",
+   "src": [
+    10,
+    11,
+    13
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Выкуп за христиан города",
+   "value": "9000 асперов",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1401",
+   "text": "Баязид I берёт Эрзинджан и ненадолго пленяет Мутаххартена",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1403",
+   "text": "В конце года умирает Мутаххартен",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Мутаххартен (в книге — Заратан) был эмиром Эрзинджана с 1379 года и до смерти в конце 1403-го.",
+   "source_url": "https://en.wikipedia.org/wiki/Mutahharten",
+   "source_title": "Wikipedia: Mutahharten",
+   "quote": "was Emir of Erzincan from 1379 until his death."
+  },
+  {
+   "n": 2,
+   "text_ru": "Он умер в конце 1403 года; после этого эмират часто переходил из рук в руки между Ак-Коюнлу и Кара-Коюнлу.",
+   "source_url": "https://en.wikipedia.org/wiki/Mutahharten",
+   "source_title": "Wikipedia: Mutahharten",
+   "quote": "Mutahharten continued supporting Timur until he died in late 1403."
+  },
+  {
+   "n": 3,
+   "text_ru": "Внук Мутаххартена Яр Али правил в 1403–1410 годах.",
+   "source_url": "https://en.wikipedia.org/wiki/Mutahharten",
+   "source_title": "Wikipedia: Mutahharten",
+   "quote": "His grandson Yar Ali ruled between 1403–1410"
+  },
+  {
+   "n": 4,
+   "text_ru": "Баязид I взял Эрзинджан в 1401 году и на короткое время заключил Мутаххартена в плен.",
+   "source_url": "https://en.wikipedia.org/wiki/Mutahharten",
+   "source_title": "Wikipedia: Mutahharten",
+   "quote": "Bayezid took Erzincan in 1401, imprisoning Mutahharten for a short period."
+  },
+  {
+   "n": 5,
+   "text_ru": "Город был преимущественно христианским; около 1400 года мусульмане пожаловались Тимуру, что эмир слишком благоволит христианам.",
+   "source_url": "https://en.wikipedia.org/wiki/Mutahharten",
+   "source_title": "Wikipedia: Mutahharten",
+   "quote": "Around 1400, Muslims from the largely Christian city of Erzincan reported to Timur that Mutahharten cherished the Christian residents more than the Christians favored him."
+  },
+  {
+   "n": 6,
+   "text_ru": "Христиане, по книге, жили богатой торговлей; Мутаххартен выкупил им жизнь за 9000 асперов, но церкви Тимур велел разрушить.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "This sum Taharten having paid on behalf of the citizens Timur relented, but none the less ordered that all the Chriátian churches should be demolished,"
+  },
+  {
+   "n": 7,
+   "text_ru": "Клавихо: город невелик, окружён стеной с башнями, построен армянами, и на стене во многих местах высечен крест.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The city itself however is not very large, it is encircled by a wall with towers. Arzinján was built by the Armenians and in the city wall was to be seen in many places carved in Stone the sign of the Cross."
+  },
+  {
+   "n": 8,
+   "text_ru": "Клавихо: у всех домов плоские крыши, и по ним ходят как по улице.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "All the houses of the town have flat terrace roofs, whereby the people can pass from one house to another by the roof as though along a Street."
+  },
+  {
+   "n": 9,
+   "text_ru": "Клавихо: жители по большей части греки и армяне, христиане.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The inhabitants are for the moSt part Greeks and Armenians who are all Christians."
+  },
+  {
+   "n": 10,
+   "text_ru": "Клавихо: через земли Эрзинджана идут караваны с товарами из Сирии в Турцию.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "for through the lands of Arzinján many caravans carrying much merchandise journey on their way, coming hither from Syria and bound for Turkey."
+  },
+  {
+   "n": 11,
+   "text_ru": "Замок Камах Тимур отдал одному из своих чагатаев.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "delivering it over for safe-keeping to one of his Chagatay"
+  },
+  {
+   "n": 12,
+   "text_ru": "Арабский путешественник Ибн Баттута в 1331 году описывал жителей Эрзинджана как преимущественно армян.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B7%D0%B8%D0%BD%D0%B4%D0%B6%D0%B0%D0%BD",
+   "source_title": "Википедия: Эрзинджан",
+   "quote": "Арабский автор Ибн Баттута посетивший город в 1331 году описывает его жителей как преимущественно армяне."
+  },
+  {
+   "n": 13,
+   "text_ru": "Кемах был стратегически важной пограничной крепостью ещё в раннем Средневековье.",
+   "source_url": "https://en.wikipedia.org/wiki/Kemah,_Erzincan",
+   "source_title": "Wikipedia: Kemah, Erzincan",
+   "quote": "During the early Middle Ages, Kemah was a strategically important border fortress"
+  },
+  {
+   "n": 15,
+   "text_ru": "Клавихо: вокруг снежные горы, а на равнине сёла, виноградники, поля и сады.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The plain in which the city lies is at the back enclosed by a range of high mountains : and the summits of these now were covered with snow: but below in the valleys"
+  },
+  {
+   "n": 16,
+   "text_ru": "Клавихо: вся равнина возделана под хлеб и виноград.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the whole plain being under cultivation for corn lands and vines."
+  },
+  {
+   "n": 101,
+   "text_ru": "По Клавихо, отсюда началось знакомство Тимура с Баязетом: тот требовал у эмира замок Камах.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The Sultan had lately become mosd avaricious to possess all that region, and more especially to be maáfer of that ¿frong caáfle of Camag which Taharten jealously guarded as his own."
+  },
+  {
+   "n": 102,
+   "text_ru": "Эрзинджанский эмир (князь) у Клавихо — человек по имени Питалибет; он принимал послов.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "was Pitalibet."
+  },
+  {
+   "n": 104,
+   "text_ru": "Клавихо: непьющему послу эмир сам подал стеклянный кубок сахарной воды, остальным — вино.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "they brought in a great glass cup filled with water only, but flavoured with sugar."
+  },
+  {
+   "n": 105,
+   "text_ru": "Клавихо: после мяса подавали мёд, персики в уксусе, виноград и каперсы.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "When the meat course was over they served round bowls in which honey had been put, with peaches cured in vinegar, with grapes and capers"
+  },
+  {
+   "n": 103,
+   "text_ru": "Кемах — город в провинции Эрзинджан на востоке Анатолии.",
+   "source_url": "https://en.wikipedia.org/wiki/Kemah,_Erzincan",
+   "source_title": "Wikipedia: Kemah, Erzincan",
+   "quote": "is a town in Erzincan Province in the Eastern Anatolia region of Turkey."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B7%D0%B8%D0%BD%D0%B4%D0%B6%D0%B0%D0%BD",
+ "status": "proposal",
+ "why": "Кто именно правил в мае 1404 года, источники называют по-разному (Питалибет у Клавихо, Яр Али в Википедии). Расправу над священником и выкуп знаем по рассказу Клавихо и статье о Мутаххартене, опирающейся в том числе на него. Населения города цифрой не нашлось. | Лицо места: Блюда первого пира (колбасы, цветной рис) — только по книге (§ 66.2).",
+ "famous": {
+  "text": "Эрзинджан был богатым городом караванной дороги из Сирии в Турцию. Крепость Камах рядом держала под надзором всю округу. Клавихо видит в споре за эти земли причину войны Тимура с Баязидом, кончившейся пленом султана.",
+  "src": [
+   10,
+   13,
+   101
+  ]
+ },
+ "danger": {
+  "text": "Власть здесь не раз менялась силой: в 1401 году город взял Баязид, а христиане при Тимуре оказались на волоске от избиения. После смерти эмира за наследство спорили родственники, и впереди была долгая борьба туркменских союзов.",
+  "src": [
+   4,
+   5,
+   2
+  ]
+ },
+ "interest": {
+  "text": "Посольство кормили на лугу под шёлковым навесом: мясо, колбасы, рис разных цветов, а после еды чаши с мёдом, персики и виноград в уксусе. Непьющему Клавихо эмир подал сахарную воду.",
+  "src": [
+   102,
+   104,
+   105
+  ]
+ },
+ "today": {
+  "text": "Эрзинджан — город на востоке Турции; старая крепость Камах стоит в соседнем районе Кемах.",
+  "src": [
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Посольство прожило здесь с 4 по 15 мая 1404 года: эмир дважды принимал гостей, назначил им деньги на расходы и пил с ними на пиру.",
+  "para": "§ 66.1",
+  "quote": "приехали в город Арсингу"
+ },
+ "tagline": "Торговый город на Евфрате, из-за которого, по Клавихо, столкнулись Тимур и Баязид"
+}

@@ -1,0 +1,255 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "abivard",
+ "year": 1404,
+ "lead": "После двух пустынь — первый большой город Хорасана: без стен, на равнине под снежными горами. Здесь посольство четыре дня приходило в себя и на Рождество двинулось дальше.",
+ "ident": {
+  "text": "«Баубартель» перевода 1881 года у Ле Стрейнджа читается как «Баубарте» — Бавард, он же Абиверд. Сходится и дорога: из песков к горам, за которыми лежит Хабушан, нынешний Кучан. Городище Абиверда находят в Туркмении у Каахки; статья о нём связывает древнее имя и с иранским Деррегезом по ту сторону гор.",
+  "src": [
+   4,
+   6,
+   12,
+   13
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город без стен",
+   "text": "Бавард показался кастильцам большим. Он лежал на равнине у самого подножия гор, уже укрытых снегом, и стены вокруг него Клавихо не увидел. После жары песков здесь было очень холодно. Раскопанное городище — несколько холмов, главный из которых поднимается метров на тридцать.",
+   "src": [
+    1,
+    2,
+    12,
+    14
+   ]
+  },
+  {
+   "title": "Старая граница",
+   "text": "Абиверд возник ещё при Сасанидах как один из пограничных городов, заслонявших Иран от кочевников. Стоял он на самом краю Каракумов. Для путника из Самарканда смысл этой черты был прежним: здесь кончались пески и начинались Хорасан и пашни. Соборная мечеть XI века простояла до XIX столетия, так что посольство, вероятно, могло её видеть.",
+   "src": [
+    5,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Запись короткая и деловая: лошади, мясо, всё необходимое. Отдыхали с воскресенья 21 декабря по среду. В четверг, 25-го, выехали: начинался 1405 год, потому что кастильцы тогда считали новый год с Рождества. Русский перевод называет этот праздник Пасхой — это ошибка, по-английски у Ле Стрейнджа стоит Рождество. Дальше пять дней шли снежными горами, почти не встречая людей.",
+   "src": [
+    3,
+    7,
+    15
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Стоянка посольства",
+   "value": "21–25 декабря 1404",
+   "src": [
+    1,
+    7
+   ]
+  },
+  {
+   "label": "Путь через горы до Хабушана",
+   "value": "пять дней",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1404, 21 декабря",
+   "text": "Посольство приходит в Бавард.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "Середина XIX века",
+   "text": "Обрушивается мечеть XI века.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "2026",
+   "text": "Археологи расчищают её портал.",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "21 декабря посольство пришло в большой город Бавард, принадлежавший Хорасану.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "On Sunday the 2 1 Cl of December we came to a great town called Bávard,"
+  },
+  {
+   "n": 2,
+   "text_ru": "Бавард стоял у подножия покрытых снегом гор, в холодном климате, без стены, на равнине.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "slands at the foot of mountains that were at this season covered with snow : the climate is very cold : the city has no wall and it lies out in the plain."
+  },
+  {
+   "n": 3,
+   "text_ru": "Здесь посольству дали свежих лошадей и припасы на дорогу.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "They provided us here with fresh horses and provisions for the way"
+  },
+  {
+   "n": 4,
+   "text_ru": "Ле Стрейндж: Бавард — это нынешний Абиверд.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Bávard, now Abiverd"
+  },
+  {
+   "n": 5,
+   "text_ru": "В Баверде посольство достигло границы Хорасана и возделанных земель.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "and they reached the limits of Khurásán and cultivation at Báverd, at present known as Abiverd."
+  },
+  {
+   "n": 6,
+   "text_ru": "Следующий город, Хабушан, — нынешний Кучан.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Khabushán is now known as Kúchán"
+  },
+  {
+   "n": 7,
+   "text_ru": "25 декабря посольство выехало из Баварда и пять дней шло почти безлюдными заснеженными горами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we left Bávard passing on through high mountain lands, everywhere covered with snow, and this part of our journey lasted five days"
+  },
+  {
+   "n": 8,
+   "text_ru": "Абиверд — древний город сасанидского времени на краю Каракумов, на территории нынешнего Ахалского велаята Туркмении.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B8%D0%B2%D0%B5%D1%80%D0%B4",
+   "source_title": "Википедия: Абиверд",
+   "quote": "древний город эпохи Сасанидов, располагавшийся на территории Ахалского велаята современной Туркмении. Находился у подножия трёх гор на окраине пустыни Кара-Кум."
+  },
+  {
+   "n": 9,
+   "text_ru": "Город входил в цепь пограничных крепостей против набегов кочевников из Внутренней Азии.",
+   "source_url": "https://en.wikipedia.org/wiki/Abiward",
+   "source_title": "Wikipedia: Abiward",
+   "quote": "Serving as a border town, it formed part of a chain of frontier settlements established by the rulers of ancient Iran to prevent raids by nomads from Inner Asia."
+  },
+  {
+   "n": 10,
+   "text_ru": "Пятничная мечеть Абиверда XI века полностью обрушилась лишь в середине XIX века.",
+   "source_url": "https://en.wikipedia.org/wiki/Abiward",
+   "source_title": "Wikipedia: Abiward",
+   "quote": "The mosque had completely collapsed in the mid-19th century due to seismic activity and human factors."
+  },
+  {
+   "n": 11,
+   "text_ru": "Раскопки 2026 года были посвящены этой мечети XI века: расчищали опоры её портала.",
+   "source_url": "https://en.wikipedia.org/wiki/Abiward",
+   "source_title": "Wikipedia: Abiward",
+   "quote": "The works focused on the 11th-century Juma Mosque, located in the western sector of the fortification complex."
+  },
+  {
+   "n": 12,
+   "text_ru": "Городище лежит примерно в 8 км от станции Каахка; центральный холм поднимается на 30 м.",
+   "source_url": "https://en.wikipedia.org/wiki/Abiward",
+   "source_title": "Wikipedia: Abiward",
+   "quote": "The central mound rises to a height of 30 m with a circumference of approximately 350 m."
+  },
+  {
+   "n": 13,
+   "text_ru": "Статья об Абиверде связывает его также с нынешним городом Деррегез в Иране.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B8%D0%B2%D0%B5%D1%80%D0%B4",
+   "source_title": "Википедия: Абиверд",
+   "quote": "Соотносится с современным городом Деррегез в Иране"
+  },
+  {
+   "n": 15,
+   "text_ru": "25 декабря, в день Рождества, начинался 1405 год.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Christmas day, which was the firáf day of the year of our Lord 1405"
+  },
+  {
+   "n": 14,
+   "text_ru": "Городище исследовали раскопками примерно в 8 км от станции Каахка на площади 12 000 м².",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B8%D0%B2%D0%B5%D1%80%D0%B4",
+   "source_title": "Википедия: Абиверд",
+   "quote": "Археологические раскопки древнего города были сделаны только в XX веке — примерно в 8 км восточнее станции Кака (часть Транскаспийской железнодорожной магистрали Ашхабад-Мерв), общая площадь раскопок составила 12,000 м²."
+  },
+  {
+   "n": 101,
+   "text_ru": "Абиверд служил пограничным городом против кочевников.",
+   "source_url": "https://en.wikipedia.org/wiki/Abiward",
+   "source_title": "Wikipedia: Abiward",
+   "quote": "It was located in the northern part of the historical region known as Greater Khorasan."
+  },
+  {
+   "n": 102,
+   "text_ru": "Горная часть пути шла по почти необитаемой стране в сильный холод.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "crossing a country almost entirely uninhabited, the weather being now very cold."
+  },
+  {
+   "n": 103,
+   "text_ru": "Городу обязаны свежими лошадьми и припасами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "They provided us here with fresh horses and provisions for the way"
+  },
+  {
+   "n": 104,
+   "text_ru": "В сентябре 2026 года начат новый сезон раскопок и консервации в заповеднике Абиверд.",
+   "source_url": "https://en.wikipedia.org/wiki/Abiward",
+   "source_title": "Wikipedia: Abiward",
+   "quote": "In September 2026, a new season of excavations and preventive conservation was launched at the Abiverd State Historical and Cultural Reserve."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B8%D0%B2%D0%B5%D1%80%D0%B4",
+ "why": "О самом Абиверде начала XV века источников нет, всё о нём в 1404 году — из книги. Статьи расходятся: Каахка (8 км к западу или к востоку) и Деррегез в Иране. | Лицо места: Название заповедника и раскопки 2026 года — только по английской статье.",
+ "status": "proposal",
+ "famous": {
+  "text": "Старый город на краю Каракумов, веками стороживший границу Ирана со степью. Позади — пески, впереди — горы.",
+  "src": [
+   101
+  ]
+ },
+ "danger": {
+  "text": "Холод и снежные горы: пять дней пути от Баварда лежали по почти безлюдной стране.",
+  "src": [
+   102
+  ]
+ },
+ "interest": {
+  "text": "Свежие лошади, мясо и припасы, которыми город снабдил посольство.",
+  "src": [
+   103
+  ]
+ },
+ "today": {
+  "text": "От Абиверда осталось городище в Туркмении неподалёку от Каахки; его раскапывают и консервируют.",
+  "src": [
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Выйдя из пустыни, посольство провело здесь четыре дня, получило лошадей и на Рождество двинулось в горы.",
+  "para": "§ 141.2",
+  "quote": "Этот город стоит у подножия высокой горы, покрытой снегом, и в местности очень холодной; город лежит плоско и не окружен оградой."
+ },
+ "tagline": "Пограничный город Хорасана между пустыней и горами"
+}

@@ -1,0 +1,565 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "samarkand",
+ "year": 1404,
+ "lead": "Цель всего пути. Столица Тимура, куда он свёз мастеров из всех покорённых стран и где при послах ломали целые кварталы, чтобы проложить торговую улицу. Посольство жило при дворе с 8 сентября по 21 ноября 1404 года.",
+ "ident": {
+  "text": "Здесь сомнений нет: Клавихо называет город Самаркандом и даже толкует имя как «богатое селение», от тюркских слов «семиз», жирный, и «кент», город.",
+  "src": [
+   40
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город и предместья",
+   "text": "Тимур сделал Самарканд столицей в 1370 году и за тридцать пять лет перестроил большую его часть. Внутри земляного вала и глубоких рвов город, по мерке Клавихо, чуть больше Севильи. Но главное лежит снаружи: сады и виноградники тянутся на полторы-две лиги, между ними улицы, площади, дворцы и дома знати, и людей там больше, чем за стенами. Подъезжающий видит сплошной лес, домов в нём не разглядеть. Всюду текут водопроводы.",
+   "src": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Базар и новая торговая улица",
+   "text": "Товаров везли множество, а удобного места, чтобы их разложить и продать, не было. Тимур велел провести через весь город улицу с лавками по обеим сторонам и пообещал двум вельможам, что за промедление они заплатят головой. Дома на пути сносили, не слушая хозяев, работали днём и ночью в две смены. За двадцать дней вышла широкая крытая улица: свод с окнами, двойные лавки, каменные скамьи и водоёмы. Когда потерявшие жильё пожаловались через сайидов, государь ответил, что вся земля города куплена им и грамоты он покажет хоть завтра.",
+   "src": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Мастера из чужих стран",
+   "text": "Жителей, по рассказам, набралось с семьями сто пятьдесят тысяч. Покорённые города отдавали Самарканду лучших: из Дамаска увели ткачей, лучников, оружейников и стеклоделов, из Турции — мастеров огнестрельного оружия, серебряников и каменщиков. Тут же были турки, арабы, греки, армяне, католики, несториане и яковиты. Мест не хватало, люди жили в пещерах и под деревьями в садах. Коноплю и лён здесь впервые посеяли ради канатов для боевых машин. Это процветание держалось на неволе: уйти домой этим людям не давали.",
+   "src": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "title": "Товары",
+   "text": "Из Руси и Татарии приходили кожи и полотна, из Китая — шёлк, который Клавихо считает лучшим в мире, мускус, рубины, алмазы, жемчуг и ревень. Из Индии везли мускатный орех, гвоздику, корицу и имбирь, каких не встретишь и на рынках Александрии. Своё тоже было: шёлковые ткани, парча, тафта. В июне 1404 года из Китая пришли восемьсот верблюдов с товаром. Тимур, уже поссорившись с китайским императором, велел задержать и людей, и груз.",
+   "src": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "title": "Замок и стройки",
+   "text": "С краю города стоял замок, защищённый не высотой, а глубокими оврагами с водой. Здесь хранилась казна и трудились больше тысячи пленных мастеров, круглый год делавших латы, шлемы, луки и стрелы. Тимур поклялся семь лет не входить сюда, пока не одолеет врагов. Срок вышел как раз при кастильцах, и ему торжественно показали три тысячи новых лат. Одновременно за десять дней заново возвели гробницу внука Мухаммад-Султана: прежняя показалась ему низкой. В этот мавзолей, Гур-Эмир, через несколько месяцев лёг он сам.",
+   "src": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    38,
+    39
+   ]
+  },
+  {
+   "title": "Соборная мечеть",
+   "text": "Мечеть, известную теперь как Биби-Ханым, заложили в 1399 году после индийского похода; камень и колонны помогали таскать слоны. Клавихо называет её самой благородной в городе и связывает с памятью матери старшей жены. Но государь, вернувшись, счёл входной портал низким и велел снести. Уже больной, он каждое утро приезжал на носилках, бросал рабочим в котлован мясо, точно собакам, а когда был доволен, и монеты. Остановил всё только снег. Спешка дорого обошлась: уже через несколько лет из большого купола стали падать кирпичи.",
+   "src": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей с семьями (по рассказам)",
+   "value": "150 000",
+   "src": [
+    12
+   ]
+  },
+  {
+   "label": "Новая торговая улица построена за",
+   "value": "20 дней",
+   "src": [
+    10
+   ]
+  },
+  {
+   "label": "Пленные мастера в замке",
+   "value": "более тысячи",
+   "src": [
+    26
+   ]
+  },
+  {
+   "label": "Караван из Китая в июне 1404",
+   "value": "800 верблюдов",
+   "src": [
+    22
+   ]
+  },
+  {
+   "label": "Мраморные колонны мечети",
+   "value": "более 400",
+   "src": [
+    32
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1370",
+   "text": "Тимур делает Самарканд столицей.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1399",
+   "text": "Заложена соборная мечеть.",
+   "src": [
+    31
+   ]
+  },
+  {
+   "date": "8 сентября 1404",
+   "text": "Посольство прибывает в город на первую аудиенцию.",
+   "src": [
+    41
+   ]
+  },
+  {
+   "date": "21 ноября 1404",
+   "text": "Посольства выезжают из Самарканда.",
+   "src": [
+    42
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В 1370 году Тимур сделал Самарканд столицей и за 35 лет перестроил большую часть города.",
+   "source_url": "https://en.wikipedia.org/wiki/Samarkand",
+   "source_title": "Wikipedia: Samarkand",
+   "quote": "In 1370, the conqueror Timur (Tamerlane), founder and ruler of the Timurid Empire, made Samarkand his capital."
+  },
+  {
+   "n": 2,
+   "text_ru": "Город лежит на равнине, обнесён земляным валом с очень глубоким рвом; внутри валов он чуть больше Севильи, а снаружи большие предместья.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The city itself is rather larger than Seville, but lying outside Samar¬ qand are great numbers of houses which form extensive suburbs."
+  },
+  {
+   "n": 3,
+   "text_ru": "Сады и виноградники тянутся на полторы-две лиги, между ними улицы и площади.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "extending in some cases to a league and a half or even two leagues beyond Samarqand which ¿lands in their centre."
+  },
+  {
+   "n": 4,
+   "text_ru": "За стенами людей живёт больше, чем внутри.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "is more numerous than the population within the walls."
+  },
+  {
+   "n": 5,
+   "text_ru": "Через город и сады идут водопроводы, в садах бахчи и хлопок.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "as through its gardens outside and inside, pass many water-conduits"
+  },
+  {
+   "n": 6,
+   "text_ru": "Издали виден лес деревьев, а домов в нём не разглядеть.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "approaches the city sees only a great mountainous height of trees"
+  },
+  {
+   "n": 7,
+   "text_ru": "Город завален товарами из Китая, Индии, Татарии, но места для торговли в порядке не было, и Тимур велел провести улицу с лавками через весь город.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Timur therefore now gave orders that a álreet should be built to pass right through Samarqand"
+  },
+  {
+   "n": 8,
+   "text_ru": "Дома на пути ломали, не слушая жалоб хозяев.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "No heed was paid to the complaint of persons"
+  },
+  {
+   "n": 9,
+   "text_ru": "Улицу покрыли сводом с окнами, а по сторонам устроили двойные лавки со скамьями и водоёмы.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Each shop had two chambers, front and back, and the álreet way was arched over with a domed roof"
+  },
+  {
+   "n": 10,
+   "text_ru": "Всю улицу провели за двадцать дней.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Thus in the course of twenty days the whole new álreet was carried through:"
+  },
+  {
+   "n": 11,
+   "text_ru": "Хозяева снесённых домов пожаловались через сайидов; Тимур ответил, что вся земля города куплена им.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "waxed wrathful declaring that all the land of the city of Samarqand was his private property,"
+  },
+  {
+   "n": 12,
+   "text_ru": "Население с семьями, по рассказам, доходило до 150 000.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "of men with their families the number they said must amount to 150,000 souls."
+  },
+  {
+   "n": 13,
+   "text_ru": "Из Дамаска увели ткачей, лучников, оружейников, мастеров стекла и фарфора; из Турции — оружейников, серебряников, каменщиков.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Thus from Damascus he carried away with him all the weavers"
+  },
+  {
+   "n": 14,
+   "text_ru": "Из Турции привезли мастеров огнестрельного оружия, серебряников и каменщиков.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "From Turkey he had brought their gun-smiths who make the arquebus, and all men of other crafts wheresoever he found them, such as the silver-smiths and the masons."
+  },
+  {
+   "n": 15,
+   "text_ru": "Среди пригнанных — турки, арабы, греки, армяне, католики, яковиты, несториане и ещё индийские христиане, крестящиеся огнём на лбу.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Turks, Arabs and Moors of diverse sebts, with Christians who were Greeks and Armenians, Catholics, Jacobites and NeStorians,"
+  },
+  {
+   "n": 16,
+   "text_ru": "Пришлых не вмещали ни город, ни пригороды: они жили в пещерах и под деревьями.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "quartered temporarily for lodgment even in the caves and in tents under the trees of the gardens,"
+  },
+  {
+   "n": 17,
+   "text_ru": "Коноплю и лён посеяли здесь впервые — для канатов боевых машин.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "hemp and flax had been sown and grown for the purpose"
+  },
+  {
+   "n": 18,
+   "text_ru": "Ремесло росло во многом за счёт насильно пригнанных мастеров.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4",
+   "source_title": "Википедия: Самарканд",
+   "quote": "Ремесло и торговля развивались во многом за счёт насильно пригнанных мастеров из завоёванных стран."
+  },
+  {
+   "n": 19,
+   "text_ru": "Из Руси и Татарии идут кожи и полотна, из Китая — лучшие в мире шёлковые ткани.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "From Russia and Tartary come leathers and linens, from Cathay silk Stuffs that are the fineSt in the whole world,"
+  },
+  {
+   "n": 20,
+   "text_ru": "Из Китая везут мускус, рубины-балэ, алмазы, жемчуг, ревень.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "is brought musk which is found in no other land but Cathay, with balas rubies and diamonds"
+  },
+  {
+   "n": 21,
+   "text_ru": "Из Индии идут мелкие пряности: мускатный орех, гвоздика, корица, имбирь, которых нет на рынках Александрии.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "From India there are brought to Samarqand the lesser spiceries, which indeed are the mo¿l co¿lly of the kind, such as nutmegs and cloves and mace with cinnamon"
+  },
+  {
+   "n": 22,
+   "text_ru": "В июне 1404 года из Китая пришёл караван в восемьсот верблюдов.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there had arrived a caravan of eight hundred camels bringing merchandise from China."
+  },
+  {
+   "n": 23,
+   "text_ru": "Тимур велел задержать караван с людьми и товарами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "ordered the whole of this caravan, men and goods, to be taken into custody"
+  },
+  {
+   "n": 24,
+   "text_ru": "В самой земле делают шёлк, парчу, креп и тафту.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "factories of silk both the kinds called Zaytumi and Kincobs, also crapes, taffetas"
+  },
+  {
+   "n": 25,
+   "text_ru": "Замок стоит с краю города, защищён глубокими оврагами с водой; там казна Тимура.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "but is protected by deep ravines on all its sides: and through these water flows which makes the position of the Ca¿lle impregnable."
+  },
+  {
+   "n": 26,
+   "text_ru": "В замке держат больше тысячи пленных мастеров, они круглый год делают латы, шлемы, луки и стрелы.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "upwards of a thousand workmen; these labour at making plate-armour and helms, with bows and arrows,"
+  },
+  {
+   "n": 27,
+   "text_ru": "Тимур поклялся не входить в замок семь лет; срок истёк при посольстве.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "those seven years already spoken of above wrere now accomplished"
+  },
+  {
+   "n": 28,
+   "text_ru": "При торжественном входе ему показали три тысячи новых лат.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "they brought to show him three thousand new suits of plate armour"
+  },
+  {
+   "n": 29,
+   "text_ru": "В крепости Самарканда стояли Куксарай с казной, мастерскими и тюрьмой и Бустон-сарай.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4",
+   "source_title": "Википедия: Самарканд",
+   "quote": "В арке были построены 2 4-этажных здания: Куксарай (в нём расположились государственная казна, мастерские и тюрьма)"
+  },
+  {
+   "n": 30,
+   "text_ru": "Мечеть в память матери старшей жены показалась послам самой благородной в городе.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The Mosque which Timur had caused to be built in memory of the mother of his wife the Great Khanum seemed to us the nobleáf"
+  },
+  {
+   "n": 31,
+   "text_ru": "Мечеть строили по приказу Тимура в 1399–1405 годах; после индийского похода.",
+   "source_url": "https://en.wikipedia.org/wiki/Bibi-Khanym_Mosque",
+   "source_title": "Wikipedia: Bibi-Khanym Mosque",
+   "quote": "the mosque was erected by the order of Timur in 1399–1405."
+  },
+  {
+   "n": 32,
+   "text_ru": "Двор окружала галерея на лесе из более 400 мраморных колонн.",
+   "source_url": "https://en.wikipedia.org/wiki/Bibi-Khanym_Mosque",
+   "source_title": "Wikipedia: Bibi-Khanym Mosque",
+   "quote": "Their cover was formed from the juxtaposition of many small, flat brick vaults and domes supported by a forest of more than 400 marble columns"
+  },
+  {
+   "n": 33,
+   "text_ru": "Для стройки из Индии доставили 95 слонов.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%91%D0%B8%D0%B1%D0%B8-%D0%A5%D0%B0%D0%BD%D1%8B%D0%BC",
+   "source_title": "Википедия: Мечеть Биби-Ханым",
+   "quote": "Для сосредоточения материалов 95 гороподобных слонов доставлены были стран Индии в Самарканд и пущены в дело"
+  },
+  {
+   "n": 34,
+   "text_ru": "Вход показался Тимуру низок, и он велел сломать и перестроить портал.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "he began to find fault with its entrance gateway, which he now said was much too low and muáf forth¬ with be pulled down."
+  },
+  {
+   "n": 35,
+   "text_ru": "Больной Тимур наблюдал за стройкой с носилок и бросал рабочим мясо и монеты.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "at times would have coins thrown to the masons"
+  },
+  {
+   "n": 36,
+   "text_ru": "Кирпичи начали падать из главного купола уже через несколько лет.",
+   "source_url": "https://en.wikipedia.org/wiki/Bibi-Khanym_Mosque",
+   "source_title": "Wikipedia: Bibi-Khanym Mosque",
+   "quote": "However, after just a few years, the first bricks had begun to fall out of the huge dome"
+  },
+  {
+   "n": 37,
+   "text_ru": "Стройки прекратил только выпавший снег.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "on account of the winter snows which began now constantly to fall."
+  },
+  {
+   "n": 38,
+   "text_ru": "Мавзолей Мухаммад-Султана перестроили за десять дней.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The chapel had now been completely rebuilt within the appointed ten days’ time"
+  },
+  {
+   "n": 39,
+   "text_ru": "Гур-Эмир начали для Мухаммад-Султана, а в 1405 году там похоронили самого Тимура.",
+   "source_url": "https://en.wikipedia.org/wiki/Gur-e-Amir",
+   "source_title": "Wikipedia: Gur-e-Amir",
+   "quote": "The construction of the mausoleum began in 1403 after the sudden death of Muhammad Sultan, Timur's heir apparent"
+  },
+  {
+   "n": 40,
+   "text_ru": "Клавихо объясняет имя города как «богатое селение»: «семиз» — жирный, богатый, «кент» — город.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Semiz-kent, two words which signify “ Rich-Town,” for Semiz [in Turkish] is fat or rich and Kent means"
+  },
+  {
+   "n": 41,
+   "text_ru": "8 сентября посольство повезли в Самарканд.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Thus it was that on Monday the 8th of September"
+  },
+  {
+   "n": 42,
+   "text_ru": "Посольство окончательно выехало из Самарканда в пятницу 21 ноября.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "our company having assembled we took our final departure from Samarqand."
+  },
+  {
+   "n": 101,
+   "text_ru": "Каждый год в Самарканд привозят много товаров из Катая, Индии, Татарии и других мест.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Every year to the city of Samarqand much merchandise of all kinds came from Cathay, India, Tartary,"
+  },
+  {
+   "n": 102,
+   "text_ru": "Первым повесили главного правителя-судью города.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The firát of those to suffer his justice was the Mayor in Chief of Samarqand, a man whose name was Dina,"
+  },
+  {
+   "n": 103,
+   "text_ru": "Повесили и друга, просившего за него.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a certain man the friend of that Dina and who had sought to intercede with Timur for his pardon, his Highness likewise caused him now to be hanged,"
+  },
+  {
+   "n": 104,
+   "text_ru": "Мясников, продававших мясо по завышенной цене, казнили.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "caused certain butchers to be put to death who were caught selling meat at an excessive price."
+  },
+  {
+   "n": 105,
+   "text_ru": "Сапожникам назначили штрафы.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "ordered penalties to be laid on various shoemakers"
+  },
+  {
+   "n": 106,
+   "text_ru": "На площадях день и ночь продают готовое мясо, птицу и дичь, хлеб и отличные фрукты.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there are open squares where butchers’ meat ready cooked, roaáted or in ¿lews, is sold,"
+  },
+  {
+   "n": 107,
+   "text_ru": "К Рождеству дынь и винограда всё ещё изобилие, дыни сушат на год.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "at the season of Chriálmas there are so many melons and grapes"
+  },
+  {
+   "n": 108,
+   "text_ru": "Даже когда Тимур стоит здесь с войском, пару баранов можно купить за дукат.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a couple of sheep can be had in the market for the price of a ducat"
+  },
+  {
+   "n": 109,
+   "text_ru": "Самарканд — третий по численности населения город Узбекистана.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4",
+   "source_title": "Википедия: Самарканд",
+   "quote": "Самарканд — третий по численности населения город Узбекистана"
+  },
+  {
+   "n": 110,
+   "text_ru": "К середине XX века от мечети оставались руины; большие части восстановлены в советское время.",
+   "source_url": "https://en.wikipedia.org/wiki/Bibi-Khanym_Mosque",
+   "source_title": "Wikipedia: Bibi-Khanym Mosque",
+   "quote": "By the mid-20th century, only a grandiose ruin of it still survived, but major parts of the mosque were restored during the Soviet period."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4",
+ "status": "proposal",
+ "why": "Число жителей — с чужих слов; английская статья даёт те же около 150 000. Клавихо относит мечеть к памяти матери старшей жены, статьи называют её именем самой Сарай-мульк — расхождение оставлено. «Снег остановил стройку» и «несколько месяцев» до смерти Тимура сверены только по Ле Стрейнджу и статье о Гур-Эмире. | Лицо места: Что Клавихо прождал ответа напрасно и был выслан из-за болезни Тимура, взято из книги (§ 130–131).",
+ "famous": {
+  "text": "Сюда стекались товары из Китая, Индии, Руси и Татарии, сюда же силой везли ремесленников из покорённых стран. Город окружён садами так густо, что домов не видно. Здесь стоят соборная мечеть и усыпальница Гур-Эмир.",
+  "src": [
+   101,
+   18,
+   6,
+   39
+  ]
+ },
+ "danger": {
+  "text": "Государь был скор на расправу. На празднике в орде поставили виселицы: повесили главного судью города, а с ним и того, кто за него просил. Казнили и мясников, продававших мясо слишком дорого, а на сапожников наложили штрафы.",
+  "src": [
+   102,
+   103,
+   104,
+   105
+  ]
+ },
+ "interest": {
+  "text": "На площадях день и ночь продавали варёное и жареное мясо, кур, фазанов, куропаток, хлеб и фрукты. Дыни и виноград не переводились и к Рождеству, дыни сушили впрок. Пара баранов стоила дукат даже при войске под городом.",
+  "src": [
+   106,
+   107,
+   108
+  ]
+ },
+ "today": {
+  "text": "Самарканд — третий по числу жителей город Узбекистана. Мечеть Биби-Ханым, от которой к середине XX века остались руины, во многом восстановлена в советское время.",
+  "src": [
+   109,
+   110
+  ]
+ },
+ "why_here": {
+  "text": "Здесь путь кончался: Клавихо вёз письмо и подарки короля Энрике III. Тимур принял его, много раз звал на пиры, но ответа так и не дал — заболел, и вельможи выпроводили послов.",
+  "para": "§ 131.1",
+  "quote": "Посланники возразили, что царь не давал им позволения ехать и не дал даже ответа их государю королю"
+ },
+ "tagline": "Столица Тимура: мастера, товары и бесконечная стройка"
+}

@@ -1,0 +1,144 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "piombino",
+ "year": 1405,
+ "lead": "Порт на тосканском мысу напротив Эльбы, с недавних пор — столица крошечной синьории Аппиани. Сюда посольство загнала очередная буря после Рождества.",
+ "ident": {
+  "text": "«Гумбин» — вероятно, Пьомбино: имя созвучно, а лежит порт на тосканском берегу напротив Корсики, по дороге к Генуе. Прямых доказательств нет, Ле Стрейндж оставляет имя «Gumbin» без объяснения.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Новая синьория",
+   "text": "С 1115 года город принадлежал Пизе и был её вторым портом. В 1399 году миланский герцог Джан Галеаццо Висконти отдал Пьомбино Герардо Аппиано — в благодарность за то, что тот уступил ему Пизу. Так возникло маленькое государство с островами Тосканского архипелага, включая Эльбу. Ко времени посольства ему было всего шесть лет.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Город",
+   "text": "От пизанских времён остались церкви: собор Святого Анфима построил около 1377 года пизанский архитектор. В 1376 году здесь побывал папа Григорий XI по пути из Авиньона в Рим. Клавихо об облике города не пишет ничего: путники переждали бурю и ушли.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1376",
+   "text": "Папа Григорий XI заезжает в Пьомбино по пути в Рим.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1399",
+   "text": "Город переходит к роду Аппиано.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Корабль укрылся от бури в порту, называемом Гумбин.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "ran for shelter to a port that is called Gumbin"
+  },
+  {
+   "n": 2,
+   "text_ru": "Пьомбино стоит напротив острова Эльба.",
+   "source_url": "https://en.wikipedia.org/wiki/Piombino",
+   "source_title": "Wikipedia: Piombino",
+   "quote": "in front of Elba Island"
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1115 году Пьомбино подчинился Пизе и стал её вторым портом.",
+   "source_url": "https://en.wikipedia.org/wiki/Piombino",
+   "source_title": "Wikipedia: Piombino",
+   "quote": "In 1115 Piombino submitted to the Republic of Pisa, becoming its second main port"
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1399 году Джан Галеаццо Висконти отдал Пьомбино Герардо Аппиано.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%8C%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%BE",
+   "source_title": "Википедия: Пьомбино",
+   "quote": "В 1399 году миланский герцог Джан Галеаццо Висконти отдал Пьомбино Герардо Леонардо Аппиано"
+  },
+  {
+   "n": 5,
+   "text_ru": "Синьория Аппиано включала Эльбу и другие острова архипелага.",
+   "source_url": "https://en.wikipedia.org/wiki/Piombino",
+   "source_title": "Wikipedia: Piombino",
+   "quote": "included the islands of the Tuscan Archipelago: Elba"
+  },
+  {
+   "n": 6,
+   "text_ru": "Собор Святого Анфима построен в 1377 году пизанским архитектором.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%8C%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%BE",
+   "source_title": "Википедия: Пьомбино",
+   "quote": "Кафедральный собор святого Анфима построенный в 1377 году пизанским архитектором"
+  },
+  {
+   "n": 7,
+   "text_ru": "В 1376 году город посетил папа Григорий XI.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%8C%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%BE",
+   "source_title": "Википедия: Пьомбино",
+   "quote": "В 1376 году город посетил папа римский Григорий XI по пути из Авиньона в Рим."
+  },
+  {
+   "n": 101,
+   "text_ru": "Пьомбино был важным портом Пизанской республики.",
+   "source_url": "https://en.wikipedia.org/wiki/Piombino",
+   "source_title": "Wikipedia: Piombino",
+   "quote": "In the Middle Ages, it was instead an important port of the Republic of Pisa."
+  },
+  {
+   "n": 102,
+   "text_ru": "Аппиани выкроили независимую синьорию с центром в Пьомбино.",
+   "source_url": "https://en.wikipedia.org/wiki/Piombino",
+   "source_title": "Wikipedia: Piombino",
+   "quote": "carved out an independent lordship centred on Piombino"
+  },
+  {
+   "n": 103,
+   "text_ru": "Пьомбино — город примерно с 35 000 жителей в провинции Ливорно.",
+   "source_url": "https://en.wikipedia.org/wiki/Piombino",
+   "source_title": "Wikipedia: Piombino",
+   "quote": "of about 35,000 inhabitants in the province of Livorno"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%8C%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%BE",
+ "status": "proposal",
+ "why": "Отождествление «Гумбина» не доказано.",
+ "famous": {
+  "text": "Порт, долго служивший Пизе, а с 1399 года — своим синьорам Аппиани, владевшим и Эльбой.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "today": {
+  "text": "Пьомбино — тосканский город примерно с 35 тысячами жителей в провинции Ливорно.",
+  "src": [
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Только укрытие от шторма: корабль, выйдя с Корсики после Рождества, снова попал в бурю и зашёл сюда.",
+  "para": "§ 159.2",
+  "quote": "выехали, их снова застигла буря, которая отнесла их к городу, по имени Гумбин"
+ },
+ "tagline": "Крошечное государство Аппиани напротив Эльбы"
+}

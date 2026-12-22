@@ -1,0 +1,129 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "ujan",
+ "year": 1404,
+ "lead": "Селение в одном переходе к юго-востоку от Тебриза, а когда-то — равнина летних ставок монгольских и джелаиридских государей. Клавихо о её прошлом не говорит: он здесь только обедает в июне 1404 года и ночует на обратном пути.",
+ "ident": {
+  "text": "«Худжан» по дороге туда и «Уган» обратно — это Уджан, у Ле Стрейнджа Uján. Город на этом месте теперь зовётся Бостанабад и сохраняет второе имя — Оджан; по расстоянию от Тебриза он подходит.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Равнина ильханов и джелаиридов",
+   "text": "Уджан был известен задолго до кастильцев. Летом 1304 года в здешнюю равнину прибыл Олджейту и был провозглашён государем. Полвека спустя здесь стоял дворец: брат джелаиридского султана Увейса погиб, упав с его крыши. Что из этих построек оставалось в 1404 году, источники не говорят, а Клавихо называет Уджан просто селеньем.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Посольство выехало из Тебриза 20 июня, переночевало в замке Саидабад и на следующий день обедало в Уджане, а ночевало уже в поле. В следующем селенье начались такая жара и столько крупных мух, что лошади шли в крови, и с тех пор посольство ехало по ночам. В феврале 1405 года они шли обратно по снегам и ночевали здесь перед самым Тебризом.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей сегодня (2016)",
+   "value": "21 734",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1304",
+   "text": "На равнине Уджана коронуют ильхана Олджейту.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Бостанабад называют также Оджан, или Уджан.",
+   "source_url": "https://en.wikipedia.org/wiki/Bostanabad",
+   "source_title": "Bostanabad — Wikipedia",
+   "quote": "Bostanabad (بستان آباد; Ojan or Ucan) is a city"
+  },
+  {
+   "n": 2,
+   "text_ru": "В английском издании книги это место — Uján (Hujan, Ugan).",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Uján  (Hujan,  Ugan),  155,  309"
+  },
+  {
+   "n": 3,
+   "text_ru": "Олджейту прибыл на равнину Уджан 9 июля 1304 года и был коронован 19 июля.",
+   "source_url": "https://en.wikipedia.org/wiki/%C3%96ljait%C3%BC",
+   "source_title": "Öljaitü — Wikipedia",
+   "quote": "He arrived in the Ujan plain on 9 July 1304 and was crowned on 19 July 1304."
+  },
+  {
+   "n": 4,
+   "text_ru": "Брат султана Увейса Амир Захид погиб в Уджане, упав с крыши дворца.",
+   "source_url": "https://en.wikipedia.org/wiki/Shaykh_Uways_Jalayir",
+   "source_title": "Shaykh Uways Jalayir — Wikipedia",
+   "quote": "his brother Amir Zahid died in Ujan after falling off the palace roof"
+  },
+  {
+   "n": 5,
+   "text_ru": "21 июня 1404 года посольство обедало в селенье Уджан.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we  dined  at  the  village  of  Uján,  and  the  night  following  we  camped"
+  },
+  {
+   "n": 6,
+   "text_ru": "Дальше из-за жары и слепней в июне ехать приходилось ночью.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "From  Tunglár  onwards  it  now"
+  },
+  {
+   "n": 7,
+   "text_ru": "По переписи 2016 года в Бостанабаде 21 734 жителя.",
+   "source_url": "https://en.wikipedia.org/wiki/Bostanabad",
+   "source_title": "Bostanabad — Wikipedia",
+   "quote": "The 2016 census measured the population of the city as 21,734 people"
+  },
+  {
+   "n": 101,
+   "text_ru": "Бостанабад — административный центр уезда Бостанабад.",
+   "source_url": "https://en.wikipedia.org/wiki/Bostanabad",
+   "source_title": "Bostanabad — Wikipedia",
+   "quote": "serving as capital of both the county and the district."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Bostanabad",
+ "status": "proposal",
+ "why": "О самом Уджане начала XV века сведений нет; статьи о городе почти пустые. Точное место старой ставки относительно нынешнего города не проверено. | Лицо места: О жаре и мухах источник говорит уже про путь после следующего селенья, поэтому раздел опасности пуст.",
+ "famous": {
+  "text": "Для кастильцев это обычный привал, но прежде равнина знала коронацию: в 1304 году здесь возвели на престол ильхана Олджейту, строителя Султании.",
+  "src": [
+   3
+  ]
+ },
+ "today": {
+  "text": "Город Бостанабад, центр уезда в провинции Восточный Азербайджан.",
+  "src": [
+   101
+  ]
+ },
+ "why_here": {
+  "text": "Уджан лежит на царской дороге из Тебриза в Султанию. Здесь посольство обедает в субботу 21 июня 1404 года.",
+  "para": "§ 83.2",
+  "quote": "На другой день, в субботу обедали в селеньи, которое называется Худжан, а ночевали в поле."
+ },
+ "tagline": "Летняя равнина монгольских государей на пути из Тебриза"
+}

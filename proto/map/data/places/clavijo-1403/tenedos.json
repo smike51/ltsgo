@@ -1,0 +1,313 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "tenedos",
+ "year": 1403,
+ "lead": "Пустой остров у входа в Дарданеллы: сады и виноградники без хозяев, разрушенный замок. Противный ветер и течение держали здесь посольство с 7 по 17 октября 1403 года.",
+ "ident": {
+  "text": "«Тенио» — Тенедос, нынешняя турецкая Бозджаада: остров стоит у входа в пролив напротив развалин на троянском берегу, рядом виден Имброс. История о споре Венеции и Генуи и о выселении жителей совпадает с тем, что известно о Тенедосе.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Остров без людей",
+   "text": "Матросы и спутники послов высадились за водой и дровами и нашли виноградники, сады, источники и хлебные поля, много куропаток и кроликов. Стоял и большой разрушенный замок. Людей на острове не было. Вино и виноград славили Тенедос с древности.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Как его опустошили",
+   "text": "Остров запирал вход в проливы, и за него шла война Кьоджи между Генуей и Венецией. Туринский мир 1381 года требовал снести на Тенедосе все укрепления и дома, а греков выселить; их переселили на Крит и Эвбею. Венецианский бальи сначала отказывался уходить. Клавихо пишет о событии двадцатидвухлетней давности — счёт точен.",
+   "src": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "title": "Кому что обещали",
+   "text": "По рассказу в книге, император обещал остров генуэзцам за помощь против Мурада, а потом продал венецианцам. Известно, что в 1376 году Иоанн V действительно продал Тенедос Венеции, а его мятежный сын Андроник IV отдал остров генуэзцам. Гарнизон отказался им подчиниться и сдал остров венецианцам.",
+   "src": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "title": "Виды с якорной стоянки",
+   "text": "С якоря посольство смотрело на берег, где, по общему мнению, стояла Троя: стены с башнями, остатки дворцов. Это, вероятно, не гомеровский город, а развалины Александрии Троадской чуть южнее острова: окружность её стен была около десяти километров. Вдали на западе видна была гора Афон. Подробнее — в карточках этих мест.",
+   "src": [
+    14,
+    15,
+    16
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Со времени опустошения, по книге",
+   "value": "22 года",
+   "src": [
+    17
+   ]
+  },
+  {
+   "label": "Остров оставался почти пуст",
+   "value": "до середины XV века",
+   "src": [
+    18
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1376",
+   "text": "Иоанн V продаёт Тенедос Венеции",
+   "src": [
+    11
+   ]
+  },
+  {
+   "date": "1381",
+   "text": "Туринский мир: замок и город сносят, жителей вывозят",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "7–17 октября 1403",
+   "text": "посольство стоит под Тенедосом из-за ветра",
+   "src": [
+    19
+   ]
+  },
+  {
+   "date": "1455",
+   "text": "остров занимают османы",
+   "src": [
+    18
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Остров Тенедос лежит напротив развалин Трои.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The  island  of  Tenedos  which  as  explained  lies \nover  againál  these  ruins"
+  },
+  {
+   "n": 2,
+   "text_ru": "Турецкое имя острова — Бозджаада.",
+   "source_url": "https://en.wikipedia.org/wiki/Tenedos",
+   "source_title": "Wikipedia: Tenedos",
+   "quote": "or Bozcaada in Turkish, is an island of Turkey"
+  },
+  {
+   "n": 3,
+   "text_ru": "За Тенедосом виден Имброс, принадлежавший императору.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "belongs  to  the  Emperor  of  Constantinople  and  bears \nthe  name  of  Imbros."
+  },
+  {
+   "n": 4,
+   "text_ru": "На острове виноградники, сады и источники.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "they  came  on  many \nvineyards  and  orchards,  with  trees  near  by  the  springs \nof  water."
+  },
+  {
+   "n": 5,
+   "text_ru": "Куропатки, кролики и большой разрушенный замок.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "such  as  partridges  and  rabbits  [or \nhares].  Our  people  saw  here  a  great  caátle  in  ruins"
+  },
+  {
+   "n": 6,
+   "text_ru": "Остров веками славился виноградом и вином.",
+   "source_url": "https://en.wikipedia.org/wiki/Tenedos",
+   "source_title": "Wikipedia: Tenedos",
+   "quote": "The island has been famous for its grapes, wines and red poppies for centuries."
+  },
+  {
+   "n": 7,
+   "text_ru": "Туринский мир требовал снести все замки, стены и дома.",
+   "source_url": "https://en.wikipedia.org/wiki/Tenedos",
+   "source_title": "Wikipedia: Tenedos",
+   "quote": "The Treaty of Turin specified that the Venetians would destroy all the island's \"castles, walls, defences, houses and habitations from top to bottom"
+  },
+  {
+   "n": 8,
+   "text_ru": "Греческих жителей переселили на Крит и Эвбею.",
+   "source_url": "https://en.wikipedia.org/wiki/War_of_Chioggia",
+   "source_title": "Wikipedia: War of Chioggia",
+   "quote": "4000 Greek islanders from Tenedos were resettled in Crete and Euboea."
+  },
+  {
+   "n": 9,
+   "text_ru": "Бальи Тенедоса отказался эвакуировать остров.",
+   "source_url": "https://en.wikipedia.org/wiki/Tenedos",
+   "source_title": "Wikipedia: Tenedos",
+   "quote": "The baillie of Tenedos, Zanachi Mudazzo, refused to evacuate the place"
+  },
+  {
+   "n": 10,
+   "text_ru": "Война Кьоджи велась прежде всего за Тенедос.",
+   "source_url": "https://en.wikipedia.org/wiki/War_of_Chioggia",
+   "source_title": "Wikipedia: War of Chioggia",
+   "quote": "The war was primarily fought over control of the island of Tenedos in the Aegean Sea"
+  },
+  {
+   "n": 11,
+   "text_ru": "В 1376 году Иоанн V продал остров Венеции.",
+   "source_url": "https://en.wikipedia.org/wiki/Tenedos",
+   "source_title": "Wikipedia: Tenedos",
+   "quote": "In 1376, John V sold the island to Venice on the same terms as before."
+  },
+  {
+   "n": 12,
+   "text_ru": "Андроник IV уступил Тенедос генуэзцам.",
+   "source_url": "https://en.wikipedia.org/wiki/Tenedos",
+   "source_title": "Wikipedia: Tenedos",
+   "quote": "Andronikos repaid the favor ceding them Tenedos."
+  },
+  {
+   "n": 13,
+   "text_ru": "Гарнизон отказался и передал остров венецианцам.",
+   "source_url": "https://en.wikipedia.org/wiki/Tenedos",
+   "source_title": "Wikipedia: Tenedos",
+   "quote": "But the garrison on the island refused the agreement and gave control over to the Venetians."
+  },
+  {
+   "n": 14,
+   "text_ru": "С якоря были видны постройки древнего города.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "from  our  anchorage  we  could  see  the  build¬ \nings  of  the  ancient  city."
+  },
+  {
+   "n": 15,
+   "text_ru": "Александрия Троадская лежит чуть южнее Тенедоса, стены были около десяти километров.",
+   "source_url": "https://en.wikipedia.org/wiki/Alexandria_Troas",
+   "source_title": "Wikipedia: Alexandria Troas",
+   "quote": "They had a circumference of about ten kilometres, and were fortified with towers at regular intervals."
+  },
+  {
+   "n": 16,
+   "text_ru": "С высот острова виден далёкий Афон.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a  lofty  mountain  peak  that  is  known  as  Mount  Athos"
+  },
+  {
+   "n": 17,
+   "text_ru": "Опустошение было 22 года назад.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Some  twenty-two  years  ago  the  Emperor"
+  },
+  {
+   "n": 18,
+   "text_ru": "Остров был необитаем, когда в 1455 году его заняли османы.",
+   "source_url": "https://en.wikipedia.org/wiki/Tenedos",
+   "source_title": "Wikipedia: Tenedos",
+   "quote": "The island was still uninhabited at that time, almost 75 years after it had been forcefully evacuated."
+  },
+  {
+   "n": 19,
+   "text_ru": "Посольство десять дней стояло на якоре, запертое ветром.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "we  had  lain  at  anchor,  wind-bound  in \nthe  ¿trait  between  that  island  and  the  mainland"
+  },
+  {
+   "n": 101,
+   "text_ru": "Остров с двумя гаванями в проливах был важен для держав Средиземноморья.",
+   "source_url": "https://en.wikipedia.org/wiki/Tenedos",
+   "source_title": "Wikipedia: Tenedos",
+   "quote": "position in the straits and its two harbors made it important to the Mediterranean powers over the centuries."
+  },
+  {
+   "n": 102,
+   "text_ru": "Тенедос упоминают «Илиада» и «Энеида».",
+   "source_url": "https://en.wikipedia.org/wiki/Tenedos",
+   "source_title": "Wikipedia: Tenedos",
+   "quote": "Tenedos is mentioned in both the Iliad and the Aeneid"
+  },
+  {
+   "n": 103,
+   "text_ru": "Встречный ветер и течение пролива относили корабль назад.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "and  the \ncurrent  which  runs  here  through  the  álrait  was  bearing \nus  back."
+  },
+  {
+   "n": 104,
+   "text_ru": "В Галлиполи свирепствовала чума.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the  plague  was  raging  in  Gallipoli"
+  },
+  {
+   "n": 105,
+   "text_ru": "За водой и дровами посылали лодку.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "a  boat  was  sent  ashore  to  get  water \nand  firewood"
+  },
+  {
+   "n": 106,
+   "text_ru": "Основные занятия на Бозджааде — туризм, виноделие и рыболовство.",
+   "source_url": "https://en.wikipedia.org/wiki/Tenedos",
+   "source_title": "Wikipedia: Tenedos",
+   "quote": "The main industries are tourism, wine production and fishing."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Tenedos",
+ "status": "proposal",
+ "why": "Срок стоянки: книга даёт то 13, то 15 дней, по датам выходит около десяти; отъезд в переводе 1881 года — «22 октября» вместо 17. Отождествление видимых развалин с Александрией Троадской — наше, по описанию стен и соседству; источник о Клавихо этого не говорит. | Лицо места: Книга называет и 13, и 15 дней стоянки; по датам выходит меньше.",
+ "famous": {
+  "text": "Тенедос сторожил вход в Дарданеллы и имел две гавани, поэтому за него боролись средиземноморские державы. Греки и римляне знали его по Гомеру и Вергилию.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Противный ветер и течение из пролива не пускали корабли в порт и дальше на север. С турецкого берега Галлиполи в те дни приходили вести о чуме.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "interest": {
+  "text": "Ходили за водой и дровами, бродили по заброшенным виноградникам. На якорной стоянке узнавали новости у встречного купеческого судна с хлебом, а греки с него рассказывали про афонских монахов.",
+  "src": [
+   105,
+   4
+  ]
+ },
+ "today": {
+  "text": "Бозджаада — турецкий остров, известный туризмом, вином и рыбной ловлей.",
+  "src": [
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Посольству надо было пройти пролив к Константинополю, но ветер не пускал. В ожидании стояли под островом и ждали попутного до 17 октября.",
+  "para": "§ 28.1",
+  "quote": "Ветер был противный, они не могли уехать и остались там тринадцать дней."
+ },
+ "tagline": "Остров, который по договору оставили без людей"
+}

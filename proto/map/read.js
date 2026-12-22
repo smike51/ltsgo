@@ -17,7 +17,7 @@
     document.documentElement.style.setProperty('--fs', pref.fs ? pref.fs + 'px' : '');
     document.body.classList.toggle('sepia', pref.theme === 'sepia');
     document.body.classList.toggle('dark', pref.theme === 'dark');
-    $('page').classList.toggle('with-orig', !!pref.orig && !!M?.poem);
+    $('page').classList.toggle('with-orig', !!pref.orig && !!(M?.poem || M?.orig));
     $('orig').setAttribute('aria-pressed', String(!!pref.orig));
   }
   const baseFs = () => parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--fs')) || 20;
@@ -88,8 +88,8 @@
       const n = i + 1, marks = M.stops[`${c.seq}.${n}`];
       if (marks) h += `<div class="stopm">${marks.map(([si, name]) => `<a href="../${esc(M.slug)}/#${esc(JK)}/${si}" data-stop="${si}" title="Открыть стоянку на карте">На карте: ${esc(name)}</a>`).join('')}</div>`;
       const cls = ['pa', n >= lo && n <= hi && lo ? 'hit' : '', poem && n % 5 === 0 ? 'five' : ''].filter(Boolean).join(' ');
-      const g = poem && O[i] ? `<span class="g" lang="grc">${esc(O[i])}</span>` : '';
-      h += `<p class="${cls}" id="p${n}" data-n="${n}"><a class="n" href="#${c.seq}.${n}" title="Ссылка на это место">${n}</a>${poem ? `<span class="t">${esc(dash(t)) || '<i>—</i>'}</span>${g}` : esc(dash(t))}</p>`;
+      const g = poem && O[i] ? `<span class="g" lang="grc">${esc(O[i])}</span>` : M.orig && O[i] ? `<span class="g" lang="${esc(CH.lang)}">${esc(O[i])}</span>` : '';
+      h += `<p class="${cls}" id="p${n}" data-n="${n}"><a class="n" href="#${c.seq}.${n}" title="Ссылка на это место">${n}</a>${poem ? `<span class="t">${esc(dash(t)) || '<i>—</i>'}</span>${g}` : esc(dash(t)) + g}</p>`;
     });
     h += '</div>';
     const pv = M.chapters[cur - 1], nx = M.chapters[cur + 1];
@@ -98,7 +98,7 @@
       <p class="src">${esc(M.title)}${M.by ? ', ' + esc(M.by) : ''}. ${esc(M.source || '')}${M.source_url ? ` <a href="${esc(M.source_url)}" target="_blank" rel="noopener">Источник текста</a>.` : ''}
       Текст — общественное достояние. ${M.unit === 'стих' ? 'Номера на полях — стихи оригинала' : 'Номера на полях — абзацы'}, как в ссылках «§ глава.${M.unit === 'стих' ? 'стих' : 'абзац'}» на карте.</p>`;
     const pg = $('page');
-    pg.className = 'page' + (poem ? ' poem' : '');
+    pg.className = 'page' + (poem ? ' poem' : M.orig ? ' prose2' : '');
     pg.innerHTML = h;
     look();
     pg.querySelector('.pv').onclick = () => { open(cur - 1, null); };
@@ -155,7 +155,7 @@
   fetch(`read/${JK}.json`, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(m => {
     M = m;
     $('r-title').textContent = M.title;
-    $('orig').hidden = !M.poem;
+    $('orig').hidden = !(M.poem || M.orig);
     if (!EMBED && !M.slug) $('back').hidden = true;
     let at = parseHash();
     if (!at) { const s = (localStorage.getItem(KEY) || '').split('.'); if (s[0]) at = {seq: +s[0], n: +s[1] || 0, m: 0, saved: true}; }

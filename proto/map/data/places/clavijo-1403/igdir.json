@@ -1,0 +1,115 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "igdir",
+ "year": 1404,
+ "lead": "Замок без ворот у подножия Арарата, которым правила вдова казнённого разбойничьего вожака. Посольство ночевало здесь 30 мая 1404 года.",
+ "ident": {
+  "text": "Имя «Эгида» — это Ыгдыр. Но у нынешнего города нет скалы и он далеко от горы, поэтому считают, что старый Ыгдыр стоял на месте Цолакерта, ныне Ташбурун. Значит, точка на склоне Арарата названа с оговоркой «вероятно».",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Вдова и замок без ворот",
+   "text": "Замок раньше служил разбойникам, грабившим путников. Тимур взял его по дороге, казнил главаря и отдал крепость его вдове. Чтобы здесь никто больше не мог запереться, он велел снять ворота и никогда не навешивать. В 1404 году хозяйка платила дань и приняла посольство радушно.",
+   "src": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Под горой Ковчега",
+   "text": "Замок стоял у самого подножия Арарата. Клавихо замечает, что на этой горе, как и на всех горах от Трапезунда, нет лесов.",
+   "src": [
+    7,
+    2
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Считается, что средневековый Ыгдыр стоял в другом месте — у Цолакерта, нынешнего Ташбуруна: у нынешнего города нет скалы и он далеко от предгорий.",
+   "source_url": "https://en.wikipedia.org/wiki/I%C4%9Fd%C4%B1r",
+   "source_title": "Wikipedia: Iğdır",
+   "quote": "Because modern Iğdır has no such rock, and is a considerable distance from the Ararat foothills, it is believed that medieval Iğdır was located at a different site, at a place also known as Tsolakert, now called Taşburun."
+  },
+  {
+   "n": 2,
+   "text_ru": "В Средние века Ыгдыр носил армянское имя Цолакерт.",
+   "source_url": "https://en.wikipedia.org/wiki/I%C4%9Fd%C4%B1r",
+   "source_title": "Wikipedia: Iğdır",
+   "quote": "Iğdır went by the Armenian name of Tsolakert during the Middle Ages."
+  },
+  {
+   "n": 3,
+   "text_ru": "Клавихо: замком владела вдова, платившая Тимуру дань за него и окрестные земли.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "This caStle was in the occupation of a Lady, and she was a widow, who owned it, paying however tribute to Timur for the lordship of the same and the lands that lay around."
+  },
+  {
+   "n": 4,
+   "text_ru": "Клавихо: прежде замок был гнездом разбойников.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Formerly this caStle had been a stronghold of robbers and highwaymen who lived by plundering travellers:"
+  },
+  {
+   "n": 5,
+   "text_ru": "Клавихо: Тимур взял замок приступом и казнил главаря, мужа этой дамы.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "had, when marching paSt this caStle, taken it by Storm, and put the chief of the brigands to death who had been the husband of the Lady"
+  },
+  {
+   "n": 6,
+   "text_ru": "Клавихо: по приказу Тимура с ворот сняли все створки и не велели ставить их снова.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "every door should be removed from the caStle gateways,"
+  },
+  {
+   "n": 7,
+   "text_ru": "Клавихо: замок стоит у подножия Арарата; горы здесь, как и всюду от Трапезунда, безлесные.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The caStle Stands at the foot of the great mountain [called Ararat] where the Ark of Noah came to reSt. This mountain, like all the other heights that we had passed over since leaving Trebizond, was entirely bare,"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/I%C4%9Fd%C4%B1r",
+ "status": "proposal",
+ "why": "Место замка установлено предположительно. | Лицо места: Имя вдовы книга не называет.",
+ "famous": {
+  "text": "Крепость у Арарата, где Тимур отучил владельцев от разбоя: створки ворот сняты, хозяйкой стала вдова главаря.",
+  "src": [
+   5,
+   6
+  ]
+ },
+ "danger": {
+  "text": "До прихода Тимура здесь грабили путников.",
+  "src": [
+   4
+  ]
+ },
+ "today": {
+  "text": "Нынешний Ыгдыр — город в Турции; старый, по-видимому, стоял у нынешнего Ташбуруна.",
+  "src": [
+   1
+  ]
+ },
+ "why_here": {
+  "text": "Посольство приехало сюда к ночи в пятницу, и хозяйка дала ему всё нужное.",
+  "para": "§ 76.2",
+  "quote": "А чтобы они не могли в нем защищаться, он приказал снять ворота в этом замке"
+ },
+ "tagline": "Замок, которому запретили иметь ворота"
+}

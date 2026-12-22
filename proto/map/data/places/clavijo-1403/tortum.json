@@ -1,0 +1,166 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "tortum",
+ "year": 1405,
+ "lead": "Замок на высокой скале за крутым перевалом, в грузинской земле. Его осаждал и обложил данью Тимур, и послы проехали мимо него 9 сентября.",
+ "ident": {
+  "text": "«Таркон» книги — это замок Тортум: у Ле Стрейнджа он назван Tartum, на границе Грузии, и осаду его описывает персидский историк Али Йезди. Точное место замка Ле Стрейндж считает неизвестным, так что отметка у Тортума приблизительна.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Замок и земля",
+   "text": "Клавихо увидел крепость на высоком пике, спустившись с перевала. Место было знаменитое: Тимур осаждал его, взял и заставил платить дань, хотя лежит оно в глубине грузинских пределов. Округа Тортума с IX по XVI век принадлежала грузинским царям, потом княжеству Самцхе; жили здесь по преимуществу грузины и армяне.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Что увидел Клавихо",
+   "text": "Из Ани посольство вышло 8 сентября с чагатайцем-проводником и взяло вправо, оставив слева прямую дорогу на Эрзинджан. Миновав замок, они переночевали в селении примерно в лиге за ним и ещё два дня шли по крутым грузинским перевалам.",
+   "src": [
+    6,
+    3,
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "От замка до ночлега",
+   "value": "около 1 лиги",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1405, 8 сентября",
+   "text": "Выезд из Ани с проводником.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1405, 9 сентября",
+   "text": "Перевал и замок Тортум.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Ле Стрейндж: точное положение замка неизвестно; он на границе Грузии, осаду описал Али Йезди.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Tartum (its exact position unknown) lies on the borders of Georgia"
+  },
+  {
+   "n": 2,
+   "text_ru": "Осада замка описана у Али из Йезда.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "is spoken of by ‘Ali of Yezd, who describes the siege."
+  },
+  {
+   "n": 3,
+   "text_ru": "За крутым перевалом — замок на высоком пике по имени Тартум.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "set on a high peak the name of which was Tartum."
+  },
+  {
+   "n": 4,
+   "text_ru": "Тимур осадил, взял и обложил данью это знаменитое место.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "for Timur had laid siege to it, capturing it and imposing his tribute, though it lies well within the confines of Georgia."
+  },
+  {
+   "n": 5,
+   "text_ru": "С IX по XVI век Тортум входил в грузинское царство и княжество Самцхе-Саатабаго.",
+   "source_url": "https://en.wikipedia.org/wiki/Tortum",
+   "source_title": "Wikipedia: Tortum",
+   "quote": "Between the 9th and 16th century it was part of the Kingdom of the Iberians, Kingdom of Georgia and Georgian principality of Samtskhe-Saatabago."
+  },
+  {
+   "n": 6,
+   "text_ru": "8 сентября вышли из Ани с проводником-чагатайцем.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "with this purpose we left the direft road to Arzinján which goes off on the left hand"
+  },
+  {
+   "n": 7,
+   "text_ru": "Ночевали в селении в лиге за замком.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "slept at a village about a league beyond it"
+  },
+  {
+   "n": 101,
+   "text_ru": "Тимур осаждал этот замок.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "for Timur had laid siege to it"
+  },
+  {
+   "n": 102,
+   "text_ru": "Два дня дорога шла по суровым перевалам.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the next two days our road lay across the rugged mountain passes"
+  },
+  {
+   "n": 103,
+   "text_ru": "Тортум — район провинции Эрзурум.",
+   "source_url": "https://en.wikipedia.org/wiki/Tortum",
+   "source_title": "Wikipedia: Tortum",
+   "quote": "is a municipality and district of Erzurum Province, Turkey."
+  },
+  {
+   "n": 104,
+   "text_ru": "В городе разрушенная цитадель.",
+   "source_url": "https://en.wikipedia.org/wiki/Tortum",
+   "source_title": "Wikipedia: Tortum",
+   "quote": "The town has a ruined citadel."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Tortum",
+ "status": "proposal",
+ "why": "Какая именно крепость долины Тортума — неизвестно. Дата 9 сентября выведена из «на другой день» после 8-го. | Лицо места: Связь нынешней цитадели с замком Клавихо не доказана.",
+ "famous": {
+  "text": "Крепость была известна тем, что её осаждал сам Тимур. Стояла она на высокой вершине за перевалом.",
+  "src": [
+   101
+  ]
+ },
+ "danger": {
+  "text": "Дорога: крутой перевал, а дальше два дня гор.",
+  "src": [
+   102
+  ]
+ },
+ "today": {
+  "text": "Тортум — город и район в провинции Эрзурум; в городе есть разрушенная цитадель.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Мимо замка посольство шло в обход занятой туркменами дороги — из Ани к Чёрному морю.",
+  "para": "§ 156.1",
+  "quote": "увидели замок, который стоял на высокой скале, по имени Таркон; этот замок покорил и обложил данью Тамурбек"
+ },
+ "tagline": "Замок на скале, плативший дань Тимуру"
+}

@@ -1,0 +1,299 @@
+{
+ "book": "clavijo-samarkand",
+ "journey": "clavijo-1403",
+ "key": "dilkusha",
+ "year": 1404,
+ "lead": "Сад «Радующий сердце», где 8 сентября 1404 года Тимур впервые принял посольство Кастилии. Слоны, шёлковые шатры, фонтан с красными яблоками и старый государь, почти не поднимающий век. Точка на карте приблизительная: сад лежал за городом, к востоку от него.",
+ "ident": {
+  "text": "Клавихо называет сад Диликая; Ле Стрейндж читает это как Дилькуша, по-персидски «радующий сердце». Такой сад описывает в конце XV века Бабур — на некотором расстоянии к востоку от Бирюзовых ворот Самарканда. Следов на местности мы не знаем, поэтому точка поставлена условно.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Приём",
+   "text": "У входа стояла высокая дверь в золоте, лазури и изразцах, её охраняли привратники с палицами. Внутри послов встретили шесть слонов с башенками и знамёнами. Двое придворных взяли каждого под руки и так повели к государю. Он сидел на подстилке из вышитого шёлка перед фонтаном, в котором плавали красные яблоки, и подозвал гостей ближе: видел уже плохо. Первым делом он спросил о здоровье «сына своего», короля Кастилии.",
+   "src": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "title": "Кто сидит выше",
+   "text": "Послов сначала посадили ниже посла китайского императора. Тимур велел поменять их местами и объявить, что тот прислан разбойником и врагом. Речь об императоре Юнлэ, который требовал прежней дани. Потом подали баранину и конину на огромных кожах, а перед государем пронесли подарки и провели три сотни лошадей. Персидский историк Али из Йезда, рассказывая об этом приёме, первым называет посольство Египта.",
+   "src": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "title": "Чей это сад",
+   "text": "По Ле Стрейнджу, знаменитую Дилькушу Тимур разбил для новой жены, Тукель-ханым. Она была дочерью монгольского хана Хизр-Ходжи, женился он на ней в 1397 году, и по старшинству она уступала только первой жене. В саду стояли шёлковые шатры. 23 сентября здесь же рядом, в соседнем саду, государь устроил ещё один пир и пил вино вместе с гостями.",
+   "src": [
+    13,
+    14,
+    15,
+    16
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Слоны при входе",
+   "value": "шесть",
+   "src": [
+    5
+   ]
+  },
+  {
+   "label": "Лошади, поднесённые в тот день",
+   "value": "триста",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1397",
+   "text": "Тимур женится на Тукель-ханым.",
+   "src": [
+    14
+   ]
+  },
+  {
+   "date": "8 сентября 1404",
+   "text": "Первая аудиенция кастильского посольства.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "22 сентября 1404",
+   "text": "Тимур переезжает из Дилькуши в другой сад.",
+   "src": [
+    17
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Сад, где Тимур впервые принял послов, называется Дилькуша, «отрада сердца».",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The garden with the palace therein where Timur thus granted us our firSt audience is known by the name of Dilkushá [“ Heartsease ”],"
+  },
+  {
+   "n": 2,
+   "text_ru": "Дилькушу описывает Бабур на исходе XV века.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "The Garden of Dilkushá and the Garden of the Plane-tree are both described by the Emperor Bábar writing at the close of this 15 th century,"
+  },
+  {
+   "n": 3,
+   "text_ru": "Дилькуша лежала на некотором расстоянии к востоку от Бирюзовых ворот.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the former lying at some diffance to the eaff of the Turquoise Gate of the city."
+  },
+  {
+   "n": 4,
+   "text_ru": "Посольство вышло из прежнего сада в понедельник 8 сентября.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Thus it was that on Monday the 8th of September we ambassadors left that garden"
+  },
+  {
+   "n": 5,
+   "text_ru": "При входе стояли шесть слонов с деревянными башенками и знамёнами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "six great elephants, each bearing on its back a small caáfle of wood-work carrying two ¿landards:"
+  },
+  {
+   "n": 6,
+   "text_ru": "Двое придворных брали каждого посла под руки и вели.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "they took us as aforesaid under the arms thus to lead us in."
+  },
+  {
+   "n": 7,
+   "text_ru": "В чаше фонтана перед Тимуром плавали красные яблоки.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "in the basin of the fountain there were floating red apples."
+  },
+  {
+   "n": 8,
+   "text_ru": "Тимур был в гладком шёлковом халате и высокой белой шапке с рубином.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "He was dressed in a cloak of plain silk without any embroidery, and he wore on his head a tall white hat on the crown of which was displayed a balas ruby,"
+  },
+  {
+   "n": 9,
+   "text_ru": "Тимур велел объявить, что китайский посол прислан разбойником и врагом и сядет ниже.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "who was the envoy of a robber and a bad man the enemy of Timur,"
+  },
+  {
+   "n": 10,
+   "text_ru": "Китайский император здесь — Юнлэ (правил в 1403–1425), тщетно требовавший дани.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "the Emperor Yunglo, reigning from 1403 to 1425."
+  },
+  {
+   "n": 11,
+   "text_ru": "Перед Тимуром провели триста лошадей, подаренных в тот день.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "came three hundred horses that went paát before Timur"
+  },
+  {
+   "n": 12,
+   "text_ru": "Али из Йезда, описывая этот приём, называет первым посольство мусульманской державы.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "he naturally gives precedence to those of the Moslem power."
+  },
+  {
+   "n": 13,
+   "text_ru": "По Ле Стрейнджу, сад Дилькуша разбит для невесты Тукель-ханым.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "it was for the latter lady, as a bride, that Timur laid out the celebrated garden of Dilkushá"
+  },
+  {
+   "n": 14,
+   "text_ru": "В 1397 году Тимур женился на Тукель-ханым, дочери хана Хизр-Ходжи; она стала второй по старшинству.",
+   "source_url": "https://en.wikipedia.org/wiki/Saray_Mulk_Khanum",
+   "source_title": "Wikipedia: Saray Mulk Khanum",
+   "quote": "In 1397, Timur married Tukal-Khanum, a daughter of the Mongol Khan Khizr Khoja,"
+  },
+  {
+   "n": 15,
+   "text_ru": "В саду стояло много шатров из шёлковых тканей.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "there were pitched many tents the walls of which were of silk"
+  },
+  {
+   "n": 16,
+   "text_ru": "23 сентября в саду рядом с Дилькушей Тимур дал большой пир и много пил.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Timur had gone over to another palace and garden, which lay adjacent to the one spoken of called Dilkushá,"
+  },
+  {
+   "n": 17,
+   "text_ru": "22 сентября Тимур перебрался из дворца Дилькуша в другой.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "Timur leaving his palace of Dilkushá went over to another,"
+  },
+  {
+   "n": 18,
+   "text_ru": "У высокой двери в золоте, лазури и изразцах стояли привратники с палицами.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "imperial door-keepers on guard armed with maces,"
+  },
+  {
+   "n": 19,
+   "text_ru": "Тимур велел подойти ближе, потому что видел плохо и веки опускались ему на глаза.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "that he might the better see us, for his sight was no longer good"
+  },
+  {
+   "n": 20,
+   "text_ru": "Тимур первым делом спросил о «сыне своём», короле.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "“ How is it with my son"
+  },
+  {
+   "n": 101,
+   "text_ru": "Два больших сада Самарканда, Новый и Дилькуша, служили местом приёма послов и важных гостей.",
+   "source_url": "https://en.wikipedia.org/wiki/Samarkand",
+   "source_title": "Wikipedia: Samarkand",
+   "quote": "Samarkand boasted two major gardens, the New Garden and the Garden of Heart's Delight, which became the central areas of entertainment for ambassadors and important guests."
+  },
+  {
+   "n": 102,
+   "text_ru": "Тимур сказал, что сделает так, чтобы китаец не смел больше являться с таким посольством.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "so that never again would any Chinaman dare come with such an embassy as this man had brought."
+  },
+  {
+   "n": 103,
+   "text_ru": "Служители заставляли слонов показывать гостям штуки.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "made the elephants play tricks for our entertain¬ ment"
+  },
+  {
+   "n": 105,
+   "text_ru": "Обед состоял из огромного количества мяса, баранины и конины, которое слуги волокли на кожах.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "very large circular dishes of leather"
+  },
+  {
+   "n": 104,
+   "text_ru": "Подали плоды, дыни и виноград и кобылье молоко с сахаром в золотых и серебряных сосудах.",
+   "source_url": "https://archive.org/details/b31354932",
+   "source_title": "Le Strange. Clavijo: Embassy to Tamerlane, 1928",
+   "quote": "goblets of gold and silver that contained mares’ milk"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4",
+ "status": "proposal",
+ "why": "Отдельной статьи о саде нет; положение — только по Ле Стрейнджу и Бабуру. По его же примечанию, пиры были свадьбами внуков, а даты октябрьских пиров в книге путаются — сюда не взято. | Лицо места: today пуст: о самом саде сегодня источников нет.",
+ "famous": {
+  "text": "Один из самых известных садов Тимура. Сюда звали послов и важных гостей. Здесь состоялась встреча, ради которой кастильцы ехали больше года.",
+  "src": [
+   101,
+   1,
+   4
+  ]
+ },
+ "danger": {
+  "text": "Двор Тимура был строг к порядку и чести: китайского посла при всех назвали посланцем разбойника, и государь грозился, что впредь такие посольства не посмеют являться.",
+  "src": [
+   9,
+   102
+  ]
+ },
+ "interest": {
+  "text": "Смотрели на слонов и их представления, ели баранину и конину, поданные на огромных кожах, потом плоды и пили кобылье молоко с сахаром.",
+  "src": [
+   103,
+   104,
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Здесь посольство исполнило своё поручение: отдало письмо и подарки короля Энрике III. Тимур назвал короля сыном и посадил его послов выше китайского.",
+  "para": "§ 110.1",
+  "quote": "Посмотрите на этих посланников, которых посылает мне сын мой, король Испанский, первый из всех королей, какие есть у Франков, что живут на конце света."
+ },
+ "tagline": "Сад, где Тимур впервые принял послов Кастилии"
+}
