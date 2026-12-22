@@ -19,13 +19,23 @@ def cands(path):
     return out
 
 
-C = cands("crawl/out/commons/things.jsonl")
-M = cands("crawl/out/commons/things-museums.jsonl")
-D = cands("crawl/out/commons/things2.jsonl")  # second Commons pass by category (incategory:), numbered d<n>
+import os
+# THINGS_SET=life: the second set (desks, rooms, writing things, luggage, clothes of every book): crawl/queries-life*.json
+NAME = os.environ.get("THINGS_SET", "things")
+if NAME == "things":
+    C = cands("crawl/out/commons/things.jsonl")
+    M = cands("crawl/out/commons/things-museums.jsonl")
+    D = cands("crawl/out/commons/things2.jsonl")  # second Commons pass by category (incategory:), numbered d<n>
+    QUERIES = "crawl/queries-things.json"
+else:
+    C = cands(f"crawl/out/commons/{NAME}.jsonl")
+    M = cands(f"crawl/out/commons/{NAME}-museums.jsonl")
+    D = []
+    QUERIES = f"crawl/queries-{NAME}.json"
 SETS = {"c": C, "m": M, "d": D}
 
 if __name__ == "__main__":
-    for theme in json.load(open("crawl/queries-things.json", encoding="utf-8")):
+    for theme in json.load(open(QUERIES, encoding="utf-8")):
         print(f"\n## {theme}")
         for pre, L in SETS.items():
             for n, r in enumerate(L, 1):

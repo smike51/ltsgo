@@ -1,0 +1,15 @@
+{
+ "desk-1789": ["writing desk 1780", "secretary desk 1785", "bureau plat"],
+ "room-1789": ["period room 1780", "salon 18th century room"],
+ "ink-1789": ["inkstand 1780", "writing box 18th century", "travelling writing desk"],
+ "bag-1789": ["portmanteau", "travelling trunk 18th century", "necessaire"],
+ "dress-1789": ["man's coat 1785", "suit 1780s", "woman's dress 1785", "redingote"],
+ "desk-1850": ["desk 1850", "davenport desk"],
+ "ink-1850": ["inkstand 1850", "writing slope"],
+ "bag-1850": ["carpetbag", "trunk 1850", "travelling case 1850"],
+ "dress-1850": ["frock coat 1850", "man's suit 1850", "dress 1852"],
+ "dress-polo": ["Mongol robe", "Yuan dynasty textile robe", "13th century tunic"],
+ "bag-polo": ["Central Asian saddlebag", "medieval chest"],
+ "dress-odyssey": ["chiton kylix", "Odysseus vase"],
+ "house-odyssey": ["Greek kline", "Penelope loom vase", "Greek bronze tripod"]
+}
