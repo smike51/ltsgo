@@ -236,7 +236,8 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   оригинал под «Оригинал» (`passageEl`); отрывки стоянок и героев — `kb/staging/homer-odyssey/passages.hand.json`. Голос на древнегреческом —
   LibriVox (Элени Кемикци, PD, новогреческое произношение), поток с archive.org, начало каждого стиха — `tools/audio/` (выравнивание без моделей)
   -> `texts/<book>/audio/times/<песнь>.json`. Картины — отбор руками `tools/odyssey_pictures.py` -> `city-media/odyssey-paintings.jsonl` (62)
-  и `portraits.json` (11). Порядок: `odyssey_stage.py` -> `odyssey_pictures.py` -> `odyssey_people.py` -> `build_people.py` -> `build_proto_data.py --only`.
+  и `portraits.json` (11). Возврат на уже пройденное место — `back: {text, para}` у ноги в `leg_fix.json` (ключ `key#2`): читатель видит
+  «↩ Возвращение…» с причиной и §; без этого обратный путь выглядит ошибкой карты (замечание владельца 22.12). Порядок: `odyssey_stage.py` -> `odyssey_pictures.py` -> `odyssey_people.py` -> `build_people.py` -> `build_proto_data.py --only`.
 - **Лендинг (10.12, на сайте):** основной язык русский (текст в разметке, `<html lang="ru">`), английский — перевод `T.en` в `landing.js`,
   кнопка EN; на английском Карамзин не назван.
   Страница Гончарова — профиль `goncharov` (портрет — его кадр из группового снимка Левицкого 1856, PD, копия `data/people/img/goncharov.jpg`).

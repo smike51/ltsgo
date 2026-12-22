@@ -504,6 +504,7 @@ function renderLeg(k) {  // k = index of the stop the leg arrives at; null = bac
   const dates = [pa && `из: ${fmt(pa)}`, pb && `прибытие: ${fmt(pb)}`].filter(Boolean).join(' · ');
   if (dates) box.append(el('div', {class: 'dates mono'}, dates + (pa?.d || pb?.d ? ' (ст. ст.)' : '')));
   box.append(el('div', {class: 'meta'}, [trText(b), `около ${legKm(seg.km)} км`, HOW[b.leg_how]].filter(Boolean).join(' · ')));
+  const bk = backEl(b); if (bk) box.append(bk);
   const ex = b.on_way || [];
   if (ex.length) {
     box.append(el('span', {class: 'eyebrow'}, 'Что было в пути — по книге'));
@@ -521,6 +522,11 @@ function renderLeg(k) {  // k = index of the stop the leg arrives at; null = bac
   go(`${b.name} →`, () => { stopPlay(); renderLeg(null); setT(k, false); });
   box.append(nav); box.scrollIntoView?.({block: 'nearest'});
 }
+// the book itself turns back here (a storm, a promise): said aloud, or it looks like a mistake of the map
+function backEl(s) {
+  if (!s.back) return null;
+  const p = el('p', {class: 'back'}); p.append(el('b', {}, '↩ Возвращение. '), s.back.text, ' ', el('cite', {}, s.back.para || '')); return p;
+}
 function renderStop(i) {
   const s = st.j.stops[i], n = st.j.stops.length;
   $('s-n').textContent = `Остановка ${i + 1} из ${n}`;
@@ -537,12 +543,14 @@ function renderStop(i) {
     $('s-jul').textContent = a ? `после: ${fmt(a)}` : 'дата не указана';
     $('s-greg').textContent = '';
   }
-  if (s.date_in_text) $('s-greg').textContent += (($('s-greg').textContent ? ' · ' : '') + s.date_in_text_tr ? `в тексте: «${s.date_in_text_tr}» (${s.date_in_text}; перевод наш)` : `в тексте: «${s.date_in_text}»`);
+  if (s.date_in_text) $('s-greg').textContent += ($('s-greg').textContent ? ' · ' : '') + (s.date_in_text_tr ? `в тексте: «${s.date_in_text_tr}» (${s.date_in_text}; перевод наш)` : `в тексте: «${s.date_in_text}»`);
 
   const [lbl, cls] = STATUS[s.status] || [s.status || '—', 'c-unk'];
   $('s-status').textContent = lbl; $('s-status').className = 'chip ' + cls;
   $('s-tr').textContent = i === 0 ? 'начало пути' : s.leg_parts ? trText(s) : (TR_RU[s.transport] || s.transport) +
     (s.transport_text && !/^[a-z _-]+$/i.test(s.transport_text) && s.transport_text !== TR_RU[s.transport] ? ` · ${s.transport_text}` : '');
+  $('stop').querySelectorAll(':scope .back').forEach(x => x.remove());
+  const bk = backEl(s); if (bk) $('s-tr').parentElement.after(bk);
   $('s-letter').textContent = s.heading ? `Глава: ${s.heading}` : '';
 
   const hero = $('s-hero'), hk = s.media.findIndex(m => m.era !== 'now'), hm = s.media[hk < 0 ? 0 : hk];
@@ -1473,6 +1481,7 @@ function showArrive(j, e) {  // a card over the map, as tall as its text, unfold
     box.append(el('span', {class: 'eyebrow'}, ['Остановка', s.date_in_text_tr || s.date_in_text].filter(Boolean).join(' · ')));
     box.append(el('h3', {}, s.name_then || s.name));
     if (s.name_then && s.name_then !== s.name) box.append(el('small', {class: 'now'}, `сегодня ${s.name}`));
+    const bk = backEl(s); if (bk) { box.append(bk); text += s.back.text.length; }
     if (hm) { const g = el('img', {src: hm.src, alt: hm.title || ''}); g.onerror = () => g.remove(); g.onclick = () => { closeArrive(); showPlace(j); }; box.append(g, el('small', {class: 'cap'}, [hm.title, hm.year].filter(Boolean).join(', '))); }
     if (c?.summary_ru) { box.append(el('p', {}, c.summary_ru)); text += c.summary_ru.length; }
     if (s.quotes?.[0]) { box.append(el('q', {}, cut(s.quotes[0], 260))); text += 200; }
@@ -1489,6 +1498,7 @@ function showArrive(j, e) {  // a card over the map, as tall as its text, unfold
       const d = el('div', {class: 'pt'}), h = el('button', {type: 'button', class: 'nm'}, s.name_then || s.name);
       h.onclick = () => { closeArrive(); showPlace(k); };
       d.append(h);
+      const bk = backEl(s); if (bk) { d.append(bk); text += s.back.text.length; }
       if (s.city?.kind_then) d.append(el('small', {}, s.city.kind_then));
       const q = s.quotes?.[0] || '';
       if (q) { d.append(el('q', {}, cut(q, run.length > 2 ? 180 : 300))); text += Math.min(q.length, 300); }

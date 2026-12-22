@@ -484,4 +484,6 @@ a.home{color:var(--ink);font-weight:600}
 .psg .listen{display:inline-block;margin:8px 0 0 14px;padding:7px 12px;min-height:36px;border:1px solid #1F6577;border-radius:4px;background:none;color:#1F6577;font:500 .84rem/1.3 inherit;font-family:inherit;cursor:pointer;font-variant-numeric:tabular-nums}
 .psg .listen:hover,.psg .listen[aria-pressed=true]{background:#1F6577;color:#fff}
 .psg .listen:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.back{margin:8px 0;padding:7px 10px;border-left:3px solid #1F6577;background:rgba(31,101,119,.08);font-size:.88rem;line-height:1.45}
+.back cite{font:400 .68rem var(--f-mono);font-style:normal;color:var(--muted)}
 #arrive q,.people q{white-space:pre-line}

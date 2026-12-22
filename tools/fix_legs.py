@@ -12,6 +12,7 @@ Called by enrich_stops.py for every journey (so also at the end of build_proto_d
 2. A water leg drawn as a straight line over land (a river: Lyon -> Trévoux on the Saône) follows the river.
 3. kb/staging/<book>/route/leg_fix.json — what the book says about a leg, per stop key ("thun#2" = second visit):
    {"transport": "water", "vessel": "boat"|"ship"|"frigate", "transport_text": "...", "note": "why",
+   "back": {"text": why the book itself returns to a place already visited, "para": "§ …"} - shown to the reader,
     "parts": [{"tr": "carriage", "by": "road", "to": [lon, lat]}, {"tr": "water", "by": "river"}]}
    by: road (car), foot, river (Natural Earth centrelines), lake (through the lake polygon), sea (great circles
    through "via" points, checked against land), line (straight). The last part ends at the stop.
@@ -189,7 +190,7 @@ def apply(D, book):
         fx = FX.get(f'{b["key"]}#{seen[b["key"]]}') or (FX.get(b["key"]) if seen[b["key"]] == 1 else None)
         A, B = (a["lon"], a["lat"]), (b["lon"], b["lat"])
         if fx:
-            for k in ("transport", "transport_text", "vessel"):
+            for k in ("transport", "transport_text", "vessel", "back"):
                 if k in fx:
                     b[k] = fx[k]
             if fx.get("parts"):

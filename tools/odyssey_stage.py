@@ -57,6 +57,13 @@ def wr(p, rows):
 
 
 # who proposed an identification: crawl/out/odyssey-geo.json has it in English
+# the poem itself turns back here (checked verse by verse); shown to the reader, or the line looks like a mistake
+BACK = {
+    "aeolia#2": ("Итака была уже видна, но Одиссей заснул, а спутники развязали мех с ветрами. Буря унесла корабли обратно к Эолу.", "§ 10.28–55"),
+    "aeaea#2": ("Из царства мёртвых корабль идёт обратно к Цирцее: похоронить оставленного там Эльпенора и узнать дальнейший путь.", "§ 12.1–27"),
+    "scylla-charybdis#2": ("За съеденных быков Гелиоса Зевс разбил корабль молнией. Одиссея на обломках южный ветер Нот за ночь отнёс назад к Харибде.", "§ 12.415–430"),
+}
+
 WHO = {
     "unnamed authors of 'northern Atlantic' theory": "авторы «атлантической» теории", "Felice Vinci": "Феличе Винчи",
     "Wikipedia (identification of the lake near Ismarus)": "Википедия", "ru Wikipedia": "Википедия",
@@ -183,6 +190,8 @@ def main():
     wr(os.path.join(ST, "merged", "mentions.jsonl"), mentions)
     wr(os.path.join(ST, "route", "waypoints.jsonl"), wps)
     json.dump(fix, open(os.path.join(ST, "route", "mention_fix.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
+    for k, (t, p) in BACK.items():
+        legs["legs"][k]["back"] = {"text": t, "para": p}
     json.dump(legs, open(os.path.join(ST, "route", "leg_fix.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
     # shared entities: append the ones not there yet
     ep = os.path.join(ROOT, "kb", "staging", "_shared", "entities.jsonl")
