@@ -1396,6 +1396,18 @@ function legEvents(k) {  // k = index of the stop the leg arrives at
   return st.ev[k] = out;
 }
 let evPopup = null;
+// The popup stands above the traveller; with a picture it can be taller than the room over him: glide the map until the whole card is seen.
+function fitPopup(pop) {
+  const go = () => {
+    const c = pop.getElement()?.querySelector('.maplibregl-popup-content'); if (!c || !pop.isOpen()) return;
+    const r = c.getBoundingClientRect(), pad = padding(), narrow = innerWidth < 760, m = 12, story = $('story');
+    const box = {t: m, b: (narrow && !story.classList.contains('collapsed') ? story : document.querySelector('.scrub')).getBoundingClientRect().top - m, l: narrow ? m : pad.left - 28, r: innerWidth - (narrow ? m : 56)};
+    const dy = r.top < box.t || r.height > box.b - box.t ? r.top - box.t : Math.max(0, r.bottom - box.b), dx = r.left < box.l ? r.left - box.l : Math.max(0, r.right - box.r);
+    if (Math.abs(dx) > 1 || Math.abs(dy) > 1) map.panBy([dx, dy], {duration: reduceMotion ? 0 : 500});
+  };
+  requestAnimationFrame(go);
+  pop.getElement()?.querySelectorAll('img').forEach(g => { if (!g.complete) g.addEventListener('load', go, {once: true}); });
+}
 function showEvent(e, paused) {
   const evs = legEvents(e.k), d = el('div', {class: 'wp-pop ev'}), im = e.imgs[0];
   d.append(el('b', {}, `${e.isle ? 'По дороге' : 'Событие в пути'} · ${e.n + 1} из ${evs.length}`));
@@ -1408,7 +1420,8 @@ function showEvent(e, paused) {
   nav.append(more, go); d.append(nav);
   d.onclick = ev => { if (!ev.target.closest('button')) showEventPage(e); };
   evPopup?.remove();
-  evPopup = new maplibregl.Popup({closeButton: true, closeOnClick: false, maxWidth: '280px', offset: 26, className: 'ev-pop'}).setLngLat(st.me).setDOMContent(d).addTo(map);
+  evPopup = new maplibregl.Popup({closeButton: true, closeOnClick: false, maxWidth: '280px', offset: 26, anchor: 'bottom', className: 'ev-pop'}).setLngLat(st.me).setDOMContent(d).addTo(map);
+  fitPopup(evPopup);
   if (paused) { $('play').textContent = '▶ Дальше'; }
   if (paused && e.isle) {  // an island is only passed by: the card leaves by itself after the time of reading, unless it is opened, closed or stopped
     const pop = evPopup, at = st.t; let gone = false; pop.on('close', () => { gone = true; });
