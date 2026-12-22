@@ -9,6 +9,8 @@ Inputs: crawl/coins.json (coins, their metal and the rate in the traveller's rou
 crawl/prices-fix.json (what was paid for, kind of sum, hand-corrected amounts, stop), METHOD below (today's prices with sources).
 Method (research/prices.md): one rouble of the traveller in today's roubles is given as a range —
   low: its silver at today's Bank of Russia price; high: the days of an unskilled worker's pay it was worth, paid at today's minimum wage.
+  For Karamzin that range was too wide (1 800-10 750), so his rouble is one figure: what a year's basket of plain food cost in Moscow
+  about 1789-1791 against the same basket today (BASKET); silver and pay stay on the page as the two bounds of the check.
 Everything is an estimate and a proposal: the page says so.
 """
 import json, os, re, urllib.parse
@@ -41,7 +43,7 @@ RUBLE = {
                        {"title": "Википедия: Ассигнационный рубль, таблица среднегодового курса (1789 — 109, 1790 — 115)",
                         "url": "https://ru.wikipedia.org/wiki/Ассигнационный_рубль", "quote": "Курс, коп. асс. за сер.рубль"}],
         "abroad": "Цены за границей Карамзин чаще всего сам переводит «на наши деньги»; где не переводит, мы пересчитываем по его же курсам "
-                  "(грош — 5 копеек, талер — 120, экю — 2 рубля, луидор — около 7½ рубля). Его рубль сравнивается с московским заработком, "
+                  "(грош — 5 копеек, талер — 120, экю — 2 рубля, луидор — около 7½ рубля). Его рубль сравнивается с московскими ценами, "
                   "поэтому оценка показывает, сколько эта трата значила для русского путешественника, а не для немца или француза.",
     },
     "goncharov-1852": {
@@ -59,6 +61,36 @@ RUBLE = {
                   "где не переводит, считаем по его курсу доллара и по металлу монет.",
     },
 }
+
+# A year's food for one man by Strumilin's norms (poods). then: his Moscow prices of 1776-1782 (roubles for the whole norm), carried to
+# 1789-1791 by the growth of rye (grain) or beef (fats) in Korchmina's Moscow series; now: Rosstat, week of 7.12.2026 (roubles for kg, oil for litre).
+POOD = 16.38
+RYE = {1786: 0.0243, 1791: 0.0212}  # roubles for kg, read off fig. 5; the famine year 1787 (0.0427) is left out
+BEEF = 0.0742                        # roubles for kg in 1789-1792, read off fig. 6
+BASKET = [  # name, poods a year, roubles in 1776-1782, grows with, price today
+    ("мука ржаная", 10, 2.23, "rye", 57.76), ("хлеб ржаной", 2, 0.37, "rye", 109.92), ("мука пшеничная", 6, 2.40, "rye", 57.76),
+    ("крупа гречневая", 2, 0.55, "rye", 96.04), ("говядина", 2.5, 2.03, "beef", 766.35), ("масло коровье", 0.3, 0.97, "beef", 1120.14),
+    ("масло растительное", 0.4, 0.80, "beef", 160.69 / 0.92), ("соль", 0.5, 0.30, None, 24.63)]
+BASKET_SRC = [
+    {"title": "С. Г. Струмилин. Оплата труда в России, табл. 2 «Дороговизна жизни в XVII–XX вв.»: нормы и московские цены 1776–1782", "url": "https://istmat.org/node/43351",
+     "quote": "Цены, использованные здесь, по преимуществу московские"},
+    {"title": "Е. С. Корчмина. Подённые заработки чернорабочих и цены в Москве и Тобольске в XVIII в., рис. 5 и 6: рожь и говядина по годам",
+     "url": "https://publications.hse.ru/pubs/share/direct/380312141.pdf", "quote": "данные на графиках — это номинальные годовые цены за кг товара"},
+    {"title": "Средние цены Росстата на 7 декабря 2026 года (сводка на Хабре)", "url": "https://habr.com/ru/articles/1120178/",
+     "quote": "Говядина Мясо и рыба кг 426,13 766,35 +79,8%"}]
+
+
+def basket():
+    """The rouble by food: the basket today / the basket then; lo, hi — with the dearer and the cheaper rye."""
+    now = sum(p * POOD * c for _, p, _, _, c in BASKET)
+
+    def then(rye):
+        g = {"rye": rye * POOD / 0.223, "beef": BEEF / (2.03 / (2.5 * POOD)), None: 1}
+        return sum(r * g[k] for _, _, r, k, _ in BASKET)
+    mid = sum(RYE.values()) / len(RYE)
+    return {"now": round(now), "then": round(then(mid), 2), "value": round(now / then(mid), -2),
+            "lo": round(now / then(max(RYE.values())), -2), "hi": round(now / then(min(RYE.values())), -2),
+            "bread": round(57.76 / mid, -2), "beef": round(766.35 / BEEF, -2), "goods": [b[0] for b in BASKET], "src": BASKET_SRC}
 
 
 ABBR = re.compile(r"(?:^|\s)(р|к|коп|руб|сер|асс|стерл|ст|ф|г|т|п|св|гг|см|ср)\.$", re.I)
@@ -101,6 +133,9 @@ def main():
         r["by_silver"], r["by_wage"] = sorted(sv), sorted(wg)
         r["days"] = sorted(round(100 / k, 2) for k in r["wage_kop"])
         r["lo"], r["hi"] = min(sv + wg), max(sv + wg)
+        if jk == "karamzin-1789":
+            r["basket"] = basket()
+            r["lo"] = r["hi"] = r["basket"]["value"]
     units = {jk: {} for jk in RUBLE}
     coins, gl = [], []
     for c in cfg:
@@ -207,6 +242,7 @@ def main():
             o.write(json.dumps(g, ensure_ascii=False) + "\n")
     for jk, r in RUBLE.items():
         print(jk, "rouble today", r["lo"], "-", r["hi"], "| silver", r["by_silver"], "| wage", r["by_wage"])
+    print("basket", {k: v for k, v in RUBLE["karamzin-1789"]["basket"].items() if k not in ("src", "goods")})
     print("coins", len(coins), "| problems", bad)
 
 
