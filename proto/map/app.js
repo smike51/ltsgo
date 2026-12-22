@@ -65,6 +65,7 @@ function hash(s) { let h = 0; for (const c of s || '') h = (h * 31 + c.charCodeA
 /* ---------- dates ---------- */
 function parseDate(s) { const m = /^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/.exec(s || ''); return m && {y: +m[1], m: m[2] ? +m[2] : null, d: m[3] ? +m[3] : null}; }
 function fmt(p) { return p.d ? `${p.d} ${MONTHS[p.m - 1]} ${p.y}` : p.m ? `${MONTHS_NOM[p.m - 1]} ${p.y}` : `${p.y}`; }
+const dateLine = s => { const t = s.date_in_text_tr || s.date_in_text || ''; return t.length > 60 && s.arrived ? fmt(parseDate(s.arrived)) : t; };  // a whole sentence is no heading
 function toGreg(p) { // Julian → Gregorian (+9 days in the 15th c., +11 in the 18th up to 28.02.1800, +12 after)
   if (!p.d) return null;
   const y = p.m <= 2 ? p.y - 1 : p.y, c = Math.floor(y / 100), add = c - Math.floor(c / 4) - 2;
@@ -944,7 +945,7 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
   box.innerHTML = `<div class="hero">
       ${hm ? `<figure><img src="${esc(hm.src)}" alt="${esc(hm.title || s.name)}"><figcaption>${esc([hm.title, hm.author, hm.year].filter(Boolean).join(' · '))}</figcaption></figure>` : '<span></span>'}
       <div><h1>${esc(s.name_then || s.name)}${year && !p?.myth ? ` в ${esc(year)} году` : ''}</h1>
-        <p class="sub">${esc([s.name_then && s.name_then !== s.name ? `сегодня ${s.name}` : '', s.date_in_text ? `в книге: ${s.date_in_text_tr || s.date_in_text}` : ''].filter(Boolean).join(' · '))}</p>
+        <p class="sub">${esc([s.name_then && s.name_then !== s.name ? `сегодня ${s.name}` : '', s.date_in_text ? `${(s.date_in_text_tr || s.date_in_text).length > 60 && s.arrived ? '' : 'в книге: '}${dateLine(s)}` : ''].filter(Boolean).join(' · '))}</p>
         ${p?.lead || c?.summary_ru ? `<p class="lead">${esc(p?.lead || c.summary_ru)}</p>` : ''}
         ${nums.length ? `<dl>${nums.map(([v, k, raw]) => `<dt>${esc(k)}</dt><dd>${raw ? v : esc(v)}</dd>`).join('')}</dl>` : ''}</div></div>
     ${p?.why_here ? `<h3>${p.myth ? 'Что здесь случилось' : 'Зачем путешественник здесь'}</h3>${paras(p.why_here.text).join('')}${p.why_here.quote ? `<blockquote>«${esc(dash(p.why_here.quote).replace(/^«|»$/g, ''))}»<cite>${esc(p.why_here.para || '')}</cite></blockquote>` : ''}` : ''}
@@ -1540,7 +1541,7 @@ function showArrive(j, e) {  // a card over the map, as tall as its text, unfold
   let text = 0;
   if (stay) {
     const s = st.j.stops[j], c = s.city, hm = s.media.find(m => m.era !== 'now') || s.media[0];
-    box.append(el('span', {class: 'eyebrow'}, ['Остановка', s.date_in_text_tr || s.date_in_text].filter(Boolean).join(' · ')));
+    box.append(el('span', {class: 'eyebrow'}, ['Остановка', dateLine(s)].filter(Boolean).join(' · ')));
     box.append(el('h3', {}, s.name_then || s.name));
     if (s.name_then && s.name_then !== s.name) box.append(el('small', {class: 'now'}, `сегодня ${s.name}`));
     const bk = backEl(s); if (bk) { box.append(bk); text += s.back.text.length; }
