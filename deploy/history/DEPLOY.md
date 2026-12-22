@@ -49,5 +49,5 @@ history.ltsgo.ru {
 `/opt/ltsgo/history/form.env` (только на сервере): `RESEND_API_KEY`, `MAIL_FROM`, `MAIL_TO`. Проверка: `GET /api/health` -> 200.
 
 ## 4. Проверка
-https://history.ltsgo.ru/ — лендинг, карточки книг ведут на `/pallada/` и `/pisma/`;
+https://history.ltsgo.ru/ — лендинг, карточки книг ведут на `/pallada/`, `/pisma/` и `/polo/`;
 https://history.ltsgo.ru/pallada/#goncharov-1852/20 — карта, остановка «Аньер (Анжер)», блок «Сегодня».

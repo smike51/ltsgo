@@ -655,7 +655,179 @@ def boat():
     return svg(body, 'Почтовая лодка', (0, 22, 96, 74))
 
 
-MARKERS = {'frigate': frigate, 'steamer': steamer, 'ship': ship, 'boat': boat, 'carriage': carriage, 'sledge': sledge,
+# ---------------------------------------------------------------- the ships of the books: Homer
+def square_sail(x, y, w, h, dur, fill=PAPER, stripes=True, torn=False):
+    """One broad square sail on a yard, breathing; torn: the storm split it in strips (Od. 9.70)."""
+    l, r = x - w / 2, x + w / 2
+
+    def d(b):
+        foot = (f'L{r - 4} {y + h - 9} L{r - 9} {y + h + 1} L{x + 3} {y + h - 12} L{x - 3} {y + h} L{l + 8} {y + h - 7} L{l + 1} {y + h - 1}'
+                if torn else f'Q{x + b * .6} {y + h + 3} {l + 1} {y + h}')
+        return f'M{l} {y}L{r} {y}C{r + b} {y + h * .3} {r + b} {y + h * .7} {r - 1} {y + h}{foot}C{l + b} {y + h * .7} {l + b} {y + h * .3} {l} {y}Z'
+    a, b = (d(2), d(7)) if torn else (d(3), d(5.5))
+    lines = ''.join(f'<path d="M{l + w * k} {y + 1}q3 {h * .45} 0 {h - (12 if torn else 2)}" fill="none" stroke-width=".6" opacity=".55"/>'
+                    for k in ((.25, .5, .75) if stripes else ()))
+    return (f'<path d="{a}" fill="{fill}" stroke-width="1.3"><animate attributeName="d" values="{a};{b};{a}" dur="{dur}s" '
+            f'repeatCount="indefinite" calcMode="spline" keySplines="{spl(3)}"/></path>{lines}'
+            f'<path d="M{l - 2} {y}h{w + 4}" stroke="{BROWN}" stroke-width="2.2"/>')
+
+
+def greek(sail='full', rowing=True, storm=False, bound=False, sleeper=False, title='Корабль Одиссея'):
+    """Homer's ship: long, low, black, the cheeks of the bow painted red, one mast, one square sail, a bench of oars.
+    storm: heeled, sail torn; bound: Odysseus tied to the mast, sail furled (12.169-179); sleeper: asleep at the stern (13.73-80)."""
+    black, dur = '#231F20', 1.5
+    hull = (f'<path d="M8 66 C6 58 5 50 12 44 C10 52 14 60 20 63 L76 64 C83 63 87 58 88 48 C93 54 92 64 86 70 C82 75 76 77 70 77 L26 77 '
+            f'C16 76 10 72 8 66Z" fill="{black}" stroke-width="1.2"/>'
+            f'<path d="M76 64.6 C83 63.6 87 59 88.2 51 C91.6 56 90.6 64 85.4 69 C82 72 79 73 75 73Z" fill="{RED}" stroke-width=".8"/>'
+            f'<ellipse cx="82" cy="67.4" rx="2.7" ry="1.6" fill="{SNOW}" stroke-width=".7"/><circle cx="82.5" cy="67.4" r=".9" fill="{INK}" stroke="none"/>'
+            f'<path d="M20 66.5 L74 67.5" stroke="{GOLD}" stroke-width="1"/>'
+            f'<path d="M12 44 q-3 -3 -6 -1" fill="none" stroke-width="1.8"/>')
+    mast = f'<path d="M48 64V{16 if sail != "none" else 20}" stroke="{INK}" stroke-width="2.4"/>'
+    if sail == 'full':
+        rig = square_sail(48, 20, 38, 32, 1.1 if storm else 2.8, torn=storm)
+        rig += f'<path d="M48 17 L16 62M48 17 L82 62" fill="none" stroke-width=".7" opacity=".8"/>'
+    else:  # the yard lowered, the sail rolled on the deck
+        rig = f'<path d="M24 62.5 h22" stroke="{PAPER}" stroke-width="4.6"/><path d="M24 62.5 h22" stroke-dasharray="1 4" stroke-width="4.6" opacity=".5"/>'
+    man = ''
+    if bound:
+        man = (f'<path d="M44.6 64 V45 C44.6 41 51.4 41 51.4 45 V64Z" fill="{RED}" stroke-width="1"/><circle cx="48" cy="36.6" r="3.7" fill="{PAPER}" stroke-width="1"/>'
+               f'<path d="M44.5 36 C44 32 52 32 51.6 36 C50 34.4 46 34.4 44.5 36Z" fill="{BROWN}" stroke-width=".7"/>'
+               f'<path d="M43.6 47 h8.8M43.6 51 h8.8M43.6 55.5 h8.8M43.6 60 h8.8" stroke="{GOLD}" stroke-width="1.5"/>')
+    if sleeper:
+        man = (f'<path d="M20 62.6 C22 57 38 57 41 62.6Z" fill="{RED}" stroke-width="1"/><circle cx="20.5" cy="59.4" r="3.2" fill="{PAPER}" stroke-width="1"/>'
+               f'<path d="M17.6 59 C17.4 55.6 22 55 23 57.4" fill="{BROWN}" stroke-width=".8"/>')
+    heads = oars = ''
+    if rowing:
+        xs = [x for x in range(27, 76, 8) if not ((bound and 42 < x < 54) or (sleeper and x < 44))]
+        for x in xs:
+            heads += (f'<g><path d="M{x - 2.6} 66 L{x - 2} 60 h4 L{x + 2.6} 66Z" fill="{NAVY if x % 16 == 3 else GREEN}" stroke-width=".8"/>'
+                      f'<circle cx="{x}" cy="57.4" r="2.5" fill="{PAPER}" stroke-width=".8"/>{rot([-13, 11, -13], x, 67, dur)}</g>')
+        for x in range(27, 76, 8):
+            oars += (f'<g><path d="M{x} 69 L{x - 9} 87" stroke="{INK}" stroke-width="2.6"/><path d="M{x} 69 L{x - 9} 87" stroke="{GOLD}" stroke-width="1.3"/>'
+                     f'{rot([-20, 18, -20], x, 69, dur)}</g>')
+    steer = f'<path d="M15 58 L6 84" stroke="{BROWN}" stroke-width="2.4"/><path d="M8.4 77 L5 87" stroke="{BROWN}" stroke-width="4.4"/>'
+    foam = puffs(88, 76, 5, -3, 1, 4.5 if storm else 2.6, 1, n=4 if storm else 3, fill=SNOW, stroke=SEA, op=.9)
+    a = [-13, 7, -13] if storm else [-2.2, 2.2, -2.2]
+    craft = f'<g>{mast}{rig}{man}{heads}{hull}{oars}{steer}{foam}{rot(a, 48, 76, 1.9 if storm else 3.2)}</g>'
+    sky = ''
+    if storm:
+        sky = (f'<g fill="{GREY}" stroke-width="1.1"><path d="M10 14 C6 14 5 8 11 8 C12 2 22 1 25 6 C31 3 37 7 34 12 C33 14 30 14 28 14Z"/>{move(["0 0", "5 0", "0 0"], 3)}</g>'
+               f'<g fill="none" stroke-width="1.2" opacity=".7"><path d="M2 26 h20M0 36 h16M4 46 h12"/>{move(["-8 0", "10 0"], .8, linear=True)}</g>')
+    w = 5 if storm else 2.6
+    body = (waves(79, SEA2, 1.5 if storm else 2.2, crest=storm, amp=w)
+            + sky + f'<g>{craft}{move(["0 0", "0 4", "0 0"] if storm else ["0 0", "0 1.2", "0 0"], 1.3 if storm else 1.7)}</g>'
+            + waves(85, SEA, .9 if storm else 1.4, amp=w))
+    return svg(body, title)
+
+
+def raft():
+    """The raft of book 5: logs, a mast with a yard, a steering oar, a wicker fence against the waves (5.252-261)."""
+    logs = ''.join(f'<rect x="{14 + k % 2}" y="{70 + k * 3.4}" width="{68 - k % 2 * 2}" height="3.4" rx="1.6" fill="{BROWN}" stroke-width=".9"/>' for k in range(3))
+    fence = (f'<path d="M20 62 H76 V70 H20Z" fill="{GOLD}" stroke-width="1"/>'
+             + ''.join(f'<path d="M{x} 62 l5 8M{x + 5} 62 l-5 8" stroke-width=".6"/>' for x in range(21, 74, 7)))
+    man = (f'<path d="M25 66 L26.5 53 C27 49 33 49 33.6 53 L35 66Z" fill="{RED}" stroke-width="1"/><circle cx="30" cy="45.6" r="3.7" fill="{PAPER}" stroke-width="1"/>'
+           f'<path d="M26.4 45 C26 40.6 34 40.6 33.6 45 C32 43.4 28 43.4 26.4 45Z" fill="{BROWN}" stroke-width=".7"/>'
+           f'<path d="M28 54 L17 60" stroke="{PAPER}" stroke-width="2"/>')
+    steer = f'<g><path d="M20 57 L7 84" stroke="{BROWN}" stroke-width="2.2"/><path d="M9.6 78 L6 87" stroke="{BROWN}" stroke-width="4.2"/>{rot([-4, 4, -4], 18, 60, 2.4)}</g>'
+    rig = (f'<path d="M54 68V16" stroke-width="2.4"/>' + square_sail(54, 21, 34, 32, 2.4)
+           + '<path d="M54 17 L80 63M54 17 L38 63" fill="none" stroke-width=".7" opacity=".8"/>')
+    craft = f'<g>{rig}{man}{logs}{fence}{steer}{rot([-4, 4, -4], 48, 76, 2.8)}</g>'
+    return svg(waves(77, SEA2, 2.2, crest=False, amp=3) + f'<g>{craft}{move(["0 0", "0 2", "0 0"], 1.7)}</g>' + waves(82, SEA, 1.4, amp=3.4),
+               'Плот Одиссея')
+
+
+def wreck():
+    """Odysseus astride the keel and the mast lashed together with an ox-hide rope (12.420-425)."""
+    beams = (f'<path d="M8 74 L88 70" stroke="{INK}" stroke-width="8"/><path d="M8 74 L88 70" stroke="{BROWN}" stroke-width="5.6"/>'
+             f'<path d="M14 79 L82 77" stroke="{INK}" stroke-width="6"/><path d="M14 79 L82 77" stroke="{GOLD}" stroke-width="3.8"/>'
+             + ''.join(f'<path d="M{x} 69.5 l2 12M{x + 3} 69.3 l2 12" stroke="{PAPER}" stroke-width="1.5"/>' for x in (24, 66))
+             + f'<path d="M84 70 C89 66 90 60 88 55" fill="none" stroke="{INK}" stroke-width="5"/><path d="M84 70 C89 66 90 60 88 55" fill="none" stroke="{RED}" stroke-width="2.6"/>')
+    man = (f'<path d="M40 74 C38 62 40 52 47 49 C55 49 57 60 55 72Z" fill="{PAPER}" stroke-width="1.2"/>'
+           f'<path d="M39.6 74 C39 67 41 63 44 62 L55.6 64 L55 72Z" fill="{RED}" stroke-width="1"/>'
+           f'<path d="M52 54 C58 57 62 63 64 70" fill="none" stroke="{INK}" stroke-width="5"/><path d="M52 54 C58 57 62 63 64 70" fill="none" stroke="{PAPER}" stroke-width="3"/>'
+           f'<path d="M44 54 C39 59 35 65 33 72" fill="none" stroke="{INK}" stroke-width="5"/><path d="M44 54 C39 59 35 65 33 72" fill="none" stroke="{PAPER}" stroke-width="3"/>'
+           f'<circle cx="51" cy="42.6" r="5.2" fill="{PAPER}" stroke-width="1.2"/>'
+           f'<path d="M45.6 43 C44 36 53 34 56 39.6 C53 39 50 40 49 43 C48 45 46 46 45.6 43Z" fill="{BROWN}" stroke-width=".9"/>'
+           f'<path d="M50 47 q4 3 5.6 -1.6" fill="{BROWN}" stroke-width=".8"/>{rot([-5, 5, -5], 47, 72, 2.2)}</g>')
+    man = '<g>' + man
+    bits = f'<g><path d="M2 88 l12 -3M74 90 l14 -2" stroke="{BROWN}" stroke-width="3"/>{move(["0 0", "3 -2", "0 0"], 1.9)}</g>'
+    craft = f'<g>{man}{beams}{rot([-7, 7, -7], 48, 76, 2.4)}</g>'
+    return svg(waves(74, SEA2, 1.8, crest=True, amp=4) + f'<g>{craft}{move(["0 0", "0 3.4", "0 0"], 1.5)}</g>' + waves(82, SEA, 1.1, amp=4.6) + bits,
+               'Одиссей на обломках корабля', (0, 28, 96, 68))
+
+
+# ---------------------------------------------------------------- the ships of the books: Marco Polo
+def flag(x, y, color):
+    p0, p1 = f'M{x} {y} C{x + 5} {y - 2} {x + 8} {y + 2} {x + 14} {y} V{y + 7} C{x + 8} {y + 9} {x + 5} {y + 5} {x} {y + 7}Z', f'M{x} {y} C{x + 5} {y + 2} {x + 8} {y - 2} {x + 14} {y + 1} V{y + 8} C{x + 8} {y + 5} {x + 5} {y + 9} {x} {y + 7}Z'
+    return (f'<path d="{p0}" fill="{color}" stroke-width=".9"><animate attributeName="d" values="{p0};{p1};{p0}" dur="1.1s" repeatCount="indefinite"/></path>')
+
+
+def nave():
+    """A Mediterranean round ship of the 13th century: a tall round hull, two masts with lateen sails, two steering oars."""
+    hull = (f'<path d="M10 54 C10 66 16 77 28 78 L68 78 C80 77 87 66 89 51 L79 55 C66 60 32 60 20 57Z" fill="{BROWN}" stroke-width="1.4"/>'
+            f'<path d="M13 64 C30 68 68 68 86 61M16 70 C32 73 66 73 82 68" fill="none" stroke="{GOLD}" stroke-width="1.1"/>'
+            f'<path d="M8 48 L22 50 L22 57 L10 55Z" fill="{RED}" stroke-width="1"/>'
+            f'<path d="M12 48v-4M16.5 48.6v-4M21 49.4v-4" stroke-width="1.6"/>')
+    masts = '<path d="M62 60 L64 13M33 60 L34 24" stroke-width="2.2"/>'
+    sl = tri(80, 38, 44, 6, 56, 2.8, RED) + tri(46, 40, 17, 16, 56, 2.8, None)
+    steer = f'<path d="M20 58 L9 84" stroke="{BROWN}" stroke-width="2.4"/><path d="M12 77 L8 87" stroke="{BROWN}" stroke-width="4.6"/>'
+    foam = puffs(86, 77, 5, -2, 1, 3, 1.2, fill=SNOW, stroke=SEA, op=.9)
+    craft = f'<g>{masts}{sl}{hull}{steer}{foam}{rot([-3, 3, -3], 48, 76, 3)}</g>'
+    return svg(waves(80, SEA2, 2.2, crest=False) + f'<g>{craft}{move(["0 0", "0 1.5", "0 0"], 1.6)}</g>' + waves(84, SEA, 1.3), 'Средиземноморский корабль XIII века')
+
+
+def tri(xf, yf, xa, ya, foot, dur, stripe):
+    """Lateen sail: the yard runs from the low fore end (xf, yf) up to the peak (xa, ya); the sail hangs to the foot."""
+    def d(b):
+        return f'M{xf} {yf} L{xa} {ya} C{xa - 3 + b} {(ya + foot) / 2} {xa - 2 + b} {foot - 8} {xa + 1} {foot} C{(xa + xf) / 2} {foot + 3} {xf - 6 + b} {foot - 4} {xf} {yf}Z'
+    a, b = d(0), d(3.4)
+    mx, my = (xf + xa) / 2, (yf + ya) / 2
+    return (f'<path d="{a}" fill="{PAPER}" stroke-width="1.3"><animate attributeName="d" values="{a};{b};{a}" dur="{dur}s" '
+            f'repeatCount="indefinite" calcMode="spline" keySplines="{spl(3)}"/></path>'
+            + (f'<path d="M{xa + 1} {(ya + foot) / 2} L{(mx + xf) / 2} {(my + foot) / 2 + 4}" stroke="{stripe}" stroke-width="2.8" opacity=".85"/>' if stripe else '')
+            + f'<path d="M{xf + 3} {yf + 2.6} L{xa - 2} {ya - 2}" stroke="{BROWN}" stroke-width="2.3"/>')
+
+
+def galley():
+    """The galley the king of Armenia gave the brothers (chapter XII): long, low, many oars, one lateen sail."""
+    hull = (f'<path d="M7 62 L16 64 L80 65 L95 60 C90 69 84 75 74 77 L26 77 C15 76 9 70 7 62Z" fill="{RED}" stroke-width="1.3"/>'
+            f'<path d="M12 69 L87 69.5" stroke="{GOLD}" stroke-width="1.3"/>'
+            f'<path d="M7 62 C5 52 10 46 20 46 C24 50 25 58 24 64Z" fill="{NAVY}" stroke-width="1.1"/><path d="M10 54h13" stroke="{GOLD}" stroke-width="1"/>')
+    masts = '<path d="M50 65 L52 14" stroke-width="2.3"/>'
+    heads = ''.join(f'<g><circle cx="{x}" cy="60.6" r="2.3" fill="{PAPER}" stroke-width=".8"/>{move(["-1.5 0", "1.5 0", "-1.5 0"], 1.4)}</g>' for x in range(31, 78, 6))
+    oars = ''.join(f'<g><path d="M{x} 70 L{x - 8} 87" stroke="{INK}" stroke-width="2.4"/><path d="M{x} 70 L{x - 8} 87" stroke="{PAPER}" stroke-width="1.1"/>'
+                   f'{rot([-19, 17, -19], x, 70, 1.4)}</g>' for x in range(28, 80, 6))
+    craft = (f'<g>{masts}{tri(74, 38, 32, 8, 55, 2.6, None)}{flag(52, 10, GOLD)}{heads}{hull}{oars}{puffs(92, 76, 4, -2, 1, 2.8, 1.1, fill=SNOW, stroke=SEA, op=.9)}'
+             f'{rot([-1.8, 1.8, -1.8], 48, 76, 3)}</g>')
+    return svg(waves(79, SEA2, 2.2, crest=False, amp=2.4) + f'<g>{craft}{move(["0 0", "0 1.1", "0 0"], 1.7)}</g>' + waves(85, SEA, 1.4, amp=2.4), 'Галера')
+
+
+def junk():
+    """The Great Khan's ship (chapter XIX): four masts, battened sails, a high stern."""
+    hull = (f'<path d="M6 50 L20 53 L22 60 L78 61 L92 52 C91 64 86 74 76 78 L22 78 C12 74 7 64 6 50Z" fill="{BROWN}" stroke-width="1.4"/>'
+            f'<path d="M9 63 C30 68 70 68 89 62" fill="none" stroke="{GOLD}" stroke-width="1.3"/>'
+            f'<path d="M5 44 L20 46 L21 54 L6 51Z" fill="{RED}" stroke-width="1"/><path d="M10 46v5M15 46.6v5" stroke-width=".9"/>'
+            f'<circle cx="83" cy="62.5" r="2.4" fill="{SNOW}" stroke-width=".9"/><circle cx="83.6" cy="62.5" r="1" fill="{INK}" stroke="none"/>')
+
+    def batten(x, y, w, h, begin):
+        def d(b):
+            return f'M{x - w * .3} {y + 3} L{x + w * .55} {y} C{x + w * .7 + b} {y + h * .4} {x + w * .72 + b} {y + h * .7} {x + w * .6} {y + h} L{x - w * .4} {y + h}Z'
+        a, b = d(0), d(2.4)
+        bat = ''.join(f'<path d="M{x - w * .33} {y + h * k + 2} L{x + w * .66} {y + h * k}" stroke="{RED}" stroke-width="1.1"/>' for k in (.2, .4, .6, .8))
+        return (f'<path d="M{x} 62V{y - 4}" stroke-width="2"/><path d="{a}" fill="{GOLD}" stroke-width="1.1"><animate attributeName="d" values="{a};{b};{a}" '
+                f'dur="2.8s" begin="{begin}s" repeatCount="indefinite" calcMode="spline" keySplines="{spl(3)}"/></path>{bat}')
+    sl = batten(17, 24, 13, 20, 0) + batten(35, 11, 20, 42, -.5) + batten(57, 15, 18, 39, -1) + batten(77, 27, 13, 25, -1.5)
+    rudder = f'<path d="M8 62 L4 84 L14 84 L15 74Z" fill="{BROWN}" stroke-width="1.1"/>'
+    craft = f'<g>{rudder}{sl}{flag(35, 1, RED)}{hull}{puffs(88, 77, 5, -2, 1, 3, 1.2, fill=SNOW, stroke=SEA, op=.9)}{rot([-2.4, 2.4, -2.4], 48, 76, 3.4)}</g>'
+    return svg(waves(80, SEA2, 2.2, crest=False) + f'<g>{craft}{move(["0 0", "0 1.4", "0 0"], 1.8)}</g>' + waves(84, SEA, 1.4), 'Джонка великого хана')
+
+
+MARKERS = {'greek': greek,
+           'greek-storm': lambda: greek(rowing=False, storm=True, title='Корабль Одиссея в бурю'),
+           'greek-sirens': lambda: greek(sail='none', bound=True, title='Одиссей привязан к мачте'),
+           'greek-sleep': lambda: greek(sail='none', sleeper=True, title='Корабль феаков: Одиссей спит у кормы'),
+           'raft': raft, 'wreck': wreck, 'nave': nave, 'galley': galley, 'junk': junk,
+           'frigate': frigate, 'steamer': steamer, 'ship': ship, 'boat': boat, 'carriage': carriage, 'sledge': sledge,
            'rider': rider, 'walker': walker, 'train': train,
            'frigate-s': frigate_s, 'frigate-n': frigate_n, 'carriage-s': carriage_s, 'carriage-n': carriage_n,
            'sledge-s': sledge_s, 'sledge-n': sledge_n, 'rider-s': rider_s, 'rider-n': rider_n,

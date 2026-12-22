@@ -10,7 +10,9 @@
 import json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JOURNEYS = {"karamzin-1789": "karamzin-letters", "goncharov-1852": "goncharov-pallada", "homer-odyssey": "homer-odyssey"}
+JOURNEYS = {"karamzin-1789": "karamzin-letters", "goncharov-1852": "goncharov-pallada", "polo-1271": "marco-polo",
+            "homer-odyssey": "homer-odyssey"}
+ONLY = [x for x in os.environ.get("LTSGO_ONLY", "").split(",") if x]  # LTSGO_ONLY=polo-1271: only these journeys
 norm = lambda s: " ".join((s or "").split())
 SPLIT = re.compile(r'(?<=[.!?…"»)])\s+(?=[-–—«"(]*\s*[A-ZА-ЯЁ])')  # the closing quote stays with its sentence
 STRONG = re.compile(r"шторм|бур[яюеи]\b|буря|ураган|шквал|тайфун|качк|качал|штил|туман|гроз[аыу]\b|крушени|мел[ьи]\b|риф|"
@@ -42,7 +44,7 @@ def enrich(only=None):
         if only and jkey != only:
             continue
         path = f"{ROOT}/proto/map/data/{jkey}.json"
-        if not os.path.exists(path):
+        if not os.path.exists(path) or (ONLY and jkey not in ONLY):
             continue
         D = json.load(open(path, encoding="utf-8"))
         P = {}

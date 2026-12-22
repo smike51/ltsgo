@@ -100,6 +100,13 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   мелкие места и пешие линии, маршрут из любого источника (идеи в PROJECT_PLAN).
 - **Заморожено/нет:** ИИ-оживление и озвучка (только задел), монетизация, туры.
 - Старт — две книги (15.11): Карамзин и Гончаров; первая волна дальше: Марко Поло, Ибн Баттута, Клавихо, Верн + Нелли Блай, Стивенсон.
+- **Марко Поло (21.12, на сайте: https://history.ltsgo.ru/polo/, третья карточка на лендинге, `landing.css?v=14`, `landing.js?v=23`):** журнал `polo-1271`, адрес `/polo/`, граница `world_1279`.
+  Факты пути — из оригинала F (франко-итальянский, изд. 1824, OCR: `tools/polo_f_to_text.py` -> `texts/marco-polo/original/passages-f.jsonl`),
+  читателю — русский Минаева (`tools/minaev_polo_to_text.py` -> `passages.jsonl`; нет глав CC–CCIX). Главы I–CCXXXII общие, `§` один.
+  Стоянки — `kb/staging/marco-polo/route/stops-spec.json` (54, якоря `ru_q` и `f_q`, отождествления в `ident`) ->
+  `py -3 -I -X utf8 tools/polo_staging.py` (сверяет якоря, пишет места в `_shared/entities.jsonl`, `merged/stops.jsonl` с полем `original`).
+  Море — точками `via` в `route/leg_fix.json` (searoute не нужен). Даты — только годы, `date_approx`. Что движок не умеет для XIII века —
+  `research/polo-check.md`.
 
 - **Картины к событиям пути (10.12, на сайте, экран v34):** 43 темы, 111 картин (ураган, штиль, мель, каюта, киты, джонки, кареты, трактиры,
   кибитки, Альпы, Лена, корабли экспедиции — «Паллада», «Восток», «Оливуца», «Диана», «Хеда», «Аврора», эскадра Перри, Российско-Американская
@@ -224,6 +231,18 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   82 заметки на 29 стоянках (Delpher, ILN, «Монитёр»); заметка с полем `event` показывается и в карточке события (раздел «Газеты тех дней»,
   `evNewsHtml`, app.js v76) — так видны и 11 заметок «Паллады» без стоянки (Симода, Петропавловск). Данные `crawl/out/newspapers/<book>.jsonl` и `<book>-themes.jsonl` -> `py -3 -I -X utf8 tools/build_newspapers.py` ->
   `proto/map/data/newspapers.json`; поиск и проверка цитат — `tools/newspapers/` и `research/newspapers.md`. Даты Карамзина — старый стиль (+11).
+- **Фото мест сегодня и вещи эпохи (21.12, на сайте, app.js v77):** у 140 из 152 стоянок до 3 современных снимков (299, Викисклад,
+  свободные лицензии) — в разделе «Сегодня» страницы места и в плитках стоянки («современный вид»). `tools/now_photos_find.py`
+  (Wikidata P18, баннер Wikivoyage P948, категория P373, поиск) -> `crawl/out/commons/now-photos.jsonl` -> `now_photos_pick.py review 4`
+  -> агенты haiku выбирают по описанию (`now-picks-*.json`) -> `now_photos_pick.py build` -> `crawl/out/city-media/now-photos.jsonl`
+  (`era: now`); `enrich_stops.py` берёт до 6 картин эпохи и до 3 снимков сегодня. Без снимка: Доггер-банка, Императорская гавань,
+  Амурский лиман, Усть-Мая, Штёттериц, Берген-Энкхайм, Перт-дю-Рон. Глазами снимки не смотрели (отбор по описанию).
+  Вещи эпохи в событиях пути — 8 тем (парусник в шторм — картины, фото шторма годного не нашлось; каюты и пушечные палубы
+  «Конститьюшн», «Констеллейшн», «Тринкомали», «Виктори»; пушки XVIII века; ружья 1777 и «Браун Бесс»; японские фитильные ружья;
+  гвардия короля 1789; самураи 1860-х): `crawl/queries-things*.json` -> `commons_find.py`/`museum_find.py` -> `things_review.py`
+  (номера c/m/d) -> контактные листы `things_sheets.py` (отбор глазами) -> `things-picks.json` -> `pick_things.py` ->
+  `crawl/out/theme-images-things.jsonl` (маска `theme-images-*` в `build_glossary.py`, все темы `nogroup`). Формы русских моряков 1850-х
+  и прусских солдат 1789 подходящей не нашлось (Кнётель — 1708–1730).
 - **Трактиры и гостиницы (20.12, на сайте, app.js v74):** на странице места раздел «Путешественнику того времени: где <автор> жил и ел» —
   80 заведений (Карамзин 57 на 43 стоянках, Гончаров 23 на 17): цитата с §, адрес тогда, судьба дома (8 стоят, 5 работают, 6 нет,
   остальное не установлено), источники. `crawl/inns-seed.json` + `crawl/out/inns/_web/*.jsonl` -> `tools/build_inns.py` ->
@@ -238,6 +257,21 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   -> `texts/<book>/audio/times/<песнь>.json`. Картины — отбор руками `tools/odyssey_pictures.py` -> `city-media/odyssey-paintings.jsonl` (62)
   и `portraits.json` (11). Возврат на уже пройденное место — `back: {text, para}` у ноги в `leg_fix.json` (ключ `key#2`): читатель видит
   «↩ Возвращение…» с причиной и §; без этого обратный путь выглядит ошибкой карты (замечание владельца 22.12). Порядок: `odyssey_stage.py` -> `odyssey_pictures.py` -> `odyssey_people.py` -> `build_people.py` -> `build_proto_data.py --only`.
+- **Значок по книге и событию (22.12, ветка `claude/upbeat-lalande-045e95`, app.js v81, не на сайте):** поле `mark` у ноги в `leg_fix.json` — файл
+  `img/markers/<mark>.svg` вместо общего корабля, `mark_stop` — другой значок на самой стоянке. «Одиссея» (`MARK` в `odyssey_stage.py`):
+  `greek`, в бурю `greek-storm`, у сирен `greek-sirens`, на обломках `wreck`, плот `raft`, корабль феаков `greek-sleep`. Марко Поло: `nave`,
+  `galley` (гл. XII), `junk` (четыре мачты, гл. XIX). Рисует `tools/build_markers.py`, вид — `research/markers-books.png`. Караван у Поло остался
+  всадником: на чём ехал сам Марко, книга не говорит. Пометки `back` есть и у Поло (4).
+- **Монеты и цены (22.12, на сайте, money.js v4):** страница «Сколько это стоило: монеты и цены» (кнопка под заголовком книги и раздел на
+  титульной), блок «Сколько это стоило» у стоянки, подсказка «≈ N ₽ сегодня» у сумм в цитатах и абзацах перехода (клик — страница).
+  17 монет с картинками Викисклада (вес металла, курс, цитата книги и Википедии), они же — понятия словаря (`coin`); цены: Карамзин 89,
+  Гончаров 65, у каждой § и цитата. Рубль Карамзина ≈ 3 900 ₽, Гончарова ≈ 3 300 ₽ — одна цифра по корзине еды
+  (`BASKET` в `build_money.py`: нормы Струмилина, цены около 1790 и 1853–1855, Росстат 12.2026; вилка владельцу не подошла);
+  серебро (ЦБ) и подённый заработок (МРОТ) — проверка. Метод и источники — `research/prices.md`. Оценка и предложение, не проверено.
+  `tools/prices_scan.py` -> `crawl/out/prices/<book>.jsonl` -> руками `crawl/prices-fix.json` (`chapters` глава -> стоянка, `paras`: что, вид
+  `daily|big|aside|skip`, суммы) -> `tools/build_money.py` (монеты `crawl/coins.json`, числа метода `TODAY`/`RUBLE`) -> `data/money.json`,
+  `crawl/out/coins-glossary.jsonl` -> `tools/build_glossary.py`. Показ — отдельные `proto/map/money.js` и `money.css` (оборачивает
+  `renderStop`, MutationObserver), `app.js` не трогает. Подсвечиваются только фразы из 2+ слов с денежным словом.
 - **Лендинг (10.12, на сайте):** основной язык русский (текст в разметке, `<html lang="ru">`), английский — перевод `T.en` в `landing.js`,
   кнопка EN; на английском Карамзин не назван.
   Страница Гончарова — профиль `goncharov` (портрет — его кадр из группового снимка Левицкого 1856, PD, копия `data/people/img/goncharov.jpg`).
@@ -283,7 +317,12 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - Адрес книги — `slug` в `JOURNEYS` (`build_proto_data.py`) и `data/index.json`; страница `/<slug>/` грузит карту через `<base href="../map/">`,
   поэтому `history.replaceState` в app.js пишет полный путь, а не голый `#…`.
 - На машине Mike `searoute` поставлен 21.12 (`py -3 -m pip install --user searoute python-igraph`) — `build_proto_data.py` запускается;
-  чтобы не пересобирать чужие книги, `--only <journey>`.
+  чтобы не пересобирать чужие книги, `--only <journey>` (то же, что `LTSGO_ONLY`).
+- `build_proto_data.py` на машине Mike без `searoute` рисует море дугой большого круга (через сушу), если у перехода нет `via` в `leg_fix`; одну книгу собирать
+  с `LTSGO_ONLY=<journey>` (понимают `build_proto_data.py`, `enrich_stops.py`, `enrich_legs.py`) — иначе перерисуются чужие книги.
+  `build_places.py` и `build_events.py` переписывают файлы всех книг — после запуска чужие изменения откатывать `git checkout`.
+  `merge_staging.py` не идемпотентен (merged других книг правлены руками) — не запускать.
+- Повторная стоянка: в `leg_fix.json` второй визит — `key#N`, счёт с stops[1] (возврат в стартовый город — `#1`, не `#2`).
 - `build_site.py` не делает `rmtree` начисто (папку держит dev-сервер/OneDrive) — устаревшие файлы в `deploy/history/site` убирать руками.
 - В `mention_anchors.jsonl` есть ложные упоминания по производным словам («адмиралтейство» -> Путятин): `enrich_stops.py` их отбрасывает.
 - В карточках городов поле `ruler_then` местами без своей цитаты (отчёты агентов) — блок помечен «предложение»; при ревью сверять.
@@ -335,4 +374,11 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - Люди на стоянке ставятся автоматически к ближайшей предыдущей стоянке текста (`build_proto_data.py` переписывает
   `mention_anchors.jsonl`): правки руками — только в `kb/staging/<book>/route/mention_fix.json` (`drop`, `add`), их применяет
   `enrich_stops.py`. «Л*» у Карамзина — Ленц (сноска в Дерпте): Дерпт, Веймар, Цюрих; «господин де Л*» в Лозанне — не он.
+- Монеты с Викисклада проверять глазами: «рубль 1779» в категории рублей — золотой; пенни 1797 стёрты. Википедия и Викисклад дают 429 при
+  параллельных запросах — листать категории (`categorymembers`), а не искать, с паузами. Цены: «полтину» сканер не делит, а «по полтора»,
+  «восемь» без единицы в тексте не размечаются — суммы правят в `prices-fix.json`.
+- Основы тем без границы слова ловят чужое: «кают» в «отвлекают», «пушк» в «опушке» — ставить `(^|[^а-яё])` перед основой.
+- Windows PowerShell 5.1: `Get-Content -Raw ... | Set-Content` портит UTF-8 (русский превращается в «Ð…»), а `bash` в PowerShell
+  не вызывается: без `tar | ssh` из PowerShell выкладка уносит пустую `site.new` и сайт пустеет. Выкладку делать в Bash-инструменте,
+  правку файлов — через Edit/Write.
 - CSS-класс `.me` занят значком путешественника (line-height:0): не давать его другим элементам (реплики бесед — `.self`).

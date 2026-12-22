@@ -13,6 +13,8 @@ Called by enrich_stops.py for every journey (so also at the end of build_proto_d
 3. kb/staging/<book>/route/leg_fix.json — what the book says about a leg, per stop key ("thun#2" = second visit):
    {"transport": "water", "vessel": "boat"|"ship"|"frigate", "transport_text": "...", "note": "why",
    "back": {"text": why the book itself returns to a place already visited, "para": "§ …"} - shown to the reader,
+   "mark": marker file of img/markers for this leg instead of the default one (greek, raft, junk…), "mark_stop": the one
+   standing at the stop (Odysseus tied to the mast at the Sirens),
     "parts": [{"tr": "carriage", "by": "road", "to": [lon, lat]}, {"tr": "water", "by": "river"}]}
    by: road (car), foot, river (Natural Earth centrelines), lake (through the lake polygon), sea (great circles
    through "via" points, checked against land), line (straight). The last part ends at the stop.
@@ -190,7 +192,7 @@ def apply(D, book):
         fx = FX.get(f'{b["key"]}#{seen[b["key"]]}') or (FX.get(b["key"]) if seen[b["key"]] == 1 else None)
         A, B = (a["lon"], a["lat"]), (b["lon"], b["lat"])
         if fx:
-            for k in ("transport", "transport_text", "vessel", "back"):
+            for k in ("transport", "transport_text", "vessel", "back", "mark", "mark_stop"):
                 if k in fx:
                     b[k] = fx[k]
             if fx.get("parts"):

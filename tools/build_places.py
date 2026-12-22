@@ -25,7 +25,7 @@ for f in sorted(glob.glob(os.path.join(root, 'crawl', 'out', 'place-pages', '*.j
         pages[(p['journey'], p['key'])] = p
 # the face of a place (crawl/TASK-place-profile.md): famous / danger / interest / why here / today, merged into the page;
 # new facts are numbered from 101; a block whose sources are missing is dropped, the book quote must stand in the text
-books = {'goncharov-1852': 'goncharov-pallada', 'karamzin-1789': 'karamzin-letters'}
+books = {'goncharov-1852': 'goncharov-pallada', 'karamzin-1789': 'karamzin-letters', 'polo-1271': 'marco-polo'}
 texts = {}
 def book_has(jk, q):
     if jk not in texts:
@@ -55,7 +55,7 @@ for f in sorted(glob.glob(os.path.join(root, 'crawl', 'out', 'place-profiles', '
             p['why_here'] = w
         if x.get('tagline'): p['tagline'] = x['tagline']; tags.setdefault(p['journey'], {})[p['key']] = x['tagline']
         if x.get('why'): p['why'] = (p.get('why', '') + ' | Лицо места: ' + x['why']).strip(' |')
-idx = {'karamzin-1789': [], 'goncharov-1852': []}  # an index for every book, even empty: the map asks for it
+idx = {'karamzin-1789': [], 'goncharov-1852': [], 'polo-1271': []}  # an index for every book, even empty: the map asks for it
 for (jk, key), p in pages.items():
     os.makedirs(os.path.join(out, jk), exist_ok=True)
     with open(os.path.join(out, jk, f'{key}.json'), 'w', encoding='utf-8', newline='\n') as fh:

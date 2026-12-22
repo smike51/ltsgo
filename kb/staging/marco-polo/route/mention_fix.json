@@ -1,0 +1,55 @@
+{
+  "_about": "People per stop for Marco Polo, applied by tools/enrich_stops.py. The book is a description of the world, not a diary: the travellers are named in the prologue (ch. 1–19) and a few later chapters, so every stop of a person is set here by hand with the passage that names them there. A stop key met twice (Hormuz, Tabriz, Venice) takes the first visit only.",
+  "niccolo-polo": {
+    "why": "Николай — Никколо Поло в переводе Минаева.",
+    "add": [
+      {"passage_seq": 10, "surface": "Николай", "stop": "venice"},
+      {"passage_seq": 15, "surface": "Николай", "stop": "shangdu"},
+      {"passage_seq": 62, "surface": "Николай", "stop": "zhangye"},
+      {"passage_seq": 19, "surface": "Николай", "stop": "quanzhou"}
+    ]
+  },
+  "maffeo-polo": {
+    "why": "Матвей — Маффео Поло в переводе Минаева.",
+    "add": [
+      {"passage_seq": 10, "surface": "Матвей", "stop": "venice"},
+      {"passage_seq": 11, "surface": "Матвей", "stop": "acre"},
+      {"passage_seq": 15, "surface": "Матвеем", "stop": "shangdu"},
+      {"passage_seq": 62, "surface": "Матвей", "stop": "zhangye"},
+      {"passage_seq": 19, "surface": "Матвей", "stop": "quanzhou"}
+    ]
+  },
+  "marco-polo": {
+    "add": [
+      {"passage_seq": 10, "surface": "Марко", "stop": "venice"},
+      {"passage_seq": 15, "surface": "Марко", "stop": "shangdu"},
+      {"passage_seq": 36, "surface": "Марко", "stop": "camadi"},
+      {"passage_seq": 62, "surface": "Марко", "stop": "zhangye"},
+      {"passage_seq": 162, "surface": "Марко", "stop": "champa"},
+      {"passage_seq": 167, "surface": "Марко", "stop": "samudra"},
+      {"passage_seq": 19, "surface": "Марко", "stop": "quanzhou"}
+    ]
+  },
+  "kublai": {
+    "why": "«Великий хан» книги в эти годы — Хубилай (Кублай), он назван по имени в гл. LXXV.",
+    "add": [
+      {"passage_seq": 75, "surface": "Кублай", "stop": "shangdu"},
+      {"passage_seq": 84, "surface": "великий хан", "stop": "khanbaliq"},
+      {"passage_seq": 19, "surface": "великий хан", "stop": "quanzhou"}
+    ]
+  },
+  "argun": {
+    "why": "Аргон — ильхан Аргун; к приезду посольства (1293) он уже умер.",
+    "add": [
+      {"passage_seq": 18, "surface": "Аргон", "stop": "khanbaliq"},
+      {"passage_seq": 19, "surface": "Аргон", "stop": "quanzhou"}
+    ]
+  },
+  "kokachin": {
+    "why": "Когатра (гл. XVIII) и Кокачина (гл. XIX) — одна невеста, Кокечин. «Кокату» в § 19.10 — не она (Киату у Юла).",
+    "add": [
+      {"passage_seq": 18, "surface": "Когатр", "stop": "khanbaliq"},
+      {"passage_seq": 19, "surface": "Кокачин", "stop": "quanzhou"}
+    ]
+  }
+}

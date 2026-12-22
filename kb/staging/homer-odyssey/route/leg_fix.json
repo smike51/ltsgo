@@ -5,32 +5,38 @@
   "ismaros": {
    "vessel": "ship",
    "transport_text": "корабль",
-   "note": "Odyssey: год 1-й"
+   "note": "Odyssey: год 1-й",
+   "mark": "greek"
   },
   "lotophagi": {
    "vessel": "ship",
    "transport_text": "корабль",
-   "note": "Odyssey: год 1-й: девять дней бури от Малеи, на десятый"
+   "note": "Odyssey: год 1-й: девять дней бури от Малеи, на десятый",
+   "mark": "greek-storm"
   },
   "cyclopes": {
    "vessel": "ship",
    "transport_text": "корабль",
-   "note": "Odyssey: год 1-й"
+   "note": "Odyssey: год 1-й",
+   "mark": "greek"
   },
   "aeolia": {
    "vessel": "ship",
    "transport_text": "корабль",
-   "note": "Odyssey: год 1-й: месяц у Эола (10.14)"
+   "note": "Odyssey: год 1-й: месяц у Эола (10.14)",
+   "mark": "greek"
   },
   "ithaca-coast": {
    "vessel": "ship",
    "transport_text": "корабль",
-   "note": "Odyssey: год 1-й: девять суток с ветром Зефиром, на десятые видны огни Итаки"
+   "note": "Odyssey: год 1-й: девять суток с ветром Зефиром, на десятые видны огни Итаки",
+   "mark": "greek"
   },
   "aeolia#2": {
    "vessel": "ship",
    "transport_text": "корабль",
    "note": "Odyssey: год 1-й: Эол прогоняет их",
+   "mark": "greek-storm",
    "back": {
     "text": "Итака была уже видна, но Одиссей заснул, а спутники развязали мех с ветрами. Буря унесла корабли обратно к Эолу.",
     "para": "§ 10.28–55"
@@ -39,22 +45,26 @@
   "laestrygonians": {
    "vessel": "ship",
    "transport_text": "корабль",
-   "note": "Odyssey: год 1-й: шесть суток пути, на седьмые"
+   "note": "Odyssey: год 1-й: шесть суток пути, на седьмые",
+   "mark": "greek"
   },
   "aeaea": {
    "vessel": "ship",
    "transport_text": "корабль",
-   "note": "Odyssey: годы 1-й–2-й: целый год у Цирцеи (10.467–470)"
+   "note": "Odyssey: годы 1-й–2-й: целый год у Цирцеи (10.467–470)",
+   "mark": "greek"
   },
   "hades": {
    "vessel": "ship",
    "transport_text": "корабль",
-   "note": "Odyssey: год 2-й"
+   "note": "Odyssey: год 2-й",
+   "mark": "greek"
   },
   "aeaea#2": {
    "vessel": "ship",
    "transport_text": "корабль",
    "note": "Odyssey: год 2-й: похороны Эльпенора, совет Цирцеи",
+   "mark": "greek",
    "back": {
     "text": "Из царства мёртвых корабль идёт обратно к Цирцее: похоронить оставленного там Эльпенора и узнать дальнейший путь.",
     "para": "§ 12.1–27"
@@ -63,22 +73,27 @@
   "sirens": {
    "vessel": "ship",
    "transport_text": "корабль",
-   "note": "Odyssey: год 2-й"
+   "note": "Odyssey: год 2-й",
+   "mark": "greek",
+   "mark_stop": "greek-sirens"
   },
   "scylla-charybdis": {
    "vessel": "ship",
    "transport_text": "корабль",
-   "note": "Odyssey: год 2-й: Сцилла хватает шестерых"
+   "note": "Odyssey: год 2-й: Сцилла хватает шестерых",
+   "mark": "greek"
   },
   "thrinacia": {
    "vessel": "ship",
    "transport_text": "корабль",
-   "note": "Odyssey: год 2-й: месяц непрерывного Нота (12.325), спутники режут быков Гелиоса"
+   "note": "Odyssey: год 2-й: месяц непрерывного Нота (12.325), спутники режут быков Гелиоса",
+   "mark": "greek"
   },
   "scylla-charybdis#2": {
    "vessel": "boat",
    "transport_text": "на обломках корабля",
    "note": "Odyssey: год 2-й: после крушения Нот за ночь несёт обломки назад к Харибде",
+   "mark": "wreck",
    "back": {
     "text": "За съеденных быков Гелиоса Зевс разбил корабль молнией. Одиссея на обломках южный ветер Нот за ночь отнёс назад к Харибде.",
     "para": "§ 12.415–430"
@@ -87,17 +102,20 @@
   "ogygia": {
    "vessel": "boat",
    "transport_text": "на обломках корабля",
-   "note": "Odyssey: годы 2-й–9-й: девять дней по морю, затем семь лет у Калипсо (7.259)"
+   "note": "Odyssey: годы 2-й–9-й: девять дней по морю, затем семь лет у Калипсо (7.259)",
+   "mark": "wreck"
   },
   "scheria": {
    "vessel": "boat",
    "transport_text": "плот",
-   "note": "Odyssey: год 10-й: семнадцать дней на плоту, на восемнадцатый горы Схерии (5.278–281); Посейдон разбивает плот"
+   "note": "Odyssey: год 10-й: семнадцать дней на плоту, на восемнадцатый горы Схерии (5.278–281); Посейдон разбивает плот",
+   "mark": "raft"
   },
   "ithaca-phorcys": {
    "vessel": "ship",
    "transport_text": "корабль феаков",
-   "note": "Odyssey: год 10-й: феаки за одну ночь доставляют спящего Одиссея"
+   "note": "Odyssey: год 10-й: феаки за одну ночь доставляют спящего Одиссея",
+   "mark": "greek-sleep"
   }
  }
 }

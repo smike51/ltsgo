@@ -23,7 +23,8 @@ from collections import Counter, defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import route_legs as rl  # noqa: E402
 
-ONLY = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None  # build one journey, keep the others
+if "--only" in sys.argv:  # build one journey, keep the others (same as LTSGO_ONLY)
+    os.environ["LTSGO_ONLY"] = sys.argv[sys.argv.index("--only") + 1]
 ARGS = [a for i, a in enumerate(sys.argv) if a != "--only" and (i == 0 or sys.argv[i - 1] != "--only")]
 ROOT = ARGS[1] if len(ARGS) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ST = os.path.join(ROOT, "kb", "staging")
@@ -35,7 +36,12 @@ JOURNEYS = {
     # a myth, not a dated journey: no calendar, places are proposals (approx); see research/odyssey-check.md
     "homer-odyssey": {"book": "homer-odyssey", "short": "homer", "slug": "odyssey", "title_ru": "Одиссея",
                       "author_ru": "Гомер", "years": "около XII в. до н. э.", "borders": "world_bc1000"},
+    "polo-1271": {"book": "marco-polo", "short": "polo", "slug": "polo", "title_ru": "Книга о разнообразии мира",
+                  "author_ru": "Марко Поло", "years": "1271–1295", "borders": "world_1279"},
 }
+# LTSGO_ONLY=polo-1271 (comma list): rebuild only these journeys; the others' data files stay as they are
+# (on a machine without searoute a full run would redraw their sea legs as straight lines)
+ONLY = [x for x in os.environ.get("LTSGO_ONLY", "").split(",") if x]
 
 
 def rd(p):
@@ -184,11 +190,9 @@ def main():
     out_dir = os.path.join(ROOT, "proto", "map", "data")
     os.makedirs(out_dir, exist_ok=True)
     index = []
-    ip = os.path.join(out_dir, "index.json")
-    if ONLY and os.path.exists(ip):  # one journey: the others stay in the index as they are
-        index = [x for x in json.load(open(ip, encoding="utf-8")) if x["journey"] != ONLY]
     for jkey, j in JOURNEYS.items():
-        if ONLY and jkey != ONLY:
+        index.append({"journey": jkey, "slug": j["slug"], "title_ru": j["title_ru"], "author_ru": j["author_ru"], "years": j["years"]})
+        if ONLY and jkey not in ONLY:
             continue
         m = os.path.join(ST, j["book"], "merged")
         passages = {p["seq"]: p for p in rd(os.path.join(ROOT, "texts", j["book"], "passages.jsonl"))}
@@ -256,10 +260,8 @@ def main():
                 "stops": stops, "waypoints": wps, "skipped": sorted(set(skipped))}
         with open(os.path.join(out_dir, f"{jkey}.json"), "w", encoding="utf-8", newline="\n") as f:
             json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
-        index.append({"journey": jkey, "slug": j["slug"], "title_ru": j["title_ru"], "author_ru": j["author_ru"], "years": j["years"]})
         print(jkey, "stops", len(stops), "waypoints", len(wps), "with media", sum(1 for s in stops if s["media"]),
               "skipped", len(set(skipped)), "legs", dict(Counter(s.get("leg_how") for s in stops[1:])))
-    index.sort(key=lambda x: list(JOURNEYS).index(x["journey"]) if x["journey"] in JOURNEYS else 99)
     with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(index, f, ensure_ascii=False)
 
@@ -267,6 +269,6 @@ def main():
 if __name__ == "__main__":
     main()
     import enrich_stops  # people quotes, city cards of the year, extra period images
-    enrich_stops.enrich(only=ONLY)
+    enrich_stops.enrich()
     import enrich_legs  # what the book says about each leg
-    enrich_legs.enrich(only=ONLY)
+    enrich_legs.enrich()

@@ -10,7 +10,9 @@ import glob, json, os, re, sys, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOURNEYS = {"karamzin-1789": ("karamzin-letters", "karamzin"), "goncharov-1852": ("goncharov-pallada", "goncharov"),
+            "polo-1271": ("marco-polo", "polo"),
             "homer-odyssey": ("homer-odyssey", "homer")}
+ONLY = [x for x in os.environ.get("LTSGO_ONLY", "").split(",") if x]  # LTSGO_ONLY=polo-1271: only these journeys
 norm = lambda s: " ".join((s or "").split())
 
 
@@ -83,7 +85,7 @@ def enrich(root=ROOT, only=None):
         if only and jkey != only:
             continue
         path = os.path.join(root, "proto", "map", "data", jkey + ".json")
-        if not os.path.exists(path):
+        if not os.path.exists(path) or (ONLY and jkey not in ONLY):
             continue
         D = json.load(open(path, encoding="utf-8"))
         raw = {json.loads(x)["seq"]: json.loads(x)["body"] for x in open(os.path.join(root, "texts", book, "passages.jsonl"), encoding="utf-8")}
@@ -180,7 +182,9 @@ def enrich(root=ROOT, only=None):
                 s["city"] = {k: c.get(k) for k in ("year", "kind_then", "state_then", "ruler_then", "population_then", "summary_ru", "wiki_url")}
                 s["city"]["facts"] = [{k: f.get(k) for k in ("text_ru", "source_url", "source_title", "quote")} for f in c["facts"]]
                 nc += 1
-            s["media"] = media.get(s.get("wikidata") or "name:" + s["name"], [])[:6]
+            ml = media.get(s.get("wikidata") or "name:" + s["name"], [])
+            # up to 6 pictures of the time, then up to 3 photos of today (crawl/out/city-media/now-*.jsonl, era "now")
+            s["media"] = [m for m in ml if m.get("era") != "now"][:6] + [m for m in ml if m.get("era") == "now"][:3]
             nm += bool(s["media"])
         # 4. a stop with no quotes of its own got the first quotes of its chapter (the schooner "Vostok" at Amga):
         #    take instead the sentences of that chapter which name the place, nearest after its date line

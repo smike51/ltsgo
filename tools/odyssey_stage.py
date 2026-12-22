@@ -57,6 +57,17 @@ def wr(p, rows):
 
 
 # who proposed an identification: crawl/out/odyssey-geo.json has it in English
+# the marker of the leg (img/markers, tools/build_markers.py) by what happens in the poem; every other sea leg - "greek"
+MARK = {
+    "lotophagi": "greek-storm",           # 9.67-83 the gale of Zeus tears the sails, nine days adrift
+    "aeolia#2": "greek-storm",            # 10.47-55 the winds let out of the bag
+    "scylla-charybdis#2": "wreck",        # 12.420-430 on the keel and the mast
+    "ogygia": "wreck",                    # 12.447-448
+    "scheria": "raft",                    # 5.252-261
+    "ithaca-phorcys": "greek-sleep",      # 13.73-80 the Phaeacians row, he sleeps
+}
+MARK_STOP = {"sirens": "greek-sirens"}    # 12.169-179 tied to the mast, the sail furled
+
 # the poem itself turns back here (checked verse by verse); shown to the reader, or the line looks like a mistake
 BACK = {
     "aeolia#2": ("Итака была уже видна, но Одиссей заснул, а спутники развязали мех с ветрами. Буря унесла корабли обратно к Эолу.", "§ 10.28–55"),
@@ -190,6 +201,10 @@ def main():
     wr(os.path.join(ST, "merged", "mentions.jsonl"), mentions)
     wr(os.path.join(ST, "route", "waypoints.jsonl"), wps)
     json.dump(fix, open(os.path.join(ST, "route", "mention_fix.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
+    for k, x in legs["legs"].items():
+        x["mark"] = MARK.get(k, "greek")
+        if k in MARK_STOP:
+            x["mark_stop"] = MARK_STOP[k]
     for k, (t, p) in BACK.items():
         legs["legs"][k]["back"] = {"text": t, "para": p}
     json.dump(legs, open(os.path.join(ST, "route", "leg_fix.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)

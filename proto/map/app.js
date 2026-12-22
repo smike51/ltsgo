@@ -198,7 +198,9 @@ const ICON = {
 const MARK = {water: 'frigate', carriage: 'carriage', horse: 'rider', sledge: 'sledge', foot: 'walker', rail: 'train'};
 // how a leg went: the book's words (leg_fix.json: «почтовая лодка по Тунскому озеру…») over the transport class
 const trText = s => s.transport_text && !/^[a-z _-]+$/i.test(s.transport_text) ? s.transport_text : (TR_RU[s.transport] || s.transport);
-const VESSEL_RU = {boat: 'лодка', ship: 'парусное судно', frigate: 'фрегат'};
+const VESSEL_RU = {boat: 'лодка', ship: 'парусное судно', frigate: 'фрегат', greek: 'корабль Одиссея', 'greek-storm': 'корабль Одиссея в бурю',
+  'greek-sirens': 'Одиссей привязан к мачте', 'greek-sleep': 'корабль феаков, Одиссей спит', raft: 'плот Одиссея', wreck: 'Одиссей на обломках корабля',
+  nave: 'корабль XIII века', galley: 'галера', junk: 'джонка великого хана'};
 const MARK_NS = new Set(['frigate', 'carriage', 'sledge', 'rider', 'walker']);
 const MARK_SVG = {};
 const markLoad = f => MARK_SVG[f] ??= fetch('img/markers/' + f + '.svg?v=1').then(r => r.ok ? r.text() : '').catch(() => '');
@@ -310,7 +312,7 @@ async function openJourney(key, stopIdx = 0, title = false) {  // title: open th
     const parts = (b.leg_parts || []).map(p => { let best = 0, bd = Infinity;
       coords.forEach((c, m) => { const d = (c[0] - p.until[0]) ** 2 + (c[1] - p.until[1]) ** 2; if (d < bd) { bd = d; best = m; } });
       return {tr: p.tr, m: best, f: cum[best] / (km || 1)}; });
-    st.segs.push({coords, tr: b.transport, km, cum, parts, vessel: b.vessel});
+    st.segs.push({coords, tr: b.transport, km, cum, parts, vessel: b.mark || b.vessel, atStop: b.mark_stop});
     let m0 = 0;
     for (const p of parts) { feats.push({type: 'Feature', properties: {idx: i, tr: p.tr}, geometry: {type: 'LineString', coordinates: coords.slice(m0, p.m + 1)}}); m0 = p.m; }
     feats.push({type: 'Feature', properties: {idx: i, tr: b.transport}, geometry: {type: 'LineString', coordinates: coords.slice(m0)}});
@@ -359,7 +361,8 @@ function setT(t, fromPlay) {
   let tr = (f > 0.001 && i < n ? st.segs[i] : st.segs[i - 1] || st.segs[i])?.tr;
   if (f > 0.001 && i < n) { const p = (st.segs[i].parts || []).find(p => f <= p.f); if (p) tr = p.tr; }
   if (!(f > 0.001) && st.j.stops[i].kind === 'stay' && tr && tr !== 'water') tr = 'foot';
-  setMe(me, tr, west, ns, (f > 0.001 && i < n ? st.segs[i] : st.segs[i - 1] || st.segs[i])?.vessel);
+  const sg = f > 0.001 && i < n ? st.segs[i] : st.segs[i - 1] || st.segs[i];  // the book's own ship, also by event (storm, wreck, raft)
+  setMe(me, tr, west, ns, (!(f > 0.001) && sg?.atStop) || sg?.vessel);
   const way = f > 0.02 && i < n ? i + 1 : null;  // between stops the panel tells what the book says about the way
   if (way !== st.way) renderLeg(way);
   if (fromPlay) followCam(false);
@@ -918,6 +921,7 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
   if (!box.isConnected) return;
   const year = c?.year || p?.year || (s.arrived || '').slice(0, 4);
   const hk = s.media.findIndex(m => m.era !== 'now'), hm = s.media[hk < 0 ? 0 : hk];
+  const nowPics = s.media.map((m, k) => [m, k]).filter(([m]) => m.era === 'now');  // photos of today go to the section «Сегодня»
   const pop = c?.population_then;
   const nums = [[c?.kind_then, 'Чем было'], [c?.state_then, 'Государство'], [c?.ruler_then, 'Власть'],
     [pop?.value && `${pop.approx ? 'около ' : ''}${pop.value.toLocaleString('ru-RU')} (${pop.year})`, 'Жителей'],
@@ -940,12 +944,13 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
     ${(p?.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}`).join('')}
     ${!p && c ? `<p class="sub">Подробная страница этого места ещё собирается; ниже — короткая карточка и всё, что у нас есть.</p>` : ''}
     ${(p?.timeline || []).length ? `<h3>Годы вокруг визита</h3><ul class="tl">${p.timeline.map(x => `<li><b>${esc(x.date)}</b> ${esc(x.text)}${refs(x.src)}</li>`).join('')}</ul>` : ''}
-    ${s.media.length ? `<h3>Изображения (${s.media.length})</h3><div class="gal">${s.media.map((m, k) => `<figure data-k="${k}"><img src="${esc(m.src)}" alt="${esc(m.title || '')}" loading="lazy"><figcaption><i>${esc(m.title || '')}</i> ${esc([m.author, m.year].filter(Boolean).join(', '))}</figcaption></figure>`).join('')}</div>` : ''}
+    ${s.media.length > nowPics.length ? `<h3>Изображения того времени (${s.media.length - nowPics.length})</h3><div class="gal">${s.media.map((m, k) => m.era === 'now' ? '' : `<figure data-k="${k}"><img src="${esc(m.src)}" alt="${esc(m.title || '')}" loading="lazy"><figcaption><i>${esc(m.title || '')}</i> ${esc([m.author, m.year].filter(Boolean).join(', '))}</figcaption></figure>`).join('')}</div>` : ''}
     ${s.passages ? '<h3>В книге</h3><div class="psgs"></div>' : (s.quotes || []).length ? `<h3>Что написал путешественник</h3>${s.quotes.slice(0, 6).map(q => `<blockquote>«${esc(dash(q))}»</blockquote>`).join('')}` : ''}
     ${talks.length ? `<h3>Разговор здесь</h3><div class="scenes docs talks">${talks.map(([t, k]) => `<button type="button" data-talk="${k}"><b>${esc(t.title || t.name)}</b><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
     ${ppl.length ? `<h3>Кто здесь</h3><div class="people crew">${ppl.map(x => { const pr = st.people?.[x.key]; return `<button type="button" class="${pr ? 'has' : ''}" data-key="${esc(x.key)}">${pr?.portrait ? `<img class="ph" src="${esc(commonsImg(pr.portrait, 120))}" alt="" loading="lazy">` : `<span class="ph">${esc((x.name || '?').split(' ').pop()[0] || '?')}</span>`}<b>${esc(x.name)}</b></button>`; }).join('')}</div>` : ''}
-    ${p?.today ? `<h3>Сегодня</h3>${withRefs(p.today.text, p.today.src)}` : ''}
-    ${(s.now || []).length ? `${p?.today ? '' : '<h3>Сегодня</h3>'}${s.now.map(f => `<p>${esc(f.value)} <a href="${esc(f.source_url)}" target="_blank" rel="noopener">${esc(f.source_title || 'источник')}</a></p>`).join('')}` : ''}
+    ${p?.today || nowPics.length ? '<h3>Сегодня</h3>' : ''}${nowPics.length ? `<div class="gal now">${nowPics.map(([m, k]) => `<figure data-k="${k}"><img src="${esc(m.src)}" alt="${esc(m.title || '')}" loading="lazy"><figcaption><i>${esc(m.title || '')}</i> ${esc([m.author, m.year].filter(Boolean).join(', '))}</figcaption></figure>`).join('')}</div>` : ''}
+    ${p?.today ? withRefs(p.today.text, p.today.src) : ''}
+    ${(s.now || []).length ? `${p?.today || nowPics.length ? '' : '<h3>Сегодня</h3>'}${s.now.map(f => `<p>${esc(f.value)} <a href="${esc(f.source_url)}" target="_blank" rel="noopener">${esc(f.source_title || 'источник')}</a></p>`).join('')}` : ''}
     <p>${[p?.wiki_url || c?.wiki_url].filter(Boolean).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">Статья в Википедии</a>`).join('')}</p>
     <p class="sub">Собрано по открытым источникам, у каждого факта — источник и цитата; редактор ещё не утвердил.</p>
     <details><summary>Источники (${facts.length})</summary><ol class="srcs">${facts.map(f =>
