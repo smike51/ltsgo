@@ -7,10 +7,8 @@
 
 Inputs: crawl/coins.json (coins, their metal and the rate in the traveller's roubles, with sources and quotes),
 crawl/prices-fix.json (what was paid for, kind of sum, hand-corrected amounts, stop), METHOD below (today's prices with sources).
-Method (research/prices.md): one rouble of the traveller in today's roubles is given as a range —
-  low: its silver at today's Bank of Russia price; high: the days of an unskilled worker's pay it was worth, paid at today's minimum wage.
-  For Karamzin that range was too wide (1 800-10 750), so his rouble is one figure: what a year's basket of plain food cost in Moscow
-  about 1789-1791 against the same basket today (BASKET); silver and pay stay on the page as the two bounds of the check.
+Method (research/prices.md): one rouble of the traveller is one figure in today's roubles — what a year's basket of plain food cost in his
+  years against the same basket today (BASKET). Its silver at the Bank of Russia price and the day's pay at the minimum wage are only a check.
 Everything is an estimate and a proposal: the page says so.
 """
 import json, os, re, urllib.parse
@@ -80,17 +78,42 @@ BASKET_SRC = [
      "quote": "Говядина Мясо и рыба кг 426,13 766,35 +79,8%"}]
 
 
-def basket():
-    """The rouble by food: the basket today / the basket then; lo, hi — with the dearer and the cheaper rye."""
-    now = sum(p * POOD * c for _, p, _, _, c in BASKET)
+# Goncharov: the same norms at Strumilin's prices of 1837-1839 (silver roubles), carried to 1853-1855 by his price index (1913 = 100)
+B1838 = {"мука ржаная": 3.62, "хлеб ржаной": 0.64, "мука пшеничная": 4.36, "крупа гречневая": 0.97, "говядина": 3.34, "масло коровье": 1.63,
+         "масло растительное": 0.87, "соль": 0.29}
+INDEX_1838, INDEX = 35.0, {1853: 43.0, 1854: 39.0, 1855: 40.0}
 
-    def then(rye):
-        g = {"rye": rye * POOD / 0.223, "beef": BEEF / (2.03 / (2.5 * POOD)), None: 1}
-        return sum(r * g[k] for _, _, r, k, _ in BASKET)
-    mid = sum(RYE.values()) / len(RYE)
+
+def basket(jk):
+    """The rouble by food: the basket today / the basket then; lo, hi — with the dearest and the cheapest year known."""
+    now = sum(p * POOD * c for _, p, _, _, c in BASKET)
+    if jk == "karamzin-1789":
+        def then(rye):
+            g = {"rye": rye * POOD / 0.223, "beef": BEEF / (2.03 / (2.5 * POOD)), None: 1}
+            return sum(r * g[k] for _, _, r, k, _ in BASKET)
+        ys, src = list(RYE.values()), BASKET_SRC
+        bread, beef = sum(ys) / len(ys), BEEF
+        text = {"place": "в Москве", "years": "около 1789–1791 годов", "vary": "С более дорогой или более дешёвой рожью тех лет",
+                "how": "Цены ржи и говядины взяты за эти годы; остальное — цены 1776–1782 годов, поднятые вслед за рожью и говядиной.",
+                "check": "Они дают слишком низкую и слишком высокую цену, наша лежит между ними. Серебро тогда было много дороже, чем сейчас, "
+                         "поэтому счёт по металлу занижает цену; труд чернорабочего был много дешевле, поэтому счёт по заработку её завышает."}
+    else:
+        def then(ix):
+            return sum(B1838.values()) * ix / INDEX_1838
+        ys = list(INDEX.values())
+        k = sum(ys) / len(ys) / INDEX_1838
+        bread, beef = B1838["мука ржаная"] / (10 * POOD) * k, B1838["говядина"] / (2.5 * POOD) * k
+        src = [{"title": "С. Г. Струмилин. Оплата труда в России, табл. 2 (нормы и цены 1837–1839) и табл. 4 (индекс цен 1853–1855)",
+                "url": BASKET_SRC[0]["url"], "quote": BASKET_SRC[0]["quote"]}, BASKET_SRC[2]]
+        text = {"place": "в России", "years": "1853–1855 годов", "vary": "По самому дорогому и самому дешёвому из этих трёх лет",
+                "how": "Цены продуктов известны за 1837–1839 годы, в основном московские; до 1853–1855 годов они подняты на 16 % по индексу цен Струмилина "
+                       "(за эти годы он построен по ценам на хлеб).",
+                "check": "Оба дают меньше. Серебро тогда было много дороже, чем сейчас, поэтому счёт по металлу занижает цену; а подёнщик в Петербурге "
+                         "мог купить на дневной заработок больше еды, чем сегодня на дневную часть МРОТ."}
+    mid = sum(ys) / len(ys)
     return {"now": round(now), "then": round(then(mid), 2), "value": round(now / then(mid), -2),
-            "lo": round(now / then(max(RYE.values())), -2), "hi": round(now / then(min(RYE.values())), -2),
-            "bread": round(57.76 / mid, -2), "beef": round(766.35 / BEEF, -2), "goods": [b[0] for b in BASKET], "src": BASKET_SRC}
+            "lo": round(now / then(max(ys)), -2), "hi": round(now / then(min(ys)), -2),
+            "bread": round(57.76 / bread, -2), "beef": round(766.35 / beef, -2), "goods": [b[0] for b in BASKET], "src": src, **text}
 
 
 ABBR = re.compile(r"(?:^|\s)(р|к|коп|руб|сер|асс|стерл|ст|ф|г|т|п|св|гг|см|ср)\.$", re.I)
@@ -132,10 +155,8 @@ def main():
         wg = [round(100 / k * TODAY["day_wage"]) for k in r["wage_kop"]]
         r["by_silver"], r["by_wage"] = sorted(sv), sorted(wg)
         r["days"] = sorted(round(100 / k, 2) for k in r["wage_kop"])
-        r["lo"], r["hi"] = min(sv + wg), max(sv + wg)
-        if jk == "karamzin-1789":
-            r["basket"] = basket()
-            r["lo"] = r["hi"] = r["basket"]["value"]
+        r["basket"] = basket(jk)
+        r["lo"] = r["hi"] = r["basket"]["value"]
     units = {jk: {} for jk in RUBLE}
     coins, gl = [], []
     for c in cfg:
@@ -241,8 +262,7 @@ def main():
         for g in gl:
             o.write(json.dumps(g, ensure_ascii=False) + "\n")
     for jk, r in RUBLE.items():
-        print(jk, "rouble today", r["lo"], "-", r["hi"], "| silver", r["by_silver"], "| wage", r["by_wage"])
-    print("basket", {k: v for k, v in RUBLE["karamzin-1789"]["basket"].items() if k not in ("src", "goods")})
+        print(jk, "rouble today", {k: r["basket"][k] for k in ("then", "now", "value", "lo", "hi", "bread", "beef")}, "| silver", r["by_silver"], "| wage", r["by_wage"])
     print("coins", len(coins), "| problems", bad)
 
 
