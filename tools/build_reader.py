@@ -12,6 +12,7 @@ BOOKS = {  # journey -> text folder
     'karamzin-1789': 'karamzin-letters',
     'goncharov-1852': 'goncharov-pallada',
     'polo-1271': 'marco-polo',
+    'nikitin-1468': 'nikitin-khozhenie',
     'homer-odyssey': 'homer-odyssey',
 }
 PARA = re.compile(r'§\s*(\d+)\.(\d+)')
@@ -28,6 +29,8 @@ SRC = {  # what the reader is told about the text (from texts/<book>/SOURCE.md)
                           'http://az.lib.ru/g/goncharow_i_a/text_0082.shtml'],
     'marco-polo': ['Перевод И. П. Минаева (изд. 1902, под ред. В. В. Бартольда); главы CC–CCIX в переводе нет. Примечания позднейших изданий не берём.',
                    'https://ru.wikisource.org/wiki/Книга_о_разнообразии_мира_(Поло;_Минаев)'],
+    'nikitin-khozhenie': ['Древнерусский текст Троицкого списка (по Викитеке); деление на 8 частей — наше, в рукописи глав нет. Примечания издания не берём.',
+                          'https://ru.wikisource.org/wiki/Хождение_за_три_моря_Афанасия_Никитина'],
     'homer-odyssey': ['Перевод В. А. Жуковского; оригинал — издание A. T. Murray, 1919 (Perseus Digital Library). Номера — стихи оригинала.',
                       'https://www.perseus.tufts.edu/'],
 }

@@ -1,0 +1,434 @@
+{
+ "journey": "nikitin-1468",
+ "note": "How Nikitin went (§ = part.paragraph). Volga: a boat down the river; seas: a ship (тава in the Indian Ocean) through our 'via' points, not the book's. Read by tools/fix_legs.py.",
+ "legs": {
+  "kalyazin": {
+   "vessel": "boat",
+   "transport": "water",
+   "transport_text": "вниз по Волге на судне"
+  },
+  "uglich": {
+   "vessel": "boat",
+   "transport": "water",
+   "transport_text": "вниз по Волге на судне"
+  },
+  "kostroma": {
+   "vessel": "boat",
+   "transport": "water",
+   "transport_text": "вниз по Волге на судне"
+  },
+  "plyos": {
+   "vessel": "boat",
+   "transport": "water",
+   "transport_text": "вниз по Волге на судне"
+  },
+  "nizhny-novgorod": {
+   "vessel": "boat",
+   "transport": "water",
+   "transport_text": "вниз по Волге на судне"
+  },
+  "kazan": {
+   "vessel": "boat",
+   "transport": "water",
+   "transport_text": "вниз по Волге на судне"
+  },
+  "sarai": {
+   "vessel": "boat",
+   "transport": "water",
+   "transport_text": "вниз по Волге на судне"
+  },
+  "buzan": {
+   "vessel": "boat",
+   "transport": "water",
+   "transport_text": "вниз по Волге на судне"
+  },
+  "astrakhan": {
+   "vessel": "boat",
+   "transport": "water",
+   "transport_text": "вниз по Волге на судне"
+  },
+  "volga-mouth": {
+   "vessel": "boat",
+   "transport": "water",
+   "transport_text": "вниз по Волге на судне"
+  },
+  "tarki": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "морем вдоль западного берега Хвалынского (Каспийского) моря",
+   "note": "§ 2.5: два судна пошли в Дербент; меньшее разбило бурей у Тарков. Путь вдоль берега — наш.",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       47.7,
+       45.0
+      ],
+      [
+       47.75,
+       43.8
+      ]
+     ]
+    }
+   ]
+  },
+  "derbent": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "морем в Дербент",
+   "note": "§ 2.6",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       47.8,
+       42.7
+      ],
+      [
+       48.35,
+       42.15
+      ]
+     ]
+    }
+   ]
+  },
+  "chapakur": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "за море, из Баку в Чапакур",
+   "note": "§ 2.9: «изъ Баки пошелъ есми за море к Чебокару». Путь — наш.",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       50.3,
+       40.0
+      ],
+      [
+       51.2,
+       38.6
+      ],
+      [
+       52.2,
+       37.3
+      ]
+     ]
+    }
+   ]
+  },
+  "muscat": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "в таве (индийском корабле) с конями, через Индийское море",
+   "note": "§ 3.3, 4.1",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       56.6,
+       26.6
+      ],
+      [
+       57.3,
+       25.3
+      ],
+      [
+       58.3,
+       24.1
+      ]
+     ]
+    }
+   ]
+  },
+  "khambhat": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "морем вдоль берега: Дега, Гуджарат, Камбей",
+   "note": "§ 4.1: Дега и Кузрят не отождествлены, путь — наш.",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       60.5,
+       23.2
+      ],
+      [
+       66.0,
+       23.6
+      ],
+      [
+       68.8,
+       22.4
+      ],
+      [
+       71.0,
+       20.8
+      ],
+      [
+       72.5,
+       21.4
+      ]
+     ]
+    }
+   ]
+  },
+  "chaul": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "в таве 6 недель до Чаула",
+   "note": "§ 4.1",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       72.3,
+       20.8
+      ],
+      [
+       72.7,
+       19.3
+      ]
+     ]
+    }
+   ]
+  },
+  "ethiopia": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "в таве через Индийское море, месяц не видя берега",
+   "note": "§ 8.7: «на другий же месяць увидех горы Ефиопскыа». Где пристали — неизвестно.",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       72.6,
+       17.4
+      ],
+      [
+       66.0,
+       14.5
+      ],
+      [
+       57.0,
+       12.5
+      ],
+      [
+       51.5,
+       11.9
+      ]
+     ]
+    }
+   ]
+  },
+  "muscat#2": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "морем 12 дней до Маската",
+   "note": "§ 8.9",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       51.5,
+       12.4
+      ],
+      [
+       54.5,
+       14.6
+      ],
+      [
+       57.6,
+       18.0
+      ],
+      [
+       59.6,
+       21.6
+      ],
+      [
+       59.2,
+       23.0
+      ]
+     ]
+    }
+   ]
+  },
+  "hormuz#2": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "морем 9 дней до Ормуза",
+   "note": "§ 8.9",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       58.3,
+       24.2
+      ],
+      [
+       57.2,
+       25.4
+      ],
+      [
+       56.7,
+       26.4
+      ]
+     ]
+    }
+   ]
+  },
+  "platana": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "на корабле до Кафы; ветер отбросил к Платане",
+   "note": "§ 8.13: дошли до Вонады, ветер вернул к Трапезунду, 15 дней в Платане.",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       39.65,
+       41.05
+      ]
+     ]
+    }
+   ]
+  },
+  "balaklava": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "Чёрным морем; занесло к Балаклаве",
+   "note": "§ 8.14. Путь — наш.",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       38.6,
+       41.3
+      ],
+      [
+       37.0,
+       41.7
+      ],
+      [
+       35.2,
+       42.6
+      ],
+      [
+       34.0,
+       43.7
+      ],
+      [
+       33.55,
+       44.35
+      ]
+     ]
+    }
+   ]
+  },
+  "gurzuf": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "вдоль Крыма к Гурзуфу",
+   "note": "§ 8.14",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       33.9,
+       44.38
+      ]
+     ]
+    }
+   ]
+  },
+  "kaffa": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "вдоль Крыма в Кафу",
+   "note": "§ 8.14",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": [
+      [
+       34.8,
+       44.6
+      ],
+      [
+       35.3,
+       44.92
+      ]
+     ]
+    }
+   ]
+  },
+  "hormuz": {
+   "vessel": "ship",
+   "mark": "nave",
+   "transport": "water",
+   "transport_text": "с пристани Бендер на остров Ормуз, 4 мили морем",
+   "note": "§ 3.2: «оттуды ити моремъ до Гурмыза 4 мили»",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "via": []
+    }
+   ]
+  },
+  "lar#2": {
+   "transport_text": "с острова на материк, потом сухим путём до Лара",
+   "parts": [
+    {
+     "tr": "water",
+     "by": "sea",
+     "to": [
+      56.28,
+      27.18
+     ]
+    },
+    {
+     "tr": "horse",
+     "by": "road"
+    }
+   ]
+  }
+ }
+}

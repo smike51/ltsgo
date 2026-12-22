@@ -5,7 +5,7 @@
 import glob, json, os, sys
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-books = {'goncharov-1852': 'goncharov-pallada', 'karamzin-1789': 'karamzin-letters', 'polo-1271': 'marco-polo', 'homer-odyssey': 'homer-odyssey'}
+books = {'goncharov-1852': 'goncharov-pallada', 'karamzin-1789': 'karamzin-letters', 'polo-1271': 'marco-polo', 'homer-odyssey': 'homer-odyssey', 'nikitin-1468': 'nikitin-khozhenie'}
 texts = {}
 def book_has(jk, q):
     if jk not in texts:
@@ -62,7 +62,7 @@ for f in sorted(glob.glob(os.path.join(root, 'crawl', 'out', 'place-profiles', '
             p['why_here'] = w
         if x.get('tagline'): p['tagline'] = x['tagline']; tags.setdefault(p['journey'], {})[p['key']] = x['tagline']
         if x.get('why'): p['why'] = (p.get('why', '') + ' | Лицо места: ' + x['why']).strip(' |')
-idx = {'karamzin-1789': [], 'goncharov-1852': [], 'polo-1271': [], 'homer-odyssey': []}  # an index for every book, even empty: the map asks for it
+idx = {'karamzin-1789': [], 'goncharov-1852': [], 'polo-1271': [], 'homer-odyssey': [], 'nikitin-1468': []}  # an index for every book, even empty: the map asks for it
 for (jk, key), p in pages.items():
     os.makedirs(os.path.join(out, jk), exist_ok=True)
     with open(os.path.join(out, jk, f'{key}.json'), 'w', encoding='utf-8', newline='\n') as fh:
