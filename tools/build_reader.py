@@ -13,6 +13,7 @@ BOOKS = {  # journey -> text folder
     'goncharov-1852': 'goncharov-pallada',
     'polo-1271': 'marco-polo',
     'clavijo-1403': 'clavijo-samarkand',
+    'nikitin-1468': 'nikitin-khozhenie',
     'homer-odyssey': 'homer-odyssey',
 }
 PARA = re.compile(r'§\s*(\d+)\.(\d+)')
@@ -31,6 +32,8 @@ SRC = {  # what the reader is told about the text (from texts/<book>/SOURCE.md)
                    'https://ru.wikisource.org/wiki/Книга_о_разнообразии_мира_(Поло;_Минаев)'],
     'clavijo-samarkand': ['Перевод под редакцией И. И. Срезневского, СПб., 1881 (Сборник Отделения русского языка и словесности, т. 28, № 1), в современной орфографии; текст распознан со скана. Испанский текст — оттуда же, по изданию 1782 года, распознан со скана и не вычитан.',
                           'https://commons.wikimedia.org/wiki/File:Сборник_ОРЯиС-28-1881-Toronto.pdf'],
+    'nikitin-khozhenie': ['Древнерусский текст Троицкого списка (по Викитеке); деление на 8 частей — наше, в рукописи глав нет. Примечания издания не берём.',
+                          'https://ru.wikisource.org/wiki/Хождение_за_три_моря_Афанасия_Никитина'],
     'homer-odyssey': ['Перевод В. А. Жуковского; оригинал — издание A. T. Murray, 1919 (Perseus Digital Library). Номера — стихи оригинала.',
                       'https://www.perseus.tufts.edu/'],
 }

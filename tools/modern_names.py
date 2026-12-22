@@ -58,6 +58,33 @@ ODY = {
     'scheria': ('остров Корфу (Керкира)', 'Греция'), 'ithaca-phorcys': ('бухта Дексия у Вати, Итака', 'Греция'),
     'eumaeus': ('плато Марафия, Итака', 'Греция'), 'ithaca-palace': ('Ставрос, север Итаки', 'Греция'),
 }
+# other books, by stop key: the book's name is old (Кафа, Хаджи-Тархан) or the place is a guess (approx -> «вероятно»)
+HAND = {'nikitin-1468': {
+    'astrakhan': ('Астрахань (городище Шареный бугор)', 'Россия', False), 'sarai': ('Селитренное городище, Астраханская область', 'Россия', True),
+    'buzan': ('река Бузан у Красного Яра', 'Россия', True), 'volga-mouth': ('дельта Волги', 'Россия', True),
+    'shamakhi': ('Шемаха', 'Азербайджан', True), 'chapakur': ('побережье Мазандерана', 'Иран', True),
+    'damavand': ('Демавенд', 'Иран', False), 'tarom': ('Хаджиабад, Хормозган', 'Иран', True),
+    'bandar-abbas': ('Бендер-Аббас', 'Иран', False), 'hormuz': ('остров Ормуз', 'Иран', False),
+    'khambhat': ('Кхамбхат, Гуджарат', 'Индия', False), 'pali': ('Пали, Махараштра', 'Индия', True),
+    'srisailam': ('Шрисайлам', 'Индия', True), 'kalaburagi': ('Калабураги (Гулбарга)', 'Индия', False),
+    'kollur': ('Коллур на Кришне', 'Индия', True), 'dabhol': ('Дабхол', 'Индия', False),
+    'ethiopia': ('берег Сомали', 'Сомали', True), 'abarkuh': ('Аберкух', 'Иран', True),
+    'trabzon': ('Трабзон', 'Турция', False), 'platana': ('Акчаабат', 'Турция', False),
+    'kaffa': ('Феодосия', 'Украина, Россия', False), 'plyos': ('Плёс', 'Россия', False),
+}, 'clavijo-1403': {
+    'carpi': ('Керпе', 'Турция', True),
+    'platana': ('Акчаабат', 'Турция', False),
+    'delibaba': ('Делибаба, провинция Эрзурум', 'Турция', True),
+    'surmari': ('берег Аракса у Тузлуджи', 'Турция', True),
+    'soltaniyeh': ('Солтание', 'Иран', False),
+    'lar-valley': ('долина Лар у Демавенда', 'Иран', True),
+    'talicia': ('окрестности Самарканда', 'Узбекистан', True),
+    'dilkusha': ('восточнее Самарканда', 'Узбекистан', True),
+    'kanigil': ('Канигиль под Самаркандом', 'Узбекистан', True),
+    'karabakh': ('Бейлаганский район', 'Азербайджан', True),
+    'sarakhs': ('Серахс на реке Теджен', 'Иран, Туркменистан', True),
+    'murghab': ('река Мургаб у Йолотена', 'Туркменистан', True),
+}}
 E = entities(qids, 'labels|claims|sitelinks')
 countries = set()
 for e in E.values():
@@ -79,5 +106,6 @@ for q, e in E.items():
             cs.append(C[v])
     sl = (e.get('sitelinks') or {}).get('ruwiki')
     out[q] = {'name': label(e), 'country': cs, 'wiki': 'https://ru.wikipedia.org/wiki/' + sl['title'].replace(' ', '_') if sl else None}
-json.dump({'places': out, 'odyssey': {k: {'name': n, 'country': [c], 'approx': True} for k, (n, c) in ODY.items()}}, open(OUT, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+json.dump({'places': out, 'odyssey': {k: {'name': n, 'country': [c], 'approx': True} for k, (n, c) in ODY.items()},
+           'hand': {j: {k: {'name': n, 'country': c.split(', '), 'approx': a, 'hand': True} for k, (n, c, a) in v.items()} for j, v in HAND.items()}}, open(OUT, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 print(len(out), 'places,', len(ODY), 'odyssey stops,', sum(1 for v in out.values() if not v['country']), 'without a country')

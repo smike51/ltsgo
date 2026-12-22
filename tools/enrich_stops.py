@@ -10,7 +10,7 @@ import glob, json, os, re, sys, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOURNEYS = {"karamzin-1789": ("karamzin-letters", "karamzin"), "goncharov-1852": ("goncharov-pallada", "goncharov"),
-            "polo-1271": ("marco-polo", "polo"),
+            "polo-1271": ("marco-polo", "polo"), "nikitin-1468": ("nikitin-khozhenie", "nikitin"),
             "clavijo-1403": ("clavijo-samarkand", "clavijo"),
             "homer-odyssey": ("homer-odyssey", "homer")}
 ONLY = [x for x in os.environ.get("LTSGO_ONLY", "").split(",") if x]
@@ -189,10 +189,11 @@ def enrich(root=ROOT, only=None):
             # up to 6 pictures of the time, then up to 3 photos of today (crawl/out/city-media/now-*.jsonl, era "now")
             s["media"] = [m for m in ml if m.get("era") != "now"][:6] + [m for m in ml if m.get("era") == "now"][:3]
             # today: the name of the place now and its country (kb/staging/_shared/modern-names.json, tools/modern_names.py)
-            mn = MODERN["places"].get(s.get("wikidata")) if s.get("wikidata") else MODERN["odyssey"].get(s["key"])
+            mn = (MODERN.get("hand", {}).get(jkey, {}).get(s["key"]) or
+                  (MODERN["places"].get(s.get("wikidata")) if s.get("wikidata") else MODERN["odyssey"].get(s["key"])))
             if mn and mn.get("country"):
                 # the stop's own name is already today's Russian name (Wikidata labels can be a municipality); Wikidata gives the country
-                tn = mn["name"] if mn.get("approx") else re.sub(r"\s*\([^)]*\)", "", s["name"]).strip()
+                tn = mn["name"] if mn.get("approx") or mn.get("hand") else re.sub(r"\s*\([^)]*\)", "", s["name"]).strip()
                 s["modern"] = {"name": tn, "country": mn["country"], "approx": bool(mn.get("approx")), "wiki": mn.get("wiki")}
             else:
                 s.pop("modern", None)
@@ -228,7 +229,8 @@ def enrich(root=ROOT, only=None):
                         if acc >= k:
                             break
             hits = [x for x in sents[start:] + sents[:start] if pat.search(x.lower().replace("ё", "е")) and 50 < len(x) < 600 and x.count(" -- ") < 3]
-            s["quotes"] = hits[:2]
+            # a stop of an old text (Nikitin: «Колязин», «Углеч») may not match today's name: keep the anchor sentence then
+            s["quotes"] = hits[:2] or [q for q in qs if s.get("date_in_text") and " ".join(s["date_in_text"].split()) in " ".join(q.split())] or qs[:1]
             nfix += 1
         print(jkey, "stops given their own sentences instead of the chapter's first quotes:", nfix)
         # legs made of several transports (London -> Portsmouth by rail, then the frigate): kb/staging/<book>/route/leg_parts.json

@@ -40,6 +40,8 @@ JOURNEYS = {
                   "author_ru": "Марко Поло", "years": "1271–1295", "borders": "world_1279"},
     "clavijo-1403": {"book": "clavijo-samarkand", "short": "clavijo", "slug": "clavijo", "title_ru": "Дневник путешествия ко двору Тимура в Самарканд",
                      "author_ru": "Руи Гонсалес де Клавихо", "years": "1403–1406", "borders": "world_1400"},
+    "nikitin-1468": {"book": "nikitin-khozhenie", "short": "nikitin", "slug": "nikitin", "title_ru": "Хожение за три моря",
+                     "author_ru": "Афанасий Никитин", "years": "1468–1474", "borders": "world_1492"},
 }
 # LTSGO_ONLY=polo-1271 (comma list): rebuild only these journeys; the others' data files stay as they are
 # (on a machine without searoute a full run would redraw their sea legs as straight lines)
