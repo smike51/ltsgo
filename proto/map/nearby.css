@@ -1,0 +1,15 @@
+/* places the way passes by and places the book tells about (nearby.js) */
+.near{display:flex;flex-direction:column;gap:2px;margin:14px 0 4px}
+.near .eyebrow{margin:8px 0 2px}
+.near button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:46px 1fr;gap:10px;align-items:center;padding:5px 0;width:100%}
+.near button:hover b,.near button:focus-visible b{text-decoration:underline}
+.near button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.near button .ph{width:46px;height:46px;object-fit:cover;border:1px solid var(--line);background:#EFE9DC;display:block}
+.near button b{display:block;font:600 .9rem/1.25 var(--f-body)}
+.near button small{display:block;font-size:.8rem;line-height:1.3;color:var(--muted)}
+.near details summary{cursor:pointer;font-size:.84rem;color:var(--sea);padding:6px 0}
+.pg.near-pg .hero figure img{cursor:zoom-in}
+.pg.near-pg .rel{display:inline-block;font:500 .72rem/1.4 var(--f-mono);border:1px solid var(--line);padding:2px 8px;margin:0 0 10px}
+.pg.near-pg .nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.pg.near-pg .nav button{font:500 .84rem var(--f-body);background:none;border:1px solid var(--line);padding:7px 11px;cursor:pointer;color:var(--ink)}
+.pg.near-pg .nav button:hover{border-color:var(--ink)}

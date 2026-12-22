@@ -1,0 +1,197 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "pem",
+ "year": 1274,
+ "lead": "Оазис на реке к востоку от Хотана, где Марко находит цветные камни и записывает удивительный брачный обычай. Где именно стоял его город Пеин, точно не знают.",
+ "ident": {
+  "text": "Марко пишет Пеин (в части рукописей Пем). Юл отождествляет его с городом Пима, первым на обратном пути Сюаньцзана из Хотана, в 330 ли к востоку от столицы, и считает, что он стоял недалеко от Керии. Грено считает, что это, по-видимому, сама Керия — единственный настоящий город между Хотаном и Лобнором; Шоу искал Пиму в занесённых песком землях к северу, возможно на реке Керии. Точка на карте поэтому приблизительная.",
+  "src": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ]
+ },
+ "sections": [
+  {
+   "title": "Река и камни",
+   "text": "Река Керия сбегает с Куньлуня на север и теряется в песках, не доходя до Тарима; вдоль неё и держатся оазисы. Марко говорит о реке с яшмой и халцедоном. Юл думает, что это разные сорта нефрита: в реках соседнего Хотана его добывали ныряльщики. Задолго до Марко этот край знали под именем Юми: так писал о нём китайский посол Чжан Цянь.",
+   "src": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Обычай, о котором стоит рассказать",
+   "text": "Если муж уезжает дольше чем на двадцать дней, жена вправе взять другого, а он — жениться там, куда приехал. Это слова Марко, проверить их по другим свидетельствам о Пеине нечем. Юл осторожно предполагает, что речь может идти о временных браках, обычных в караванных городах Средней Азии, где проезжий женился на срок своей стоянки.",
+   "src": [
+    9,
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Протяжённость области, по Марко",
+   "value": "пять дней пути",
+   "src": [
+    11
+   ]
+  },
+  {
+   "label": "От Хотана до Пимы, по Сюаньцзану",
+   "value": "330 ли к востоку",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "644",
+   "text": "в Пиме, по пути Сюаньцзана в Китай, рассказывают о городе, занесённом песком",
+   "src": [
+    1,
+    13
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Пима — первый город Сюаньцзана после Хотана, в 330 ли к востоку.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "first city reached by Hiuen Tsang on his return to China after quitting Khotan, and which lay 330 _li_ east of the latter city."
+  },
+  {
+   "n": 2,
+   "text_ru": "Юл: Пима была недалеко от Керии.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Pima cannot have been very far from _Kiria_"
+  },
+  {
+   "n": 3,
+   "text_ru": "Грено: это, по-видимому, сама Керия, единственный настоящий город между Хотаном и Лобнором.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "it appears to be _Kiria itself_, which is the only real town between Khotan and the Lobnor."
+  },
+  {
+   "n": 4,
+   "text_ru": "Шоу предполагал, что Пима лежала в песках, возможно на реке Керии.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Here Mr. Shaw supposes Pima lay (perhaps upon the river of Kiria)."
+  },
+  {
+   "n": 5,
+   "text_ru": "Река течёт с Куньлуня на север и теряется в пустыне.",
+   "source_url": "https://en.wikipedia.org/wiki/Keriya_River",
+   "source_title": "Keriya River — Wikipedia",
+   "quote": "mountain range north into the endorheic Tarim Basin, but is lost in the desert"
+  },
+  {
+   "n": 6,
+   "text_ru": "Юл: яшма и халцедон Марко — вероятно, разновидности нефрита.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The Jasper and Chalcedony of our author are probably only varieties of the semi-precious mineral called by us popularly _Jade_"
+  },
+  {
+   "n": 7,
+   "text_ru": "Под именем Юми эти места называл китайский посол Чжан Цянь в отчёте 125 года до н. э.",
+   "source_url": "https://en.wikipedia.org/wiki/Yutian_County,_Xinjiang",
+   "source_title": "Yutian County, Xinjiang — Wikipedia",
+   "quote": "The name Yumi was used by the Chinese envoy Zhang Qian in his 125 BCE report"
+  },
+  {
+   "n": 8,
+   "text_ru": "Нефрит Туркестана добывают ныряльщики в реках Хотана.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The Jade of Turkestan is largely derived from water-rolled boulders fished up by divers in the rivers of Khotan"
+  },
+  {
+   "n": 9,
+   "text_ru": "Если муж отсутствует больше 20 дней, жена может выйти за другого.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "If the husband of any woman go away upon a journey and remain away for more than 20 days"
+  },
+  {
+   "n": 10,
+   "text_ru": "Юл связывает это с временными браками в караванных городах.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Possibly this may refer to the custom of temporary marriages which seems to prevail in most towns of Central Asia which are the halting-places of caravans"
+  },
+  {
+   "n": 11,
+   "text_ru": "Пеин тянется на пять дней пути.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Pein is a province five days in length"
+  },
+  {
+   "n": 12,
+   "text_ru": "Юл: «Пеин» легко могло получиться из «Пем» при переписке; так и читают некоторые рукописи.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "_Pein_ may easily have been miscopied for _Pem_, which is indeed the reading of some MSS."
+  },
+  {
+   "n": 13,
+   "text_ru": "В Пиме в 644 году рассказывали предание о городе, занесённом песком.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "At Pima itself, in A.D. 644, there was a story of the destruction of a city lying further north"
+  },
+  {
+   "n": 101,
+   "text_ru": "Уезд называют родиной нефрита.",
+   "source_url": "https://en.wikipedia.org/wiki/Yutian_County,_Xinjiang",
+   "source_title": "Yutian County, Xinjiang — Wikipedia",
+   "quote": "Yutian County is dubbed the \"Home of Jade\"."
+  },
+  {
+   "n": 102,
+   "text_ru": "Жители имеют всё в изобилии, включая хлопок, и живут ремеслом и торговлей.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The people have plenty of all products, including cotton. They live by manufactures and trade."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Керия_(уезд)",
+ "status": "proposal",
+ "why": "Отождествление приблизительное; брачный обычай известен только из книги. | Лицо места: Опасности книга не называет.",
+ "famous": {
+  "text": "В книге это место помнят по двум вещам: камням в реках и свободному брачному обычаю. Нынешний уезд на этом месте зовут «родиной нефрита».",
+  "src": [
+   101
+  ]
+ },
+ "interest": {
+  "text": "Из здешнего — хлопок и камень из реки. Жители, пишет Марко, живут торговлей и ремёслами, и всего у них вдоволь.",
+  "src": [
+   102
+  ]
+ },
+ "today": {
+  "text": "Уезд Юйтянь (Керия) в округе Хотан.",
+  "src": [
+   101
+  ]
+ },
+ "why_here": {
+  "text": "Пеин — следующая остановка каравана после Хотана. Марко называет столицу, реку с камнями, занятия жителей и брачный обычай.",
+  "para": "§ 55.1",
+  "quote": "Есть здесь река, где водятся яшма и халцедон."
+ },
+ "tagline": "Нефритовые реки и жёны, не ждущие мужей дольше двадцати дней"
+}

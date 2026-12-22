@@ -1,0 +1,257 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "champa",
+ "year": 1291,
+ "lead": "Чампа — морское царство чамов на берегу нынешнего центрального Вьетнама. К приезду Марко оно только что отбилось от монгольского вторжения и, по книге, платило хану дань слонами.",
+ "ident": {
+  "text": "Марко называет страну Чианба и ведёт к ней 1500 миль на юго-запад от Зайтона. Это Чампа, по-китайски Чжаньчэн; столицей тогда была Виджайя в нынешней провинции Биньдинь, близ Куинёна, где и поставлена точка. Город Марко не называет.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Царство и война",
+   "text": "Виджайя к XII веку стала главным центром чамов. Царь Индраварман V правил с 1257 года. В 1283 году полководец Согету (у Марко Сугата) высадился с моря и взял столицу, но чамы ушли в горы и вели партизанскую войну. К лету 1285 года монголы были вытеснены, а Согету тогда же погиб в бою в Дайвьете.",
+   "src": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    17
+   ]
+  },
+  {
+   "title": "Дань слонами",
+   "text": "Марко говорит, что в 1278 году хан послал войско на старого царя и тот запросил мира, пообещав каждый год по двадцать слонов. Год и ход дела не сходятся с китайскими записями: войну начали в 1282–1283 годах, после захвата чамами послов, а не в 1278-м. В 1278 году, по Юлу, Сугата лишь требовал подчинения. Посольства со слонами у Индравармана были, но точных двадцати в год источники не называют.",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Что видел Марко",
+   "text": "Марко пишет, что был здесь в 1285 году и насчитал у царя триста двадцать шесть детей. Но в разных рукописях год разный, и Юл считает дату в тексте неверной. Алоэ книги — это ароматное орлиное дерево, настоящий товар этого берега: его привозили из горных долин по реке у Виджайи и вывозили морем.",
+   "src": [
+    12,
+    13,
+    14
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Правление Индравармана V",
+   "value": "с 1257",
+   "src": [
+    5
+   ]
+  },
+  {
+   "label": "Флот Согету",
+   "value": "100 кораблей, 5000 человек",
+   "src": [
+    15
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1278",
+   "text": "Согету требует подчинения",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1283",
+   "text": "Монголы высаживаются и берут Виджайю",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1285",
+   "text": "Монголы вытеснены",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1288",
+   "text": "Смерть Индравармана V",
+   "src": [
+    16
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Юл отождествляет Чампу Марко с Чжаньчэном китайских летописей.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "identity of Champa and Chen-ching"
+  },
+  {
+   "n": 2,
+   "text_ru": "Виджайя — столица Чампы в провинции Биньдинь.",
+   "source_url": "https://en.wikipedia.org/wiki/Vijaya_(Champa)",
+   "source_title": "Vijaya (Champa) — Wikipedia",
+   "quote": "was the capital of the Kingdom of Champa located in modern-day An Nhơn, Bình Định province, Vietnam."
+  },
+  {
+   "n": 3,
+   "text_ru": "С XII века главным центром стала Виджайя.",
+   "source_url": "https://en.wikipedia.org/wiki/Champa",
+   "source_title": "Champa — Wikipedia",
+   "quote": "Indrapura was still one of the major centers of Champa until being surpassed by Vijaya in the 12th century."
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1283 году Согету начал кампанию, взяв Виджайю.",
+   "source_url": "https://en.wikipedia.org/wiki/Champa",
+   "source_title": "Champa — Wikipedia",
+   "quote": "The Yuan campaign led by General Sogetu against the Cham began in February 1283 with their initial capture of Vijaya"
+  },
+  {
+   "n": 5,
+   "text_ru": "Индраварман V правил с 1257 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Indravarman_V",
+   "source_title": "Indravarman V — Wikipedia",
+   "quote": "was a king of Champa whose reign began in 1257"
+  },
+  {
+   "n": 6,
+   "text_ru": "Флот Согету высадился в феврале 1283 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Vietnam",
+   "source_title": "Mongol invasions of Vietnam — Wikipedia",
+   "quote": "Sogetu's fleet arrived on Champa's shore, near modern-day, in February 1283."
+  },
+  {
+   "n": 7,
+   "text_ru": "К июню 1285 года монголы были отбиты.",
+   "source_url": "https://en.wikipedia.org/wiki/Champa",
+   "source_title": "Champa — Wikipedia",
+   "quote": "eventually repelling the Mongols back to China by June 1285"
+  },
+  {
+   "n": 8,
+   "text_ru": "Согету погиб в 1285 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Indravarman_V",
+   "source_title": "Indravarman V — Wikipedia",
+   "quote": "after Sogetu's death in 1285"
+  },
+  {
+   "n": 9,
+   "text_ru": "Причиной похода стало заключение юаньских послов под стражу принцем Хариджитом в 1282 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Vietnam",
+   "source_title": "Mongol invasions of Vietnam — Wikipedia",
+   "quote": "they were detained and imprisoned by the Cham Prince Harijit"
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1278 году Согету (Соту) послал требование подчиниться, и царь согласился.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "In 1278 Sotu sent an envoy to Chen-ching to claim the king’s\n  submission, which was rendered"
+  },
+  {
+   "n": 11,
+   "text_ru": "Индраварман присылал слонов, прося вывести войска.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D1%80%D0%B0%D0%B2%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_V",
+   "source_title": "Индраварман V — Википедия",
+   "quote": "с 3 слонами с просьбой вывести монголо-китайские войска из Тямпы"
+  },
+  {
+   "n": 12,
+   "text_ru": "Марко: в 1285 году он был в стране.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "In the year of Christ 1285, Messer Marco Polo was in that\ncountry"
+  },
+  {
+   "n": 13,
+   "text_ru": "Юл: дата в тексте явно неверна и различается по рукописям.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The date in\n  the text we see to be wrong, and as usual it varies in different\n  MSS."
+  },
+  {
+   "n": 14,
+   "text_ru": "Орлиное дерево вывозили по реке из горных долин.",
+   "source_url": "https://en.wikipedia.org/wiki/Vijaya_(Champa)",
+   "source_title": "Vijaya (Champa) — Wikipedia",
+   "quote": "The river leading up into the highlands to the west was important for the trade with highland peoples supplying Champa with luxury goods such as eaglewood for export."
+  },
+  {
+   "n": 15,
+   "text_ru": "Согету располагал 5000 человек и сотней кораблей.",
+   "source_url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Vietnam",
+   "source_title": "Mongol invasions of Vietnam — Wikipedia",
+   "quote": "Sogetu led a maritime invasion of Champa with 5,000 men, but could only muster 100 ships"
+  },
+  {
+   "n": 16,
+   "text_ru": "Индраварман V умер в 1288 году.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%B4%D1%80%D0%B0%D0%B2%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_V",
+   "source_title": "Индраварман V — Википедия",
+   "quote": "Он умер в 1288 году"
+  },
+  {
+   "n": 17,
+   "text_ru": "Согету убит в бою в Дайвьете в июне 1285 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Vietnam",
+   "source_title": "Mongol invasions of Vietnam — Wikipedia",
+   "quote": "Sogetu was killed in the Battle of Chương Dương near the capital"
+  },
+  {
+   "n": 101,
+   "text_ru": "Чампа торговала по всему Южно-Китайскому морю.",
+   "source_url": "https://en.wikipedia.org/wiki/Champa",
+   "source_title": "Champa — Wikipedia",
+   "quote": "had commercial links across the South China Sea"
+  },
+  {
+   "n": 102,
+   "text_ru": "Чамы вели партизанскую войну против монголов два года вместе с Дайвьетом.",
+   "source_url": "https://en.wikipedia.org/wiki/Champa",
+   "source_title": "Champa — Wikipedia",
+   "quote": "wage a guerrilla resistance against the Yuan for two years, together with Dai Viet"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Тямпа",
+ "status": "proposal",
+ "why": "Был ли Марко здесь в 1285 или в другой год, неясно: дата в рукописях разная; двадцать слонов в год известны только из книги. | Лицо места: Сегодняшнее состояние места по источникам пачки не описано.",
+ "famous": {
+  "text": "Чампа была известна как морская держава чамов и как поставщик слонов и ароматного дерева. Марко запомнил здесь обычай: царь первым видел каждую девушку.",
+  "src": [
+   101,
+   14
+  ]
+ },
+ "danger": {
+  "text": "В 1283 году берег стал полем войны: монгольский десант занял столицу, а чамы воевали в горах ещё два года.",
+  "src": [
+   4,
+   102
+  ]
+ },
+ "interest": {
+  "text": "Марко называет слонов, алоэ и чёрное дерево, из которого делают шахматы и чернильницы. Из горных долин в Виджайю возили орлиное дерево.",
+  "src": [
+   14
+  ]
+ },
+ "why_here": {
+  "text": "Марко пишет, что бывал здесь в 1285 году; в книге это остановка на пути в Индию.",
+  "para": "§ 162.6",
+  "quote": "когда я, Марко Поло, был там"
+ },
+ "tagline": "Царство слонов и алоэ, отбившееся от монгольского флота"
+}

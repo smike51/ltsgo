@@ -1,0 +1,266 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "wuwei",
+ "year": 1275,
+ "lead": "Город в коридоре Хэси, главный в тангутском «царстве Ергинул»: три веры, огромные косматые быки, лучший, по Марко, в свете мускус и фазаны с длиннейшими хвостами.",
+ "ident": {
+  "text": "Ергинул, или Ергигул, отождествляют с Лянчжоу (ныне Увэй): Палладий видел в нём Эричжоу монгольского «Сокровенного сказания», то есть Силян китайских хроник, а Клапрот вывел то же из Рашид ад-Дина. Потье предпочитал соседний Юнчан, а Юл допускал, что сам город лежал севернее обоих. Поэтому «вероятно».",
+  "src": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "sections": [
+  {
+   "title": "Коридор на запад",
+   "text": "Увэй стоит в коридоре Хэси, единственной дороге из Центрального Китая в Среднюю Азию. Отсюда, по книге, одна дорога ведёт на юго-восток, в Катай, и на ней лежит Синьцзю — по Юлу, нынешний Синин, ближайший к Тибету китайский город. Тангутское государство, которому принадлежали эти земли, монголы уничтожили: Лянчжоу пал в 1226 году. Марко называет жителями несториан, «идолопоклонников» и мусульман.",
+   "src": [
+    5,
+    6,
+    7,
+    8,
+    17
+   ]
+  },
+  {
+   "title": "Быки со слона",
+   "text": "«Дикие быки со слона» с длинной шерстью — это яки. Марко привёз их шерсть в Венецию как диковину. Про домашних книга говорит, что их ловят дикими и пускают на племя. Юл возражает: это давно выведенная порода, молодых диких не ловят, хотя кровь диких к ней могли иногда подмешивать. В одной из версий книги есть ещё помесь яка с обычной коровой, отличный рабочий скот.",
+   "src": [
+    9,
+    10,
+    11,
+    18
+   ]
+  },
+  {
+   "title": "Мускус и кабарга",
+   "text": "Зверька «с газель» без рогов Марко описал метко: это кабарга, и мускус её был дорогим товаром. Описание хорошо, заметил Юл, всё, кроме клыков: их у кабарги не четыре, а два — только верхние, длинные, как сабли, у самцов. Мускусная железа тоже есть лишь у самцов. Голову и ноги такого зверя Марко увёз домой.",
+   "src": [
+    12,
+    13,
+    14,
+    15
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Страна Ергинул, по Марко",
+   "value": "20–26 дней пути, смотря по версии",
+   "src": [
+    16
+   ]
+  },
+  {
+   "label": "Шерсть дикого быка",
+   "value": "четыре пяди (у Минаева — три)",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1226",
+   "text": "Лянчжоу занят монголами",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Палладий: Эргуиль — Эричжоу «Юань-чао-би-ши», Силян китайской истории, нынешний Лянчжоу.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "“Erguiul is Erichew of the Mongol text of the _Yuen ch’ao pi shi_, Si-liang in the Chinese history, the modern _Liang chow fu_."
+  },
+  {
+   "n": 2,
+   "text_ru": "Клапрот отождествил это имя с Си-лян по Рашид ад-Дину.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Klaproth, on the authority of Rashid-eddin, has already identified this name with that of Si-liang."
+  },
+  {
+   "n": 3,
+   "text_ru": "Потье предпочитал соседний Юнчан.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Pauthier with the neighbouring city of Yungchang"
+  },
+  {
+   "n": 4,
+   "text_ru": "Юл: город Эргуиль, вероятно, лежал севернее обоих.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "It is probable, however, that the _town_ called by Polo Erguiul lay north of both the cities named"
+  },
+  {
+   "n": 5,
+   "text_ru": "Коридор Хэси — исторически единственный путь из центрального Китая на запад.",
+   "source_url": "https://en.wikipedia.org/wiki/Wuwei,_Gansu",
+   "source_title": "Wuwei, Gansu — Wikipedia",
+   "quote": "historically the only route from central China to western China and the rest of Central Asia"
+  },
+  {
+   "n": 6,
+   "text_ru": "На юго-восток дорога в Катай, там город Синьцзю, подвластный великому хану.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "You can travel in a south-easterly direction from this place into the province of Cathay."
+  },
+  {
+   "n": 7,
+   "text_ru": "В 1226 году Ганьчжоу, Лянчжоу и Сучжоу пали перед монголами.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Kanchau, Liangchau, and Suhchau fell into the hands of the Mongols"
+  },
+  {
+   "n": 8,
+   "text_ru": "Жители — несториане, идолопоклонники и магометане.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The people consist of Nestorian Christians, Idolaters, and worshippers of Mahommet."
+  },
+  {
+   "n": 9,
+   "text_ru": "Дикие быки с шерстью в добрых четыре пяди.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "covered everywhere but on the back with shaggy hair a good four palms long"
+  },
+  {
+   "n": 10,
+   "text_ru": "Марко привёз шерсть яка в Венецию.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Messer Marco brought some to Venice as a great curiosity"
+  },
+  {
+   "n": 11,
+   "text_ru": "Юл: домашний як — одомашненная порода, молодых диких не ловят.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The tame Yaks are never, I imagine, “caught young,” as Marco says"
+  },
+  {
+   "n": 12,
+   "text_ru": "Мускус добывают из зверя с лапами и хвостом газели, без рогов.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "It has feet and tail like the gazelle’s, and stag’s hair of a very coarse kind, but no horns."
+  },
+  {
+   "n": 13,
+   "text_ru": "Юл: описание верно, кроме четырёх клыков — они только в верхней челюсти.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The description is good except as to the _four_ tusks, for the musk deer has canine teeth only in the upper jaw"
+  },
+  {
+   "n": 14,
+   "text_ru": "Мускусная железа есть только у взрослых самцов.",
+   "source_url": "https://en.wikipedia.org/wiki/Musk_deer",
+   "source_title": "Musk deer — Wikipedia",
+   "quote": "The musk gland is found only in adult males."
+  },
+  {
+   "n": 15,
+   "text_ru": "Марко привёз в Венецию голову и ноги зверя.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Messer Marco brought the dried head and feet of one of these animals to Venice with him."
+  },
+  {
+   "n": 16,
+   "text_ru": "Страна тянется на 26 дней пути.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The province has an extent of 26 days’ journey."
+  },
+  {
+   "n": 17,
+   "text_ru": "Синьцзю Юл и Марсден отождествляют с Синином, ближайшим к Тибету китайским городом.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "No doubt Marsden is right in identifying this with SINING-CHAU, now Sining-fu, the Chinese city nearest to Tibet"
+  },
+  {
+   "n": 18,
+   "text_ru": "В части версий: яков скрещивают с обычной коровой, помесь в работе лучше другого скота.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "They also cross these with the common cow, and the cattle from this cross are wonderful beasts, and better for work than other animals."
+  },
+  {
+   "n": 101,
+   "text_ru": "Среди знаменитых находок Увэя — скачущая бронзовая лошадь.",
+   "source_url": "https://en.wikipedia.org/wiki/Wuwei,_Gansu",
+   "source_title": "Wuwei, Gansu — Wikipedia",
+   "quote": "Famous cultural relics from Wuwei include the Galloping Bronze Horse"
+  },
+  {
+   "n": 102,
+   "text_ru": "Фазаны вдвое больше наших, хвосты в 7–10 пядей.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Pheasants are found there twice as big as ours, indeed nearly as big as a peacock"
+  },
+  {
+   "n": 103,
+   "text_ru": "Лучший мускус в мире.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "In this country too is found the best musk in the world"
+  },
+  {
+   "n": 104,
+   "text_ru": "Яков используют для поклажи и плуга, работают вдвое.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "at the latter they will do full twice as much work as any other cattle"
+  },
+  {
+   "n": 105,
+   "text_ru": "Через Увэй идут железные дороги и шоссе по коридору Хэси.",
+   "source_url": "https://en.wikipedia.org/wiki/Wuwei,_Gansu",
+   "source_title": "Wuwei, Gansu — Wikipedia",
+   "quote": "many major railroads and national highways pass through Wuwei"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Увэй_(Ганьсу)",
+ "status": "proposal",
+ "why": "Отождествление вероятное. Перевод Минаева даёт «дней на двадцать», Юл — 26; шерсть — три и четыре пяди. | Лицо места: Сведений о самом городе 1270-х почти нет: описано в основном по книге и Юлу.",
+ "famous": {
+  "text": "Читателю Марко это страна диковинных зверей: яки, кабарга, длиннохвостые фазаны. Сегодня Увэй знаменит ещё и древней бронзовой скачущей лошадью.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "interest": {
+  "text": "Покупать — мускус, лучший, по Марко, на свете; смотреть — на чёрных и белых яков, которые пашут и возят вьюки за двоих.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "today": {
+  "text": "Городской округ в Ганьсу в коридоре Хэси, через который идут железная дорога и шоссе.",
+  "src": [
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Увэй — пятый день пути от Канпичиона, дорога через места, где, по книге, по ночам разговаривают духи. Здесь книга описывает зверей и добычу мускуса; голову и ноги мускусного зверя Марко потом привёз в Венецию.",
+  "para": "§ 72.3",
+  "quote": "Самый лучший и самый тонкий в свете мускус водится здесь."
+ },
+ "tagline": "Яки, мускус и фазаны в воротах на восток"
+}

@@ -1,0 +1,415 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "hangzhou",
+ "year": 1290,
+ "lead": "Кинсай — это Ханчжоу, бывшая столица Южной Сун, которая в 1276 году без боя открыла ворота монголам. Через четырнадцать лет это по-прежнему огромный торговый город на каналах и у озера, главный город юга в империи Юань.",
+ "ident": {
+  "text": "Марко зовёт город Кинсай и переводит имя как «небесный город»; Одорик и Вассаф тоже называют его похоже. Это Ханчжоу: совпадают озеро у стен, каналы, мосты, морская гавань и бывшая сунская столица. Марко пишет, что видел город сам. А то, что семья Поло шла к кораблям именно этой дорогой в 1290–1291 годах, — только догадка.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Как город стал юаньским",
+   "text": "Ханчжоу был столицей Южной Сун с 1132 года под именем Линьань. К приходу полководца Баяна на троне сидел четырёхлетний император, а правила его бабушка. Двор сначала просил мира, потом императрица отправила Баяну большую печать, и весной 1276 года он вошёл в город без сопротивления. Братьев мальчика заранее увезли морем на юг, а самого его отвезли к Хубилаю. Рассказ Марко о царице и «стоглазом» Баяне складывался из этих событий и из каламбура: китайское звучание имени Баяна можно понять как «сто глаз».",
+   "src": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "title": "Город на воде",
+   "text": "Марко даёт городу сто миль в окружности и двенадцать тысяч каменных мостов. Это сильное преувеличение. Вассаф около 1300 года насчитал триста шестьдесят мостов над каналами шириной «с Тигр», а Мул по спискам всей округи получил 848. Есть догадка, что двенадцать тысяч выросли из двенадцати городских ворот. Сотня миль не так невероятна, если это китайские меры, а не итальянские. По оценке историка Жерне, к 1276 году в городе было гораздо больше миллиона жителей.",
+   "src": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "title": "Озеро Сиху",
+   "text": "В переводе Юла озеро у Марко лежит внутри города, в нашем русском тексте — к югу. На деле Сиху лежит вплотную к стенам с запада и юго-запада, а из него в город идут каналы. К тому времени оно было знаменито уже столетия: поэт Бо Цзюйи в IX веке проложил по нему дамбу, Су Ши в 1089 году — другую, из поднятого со дна ила. Острова с дворцами для пиров и монастыри по берегам Марко тоже описал.",
+   "src": [
+    14,
+    15,
+    16,
+    17,
+    29
+   ]
+  },
+  {
+   "title": "Пожары, бани и порядок",
+   "text": "Город из тесно стоящих многоэтажных деревянных домов часто горел: большие пожары были в 1208, 1229, 1237 и в 1275 годах. При Сун власти держали вышки, сигнальные флаги и фонари и тысячи солдат-пожарных. Марко это тоже заметил: башню, доску, в которую бьют, и каменную башню, куда сносят добро. Он говорит о четырёх тысячах бань; Одорик и другие пишут о множестве бань, но горячие они или холодные, версии текста расходятся.",
+   "src": [
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "title": "Торговля, доход и гавань",
+   "text": "Гаванью служил Ганьфу в устье реки: место порта, по Юлу, потом ушло под залив Ханчжоу. Город остался важным торговым и административным центром юга и при Юань. Марко называет огромный доход хана с соли, сахара и шёлка и говорит, что сам слышал эти подсчёты. Проверить его цифры по нашим источникам нельзя.",
+   "src": [
+    22,
+    23
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей к 1276 (Жерне)",
+   "value": "намного больше 1 000 000",
+   "src": [
+    13
+   ]
+  },
+  {
+   "label": "Мостов по Вассафу",
+   "value": "360",
+   "src": [
+    10
+   ]
+  },
+  {
+   "label": "Мостов по Марко",
+   "value": "12 000",
+   "src": [
+    9
+   ]
+  },
+  {
+   "label": "Домов по Марко",
+   "value": "1 600 000",
+   "src": [
+    25
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1089",
+   "text": "Су Ши строит дамбу через озеро",
+   "src": [
+    17
+   ]
+  },
+  {
+   "date": "1132",
+   "text": "Линьань — столица Южной Сун",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1275",
+   "text": "Большой пожар",
+   "src": [
+    18
+   ]
+  },
+  {
+   "date": "1276",
+   "text": "Баян берёт город без боя",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Одорик называет город Кансай, «город Неба».",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "came unto the city of CANSAY, a name which signifieth the ‘City of\n  Heaven.’"
+  },
+  {
+   "n": 2,
+   "text_ru": "Вассаф (около 1300) называет Ханзай величайшим городом Китая.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "KHANZAI is the greatest city of the cities of Chín"
+  },
+  {
+   "n": 3,
+   "text_ru": "Озеро Марко — это Сиху.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "This exists under the\n  name of _Si-hu_"
+  },
+  {
+   "n": 4,
+   "text_ru": "С 1132 года до монгольского вторжения Ханчжоу был столицей Южной Сун под именем Линьань.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "From 1132 until the Mongol invasion of 1276, Hangzhou remained the capital of the Southern Song dynasty and was known as Lin'an."
+  },
+  {
+   "n": 5,
+   "text_ru": "Императором был посажен четырёхлетний мальчик, регентшей — бабушка.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "a boy of four years of age, was put on the throne, with\n  his grandmother Siechi, as regent"
+  },
+  {
+   "n": 6,
+   "text_ru": "Императрица отправила Баяну государственную печать, и весной 1276 года он вошёл в город без сопротивления.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "He entered the city without resistance\n  in the third month (say April), 1276"
+  },
+  {
+   "n": 7,
+   "text_ru": "Братьев юного императора отправили морем на юг.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The brothers of the young emperor were\n  sent off by sea into the southern provinces"
+  },
+  {
+   "n": 8,
+   "text_ru": "Юл: «стоглазый» — каламбур на китайскую форму имени Баян.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "It is _Pe-yen_, the Chinese form of\n  _Bayan_, that means, or rather may be punningly rendered, “One\n  Hundred Eyes.”"
+  },
+  {
+   "n": 9,
+   "text_ru": "Марко и Одорик говорят более чем о 12 000 мостов.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "hath\n  more than 12,000 bridges, on each of which are stationed guards"
+  },
+  {
+   "n": 10,
+   "text_ru": "Вассаф: над каналами 360 мостов.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "there are 360 bridges erected over canals\n  ample as the Tigris"
+  },
+  {
+   "n": 11,
+   "text_ru": "Мул насчитал 848 мостов во всей области.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "found them to amount to 848"
+  },
+  {
+   "n": 12,
+   "text_ru": "Число 12 000 могло вырасти из 12 ворот, а сто миль возможны в китайских мерах.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "the \"12,000 stone bridges\" might have been a copyist error born from the city's 12 gates."
+  },
+  {
+   "n": 13,
+   "text_ru": "Жерне: к 1276 году в Ханчжоу было намного больше миллиона жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "Jacques Gernet has estimated that the population of Hangzhou numbered well over one million by 1276."
+  },
+  {
+   "n": 14,
+   "text_ru": "Озеро лежит не внутри стен, а примыкает к ним с запада и юго-запада.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "but lies in contact with them for a long distance on the\n  west and south-west"
+  },
+  {
+   "n": 15,
+   "text_ru": "Из озера в город входят каналы.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "a number of canals drawn from it _do_\n  enter the city"
+  },
+  {
+   "n": 16,
+   "text_ru": "Бо Цзюйи в 822 году расчистил озеро и построил дамбу.",
+   "source_url": "https://en.wikipedia.org/wiki/West_Lake",
+   "source_title": "West Lake — Wikipedia",
+   "quote": "In 822, Bai Juyi dredged West Lake and used the silt to build a long causeway"
+  },
+  {
+   "n": 17,
+   "text_ru": "Су Ши в 1089 году велел построить дамбу из ила.",
+   "source_url": "https://en.wikipedia.org/wiki/West_Lake",
+   "source_title": "West Lake — Wikipedia",
+   "quote": "Su Shi (1037–1101) ordered the construction of the Su Causeway from dredged silt in 1089."
+  },
+  {
+   "n": 18,
+   "text_ru": "Большие пожары разрушали части города в 1208, 1229, 1237 и 1275 годах.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "Major conflagrations destroyed large sections of the city in 1208, 1229, 1237, and 1275."
+  },
+  {
+   "n": 19,
+   "text_ru": "Город был уязвим из-за плотной деревянной застройки.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "Because of the large population and densely crowded (often multi-story) wooden buildings, Hangzhou was particularly vulnerable to fires."
+  },
+  {
+   "n": 20,
+   "text_ru": "Против пожаров были вышки, сигналы и более 3000 солдат.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "erected watchtowers, devised a system of lantern and flag signals to identify the source of the flames and direct the response, and charged more than 3,000 soldiers"
+  },
+  {
+   "n": 21,
+   "text_ru": "Бани: редакции текста расходятся, горячие они или холодные.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Pauthier’s text does not say whether they are hot baths\n  or cold."
+  },
+  {
+   "n": 22,
+   "text_ru": "Место порта Ганьфу (Канпу) теперь, вероятно, под заливом Ханчжоу.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "the\n  upper part of the Bay of Hang-chau is believed to cover what was once the site of the port and town of\n  KANP’U"
+  },
+  {
+   "n": 23,
+   "text_ru": "При Юань Ханчжоу остался важным торговым и административным центром.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "Hangzhou remained an important commercial and administrative center for their southern territory."
+  },
+  {
+   "n": 24,
+   "text_ru": "На этом побережье много добывают соль.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "one of the depôts for the salt\n  which is so extensively manufactured on this coast"
+  },
+  {
+   "n": 25,
+   "text_ru": "Марко насчитывает 1 600 000 домов.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "as altogether 1,600,000 houses"
+  },
+  {
+   "n": 26,
+   "text_ru": "Сунский двор пытался договориться с Баяном, но его не слушали.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "the Sung Court made humble propositions, but they were not listened to"
+  },
+  {
+   "n": 27,
+   "text_ru": "Императрица отправила Баяну большую государственную печать.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "the empress sent the great seal of the empire to Bayan"
+  },
+  {
+   "n": 28,
+   "text_ru": "Юного императора с матерью и родными отправили в монгольскую столицу.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The emperor, his mother, and the rest of the Sung princes and princesses, were despatched to the Mongol capital."
+  },
+  {
+   "n": 29,
+   "text_ru": "В английском переводе Юла озеро у Марко находится внутри города.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Inside the city there is a Lake which has a compass of some 30 miles"
+  },
+  {
+   "n": 101,
+   "text_ru": "Ибн Баттута назвал Ханчжоу крупнейшим городом, какой он видел.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "his later account concurred that al-Khansā was \"the biggest city I have ever seen on the face of the earth.\""
+  },
+  {
+   "n": 102,
+   "text_ru": "Одорик называл Ханчжоу величайшим городом мира.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "According to the Italian explorer Odoric of Pordenone, Hangzhou was the greatest city in the world."
+  },
+  {
+   "n": 103,
+   "text_ru": "Пожар 1237 года уничтожил 30 000 жилищ.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "The 1237 fire alone destroyed 30,000 dwellings."
+  },
+  {
+   "n": 104,
+   "text_ru": "Одорик: хлеба, свинины, риса и вина было вдоволь.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "Bread, pork, rice, and wine were abundant despite the large population."
+  },
+  {
+   "n": 105,
+   "text_ru": "В 2023 году в Ханчжоу постоянно жило 12,5 миллиона человек.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "As of 2023, Hangzhou had a permanent population of 12.522 million"
+  },
+  {
+   "n": 106,
+   "text_ru": "Озеро Сиху и Великий канал — объекты ЮНЕСКО.",
+   "source_url": "https://en.wikipedia.org/wiki/Hangzhou",
+   "source_title": "Hangzhou — Wikipedia",
+   "quote": "The city has three UNESCO World Heritage Sites: the West Lake Cultural Landscape, the Grand Canal"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Ханчжоу",
+ "status": "proposal",
+ "why": "Был ли Марко здесь на пути к кораблям — догадка; доходы хана и число мостов проверить нечем; сведений о жителях 1290 года нет (оценка на 1276). | Лицо места: Обычаи и цены 1290 года по независимым источникам описаны мало.",
+ "famous": {
+  "text": "Марко назвал Кинсай самым величавым городом на свете. Одорик и Ибн Баттута повторили похвалу по-своему, так что слава города среди путешественников не выдумка одного венецианца. Озеро Сиху с дамбами поэтов знали ещё за столетия до него.",
+  "src": [
+   1,
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Главной бедой были пожары: в деревянном городе они уничтожали тысячи домов. В 1237 году сгорело тридцать тысяч жилищ, а незадолго до прихода монголов, в 1275 году, город горел снова.",
+  "src": [
+   18,
+   103
+  ]
+ },
+ "interest": {
+  "text": "На улицах, пишет Марко, шла бойкая торговля, а горожане ездили пировать во дворцы на островах. Одорик отмечает обилие хлеба, свинины, риса и вина; Марко с неодобрением добавляет, что здесь едят собачину.",
+  "src": [
+   104
+  ]
+ },
+ "today": {
+  "text": "Ханчжоу — огромный современный город у того же озера: в 2023 году в нём жило более 12 миллионов человек. Озеро Сиху и Великий канал включены в списки ЮНЕСКО.",
+  "src": [
+   105,
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Марко пересказывает письмо бывшей царицы о величии города и уверяет, что сам видел: всё в нём правда. Он же, по его словам, не раз слышал, как подсчитывали доходы хана.",
+  "para": "§ 152.2",
+  "quote": "а что в том писании правда, это я, Марко Поло, проверил своими очами"
+ },
+ "tagline": "«Небесный город»: бывшая столица Сун с озером, каналами и мостами без числа"
+}

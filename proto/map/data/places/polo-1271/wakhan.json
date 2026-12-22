@@ -1,0 +1,164 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "wakhan",
+ "year": 1273,
+ "lead": "Маленькая горная земля на верхней Амударье со своим языком и своим «графом», вассалом Бадахшана.",
+ "ident": {
+  "text": "«Вокан» — это Вахан, долина на верхнем Пяндже, куда дорога из Бадахшана идёт вверх по реке. Точка у Кала-и-Пянджа приблизительная: позже здесь была столица ваханских миров, как звали местных правителей, а Марко ни одного селения не называет.",
+  "src": [
+   1,
+   9
+  ]
+ },
+ "sections": [
+  {
+   "title": "Долина между горами",
+   "text": "Вахан — суровая долина, где выживают разве что ивы да тополя. Селения стоят на высоте от 2400 до 3500 метров. Несмотря на это, она веками служила дорогой между Кабулом и Кашгаром, и ею, по-видимому, проходил ещё Сюаньцзан.",
+   "src": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Граф по имени «нон»",
+   "text": "Правителя здесь называют, по Марко, «нон», то есть граф, и подчинён он бадахшанскому царю. Так оно и выглядит: долина имела наследственного князя-вассала. Юл обращает внимание, что в Тибете похожим словом «ноно» звали младшего брата или подчинённого правителя, и называет это совпадение примечательным.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Свой язык",
+   "text": "Марко отмечает, что народ мусульманский и говорит по-своему, а в битвах храбр. Юл передаёт, что ваханский язык слыл очень старым персидским наречием.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Высота селений",
+   "value": "примерно 2400–3500 м",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Река, вверх по которой идёт Марко из Бадахшана, — верховье Окса, местное имя Пяндж.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The river along which Marco travels from Badakhshan is no doubt the upper stream of the Oxus, known locally as the Panja"
+  },
+  {
+   "n": 2,
+   "text_ru": "Правил Ваханом, видимо, наследственный правитель, вассал князя Бадахшана.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Wakhán, seems to have had a hereditary ruler; but both were vassals of the Prince of Badakhshan"
+  },
+  {
+   "n": 3,
+   "text_ru": "Титул, который Марко передаёт словом «нон», совпадает с тибетским «ноно» — младший брат или подчинённый князь; Юл называет это примечательным.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "It is remarkable, however, that NONO (said to signify “younger,” or lesser) is in Tibet the title given to a younger brother, deputy, or subordinate prince."
+  },
+  {
+   "n": 4,
+   "text_ru": "Ваханский язык считают очень старым персидским наречием.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "It is said to be a very old dialect of Persian."
+  },
+  {
+   "n": 5,
+   "text_ru": "Самая низкая часть долины — около 8000 футов над морем, самое высокое селение — около 11 500.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The lowest part is about 8000 feet above the sea, and the highest _Kishlak_, or village, about 11,500."
+  },
+  {
+   "n": 6,
+   "text_ru": "Лишь ивы и тополя выдерживают здесь ледяные ветры.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "A few willows and poplars are the only trees that can stand against the bitter blasts that blow down the valley."
+  },
+  {
+   "n": 7,
+   "text_ru": "Коридором ходили по торговому пути из Кабула в Кашгар, несмотря на суровый рельеф.",
+   "source_url": "https://en.wikipedia.org/wiki/Wakhan",
+   "source_title": "Wakhan — Wikipedia",
+   "quote": "Although the terrain is extremely rugged, the Corridor was historically used as a trading route between Kabul and Kashgar."
+  },
+  {
+   "n": 8,
+   "text_ru": "Ваханом, по-видимому, проходили Сюаньцзан, Марко Поло и многие другие.",
+   "source_url": "https://en.wikipedia.org/wiki/Wakhan",
+   "source_title": "Wakhan — Wikipedia",
+   "quote": "It appears that Alexander the Great, Song Yun, Huisheng, Xuanzang, Marco Polo, and many others came this way."
+  },
+  {
+   "n": 9,
+   "text_ru": "До 1883 года Вахан был полунезависимым княжеством по обе стороны Пянджа со столицей в Кала-и-Пяндже.",
+   "source_url": "https://en.wikipedia.org/wiki/Wakhan",
+   "source_title": "Wakhan — Wikipedia",
+   "quote": "Until 1883 Wakhan was a semi-independent principality on both sides of the Panj and Pamir Rivers, ruled by a hereditary ruler (mir) with its capital at Qala-i-Panjah."
+  },
+  {
+   "n": 101,
+   "text_ru": "В этой земле множество диких зверей всех сортов.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "There are numbers of wild beasts of all sorts in this region."
+  },
+  {
+   "n": 102,
+   "text_ru": "Сегодня бо́льшая часть Вахана входит в провинцию Бадахшан Афганистана, остальное — в Горный Бадахшан Таджикистана.",
+   "source_url": "https://en.wikipedia.org/wiki/Wakhan",
+   "source_title": "Wakhan — Wikipedia",
+   "quote": "Today most of Wakhan is part of Wakhan District, Badakhshan Province in northeastern Afghanistan, rest being in Gorno-Badakhshan in Tajikistan."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Wakhan",
+ "status": "proposal",
+ "why": "О Вахане 1270-х годов прямых источников нет, кроме самого Марко. Титул «нон» объясняется предположительно. Точка на карте приблизительная. Высоты пересчитаны из футов, наблюдения XIX века. | Лицо места: Про торговлю Вахана XIII века источников нет.",
+ "famous": {
+  "text": "Вахан — ворота на Памир: отсюда поднимаются в самое высокое, как говорили, место на свете. Это древняя дорога через горы, где люди говорят на особом языке.",
+  "src": [
+   4,
+   7
+  ]
+ },
+ "danger": {
+  "text": "Ледяные ветры, против которых выстаивают только ивы и тополя. Марко предупреждает дальше, что на Памире нет ни жилья, ни травы.",
+  "src": [
+   6
+  ]
+ },
+ "interest": {
+  "text": "Охотиться тут было на кого: по книге, много зверя и всякой дичи.",
+  "src": [
+   101
+  ]
+ },
+ "today": {
+  "text": "Большая часть Вахана — уезд афганского Бадахшана, часть — в Горном Бадахшане Таджикистана.",
+  "src": [
+   102
+  ]
+ },
+ "why_here": {
+  "text": "Вахан, по книге, — страна в три дня пути в любую сторону; отсюда Марко поднимается к Памиру.",
+  "para": "§ 50.2",
+  "quote": "Владетель зовется нон, а по-французски это значит «граф»; подчинен он бадакшанскому царю."
+ },
+ "tagline": "Высокогорная долина на пути с Амударьи к Памиру"
+}

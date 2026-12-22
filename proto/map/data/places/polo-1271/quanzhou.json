@@ -1,0 +1,399 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "quanzhou",
+ "year": 1291,
+ "lead": "Зайтон, нынешний Цюаньчжоу, был в конце XIII века главной морской гаванью юаньского Китая. Отсюда уходили корабли в Индию и отсюда же, как принято считать, семья Поло отправилась домой с невестой для ильхана.",
+ "ident": {
+  "text": "Арабы и европейцы звали город Зайтон, что по-арабски значит «маслина»; название возводят к коралловым деревьям, посаженным вокруг города в X веке. Мартини и Дегинь догадались, а Бретшнайдер доказал по китайским текстам, что это Цюаньчжоу. Филлипс настаивал на Чжанчжоу, а Дуглас — на прекрасной гавани Амоя, но Юл и Бретшнайдер остались при Цюаньчжоу. Сегодня Зайтон уверенно отождествляют с Цюаньчжоу.",
+  "src": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   25,
+   26
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город и гавань",
+   "text": "Морское управление появилось здесь ещё при Сун, в конце XI века. Юаньская власть в 1277 году поставила во главе внешней торговли мусульманина Пу Шоугэна, который вернул в порт купцов. Около 1283 года в городе жило примерно 455 тысяч человек, а главными товарами были перец и другие пряности, камни, жемчуг и фарфор. Марко называет гавань самой большой в мире (в других версиях книги — одной из двух) и пишет о десятипроцентной пошлине.",
+   "src": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Купцы многих вер",
+   "text": "Среди городских храмов были буддийские, даосские и индуистские, мечети и христианские церкви, включая несторианские. Мечеть Цинцзин была главным местом молитвы мусульман и при Юань продолжала действовать. Тамильские купцы в 1283 году построили храм Вишну, резные камни которого потом попали в буддийский монастырь Кайюань. Позже, в 1320-х годах, Одорик застал здесь уже и два францисканских монастыря.",
+   "src": [
+    10,
+    11,
+    12,
+    27
+   ]
+  },
+  {
+   "title": "Корабли",
+   "text": "Из Зайтона уходили монгольские морские походы на Японию и Яву. Марко описывает большие суда с двойными стенами, вёслами и лодками по бортам. Китайский корабль того времени нашли в заливе у Цюаньчжоу: он затонул вскоре после 1272 года, судя по монетам, и его раскопали в 1974 году.",
+   "src": [
+    13,
+    14,
+    15,
+    28
+   ]
+  },
+  {
+   "title": "Фарфор из Тиунжу",
+   "text": "Марко говорит о городе, где делают фарфоровые чашки, такие дешёвые, что на венецианский грош дают три. Какой именно это город, неясно. Вблизи Цюаньчжоу стоят печи Дэхуа, работавшие с эпохи Сун и позже прославившиеся белым фарфором; Юл допускал и другое место, великий фарфоровый центр Цзиндэчжэнь. Оба варианта — догадки.",
+   "src": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "title": "Что видел Марко и что было потом",
+   "text": "Для Марко это «самое большое в свете пристанище», откуда на одно судно перца, идущее в христианские земли, приходится сто. Ибн Баттута позже тоже называл гавань крупнейшей в мире, а францисканец Одорик писал, что город вдвое больше Болоньи. Большим портом город был и до монголов: в донесении 1206 года названы купцы из Аравии, Индии, Суматры и Японии. Конец расцвету положили восстание и погромы середины XIV века.",
+   "src": [
+    19,
+    20,
+    21,
+    22
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Население около 1283",
+   "value": "около 455 000",
+   "src": [
+    8
+   ]
+  },
+  {
+   "label": "Пошлина на ввоз",
+   "value": "10 %",
+   "src": [
+    9
+   ]
+  },
+  {
+   "label": "Фрахт перца по Марко",
+   "value": "44 %",
+   "src": [
+    23
+   ]
+  },
+  {
+   "label": "Затонувший корабль",
+   "value": "после 1272",
+   "src": [
+    15
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1079–1087",
+   "text": "Открыто морское управление",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1277",
+   "text": "Монголы назначают Пу Шоугэна начальником внешней торговли",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1283",
+   "text": "Тамильские купцы строят храм Вишну",
+   "src": [
+    12
+   ]
+  },
+  {
+   "date": "1357",
+   "text": "Мятеж и резня иноземцев",
+   "src": [
+    22
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Арабское имя Зайтун означает «маслина»; его связывают с коралловыми деревьями.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "Its Arabic name Zaiton or \"Zayton\" (lit=olive (fruit or tree)), once popular in English, means \"[City] of Olives\""
+  },
+  {
+   "n": 2,
+   "text_ru": "Мартини и Дегинь отождествили Зайтон с Цюаньчжоу.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "ZAYTON, as Martini and Deguignes conjectured, is T’SWAN-CHAU FU"
+  },
+  {
+   "n": 3,
+   "text_ru": "Бретшнайдер: по китайским текстам Зайтон может быть только Цюаньчжоу.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "no doubt that the port of Zayton of Western mediæval travellers\n  can only be identified with Ts’uän-chou, not with Chang-chou"
+  },
+  {
+   "n": 4,
+   "text_ru": "Филлипс считал Зайтоном гавань Чжанчжоу.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "also maintains that Chang-chau, or rather its port"
+  },
+  {
+   "n": 5,
+   "text_ru": "Дуглас указывал на великолепную гавань Амоя.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The latter makes a strong point in the magnificent character of\n  Amoy Harbour"
+  },
+  {
+   "n": 6,
+   "text_ru": "Морское торговое управление город получил в 1079 или 1087 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "It received an office of the maritime trade bureau (shibosi, 市舶司) in 1079 or 1087"
+  },
+  {
+   "n": 7,
+   "text_ru": "Пу Шоугэн, мусульманин, восстановил торговлю при новой власти.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "The superintendent Pu Shougeng was Muslim and used his contacts to restore the city's trade under its new rulers."
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1283 году население было около 455 000; товары — перец, камни, жемчуг, фарфор.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "Its population was around 455,000 in 1283, the major items of trade being pepper and other spices, gemstones, pearls, and porcelain."
+  },
+  {
+   "n": 9,
+   "text_ru": "Марко говорил о десятипроцентной пошлине и называл гавань одной из двух крупнейших в мире.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "Marco Polo recorded that the Yuan emperors derived \"a vast revenue\" from their 10 percent duty on the port's commerce"
+  },
+  {
+   "n": 10,
+   "text_ru": "В городе были буддийские и индуистские храмы, мечети и христианские церкви, включая несторианские.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "Islamic mosques; and Christian churches, including Nestorian"
+  },
+  {
+   "n": 11,
+   "text_ru": "Мечеть Цинцзин была центром мусульманской общины при Сун и Юань.",
+   "source_url": "https://en.wikipedia.org/wiki/Qingjing_Mosque",
+   "source_title": "Qingjing Mosque — Wikipedia",
+   "quote": "During the Song and Yuan periods, the mosque served as a central gathering space for the local Muslim population"
+  },
+  {
+   "n": 12,
+   "text_ru": "Колонны с изображением Вишну из храма, построенного тамильскими купцами в 1283 году, сохранились в монастыре Кайюань.",
+   "source_url": "https://en.wikipedia.org/wiki/Kaiyuan_Temple_(Quanzhou)",
+   "source_title": "Kaiyuan Temple (Quanzhou) — Wikipedia",
+   "quote": "a Vishnu temple built in 1283 by the Tamil Ainnurruvar Valanjiyar Merchant community in Quanzhou."
+  },
+  {
+   "n": 13,
+   "text_ru": "Из Цюаньчжоу уходили походы на Японию и Яву.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "It was the naval base from which the Mongol attacks on Japan and Java were primarily launched"
+  },
+  {
+   "n": 14,
+   "text_ru": "Корабль из Цюаньчжоу — китайская морская джонка XIII века, найдена в 1973 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou_ship",
+   "source_title": "Quanzhou ship — Wikipedia",
+   "quote": "was a 13th-century Chinese seagoing sailing junk that sank near the city of Quanzhou"
+  },
+  {
+   "n": 15,
+   "text_ru": "Самые поздние монеты на корабле — 1272 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou_ship",
+   "source_title": "Quanzhou ship — Wikipedia",
+   "quote": "Seventy of them date to the Song dynasty, with the most recent dating to 1272."
+  },
+  {
+   "n": 16,
+   "text_ru": "Марко: в городе Тиунжу делают фарфор, на венецианский грош дают три чашки.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "TYUNJU, where they make vessels of porcelain of all sizes, the finest\nthat can be imagined."
+  },
+  {
+   "n": 17,
+   "text_ru": "Печи Дэхуа работали начиная с эпохи Сун.",
+   "source_url": "https://en.wikipedia.org/wiki/Dehua_porcelain",
+   "source_title": "Dehua porcelain — Wikipedia",
+   "quote": "extending in historical range from the Song period to present."
+  },
+  {
+   "n": 18,
+   "text_ru": "Юл допускает, что в версии Рамузио речь о Цзиндэчжэне.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "really _King-tê chên_ in Kiang-si"
+  },
+  {
+   "n": 19,
+   "text_ru": "Ибн Баттута назвал Зайтон крупнейшей гаванью мира.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Ibn Batuta pronounces Zayton to be the greatest haven in the world."
+  },
+  {
+   "n": 20,
+   "text_ru": "Одорик: город вдвое больше Болоньи.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The city is twice as great as Bologna"
+  },
+  {
+   "n": 21,
+   "text_ru": "В донесении 1206 года названы купцы из Аравии, Индии, Суматры, Японии и других стран.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "A 1206 report listed merchants from Arabia, Iran, the Indian subcontinent, Sumatra"
+  },
+  {
+   "n": 22,
+   "text_ru": "Восстание 1357 года привело к резне иноземных общин.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "A failed revolt prompted a massacre of the city's foreign communities in 1357."
+  },
+  {
+   "n": 23,
+   "text_ru": "Марко: с фрахта перца берут сорок четыре процента (по Юлу).",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "44 per cent"
+  },
+  {
+   "n": 24,
+   "text_ru": "Швы досок корабля заделаны древесной смолой чунам, обычной, например, в порту Сатингпра.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou_ship",
+   "source_title": "Quanzhou ship — Wikipedia",
+   "quote": "seams between planks were sealed with a tree-derived resin known as chu-nam, which was commonly available e.g. in the port of Satingpra"
+  },
+  {
+   "n": 25,
+   "text_ru": "Название связывают с коралловыми деревьями, посаженными вокруг города правителем X века Лю Цунсяо.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "referring to the Indian coral trees (Erythrina variegata) said to have been planted around the city by its 10th-century ruler Liu Congxiao"
+  },
+  {
+   "n": 26,
+   "text_ru": "Иностранные купцы в XI–XIV веках знали Цюаньчжоу как Зайтон.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "Quanzhou was China's major port for foreign traders, who knew it as Zaiton, during the 11th through 14th centuries."
+  },
+  {
+   "n": 27,
+   "text_ru": "В середине 1320-х годов Одорик отметил в городе два францисканских монастыря.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "In the mid-1320s Friar Odoric noted the town's two Franciscan friaries"
+  },
+  {
+   "n": 28,
+   "text_ru": "Корабль нашли в 1973 году, раскопали летом 1974 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou_ship",
+   "source_title": "Quanzhou ship — Wikipedia",
+   "quote": "The Quanzhou ship was discovered in 1973 and excavated by Chinese archaeologists during the summer of 1974"
+  },
+  {
+   "n": 101,
+   "text_ru": "От названия Зайтун происходит слово «сатин».",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "The etymology of satin derives from \"Zaitun\"."
+  },
+  {
+   "n": 102,
+   "text_ru": "Город рос как международный центр ещё с Северной Сун.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "Quanzhou grew to international importance in the first century of the Northern Song."
+  },
+  {
+   "n": 103,
+   "text_ru": "Абу-ль-Фида писал о стенах, разрушенных при монгольском завоевании.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "noted, in c. lk=no, that its city walls remained ruined from its conquest by the Mongols."
+  },
+  {
+   "n": 104,
+   "text_ru": "Монастырь Кайюань и другие памятники внесены в список ЮНЕСКО в 2021 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Kaiyuan_Temple_(Quanzhou)",
+   "source_title": "Kaiyuan Temple (Quanzhou) — Wikipedia",
+   "quote": "In 2021, the temple was inscribed on the UNESCO World Heritage List along with other sites near Quanzhou"
+  },
+  {
+   "n": 105,
+   "text_ru": "Обратный путь Марко Поло начался из Цюаньчжоу.",
+   "source_url": "https://en.wikipedia.org/wiki/Quanzhou",
+   "source_title": "Quanzhou — Wikipedia",
+   "quote": "It was the point of departure for Marco Polo's 1292 return expedition"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Цюаньчжоу",
+ "status": "proposal",
+ "why": "Город Тиунжу не отождествлён; население — оценка Википедии; год отплытия (1291 или 1292) спорен; сколько судов с перцем идёт в Александрию, проверить нечем. | Лицо места: Год отплытия (1291 или 1292) спорен; число судов и людей известно только из книги.",
+ "famous": {
+  "text": "В Зайтоне сходились перец, жемчуг и камни Индии и товары Китая. От этого имени производят слово «сатин».",
+  "src": [
+   101,
+   102,
+   8
+  ]
+ },
+ "danger": {
+  "text": "Город пострадал при монгольском завоевании: арабский географ Абу-ль-Фида писал, что стены так и лежали в развалинах. Опасным было и море: по книге, из шестисот человек, отплывших с Поло, в живых осталось восемнадцать.",
+  "src": [
+   103
+  ]
+ },
+ "interest": {
+  "text": "Здесь покупали перец, пряности, камни, жемчуг и фарфор; в храмах и мечетях молились купцы разных стран.",
+  "src": [
+   8,
+   10
+  ]
+ },
+ "today": {
+  "text": "Цюаньчжоу — крупный город Фуцзяни; в 2021 году его памятники, связанные с морской торговлей, вошли в список ЮНЕСКО.",
+  "src": [
+   104
+  ]
+ },
+ "why_here": {
+  "text": "По книге, семья Поло с невестой Кокачин отплыла к ильхану Аргуну на четырнадцати судах; порта книга не называет, но принято считать, что это был Зайтон.",
+  "para": "§ 19.1",
+  "quote": "снарядить четырнадцать судов; на каждом судне было по четыре мачты"
+ },
+ "tagline": "Главная гавань юаньского Китая, «город маслин», откуда Марко уплыл домой"
+}

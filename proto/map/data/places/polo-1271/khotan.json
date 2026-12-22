@@ -1,0 +1,249 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "khotan",
+ "year": 1274,
+ "lead": "Крупнейший оазис южной дороги: столица и область одного имени, хлопок, виноградники и сады между горами Куньлуня и пустыней. За два с половиной с лишним века до Марко здесь было буддийское царство, при нём — уже мусульманский край.",
+ "ident": {
+  "text": "Хотан в книге зовётся своим именем, и спорить тут не о чем: область тянется на восток и северо-восток от Яркенда, главный город носит то же название. Юл напоминает, что на 800 ли восточнее Яркенда Хотан находил ещё паломник Сюаньцзан в VII веке.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Из буддийского царства — в мусульманский край",
+   "text": "Больше тысячи лет здесь стояло буддийское царство, где говорили на одном из восточноиранских языков. В 1006 году его завоевали мусульмане-караханиды. Потом пришли каракитаи, в 1209 году местную династию разрушил беглый найманский хан Кучлук, а его самого одолели монголы Чингисхана. Марко видит уже итог: все жители чтят Мухаммеда. Христианский след всё же есть — в Хотане нашли бронзовый крест, который увёз французский путешественник Грено.",
+   "src": [
+    2,
+    3,
+    4,
+    5,
+    15
+   ]
+  },
+  {
+   "title": "Хлопок, шёлк и нефрит",
+   "text": "Марко перечисляет хлопок, виноградники, сады, торговлю и ремёсла и добавляет, что народ не воинственный. Шёлк здесь умели делать задолго до него, вероятно уже с V века: тутовые рощи оазиса кормили производство шёлка и ковров. Ещё важнее нефрит. Его веками вылавливали и подбирали в реках Юрункаш («белый нефрит») и Каракаш, и отсюда он уходил в Китай. Странно, но именно в главе о Хотане книга о камне молчит: «яшму и халцедон» она называет ниже, в Пеине и Черчене.",
+   "src": [
+    6,
+    7,
+    8,
+    9,
+    13,
+    14
+   ]
+  },
+  {
+   "title": "Чья власть",
+   "text": "Книга отдаёт Хотан великому хану, то есть Хубилаю. На деле весь Тарим в те годы тянули к себе и Хубилай, и Хайду; почтовые станции и военные поселения по краю котловины Хубилай начал ставить только с 1278 года, уже после проезда Поло. Как выглядела власть в самом городе в 1274 году, по доступным источникам сказать нельзя.",
+   "src": [
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Протяжённость области, по Марко",
+   "value": "восемь дней пути",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1006",
+   "text": "караханиды берут Хотан, конец буддийского царства",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1209",
+   "text": "Кучлук свергает мусульманскую династию, затем побеждён Чингисханом",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1278",
+   "text": "Хубилай начинает ставить станции и поселения по краю Тарима",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Сюаньцзан пришёл в Хотан в 800 ли к востоку от Яркенда.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "800 _li_ (160 miles) east of _Chokiuka_ or Yarkand, Hiuen Tsang comes to _Kiustanna_ (Kustána) or KHOTAN."
+  },
+  {
+   "n": 2,
+   "text_ru": "Хотан — древнее буддийское царство сакского (восточноиранского) языка.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Khotan",
+   "source_title": "Kingdom of Khotan — Wikipedia",
+   "quote": "was an ancient Buddhist Eastern Iranian Saka kingdom"
+  },
+  {
+   "n": 3,
+   "text_ru": "Царство существовало больше тысячи лет и было завоёвано Караханидами в 1006 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Khotan",
+   "source_title": "Kingdom of Khotan — Wikipedia",
+   "quote": "This largely Buddhist kingdom existed for over a thousand years until it was conquered by the Muslim Kara-Khanid Khanate in 1006"
+  },
+  {
+   "n": 4,
+   "text_ru": "Найман Кучлук разрушил мусульманскую династию (1209), затем был покорён Чингисханом.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Kutchluk Khân, chief of the Naïmans, who came from the banks of the Ili, destroyed the Mahomedan dynasty of Boghra Khân (1209), but was in his turn subjugated by Chinghiz Khan."
+  },
+  {
+   "n": 5,
+   "text_ru": "Единственный христианский памятник из Хотана — бронзовый крест, привезённый Грено.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The only Christian monument discovered in Khotan is a bronze cross brought back by Grenard"
+  },
+  {
+   "n": 6,
+   "text_ru": "По Марко, много хлопка, виноградники, сады; люди живут торговлей и не воинственны.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The people have vineyards and gardens and estates. They live by commerce and manufactures, and are no soldiers."
+  },
+  {
+   "n": 7,
+   "text_ru": "Тутовые рощи позволяли производить и вывозить шёлк и ковры; известен и нефрит.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Khotan",
+   "source_title": "Kingdom of Khotan — Wikipedia",
+   "quote": "Khotan's mulberry groves allowed the production and export of silk and carpets"
+  },
+  {
+   "n": 8,
+   "text_ru": "Юрункаш до сих пор называют рекой белого нефрита.",
+   "source_url": "https://en.wikipedia.org/wiki/Hotan",
+   "source_title": "Hotan — Wikipedia",
+   "quote": "The Chinese still refer to the Yurungkash as the White Jade River"
+  },
+  {
+   "n": 9,
+   "text_ru": "Хотан был главным источником нефрита для древнего Китая.",
+   "source_url": "https://en.wikipedia.org/wiki/Hotan",
+   "source_title": "Hotan — Wikipedia",
+   "quote": "Chinese historical sources indicate that Hotan was the main source of the nephrite jade used in ancient China."
+  },
+  {
+   "n": 10,
+   "text_ru": "Хайду правил частями Синьцзяна и воевал с Хубилаем.",
+   "source_url": "https://en.wikipedia.org/wiki/Kaidu",
+   "source_title": "Kaidu — Wikipedia",
+   "quote": "He ruled parts of modern-day Xinjiang and Central Asia during the 13th century, and actively opposed his cousin, Kublai"
+  },
+  {
+   "n": 11,
+   "text_ru": "Хубилай с 1278 года ставил станции и военные колонии по краю Тарима.",
+   "source_url": "https://en.wikipedia.org/wiki/Kaidu",
+   "source_title": "Kaidu — Wikipedia",
+   "quote": "proceeded to establish a chain of postal stations and military colonies in Uighuria and along the edge of the Tarim Basin."
+  },
+  {
+   "n": 12,
+   "text_ru": "Область тянется на восемь дней пути.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Cotan is a province lying between north-east and east, and is eight days’ journey in length."
+  },
+  {
+   "n": 13,
+   "text_ru": "Есть основания думать, что шёлковое дело процветало в Хотане уже в V веке.",
+   "source_url": "https://en.wikipedia.org/wiki/Hotan",
+   "source_title": "Hotan — Wikipedia",
+   "quote": "There are good reasons to believe that the silk-producing industry flourished in Hotan as early as the 5th century."
+  },
+  {
+   "n": 14,
+   "text_ru": "Речной нефрит собирают в Яркенде, Юрункаше и Каракаше.",
+   "source_url": "https://en.wikipedia.org/wiki/Jade",
+   "source_title": "Jade — Wikipedia",
+   "quote": "The river jade collection is concentrated in the Yarkand, the White Jade (Yurungkash) and Black Jade (Karakash) Rivers."
+  },
+  {
+   "n": 15,
+   "text_ru": "После Караханидов Хотаном владели каракитаи, а потом монголы.",
+   "source_url": "https://en.wikipedia.org/wiki/Hotan",
+   "source_title": "Hotan — Wikipedia",
+   "quote": "Later it fell to the Kara-Khitan Khanate, after which it was ruled by the Mongols."
+  },
+  {
+   "n": 101,
+   "text_ru": "Отсюда шёл нефрит в Китай задолго до основания города.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Khotan",
+   "source_title": "Kingdom of Khotan — Wikipedia",
+   "quote": "Jade from Khotan had been traded into China for a long time before the founding of the city"
+  },
+  {
+   "n": 102,
+   "text_ru": "По преданию, принцесса спрятала шелковичных червей в волосах.",
+   "source_url": "https://en.wikipedia.org/wiki/Hotan",
+   "source_title": "Hotan — Wikipedia",
+   "quote": "\"hiding silkworms in her hair as part of her dowry\""
+  },
+  {
+   "n": 103,
+   "text_ru": "Тутовые рощи давали шёлк и ковры.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Khotan",
+   "source_title": "Kingdom of Khotan — Wikipedia",
+   "quote": "the production and export of silk and carpets"
+  },
+  {
+   "n": 104,
+   "text_ru": "По Марко, в Хотане много хлопка.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "including abundance of cotton"
+  },
+  {
+   "n": 105,
+   "text_ru": "Шёлковое производство остаётся крупной отраслью.",
+   "source_url": "https://en.wikipedia.org/wiki/Hotan",
+   "source_title": "Hotan — Wikipedia",
+   "quote": "Silk production is still a major industry"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Хотан",
+ "status": "proposal",
+ "why": "О самом городе 1270-х (правитель, население, ремесленные кварталы) источников нет. | Лицо места: Опасности для того времени источники не называют.",
+ "famous": {
+  "text": "Хотан для Азии — это прежде всего нефрит: белый камень из здешних рек веками везли в Китай. Вторая слава — шёлк: по преданию, китайская принцесса вывезла сюда шелковичных червей в причёске.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "interest": {
+  "text": "Смотреть стоило на сады и виноградники, покупать — хлопковые ткани, шёлк, ковры и камень. Марко из всего этого назвал хлопок и сады.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "today": {
+  "text": "Большой оазисный город Синьцзяна; шёлк здесь ткут до сих пор.",
+  "src": [
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Хотан — очередная большая область на южной дороге от Кашгара к Китаю. Марко описывает её хозяйство и нрав жителей; никакого своего приключения здесь не рассказывает.",
+  "para": "§ 54.1",
+  "quote": "народ смирный, занимается торговлею и ремеслами"
+ },
+ "tagline": "Нефрит из рек, шёлк, хлопок и виноград на краю пустыни"
+}

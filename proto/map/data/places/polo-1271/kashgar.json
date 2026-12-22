@@ -1,0 +1,197 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "kashgar",
+ "year": 1273,
+ "lead": "Оазис у подножия Памира: сады, хлопок и купцы, мусульмане и несториане со своими церквами. Кто им правил, спорно.",
+ "ident": {
+  "text": "«Каскар» — это Кашгар, первый большой город за горами. Сходятся и направление на северо-восток и восток, и несториане, известные здесь по другим источникам.",
+  "src": [
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Оазис за горами",
+   "text": "После сорока дней по горам и пустым местам Кашгар, лёссовый оазис у подножия Памира и Тянь-Шаня, встречал садами, виноградниками и хлопковыми полями. Жили торговлей и ремеслом, и отсюда купцы расходились по всему свету.",
+   "src": [
+    9,
+    11
+   ]
+  },
+  {
+   "title": "Кто тут хозяин",
+   "text": "Марко пишет, что Кашгар подвластен великому хану. На деле после монгольского завоевания, с 1219 года, он считался частью улуса Чагатая. В 1260-х тут шла борьба: Барак прогнал наместника Хубилая, потом помирился с Хайду и уступил ему часть земель. Юл прямо говорит, что не понимает, как Кашгар мог подчиняться великому хану, разве что по общей зависимости всех монгольских владений.",
+   "src": [
+    1,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Церкви среди мусульман",
+   "text": "Основная масса жителей мусульмане, но у несториан здесь свои церкви. Кашгар был даже центром их митрополии. Церковь Востока при монголах переживала подъём и обращала многих.",
+   "src": [
+    2,
+    3,
+    10
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1219",
+   "text": "Кашгар переходит под власть монголов, в улус Чагатая",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1267",
+   "text": "Барак мирится с Хайду и уступает ему земли",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1273–1274",
+   "text": "Марко Поло в Кашгаре",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Монголы в 1219 году уничтожили кара-киданьское государство, и Кашгар вошёл в улус Чагатая.",
+   "source_url": "https://en.wikipedia.org/wiki/Kashgar",
+   "source_title": "Kashgar — Wikipedia",
+   "quote": "The Kara Khitai, in turn, was destroyed in 1219 by the Mongol Empire, after which Kashgar came to be part of the Chagatai Khanate."
+  },
+  {
+   "n": 2,
+   "text_ru": "Марко был в Кашгаре около 1273 или 1274 года и отметил здесь многочисленных несториан со своими церквами.",
+   "source_url": "https://en.wikipedia.org/wiki/Kashgar",
+   "source_title": "Kashgar — Wikipedia",
+   "quote": "Around 1273 or 1274, Marco Polo visited Kashgar, which he called Cascar, and recorded the presence of numerous Nestorian Christians who had their own churches."
+  },
+  {
+   "n": 3,
+   "text_ru": "Кашгар тогда был митрополичьей кафедрой несторианской церкви.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Kashgar was at this time a Metropolitan See of the Nestorian Church."
+  },
+  {
+   "n": 4,
+   "text_ru": "Юл не понимает, в каком смысле Кашгар мог быть подвластен великому хану, кроме общей вассальной зависимости всех монгольских земель.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "It is not easy to see how Kashgar should have been subject to the Great Kaan, except in the sense in which all territories under Mongol rule owed him homage."
+  },
+  {
+   "n": 5,
+   "text_ru": "Соседний Яркенд Марко сам относит к Хайду, а граница между владениями Хайду и великого хана лежала гораздо восточнее.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Yarkand, Polo acknowledges to have belonged to Kaidu"
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1267 году чагатайский Барак помирился с Хайду и уступил земли к востоку от Мавераннахра.",
+   "source_url": "https://en.wikipedia.org/wiki/Chagatai_Khanate",
+   "source_title": "Chagatai Khanate — Wikipedia",
+   "quote": "In 1267, Baraq accepted peace with Kaidu, and relinquished the territory east of Transoxania."
+  },
+  {
+   "n": 7,
+   "text_ru": "Барак выгнал наместника, присланного Хубилаем управлять Таримским бассейном.",
+   "source_url": "https://en.wikipedia.org/wiki/Chagatai_Khanate",
+   "source_title": "Chagatai Khanate — Wikipedia",
+   "quote": "Baraq drove out an agent sent by Kublai to govern the region"
+  },
+  {
+   "n": 8,
+   "text_ru": "Новые замеры положения Кашгара и Яркенда объясняют, почему Марко сначала пошёл в Кашгар, а потом в Яркенд.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Marco Polo, in crossing from Badakhshan to Eastern Turkestan, went first to Kashgar and then to Yarkund."
+  },
+  {
+   "n": 9,
+   "text_ru": "Кашгар лежит в лёссовом оазисе на западе Таримской впадины, у подножия Памира.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%88%D0%B3%D0%B0%D1%80",
+   "source_title": "Кашгар — Википедия",
+   "quote": "Кашгария — это лёссовый оазис на крайнем западе Таримской впадины; он расположен в районе, где сходятся отроги Тянь-Шаня и Куньлуня, у подножия Памирских гор."
+  },
+  {
+   "n": 10,
+   "text_ru": "Церковь Востока в монгольское время добилась в Азии большого успеха.",
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_the_East_in_China",
+   "source_title": "Church of the East in China — Wikipedia",
+   "quote": "The Church of the East had significant evangelical success under the Mongol Empire."
+  },
+  {
+   "n": 11,
+   "text_ru": "Марко описывает хлопок, сады, виноградники и купцов, расходящихся по всему свету.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The inhabitants live by trade and handicrafts; they have beautiful gardens and vineyards, and fine estates, and grow a great deal of cotton."
+  },
+  {
+   "n": 101,
+   "text_ru": "Городов и деревень много, а самый большой и красивый — сам Кашгар.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "There are a good number of towns and villages, but the greatest and finest is Cascar itself."
+  },
+  {
+   "n": 102,
+   "text_ru": "По Марко, народ скупой, ест и пьёт скверно.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The natives are a wretched, niggardly set of people; they eat and drink in miserable fashion."
+  },
+  {
+   "n": 103,
+   "text_ru": "Кашгар — оазис на крайнем западе Таримской впадины.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%88%D0%B3%D0%B0%D1%80",
+   "source_title": "Кашгар — Википедия",
+   "quote": "Кашгария — это лёссовый оазис на крайнем западе Таримской впадины"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Кашгар",
+ "status": "proposal",
+ "why": "Кому именно подчинялся Кашгар в 1273 году (великий хан, Чагатай или Хайду), источники расходятся. Численности и названий правителей нет. Год визита приблизительный. | Лицо места: Про опасности Кашгара источников нет. Оценка нравов — слова самого Марко.",
+ "famous": {
+  "text": "Кашгар — самый большой и знатный город своей области. Здесь растут сады, виноград и хлопок, а купцы ходят отсюда по всему свету.",
+  "src": [
+   101,
+   11
+  ]
+ },
+ "interest": {
+  "text": "Город жил ремеслом и торговлей, растил хлопок и виноград. Марку нравы здешних людей не понравились: скупы, едят и пьют скверно.",
+  "src": [
+   11,
+   102
+  ]
+ },
+ "today": {
+  "text": "Кашгар — город в оазисе на крайнем западе Таримской впадины, в Синьцзяне.",
+  "src": [
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Марко приходит сюда после Памира и Болора и записывает про несториан и купцов.",
+  "para": "§ 51.2",
+  "quote": "Живут тут несториане; у них свои церкви и свой закон."
+ },
+ "tagline": "Город садов и купцов с несторианской митрополией"
+}

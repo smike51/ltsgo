@@ -1,0 +1,239 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "yarkand",
+ "year": 1274,
+ "lead": "Оазис на юго-западном краю Тарима: пять дней пути садов и полей, город мусульман и восточных христиан. Марко отделывается от него двумя фразами, зато замечает важное — здесь хозяин не Хубилай, а его соперник Хайду.",
+ "ident": {
+  "text": "Яркан (Yarcan) у Марко — это Яркенд: название почти не изменилось, по Юлу, так его, по-видимому, и произносят. Подтверждает и порядок пути: от Кашгара караван идёт к Яркенду, а дальше к Хотану, как прошёл и Свен Гедин в 1895 году.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Чья это земля",
+   "text": "После смерти Чингисхана Кашгария досталась его сыну Чагатаю, и Яркенд стал главной опорой этой ветви в здешних краях. К приезду венецианцев верх взял Хайду, давний противник Хубилая. Марко называет его племянником великого хана и пишет, что здешние жители — его подданные; на деле Хайду — внук Угэдэя и Хубилаю родня поколением младше. Комментаторы замечают, что соседние Кашгар и Хотан книга отдаёт самому Хубилаю, и это плохо сходится с тем, что пишет о границе персидский историк Рашид ад-Дин.",
+   "src": [
+    3,
+    4,
+    5,
+    6,
+    12
+   ]
+  },
+  {
+   "title": "Народ и вера",
+   "text": "Большинство горожан — мусульмане. Рядом с ними живут христиане восточных церквей: Марко называет несториан, а в части рукописей ещё и яковитов. Всего тут, по книге, вдоволь, а в полных версиях добавлено: особенно хлопка. «Ничего такого, о чем следовало бы упоминать» — приговор книги.",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Что увидел Марко и что было на самом деле",
+   "text": "В части версий книги есть подробность, которой нет в русском переводе: у многих жителей распухшие ноги и большой зоб, и виновата, мол, вода. Про зоб он, похоже, не выдумал. Через шесть веков о том же писали путешественники: у Шоу в 1869 году то и дело просили йод, а Свен Гедин насчитал больными три четверти жителей и тоже грешил на воду из общих водоёмов. Это свидетельства XIX века, но они показывают, что глаз у венецианца был верный.",
+   "src": [
+    7,
+    9,
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Протяжённость области, по Марко",
+   "value": "пять дней пути",
+   "src": [
+    8
+   ]
+  },
+  {
+   "label": "Больных зобом, по С. Гедину (XIX век)",
+   "value": "три четверти жителей",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1227",
+   "text": "после смерти Чингисхана земли Кашгарии достаются Чагатаю",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1267",
+   "text": "хан Барак уступает Хайду земли к востоку от Мавераннахра",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Юл пишет, что название по сей день произносят как Яркан или Яркен.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Yarkan or Yarken seems to be the general pronunciation of"
+  },
+  {
+   "n": 2,
+   "text_ru": "Гедин шёл из Кашгара через Яркенд в Хотан в 1895 году.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Dr. Sven Hedin followed the route Kashgar, Yangi-Hissar, Yarkand"
+  },
+  {
+   "n": 3,
+   "text_ru": "Область стала главной базой Чагатая, унаследовавшего Кашгарию после смерти Чингисхана в 1227 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Yarkant_County",
+   "source_title": "Yarkant County — Wikipedia",
+   "quote": "The area became the main base in the region for Chagatai Khan (died 1241), who inherited Kashgaria"
+  },
+  {
+   "n": 4,
+   "text_ru": "Хайду правил частями нынешнего Синьцзяна и Средней Азии и воевал с Хубилаем.",
+   "source_url": "https://en.wikipedia.org/wiki/Kaidu",
+   "source_title": "Kaidu — Wikipedia",
+   "quote": "He ruled parts of modern-day Xinjiang and Central Asia during the 13th century, and actively opposed his cousin, Kublai"
+  },
+  {
+   "n": 5,
+   "text_ru": "Юл: Марко признаёт, что Яркенд принадлежал Хайду.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Yarkand, Polo acknowledges to have belonged to Kaidu"
+  },
+  {
+   "n": 6,
+   "text_ru": "Кашгар и Хотан книга отдаёт великому хану, а Яркенд — Хайду, что не согласуется с Рашид ад-Дином.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "whilst _Yarcan_ (I. 195), according to Marco Polo, belonged to Kaidu. This does not agree with Rashid’s statements"
+  },
+  {
+   "n": 7,
+   "text_ru": "В версии Юла: мусульмане, несторианские и яковитские христиане; много хлопка; зоб и опухшие ноги из-за воды.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "there are also Nestorian and Jacobite Christians. They are subject to the same Prince that I mentioned, the Great Kaan’s nephew."
+  },
+  {
+   "n": 8,
+   "text_ru": "Яркенд — область в пять дней пути.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Yarcan is a province five days’ journey in extent."
+  },
+  {
+   "n": 9,
+   "text_ru": "Шоу в 1869 году получал много просьб о йоде от зоба.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Mr. Shaw informs me that during his recent visit to Yarkand (1869) he had numerous applications for iodine as a remedy for that disease."
+  },
+  {
+   "n": 10,
+   "text_ru": "Гедин: три четверти жителей страдают зобом из-за плохой воды.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Dr. Sven Hedin says that three-fourths of the population of Yarkand are suffering from goitre; he ascribes the prevalence of the disease to the bad quality of the water"
+  },
+  {
+   "n": 11,
+   "text_ru": "В 1267 году Барак уступил Хайду земли к востоку от Мавераннахра.",
+   "source_url": "https://en.wikipedia.org/wiki/Chagatai_Khanate",
+   "source_title": "Chagatai Khanate — Wikipedia",
+   "quote": "In 1267, Baraq accepted peace with Kaidu, and relinquished the territory east of Transoxania."
+  },
+  {
+   "n": 12,
+   "text_ru": "Хайду — внук великого хана Угэдэя.",
+   "source_url": "https://en.wikipedia.org/wiki/Kaidu",
+   "source_title": "Kaidu — Wikipedia",
+   "quote": "was a grandson of Ögedei Khan"
+  },
+  {
+   "n": 101,
+   "text_ru": "Марко, по английской Википедии, побывал в Яркенде в 1273 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Yarkant_County",
+   "source_title": "Yarkant County — Wikipedia",
+   "quote": "Marco Polo described Yarkant in 1273"
+  },
+  {
+   "n": 102,
+   "text_ru": "Яркенд был покорён монголами в XIII веке; его называли жемчужиной улуса Чагатая.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%AF%D1%80%D0%BA%D0%B5%D0%BD%D0%B4",
+   "source_title": "Яркенд — Википедия",
+   "quote": "В XIII веке Яркенд был покорён монголами, его называли жемчужиной в улусе Чагатая."
+  },
+  {
+   "n": 103,
+   "text_ru": "Зоб и опухшие ноги возникают от какого-то свойства питьевой воды.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "great crops at the throat, which arises from some quality in their drinking-water."
+  },
+  {
+   "n": 104,
+   "text_ru": "В полной версии: особенно много хлопка, жители — искусные ремесленники.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "particularly of cotton. The inhabitants are also great craftsmen"
+  },
+  {
+   "n": 105,
+   "text_ru": "Яркенд — уезд в Синьцзяне.",
+   "source_url": "https://en.wikipedia.org/wiki/Yarkant_County",
+   "source_title": "Yarkant County — Wikipedia",
+   "quote": "Yarkant County, also known as Yakan County or Shache County, is a county in the Xinjiang, China, located on the southern rim of the Taklamakan Desert"
+  },
+  {
+   "n": 106,
+   "text_ru": "В английском переводе Юла Яркенд изобилует всем, особенно хлопком.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "They have plenty of everything, [particularly of cotton"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Яркенд",
+ "status": "proposal",
+ "why": "Нет источников именно о 1270-х: население, ремёсла и правители города того времени неизвестны. Фраза о зобе взята из английского сводного текста (вставка из Рамузио), в переводе Минаева её нет. | Лицо места: Был ли Марко здесь сам, книга не говорит; опасности и товары описаны только по книге.",
+ "famous": {
+  "text": "Большой оазис на караванной дороге между Кашгаром и Хотаном. Для книги Марко он примечателен христианскими общинами и тем, что подчиняется Хайду; в части версий — ещё и хлопком.",
+  "src": [
+   101,
+   102,
+   106
+  ]
+ },
+ "danger": {
+  "text": "Вода, если верить рассказу о зобе: в части версий книги именно ею объясняют болезнь горожан.",
+  "src": [
+   103
+  ]
+ },
+ "interest": {
+  "text": "Хлопок и изделия здешних мастеров. О них говорят полные версии книги; в русском переводе Минаева этого нет.",
+  "src": [
+   104
+  ]
+ },
+ "today": {
+  "text": "Уезд в Синьцзяне на южном краю пустыни Такла-Макан; по-китайски он называется Шачэ.",
+  "src": [
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Яркенд лежит на дороге к Хотану. Книга не говорит ни о какой остановке или деле: только размер, вера, подчинение — и дальше.",
+  "para": "§ 53.2",
+  "quote": "Всего тут вдоволь, а, впрочем, нет тут ничего такого, о чем следовало бы упоминать в нашей книге"
+ },
+ "tagline": "Оазис на земле Хайду, мимо которого книга проходит быстро"
+}

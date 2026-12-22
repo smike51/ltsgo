@@ -1,0 +1,303 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "ceylon",
+ "year": 1292,
+ "lead": "Для Марко Цейлон — лучший остров своей величины в мире, остров рубинов и странных царей. В действительности он переживал трудные годы: войны с южноиндийскими соседями, переезды столиц и похищенную святыню, без которой царь не царь.",
+ "ident": {
+  "text": "Сейлан книги — Цейлон, нынешняя Шри-Ланка: тут спорить не о чем, имя Юл и его корреспондент Колдуэлл выводят из названия народа сингалов. А вот где причаливали корабли, в книге не сказано; точка на юге острова лишь отмечает его на карте.",
+  "src": [
+   15
+  ]
+ },
+ "sections": [
+  {
+   "title": "Царь и его крепости",
+   "text": "Королевство сингалов жило настороже. Столицы на юге и в центре сменяли одна другую, и в 1273 году двор перебрался в Япахуву — дворец на огромной скале, выстроенный против набегов из Южной Индии. Север уходил в отдельное королевство Джафна, а тамилы с материка незадолго до того держали всю северную половину. Царём этих лет Юл называет Паракраму Баху III; даты его правления в источниках расходятся. Марковское имя «Сендемаин» Теннент связывал с вождём Чандрой Бану, но это догадка.",
+   "src": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    16,
+    18,
+    19
+   ]
+  },
+  {
+   "title": "Рубин в ладонь длиной",
+   "text": "Главная диковина у Марко — царский рубин длиной в пядь и толщиной в руку, за который великий хан предлагал цену большого города и получил отказ. История старше самого Марко: о громадном рубине цейлонских царей рассказывали по крайней мере с VI века, а его современник Хетум писал, что царь держит камень в руке при коронации. Сама слава камней не выдумана: ещё в IX веке арабы звали Цейлон «островом рубинов».",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Зуб, без которого царь не царь",
+   "text": "Святыня острова — Зуб Будды: у кого реликвия, тот и законный государь. В 1284 году пандьи взяли Япахуву и увезли зуб в Индию, и только в 1288 году Паракрамабаху III, сам явившись к пандийскому двору, уговорил отдать зуб назад. В том же 1284 году, рассказывает книга дальше, в главе о горе на Цейлоне, великий хан прислал посольство за реликвиями «Адама», и оно увезло два коренных зуба, волосы и чашу. Кто покоится на горе, Адам или царевич, ставший Буддой, Марко оставляет на Божье знание, хотя в Адама не верит.",
+   "src": [
+    6,
+    7,
+    8,
+    12
+   ]
+  },
+  {
+   "title": "Что видел Марко и что было на самом деле",
+   "text": "Окружность у него — 2400 миль, а прежде будто бы 3600, и остальное смыл северный ветер; эти цифры он берёт с карт местных мореходов. Настоящая окружность — меньше 700 миль, и, по Юлу, путешественники уже тогда начинали замечать, что размеры преувеличены. Зато слава острова камнями подтверждается: одно из его древних имён и было «остров самоцветов».",
+   "src": [
+    13,
+    14,
+    17
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Окружность",
+   "value": "у Марко 2400 миль; на деле меньше 700",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1273",
+   "text": "Двор переезжает в крепость Япахуву.",
+   "src": [
+    19
+   ]
+  },
+  {
+   "date": "1284",
+   "text": "Пандьи увозят Зуб Будды; хан, по книге, посылает за реликвиями.",
+   "src": [
+    6,
+    12
+   ]
+  },
+  {
+   "date": "1288",
+   "text": "Паракрамабаху III возвращает реликвию.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Сингальский король того времени, по Юлу, — Паракрама Баху III, правивший из Дамбадении (1267–1301).",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The native king at this time was Pandita Prakrama Bahu III., who reigned from 1267 to 1301 at Dambadenia"
+  },
+  {
+   "n": 2,
+   "text_ru": "Тамилы с материка незадолго до того владели всей северной половиной острова.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "But the Tamuls of the continent had recently been in possession of the whole northern half of the island."
+  },
+  {
+   "n": 3,
+   "text_ru": "Теннент предполагает, что марковский «Сендемаин» — это вождь Чандра Бану, вторгавшийся на остров.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Sir E. Tennent suggests that this Chandra Banu may be Polo’s _Sende-main_ or _Sendernaz_"
+  },
+  {
+   "n": 4,
+   "text_ru": "С 1215 года столицы на юге и в центре острова сменяли одна другую: Дамбадения, Япахува, Гампола и другие.",
+   "source_url": "https://en.wikipedia.org/wiki/Sri_Lanka",
+   "source_title": "Sri Lanka — Wikipedia",
+   "quote": "The next three centuries starting from 1215 were marked by kaleidoscopically shifting collections of capitals in south and central Sri Lanka, including Dambadeniya, Yapahuwa, Gampola"
+  },
+  {
+   "n": 5,
+   "text_ru": "Бхуванайкабаху I построил в 1273 году дворец-крепость Япахуву на огромной скале — против вторжений из Южной Индии.",
+   "source_url": "https://en.wikipedia.org/wiki/Yapahuwa",
+   "source_title": "Yapahuwa — Wikipedia",
+   "quote": "Yapahuwa was a palace and military stronghold against foreign invaders, specifically the Pandyan Southern Indians."
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1284 году пандьи вторглись, захватили Зуб Будды и увезли в Индию; в 1288 году его вернул Паракрамабаху III.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Dambadeniya",
+   "source_title": "Kingdom of Dambadeniya — Wikipedia",
+   "quote": "the Pandyas of South India invaded, captured the Tooth Relic, and carried it to India. It was recovered in 1288 by Parakramabahu III (1287–1293)"
+  },
+  {
+   "n": 7,
+   "text_ru": "Паракрамабаху III лично отправился ко двору Куласекхары и уговорил вернуть реликвию.",
+   "source_url": "https://en.wikipedia.org/wiki/Maravarman_Kulasekara_Pandyan_I",
+   "source_title": "Maravarman Kulasekara Pandyan I — Wikipedia",
+   "quote": "Bhuvanaika Bahu's successor Parâkkamabâhu III went on a personal embassy to Kulasekaran's court and persuaded him to return the relic."
+  },
+  {
+   "n": 8,
+   "text_ru": "Обладание Зубом Будды считалось высшим знаком царской власти.",
+   "source_url": "https://en.wikipedia.org/wiki/Yapahuwa",
+   "source_title": "Yapahuwa — Wikipedia",
+   "quote": "possessing the Sacred Tooth Relic is the highest form of representation/symbolism of kingship"
+  },
+  {
+   "n": 9,
+   "text_ru": "Арабский автор IX века называл Цейлон «островом рубинов».",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "it is termed by an Arab Historian of the 9th century _Jazírat al Yáḳút_, “The Isle of Rubies.”"
+  },
+  {
+   "n": 10,
+   "text_ru": "Рассказы о гигантском рубине цейлонского царя ходили среди путешественников по крайней мере с VI века.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "at least from the time of Cosmas (6th century), some wonderful story about the ruby or rubies of the king of Ceylon."
+  },
+  {
+   "n": 11,
+   "text_ru": "Современник Марко Хетум тоже знал про самый большой рубин: его держали в руке при коронации.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "“The king of that Island of Celan hath the largest and finest ruby in existence."
+  },
+  {
+   "n": 12,
+   "text_ru": "По словам самой книги, в 1284 году великий хан послал посольство за реликвиями с горы и получил два коренных зуба, волосы и чашу.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "despatched a great embassy for the purpose, in the year of Christ, 1284."
+  },
+  {
+   "n": 13,
+   "text_ru": "Настоящая окружность острова меньше 700 миль, а не 2400, как у Марко.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The real circuit is under 700 miles!"
+  },
+  {
+   "n": 14,
+   "text_ru": "Марко ссылается на карты здешних мореходов, где остров изображён больше.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "travellers had begun to find that the dimensions _were_ exaggerated."
+  },
+  {
+   "n": 15,
+   "text_ru": "Уже Ибн Хордадбех и другие арабы называли Цейлон Серендибом; имя Сейлан Юл и Колдуэлл выводят из Синхалы.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Hence there is nothing really strained in the derivation of _Sailán_ from Sinhala."
+  },
+  {
+   "n": 16,
+   "text_ru": "Север острова стал королевством Джафна.",
+   "source_url": "https://en.wikipedia.org/wiki/Sri_Lanka",
+   "source_title": "Sri Lanka — Wikipedia",
+   "quote": "The north, in the meanwhile, eventually evolved into the Jaffna kingdom."
+  },
+  {
+   "n": 17,
+   "text_ru": "Цейлон древние называли «островом самоцветов».",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The Island was really called anciently _Ratnadvīpa_, “the Island of Gems”"
+  },
+  {
+   "n": 18,
+   "text_ru": "Япахуву построил Буванекабаху I в 1273 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Yapahuwa",
+   "source_title": "Yapahuwa — Wikipedia",
+   "quote": "built by King Buvanekabahu I (1272–1284) in the year 1273."
+  },
+  {
+   "n": 19,
+   "text_ru": "Япахува была столицей в 1273–1284 годах.",
+   "source_url": "https://en.wikipedia.org/wiki/Yapahuwa",
+   "source_title": "Yapahuwa — Wikipedia",
+   "quote": "Yapahuwa served as the capital of Sri Lanka in the latter part of the 13th century (1273–1284)."
+  },
+  {
+   "n": 101,
+   "text_ru": "Цейлон древние называли «островом самоцветов».",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The Island was really called anciently _Ratnadvīpa_, “the Island of Gems”"
+  },
+  {
+   "n": 102,
+   "text_ru": "Китайский автор XV века Ма Хуань писал, что ливни вымывают камни из горы и их ищут в песке.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "These gems are being continually washed out of the ground by heavy rains, and are sought for and found in the sand carried down the hill by the torrents."
+  },
+  {
+   "n": 103,
+   "text_ru": "В 1284 году пандьи захватили Зуб Будды.",
+   "source_url": "https://en.wikipedia.org/wiki/Yapahuwa",
+   "source_title": "Yapahuwa — Wikipedia",
+   "quote": "the Pandyans of South India invaded Sri Lanka once again, and succeeded in capturing Sacred Tooth Relic."
+  },
+  {
+   "n": 104,
+   "text_ru": "После захвата реликвии Япахуву почти оставили монахам и отшельникам.",
+   "source_url": "https://en.wikipedia.org/wiki/Yapahuwa",
+   "source_title": "Yapahuwa — Wikipedia",
+   "quote": "Following its capture, Yapahuwa was largely abandoned and inhabited by Buddhist monks and religious ascetics."
+  },
+  {
+   "n": 105,
+   "text_ru": "По книге, на высокую гору взбирались по железным цепям: мусульмане чтили там могилу Адама, идолопоклонники — гробницу Сагамони-Боркана, то есть Будды.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "on this mountain is the sepulchre of Adam our first parent; at least that is what the Saracens say. But the Idolaters say that it is the sepulchre of SAGAMONI BORCAN"
+  },
+  {
+   "n": 106,
+   "text_ru": "Ныне Шри-Ланка — островное государство в Индийском океане, отделённое от Индии Маннарским заливом и Полкским проливом.",
+   "source_url": "https://en.wikipedia.org/wiki/Sri_Lanka",
+   "source_title": "Sri Lanka — Wikipedia",
+   "quote": "is separated from India by the Gulf of Mannar and the Palk Strait."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Шри-Ланка",
+ "why": "Даты Паракрамабаху III у Юла (1267–1301) и в Википедии (1287–1293) расходятся. «Сендемаин» не отождествлён. Заход Марко и его место не названы. Посольство 1284 года — по самой книге. | Лицо места: О самоцветах именно 1290-х годов источника нет; Ма Хуань писал в XV веке.",
+ "status": "proposal",
+ "famous": {
+  "text": "Цейлон знали как остров камней: так его называли ещё в древности. Самоцветы искали в песке горных потоков, куда их выносят ливни, — об этом, правда, пишет китаец уже XV века.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Опасности тех лет были военные: в 1284 году армия пандьев прорвалась к самой крепости и увезла главную святыню, а Япахуву после этого почти бросили.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "interest": {
+  "text": "Сюда шли паломники разных вер: на высокой горе мусульмане чтили могилу Адама, а буддисты — гробницу своего учителя.",
+  "src": [
+   105
+  ]
+ },
+ "today": {
+  "text": "Государство Шри-Ланка, отделённое от Индии Маннарским заливом и Полкским проливом.",
+  "src": [
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Цейлон лежал на пути из Бенгальского залива в Индию, и Марко рассказывает о нём как о лучшем острове своей величины. Рис, кунжут, пальмовое вино, бразильское дерево и камни — вот его список. Где и сколько стояли корабли, он не говорит.",
+  "para": "§ 173.3",
+  "quote": "Самые дорогие и самые красивые рубины родятся тут; нигде таких не родится"
+ },
+ "tagline": "Остров самоцветов и Зуба Будды"
+}

@@ -1,0 +1,228 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "yazd",
+ "year": 1272,
+ "lead": "Торговый город в пустыне, где ткут знаменитые шелка. Большие войны его по большей части миновали, а правят им местные атабеки под рукой ильханов.",
+ "ident": {
+  "text": "«Язди» Марко — это Йезд: имя то же, товар тот же, а за городом начинается та самая семидневная дорога в Керман. Нашлись на ней, у Бафка, и рощи из книги (в английском переводе Юла — финиковые). Спорить здесь не о чем.",
+  "src": [
+   7,
+   11,
+   12
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город, который обошла беда",
+   "text": "Пустыня кругом и трудный подход берегли Йезд: войны и разорение его по большей части не задели. Когда монголы громили земли хорезмшаха, сюда бежали. Правят городом атабеки, местная династия, платящая дань ильханам. Год проезда Марко для неё переломный: в 1272 году Тоган-шаха сменяет Ала ад-Дауля.",
+   "src": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Шёлк и вода",
+   "text": "Главный товар — шёлковая ткань, которую по имени города так и зовут «язди». Купцы увозят её с прибылью в разные страны, и слово это осталось в персидских словарях. Вода же здесь добывается трудом: Йезд славится сетью кяризов, подземных водоводов, одной из крупнейших на свете.",
+   "src": [
+    1,
+    7,
+    10
+   ]
+  },
+  {
+   "title": "Вера",
+   "text": "Марко пишет коротко: народ молится Мухаммеду. За этой строкой долгая история. Йезд был большим святилищем огнепоклонников, после арабского завоевания откупался податью и оставался зороастрийским, а ислам брал верх постепенно. Старая вера здесь не исчезла и много веков спустя.",
+   "src": [
+    9,
+    8
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Дорога до Кермана",
+   "value": "семь дней, три стоянки",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1252–1272",
+   "text": "Городом правит атабек Тоган-шах.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1272",
+   "text": "Власть переходит к Ала ад-Дауле.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1272",
+   "text": "Через Йезд проезжает Марко Поло.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В 1272 году в Йезде побывал Марко Поло и отметил тонкое шёлковое ткачество.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "In 1272 it was visited by Marco Polo, who remarked on the city's fine silk-weaving industry."
+  },
+  {
+   "n": 2,
+   "text_ru": "Из-за уединённого положения в пустыне Йезд почти миновали войны и разорение.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "Due to its secluded desert setting and challenging access, Yazd was mostly spared from major conflicts and the devastation and havoc of warfare."
+  },
+  {
+   "n": 3,
+   "text_ru": "Во время монгольского нашествия Йезд служил убежищем для бежавших из других частей государства хорезмшахов.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "it was a haven for those fleeing from destruction in other parts of the Khwarazmian Empire during the Mongol invasion."
+  },
+  {
+   "n": 4,
+   "text_ru": "Атабеки Йезда в большинстве были данниками сельджуков и монгольских ильханов.",
+   "source_url": "https://en.wikipedia.org/wiki/Atabegs_of_Yazd",
+   "source_title": "Atabegs of Yazd — Wikipedia",
+   "quote": "Most of the Atabegs of Yazd were tributaries to the Seljuks and the Mongol Il-Khans until they were finally overthrown by the Muzaffarids."
+  },
+  {
+   "n": 5,
+   "text_ru": "Тоган-шах правил в Йезде с 1252 по 1272 год.",
+   "source_url": "https://en.wikipedia.org/wiki/Atabegs_of_Yazd",
+   "source_title": "Atabegs of Yazd — Wikipedia",
+   "quote": "Toghan Shah ibn Salghur Shah (1252–1272)"
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1272 году ему наследовал Ала ад-Дауля, правивший до 1275 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Atabegs_of_Yazd",
+   "source_title": "Atabegs of Yazd — Wikipedia",
+   "quote": "Ala al-Dawla ibn Toghan Shah (1272–1275)"
+  },
+  {
+   "n": 7,
+   "text_ru": "Ткань «язди», о которой пишет Марко, попала в персидские словари как йездская материя.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The _Yazdi_, which Polo mentions, finds a place in the Persian dictionaries"
+  },
+  {
+   "n": 8,
+   "text_ru": "До ислама Йезд был большим святилищем огнепоклонников-гебров, и это одно из немногих мест, где старая вера ещё держалась во времена Юла.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Yezd, in pre-Mahomedan times, was a great sanctuary of the Gueber worship"
+  },
+  {
+   "n": 9,
+   "text_ru": "Даже после завоевания Йезд, платя подать, оставался зороастрийским, и ислам становился главной верой постепенно.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "By paying a levy, Yazd was allowed to remain Zoroastrian even after its conquest, and Islam only gradually became the dominant religion in the city."
+  },
+  {
+   "n": 10,
+   "text_ru": "Из-за климата в Йезде одна из крупнейших в мире сетей кяризов — подземных водоводов.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "it has one of the largest networks of qanats (underground water supply systems) in the world"
+  },
+  {
+   "n": 11,
+   "text_ru": "Хутум-Шиндлер установил, что Марко ехал из Йезда в Керман через Бафк, и его описание семидневной дороги с тремя стоянками точно.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Marco Polo travelled from Yazd to Kermán _viâ_ Báfk. His description of the road, seven days over great plains, harbour at three places only, is perfectly exact."
+  },
+  {
+   "n": 12,
+   "text_ru": "Финиковые рощи из рассказа Марко растут у самого Бафка.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The fine woods, producing dates, are at Báfk itself."
+  },
+  {
+   "n": 101,
+   "text_ru": "Марко пишет, что в Йезде ткут много шёлковой ткани «язди», которую купцы развозят по разным краям.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "They weave there quantities of a certain silk tissue known as Yasdi, which merchants carry into many quarters to dispose of."
+  },
+  {
+   "n": 102,
+   "text_ru": "Лесные участки по дороге дают финики, там много куропаток и перепелов, а проезжие купцы охотятся.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "in them there is great sport to be had in hunting and hawking, there being partridges and quails and abundance of other game"
+  },
+  {
+   "n": 103,
+   "text_ru": "Воду здесь подавали издалека по подземным водоводам.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Water for the inhabitants is brought from a great distance by subterraneous conduits"
+  },
+  {
+   "n": 104,
+   "text_ru": "Йезд сегодня известен шёлком и коврами и остаётся одним из главных текстильных центров Ирана.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "Known for the quality of its silk and carpets, Yazd is today one of Iran's leading textile industrial centers."
+  },
+  {
+   "n": 105,
+   "text_ru": "Город славится также зороастрийскими храмами огня, водохранилищами, кяризами и ледниками-ябчалами.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "It is also very well known for its Zoroastrian fire temples, ab anbars (cisterns), qanats (underground channels), yakhchals (coolers)"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%99%D0%B5%D0%B7%D0%B4",
+ "status": "proposal",
+ "why": "Что стояло в городе в 1270-х (стены, мечети), источники не говорят. Долю зороастрийцев в XIII веке назвать нечем. | Лицо места: Опасности для путника именно под Йездом источники не называют (разбойники у Марко — о Персии в целом).",
+ "famous": {
+  "text": "Имя города стало именем ткани: йездский шёлк купцы развозят по дальним странам.",
+  "src": [
+   101
+  ]
+ },
+ "interest": {
+  "text": "Покупали шёлк. По дороге на Керман купцы развлекались охотой на куропаток и фазанов (у Юла — перепелов), видели рощи и диких ослов. А воду горожанам вели издалека по подземным водоводам.",
+  "src": [
+   101,
+   102,
+   103
+  ]
+ },
+ "today": {
+  "text": "Йезд по-прежнему ткёт шёлк и ковры, а славен ещё храмами огня, водохранилищами и подземными водоводами.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Йезд лежит на пути Поло из западной Персии к Керману и заливу; Марко замечает прежде всего торговлю.",
+  "para": "§ 34.1",
+  "quote": "это красивый город, большой, торговый. Много шелковых тканей тут выделывается"
+ },
+ "tagline": "Шёлк «язди» и вода из-под земли"
+}

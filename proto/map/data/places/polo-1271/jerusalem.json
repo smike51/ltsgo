@@ -1,0 +1,304 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "jerusalem",
+ "year": 1271,
+ "lead": "Крюк ради лампадного масла: его просил великий хан. Иерусалим 1271 года — святой город под властью мамлюков, опустевший после разгрома 1244 года; крестоносцы отсюда давно ушли.",
+ "ident": {
+  "text": "Город назван в книге своим именем, а цель — лампада у Гроба Господня — это храм Воскресения. Спорен не город, а участие Марко: о походе за маслом сказано «братья», то есть Николай и Матвей. Обычно считают, что юноша ходил с ними, но книга этого не говорит.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город на обочине",
+   "text": "Иерусалим не был столицей ни одного из тогдашних государств. Палестиной владели мамлюки из Египта, а сам город оставался захолустьем: и до XVI века в нём не набиралось больше десяти тысяч жителей. Причина недавняя: в 1244 году его взяли хорезмийцы, изгнанные из Средней Азии монгольским нашествием, и вырезали большую часть горожан — в живых осталось около двух тысяч. Городские стены перед тем не раз сносили и восстанавливали.",
+   "src": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Храм после разорения",
+   "text": "Храм Гроба Господня тогда же, в 1244 году, захватили хорезмийцы и союзные им Айюбиды; были разграблены гробницы королей-крестоносцев. Тем не менее паломники не переставали приходить, пусть и небольшими группами. Для них это самое святое место христианского мира — там, по преданию, был похоронен и воскрес Христос.",
+   "src": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Масло из лампады",
+   "text": "Паломники издавна уносили отсюда благословение в виде масла из лампады у гроба. Древний паломник, чьи слова приводит Юл, так и пишет: лампада у изголовья горит день и ночь, и они взяли из неё «благословение». Русский игумен Даниил в начале XII века насчитал в гробнице пять больших масляных лампад. Великий хан, судя по книге, знал об этой святыне и захотел масло себе.",
+   "src": [
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Не только христиане",
+   "text": "Мамлюкские султаны охотно бывали в городе и украшали его постройками. Бейбарс поддерживал союз с евреями и устроил у Иерихона и Рамлы святилища, чтобы на Пасху, когда город заполняли христиане, туда во множестве приходили и мусульмане, и евреи. В 1267 году в страну переселился раввин Нахманид и основал в Старом городе синагогу.",
+   "src": [
+    12,
+    13,
+    14
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Осталось жителей после 1244 года",
+   "value": "менее 2000",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Лампад в гробнице по игумену Даниилу (1106–1107)",
+   "value": "пять",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1244",
+   "text": "Хорезмийцы берут город, гибнет большая часть жителей.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1247",
+   "text": "Город возвращается под власть Айюбидов.",
+   "src": [
+    15
+   ]
+  },
+  {
+   "date": "1260",
+   "text": "Мамлюки разбивают монголов при Айн-Джалуте.",
+   "src": [
+    16
+   ]
+  },
+  {
+   "date": "1267",
+   "text": "Нахманид переселяется в Святую землю.",
+   "src": [
+    14
+   ]
+  },
+  {
+   "date": "1271",
+   "text": "Поло берут масло из лампады и возвращаются в Акру.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Юл: Поло получили разрешение легата, прошли из Акры в Иерусалим и взяли масло.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "they went from Acre to Jerusalem and got some of the Oil, and"
+  },
+  {
+   "n": 2,
+   "text_ru": "Иерусалим при Айюбидах, мамлюках и османах оставался захолустьем и до XVI века не превышал 10 тысяч жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "Jerusalem remained a backwater under the Ayyubids, Mameluks and Ottomans, and would not again exceed a population of 10,000 until the 16th century."
+  },
+  {
+   "n": 3,
+   "text_ru": "Хорезмийцев с их земель вытеснило монгольское нашествие.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "the Khwarazmian Empire, who had been displaced by the Mongol invasion of Khwarazm."
+  },
+  {
+   "n": 4,
+   "text_ru": "После резни 1244 года в городе осталось около двух тысяч христиан и мусульман.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "The Khwarezmians then ruthlessly decimated the population, leaving only 2,000 people, Christians and Muslims, still living in the city."
+  },
+  {
+   "n": 5,
+   "text_ru": "Стены сносили (1219, 1239) и восстанавливали (1243).",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "In 1243 Jerusalem was firmly secured into the power of the Christian Kingdom, and the walls were repaired."
+  },
+  {
+   "n": 6,
+   "text_ru": "Город и храм в 1244 году захватили хорезмийцы и Айюбиды.",
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+   "source_title": "Church of the Holy Sepulchre — Wikipedia",
+   "quote": "Both city and church were captured by the Khwarezmians and the Ayyubids in 1244."
+  },
+  {
+   "n": 7,
+   "text_ru": "Гробницы крестоносных королей разграбили в 1244 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+   "source_title": "Church of the Holy Sepulchre — Wikipedia",
+   "quote": "The royal tombs were looted during the Khwarizmian sack of Jerusalem in 1244"
+  },
+  {
+   "n": 8,
+   "text_ru": "Даже во время войн паломники продолжали приходить, хоть и немногими.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "Even during the conflicts, pilgrims continued to come in small numbers."
+  },
+  {
+   "n": 9,
+   "text_ru": "Храм — самое святое место христианства и место паломничества с IV века.",
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+   "source_title": "Church of the Holy Sepulchre — Wikipedia",
+   "quote": "It is the holiest site in Christianity, and it has been an important pilgrimage site for Christians since the fourth century."
+  },
+  {
+   "n": 10,
+   "text_ru": "Юл приводит слова древнего паломника: лампада горит день и ночь, «мы взяли из неё благословение».",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The Lamp which had been placed by His head (when He lay there) still burns on the same spot day and night. _We took a blessing from it"
+  },
+  {
+   "n": 11,
+   "text_ru": "Юл (по Кордье): игумен Даниил в 1106–1107 годах видел пять больших масляных лампад.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "“Five great oil lamps,” says Daniel, the Russian Hégoumène, 1106–1107"
+  },
+  {
+   "n": 12,
+   "text_ru": "Мамлюкские султаны бывали в городе, строили и расширяли мечети.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "Mamluk sultans made a point of visiting the city, endowing new buildings, encouraging Muslim settlement, and expanding mosques."
+  },
+  {
+   "n": 13,
+   "text_ru": "Бейбарс возобновил союз с евреями и устроил святилища у Иерихона и Рамлы.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "During the reign of Sultan Baibars, the Mamluks renewed the Muslim alliance with the Jews and he established two new sanctuaries"
+  },
+  {
+   "n": 14,
+   "text_ru": "В 1267 году в Святую землю переселился Нахманид и основал синагогу в Старом городе.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "In 1267 Nahmanides (also known as Ramban) made aliyah. In the Old City he established the Ramban Synagogue"
+  },
+  {
+   "n": 15,
+   "text_ru": "В 1247 году город снова под властью Айюбидов.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "and Jerusalem returned to Ayyubid rule in 1247."
+  },
+  {
+   "n": 16,
+   "text_ru": "В 1260 году мамлюки победили монголов при Айн-Джалуте.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "In 1260, a portion of the Mongol army advanced toward Egypt, and was engaged by the Mamluks in Galilee, at the pivotal Battle of Ain Jalut."
+  },
+  {
+   "n": 101,
+   "text_ru": "Храм — место паломничества с IV века.",
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+   "source_title": "Church of the Holy Sepulchre — Wikipedia",
+   "quote": "it has been an important pilgrimage site for Christians since the fourth century."
+  },
+  {
+   "n": 102,
+   "text_ru": "Бейбарс привлекал мусульманских и еврейских паломников к Пасхе.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "to encourage numerous Muslim and Jewish pilgrims to be in the area at the same time as the Christians, who filled the city during Easter."
+  },
+  {
+   "n": 103,
+   "text_ru": "Хорезмийцы взяли цитадель 23 августа 1244 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "Their Siege of Jerusalem began on July 11, 1244, and the city's citadel, the so-called Tower of David, surrendered on August 23."
+  },
+  {
+   "n": 104,
+   "text_ru": "Паломников во время войн приходило мало.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "Even during the conflicts, pilgrims continued to come in small numbers."
+  },
+  {
+   "n": 105,
+   "text_ru": "Мамлюкские султаны строили в городе и расширяли мечети.",
+   "source_url": "https://en.wikipedia.org/wiki/Medieval_Jerusalem",
+   "source_title": "Medieval Jerusalem — Wikipedia",
+   "quote": "Mamluk sultans made a point of visiting the city, endowing new buildings, encouraging Muslim settlement, and expanding mosques."
+  },
+  {
+   "n": 106,
+   "text_ru": "Храм открыт паломникам и гостям, вход свободный.",
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+   "source_title": "Church of the Holy Sepulchre — Wikipedia",
+   "quote": "The church is open to pilgrims and visitors, and entrance is generally free."
+  },
+  {
+   "n": 107,
+   "text_ru": "Юл: паломники брали масло из лампады как благословение.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "We took a blessing from it"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%98%D0%B5%D1%80%D1%83%D1%81%D0%B0%D0%BB%D0%B8%D0%BC%D0%B0_%D0%B2_%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5_%D0%B2%D0%B5%D0%BA%D0%B0",
+ "status": "proposal",
+ "why": "Состояние стен в 1271 году не установлено. Паломник про масло — по Юлу «вероятно, раньше» времён Даниила, дата не ясна. Марко в тексте не назван.",
+ "famous": {
+  "text": "Для христиан это главное место на земле: здесь храм Гроба Господня, куда паломники ходят с IV века. Свой интерес к нему был и у мусульман, и у евреев.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Войны не утихали. Ещё в 1244 году город был разгромлен, а в 1260-х и 1270-х вокруг воевали мамлюки и крестоносцы, и паломников приходило мало.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "interest": {
+  "text": "Паломники шли к гробнице и лампадам и уносили масло как благословение. Султаны в это же время строили в городе и расширяли мечети.",
+  "src": [
+   105,
+   107
+  ]
+ },
+ "today": {
+  "text": "Храм Гроба Господня открыт паломникам и гостям, вход, как правило, свободный.",
+  "src": [
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Великий хан просил привезти масла из лампады у Гроба Господня. Отпросившись у легата, братья сходили из Акры в Иерусалим, взяли масло и вернулись.",
+  "para": "§ 11.1",
+  "quote": "Сходили братья из Акры в Иерусалим и взяли масла из лампады у Гроба Господня."
+ },
+ "tagline": "Город Гроба Господня, куда ханские послы идут за лампадным маслом"
+}

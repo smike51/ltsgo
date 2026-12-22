@@ -1,0 +1,262 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "kerman",
+ "year": 1272,
+ "lead": "Столица вассального царства на дороге от Персидского залива в глубь Азии. Город мастеров стали, оружия и вышивки, а правит им женщина — Кутлуг Туркан.",
+ "ident": {
+  "text": "«Крерман» книги — нынешний Керман. Марко говорит прежде всего о царстве Крерман, а его столицу в те века звали ещё и Бардшир. Отождествление не спорно.",
+  "src": [
+   13
+  ]
+ },
+ "sections": [
+  {
+   "title": "Власть",
+   "text": "Керманом правит династия киданей, пришедших из далёкого государства кара-китаев. Основатель, эмир Борак, в 1226 году объявил себя Кутлуг-султаном, а монголы оставили его семью у власти. В 1272 году на престоле уже полтора десятка лет сидит Кутлуг Туркан. Марко пишет, что татары сажают здесь царём кого захотят: это взгляд на тот же порядок снаружи.",
+   "src": [
+    2,
+    4,
+    5,
+    3
+   ]
+  },
+  {
+   "title": "Ремёсла и торговля",
+   "text": "Город стоит на большом пути от залива в Хорасан и Среднюю Азию. Здесь куют сталь и оружие, шьют сбрую, а женщины вышивают по шёлку зверей и птиц. Старинные керманские кинжалы, сабли и стремена, которые видели путешественники XIX века, подтверждают похвалы Марко. Загадочный «онданик» — вероятно, индийская сталь, которую тогда ценили особо.",
+   "src": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Горы и что в них",
+   "text": "Марко называет бирюзу и соколов. И то и другое в провинции потом находили: бирюзовые копи работали ещё в XIX веке, а редкие соколы с красной грудью, по словам путешественников, водились в горах у Париза. Город стоит высоко, около 1700 метров, отсюда и морозы, о которых пишет Марко.",
+   "src": [
+    9,
+    8,
+    12
+   ]
+  },
+  {
+   "title": "Люди",
+   "text": "Кроме мусульман, Керман знал и христиан-несториан: здесь была их епархия. В окрестностях живут монгольские племена, не принявшие ислам: хан Абага дал им самоуправление.",
+   "src": [
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Высота над морем",
+   "value": "около 1700 м",
+   "src": [
+    12
+   ]
+  },
+  {
+   "label": "Правление Кутлуг Туркан",
+   "value": "1257–1282",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1226",
+   "text": "Борак объявляет себя Кутлуг-султаном.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1257",
+   "text": "Начинается правление Кутлуг Туркан.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1282",
+   "text": "Кончается правление Кутлуг Туркан.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Во времена Марко Поло Керман стал крупным торговым центром, связывавшим Персидский залив с Хорасаном и Средней Азией.",
+   "source_url": "https://en.wikipedia.org/wiki/Kerman",
+   "source_title": "Kerman — Wikipedia",
+   "quote": "it had become a major trade emporium linking the Persian Gulf with Khorasan and Central Asia."
+  },
+  {
+   "n": 2,
+   "text_ru": "Династия Кутлугханидов, киданьского происхождения, правила Керманом как вассал сначала хорезмшахов, потом монголов и ильханов.",
+   "source_url": "https://en.wikipedia.org/wiki/Qutlugh-Khanids",
+   "source_title": "Qutlugh-Khanids — Wikipedia",
+   "quote": "the Qutlugh-Khanid dynasty subsequently ruled as vassals of the Khwarazmian Empire, the Mongol Empire and the Ilkhanate."
+  },
+  {
+   "n": 3,
+   "text_ru": "Кутлуг Туркан правила с 1257 по 1282 год.",
+   "source_url": "https://en.wikipedia.org/wiki/Qutlugh-Khanids",
+   "source_title": "Qutlugh-Khanids — Wikipedia",
+   "quote": "Kutlugh Turkan (1257–1282)"
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1226 году кара-китайский эмир Борак, наместник хорезмшаха, стал независимым под титулом Кутлуг-султана.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "In 1226 the Amir Borák, a Kara Khitaian, who was governor on behalf of Jaláluddin of Khwarizm, became independent under the title of Kutlugh Sultan."
+  },
+  {
+   "n": 5,
+   "text_ru": "Монголы оставили этой семье непосредственную власть.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The Mongols allowed this family to retain the immediate authority"
+  },
+  {
+   "n": 6,
+   "text_ru": "Хутум-Шиндлер отождествил стальные рудники Марко с железными рудниками Парпа по дороге из Кермана в Шираз и хвалил старинное керманское оружие.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Old Kermán weapons, daggers, swords, old stirrups, etc., made of steel, are really beautiful, and justify Marco Polo’s praise of them"
+  },
+  {
+   "n": 7,
+   "text_ru": "«Онданик» книги, по мнению Юла, — индийская сталь, особенно ценившаяся на Востоке.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "_Hundwáníy_, “Indian Steel.”"
+  },
+  {
+   "n": 8,
+   "text_ru": "Соколы с красной грудью, о которых пишет Марко, по словам позднейших путешественников, водятся в Паризе и очень редки.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The fine falcons, ‘with red breasts and swift of flight,’ come from Páríz."
+  },
+  {
+   "n": 9,
+   "text_ru": "Провинция Керман и в XIX веке была богата бирюзой.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The province Kermán is still rich in turquoises."
+  },
+  {
+   "n": 10,
+   "text_ru": "Керман был несторианской епархией под митрополитом Фарса.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Kermán was a Nestorian see, under the Metropolitan of Fars."
+  },
+  {
+   "n": 11,
+   "text_ru": "Около Кермана монгольским племенам афгани и джурмаи Абага даровал самоуправление.",
+   "source_url": "https://en.wikipedia.org/wiki/Qutlugh-Khanids",
+   "source_title": "Qutlugh-Khanids — Wikipedia",
+   "quote": "The region of Kerman was also settled by non-Muslim Mongol tribes, the Avḡāni and Jormāʾi, who had been granted autonomy by Abaqa Khan"
+  },
+  {
+   "n": 12,
+   "text_ru": "Юл: Керман лежит на высоте 5535 футов (около 1700 м) над морем.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "According to Khanikoff it is 5535 feet above the sea."
+  },
+  {
+   "n": 13,
+   "text_ru": "Юл замечает, что Марко не даёт имени города; в то время столицу провинции звали и Бардшир.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "It is strange that Marco Polo does not give the name of the city."
+  },
+  {
+   "n": 101,
+   "text_ru": "Жители искусно делают боевую сбрую: сёдла, уздечки, шпоры, мечи, луки, колчаны.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "making harness of war; their saddles, bridles, spurs, swords, bows, quivers"
+  },
+  {
+   "n": 102,
+   "text_ru": "Во времена Марко Керман стал крупным торговым центром между заливом, Хорасаном и Средней Азией.",
+   "source_url": "https://en.wikipedia.org/wiki/Kerman",
+   "source_title": "Kerman — Wikipedia",
+   "quote": "it had become a major trade emporium linking the Persian Gulf with Khorasan and Central Asia."
+  },
+  {
+   "n": 103,
+   "text_ru": "От Кермана до большого спуска зимой стоит такой холод, что его едва можно вынести даже в тёплой одежде.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the cold in winter is so great that you can scarcely abide it, even with a great quantity of clothing."
+  },
+  {
+   "n": 104,
+   "text_ru": "Позже город не раз грабили разные завоеватели.",
+   "source_url": "https://en.wikipedia.org/wiki/Kerman",
+   "source_title": "Kerman — Wikipedia",
+   "quote": "Subsequently, however, the city was sacked many times by various invaders."
+  },
+  {
+   "n": 105,
+   "text_ru": "Керман быстро рос при Сефевидах; тогда керманские ковры вывозили в Англию и Германию.",
+   "source_url": "https://en.wikipedia.org/wiki/Kerman",
+   "source_title": "Kerman — Wikipedia",
+   "quote": "Carpets and rugs were exported to England and Germany during this period."
+  },
+  {
+   "n": 106,
+   "text_ru": "Дамы и девушки края превосходно вышивают по разноцветным шелкам зверей, птиц, деревья и цветы.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "produce exquisite needlework in the embroidery of silk"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D1%80%D0%BC%D0%B0%D0%BD",
+ "status": "proposal",
+ "why": "О внешнем облике города 1270-х сведений нет. Бирюза, соколы и оружие подтверждаются лишь наблюдениями XIX века. Википедия даёт год проезда 1271. | Лицо места: Нынешний облик города по источникам не описан.",
+ "famous": {
+  "text": "Керман славится оружием и конской сбруей, а женщины — вышивкой зверей и птиц по шёлку. Это один из больших торговых узлов Персии.",
+  "src": [
+   101,
+   106,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Зимой на дороге к югу от города стоит лютый холод.",
+  "src": [
+   103
+  ]
+ },
+ "interest": {
+  "text": "Смотрели здесь на вышитые занавеси и подушки, покупали сбрую и оружие.",
+  "src": [
+   101,
+   106
+  ]
+ },
+ "today": {
+  "text": "Керман и сегодня город на юго-востоке Ирана; позднее он пережил не один разгром, а при Сефевидах славился коврами.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Отсюда начинаются две дороги: на юг, к Ормузу, и на север, в пустыню. Поло проходит Керман дважды.",
+  "para": "§ 35.1",
+  "quote": "Крерман — древнее царство в самой Персии, им владели цари по наследству"
+ },
+ "tagline": "Сталь, бирюза, соколы и вышивка по шёлку"
+}

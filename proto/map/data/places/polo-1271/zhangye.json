@@ -1,0 +1,287 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "zhangye",
+ "year": 1274,
+ "lead": "Большой и важный город тангутской земли, где Поло задержались на целый год. Здесь соседствуют три христианские церкви, буддийские монастыри с огромными статуями и мусульмане.",
+ "ident": {
+  "text": "Канпичион (у Юла Campichu) — это Ганьчжоу, нынешний Чжанъе: то же имя в разных написаниях встречается у Рашид ад-Дина и у купца Пеголотти. Буква «п», по Юлу, вероятно, лишняя, средневековая орфографическая привычка. Место и ранг подходят: при монголах это был главный город провинции, которую Марко зовёт Тангутом.",
+  "src": [
+   1,
+   2,
+   3,
+   18
+  ]
+ },
+ "sections": [
+  {
+   "title": "Из Си Ся — в Юань",
+   "text": "До монголов город входил в тангутское государство Западная Ся, а ещё раньше им владели уйгуры. Монголы взяли Ганьчжоу в 1226 году, в последнем походе Чингисхана, и тангутская держава вскоре перестала существовать. При Хубилае это уже Юань, а само имя провинции Ганьсу сложено из Ганьчжоу и соседнего Сучжоу.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Три веры под одной крышей",
+   "text": "Марко насчитал три больших и красивых церкви у христиан, много монастырей у «идолопоклонников» и мусульман. Идолы, по его словам, есть и в десять шагов высотой, золочёные, в окружении малых фигур, которые им как бы кланяются. Мусульмане, как думает Кордье, вероятно, пришли из Хотана. Рассказывая о нравах «идолопоклонников», книга говорит и о лунном календаре, постных днях и праве на тридцать жён.",
+   "src": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "title": "Лежачий великан",
+   "text": "В одном из здешних храмов и сегодня лежит глиняный Будда длиной около 35 метров, как считают, самый большой глиняный лежащий Будда в Китае. Его создали в эпоху Западной Ся, около 1100 года, так что венецианец вполне мог его видеть. Юл читает оригинал так, что большие идолы у Марко именно лежат, и напоминает: о лежачем колоссе Ганьчжоу писали и послы Шахруха веком с лишним позже. Есть и легенда, что в этом храме родился сам Хубилай, — это предание, а не факт.",
+   "src": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "title": "Год без объяснений",
+   "text": "«По делу, о котором не стоит говорить», — так книга объясняет целый год, проведённый здесь. В разных рукописях написано по-разному: в одной Марко с дядей Матвеем жили тут по посольству, в другой с ними и Никколо, по своим делам.",
+   "src": [
+    15,
+    16
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Прожили в городе",
+   "value": "целый год",
+   "src": [
+    15
+   ]
+  },
+  {
+   "label": "Лежачий Будда",
+   "value": "около 35 м",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1098",
+   "text": "монах Сынэн находит клад со статуей лежащего Будды и берётся строить большой храм",
+   "src": [
+    17
+   ]
+  },
+  {
+   "date": "1226",
+   "text": "монголы берут Ганьчжоу",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Campichiu — несомненно Ганьчжоу, тогда главный город управления Ганьсу, соответствующего Тангуту Марко.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Campichiu is undoubtedly Kanchau, which was at this time, as Pauthier tells us, the chief city of the administration of _Kansuh_, corresponding to Polo’s Tangut."
+  },
+  {
+   "n": 2,
+   "text_ru": "Флорентиец Пеголотти пишет это имя как Camexu.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the form which Pegolotti uses, _Camexu_, _i.e._ Camechu"
+  },
+  {
+   "n": 3,
+   "text_ru": "Буква p у Поло — вероятно, лишняя орфографическая привычка.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The _p_ in Polo’s spelling is probably only a superfluous letter"
+  },
+  {
+   "n": 4,
+   "text_ru": "До монголов здесь правила Западная Ся, ещё раньше — уйгуры.",
+   "source_url": "https://en.wikipedia.org/wiki/Zhangye",
+   "source_title": "Zhangye — Wikipedia",
+   "quote": "Before being over-run by the Mongols, it was dominated by the Western Xia dynasty, and before by the Uyghurs from at least the early 10th century."
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1226 году Ганьчжоу, Лянчжоу и Сучжоу пали перед монголами.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the final struggle took place the following year, when Kanchau, Liangchau, and Suhchau fell into the hands of the Mongols."
+  },
+  {
+   "n": 6,
+   "text_ru": "Название Ганьсу составлено из имён Ганьчжоу и Сучжоу.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "a name compounded of the names of the two cities _Kan_-chau and _Suh_-chau."
+  },
+  {
+   "n": 7,
+   "text_ru": "У христиан здесь три прекрасные церкви, у идолопоклонников много монастырей.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the latter have three very fine churches in the city, whilst the Idolaters have many minsters and abbeys after their fashion."
+  },
+  {
+   "n": 8,
+   "text_ru": "Идолы доходят до десяти шагов и позолочены.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "certain of the latter being a good ten paces in stature"
+  },
+  {
+   "n": 9,
+   "text_ru": "Мусульмане Шачжоу и Ганьчжоу, вероятно, из Хотана.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The Musulmans mentioned by Polo at Shachau and Kanchau probably came from Khotan."
+  },
+  {
+   "n": 10,
+   "text_ru": "Мужчина может взять тридцать жён, если позволяют средства.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Among these people a man may take thirty wives, more or less, if he can but afford to do so"
+  },
+  {
+   "n": 11,
+   "text_ru": "Лежачий глиняный Будда около 35 м — крупнейший в Китае, эпоха Западной Ся.",
+   "source_url": "https://en.wikipedia.org/wiki/Dafo_Temple_(Zhangye)",
+   "source_title": "Dafo Temple (Zhangye) — Wikipedia",
+   "quote": "With a length of some 35 m, it is reportedly the largest reclining clay Buddha statue in China."
+  },
+  {
+   "n": 12,
+   "text_ru": "Юл: большие идолы у Марко лежат; лежачий колосс Ганьчжоу упомянут и людьми Шахруха.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "this recumbent Colossus at Kanchau is mentioned both by Hajji Mahomed and by Shah Rukh’s people."
+  },
+  {
+   "n": 13,
+   "text_ru": "Есть предание, что Хубилай родился в этом храме.",
+   "source_url": "https://en.wikipedia.org/wiki/Dafo_Temple_(Zhangye)",
+   "source_title": "Dafo Temple (Zhangye) — Wikipedia",
+   "quote": "There is a story that Kublai Khan (1215–1294) was born in the temple"
+  },
+  {
+   "n": 14,
+   "text_ru": "Статую сделали около 1100 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Dafo_Temple_(Zhangye)",
+   "source_title": "Dafo Temple (Zhangye) — Wikipedia",
+   "quote": "gigantic reclining Buddha statue made around 1100 during the Western Xia period"
+  },
+  {
+   "n": 15,
+   "text_ru": "Маффео и Марко прожили в городе год по поручению.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Messer Maffeo and Messer Marco Polo dwelt a whole year in this city when on a mission."
+  },
+  {
+   "n": 16,
+   "text_ru": "В другой версии участвует и Никколо и говорится о делах, не стоящих упоминания.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The G. Text includes Nicolo Polo, and says, “on business of theirs that is not worth mentioning,”"
+  },
+  {
+   "n": 17,
+   "text_ru": "В 1098 году монах Сынэн Вэйме нашёл клад с фигурой лежащего Будды и взялся строить большой храм.",
+   "source_url": "https://en.wikipedia.org/wiki/Dafo_Temple_(Zhangye)",
+   "source_title": "Dafo Temple (Zhangye) — Wikipedia",
+   "quote": "Sineng unearthed a hoard which included a reclining Buddha statue and set out to build a great temple"
+  },
+  {
+   "n": 18,
+   "text_ru": "Персидскую форму имени Эрдман приводит по Рашид ад-Дину.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Erdmann writes it after Rashid"
+  },
+  {
+   "n": 101,
+   "text_ru": "Зал с Буддой — одна из немногих сохранившихся деревянных построек эпохи Западной Ся.",
+   "source_url": "https://en.wikipedia.org/wiki/Dafo_Temple_(Zhangye)",
+   "source_title": "Dafo Temple (Zhangye) — Wikipedia",
+   "quote": "is one of the few wooden structures of the Western Xia period which survive"
+  },
+  {
+   "n": 102,
+   "text_ru": "Марко пишет, что провёл в городе год.",
+   "source_url": "https://en.wikipedia.org/wiki/Zhangye",
+   "source_title": "Zhangye — Wikipedia",
+   "quote": "Marco Polo's journal states that he spent a year in the town during his journey to China."
+  },
+  {
+   "n": 103,
+   "text_ru": "Три прекрасные церкви и позолоченные идолы.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the latter have three very fine churches in the city"
+  },
+  {
+   "n": 104,
+   "text_ru": "Пять дней в месяц не режут животных и не едят мяса.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "on these five days they would on no account either slaughter any animal or eat flesh meat"
+  },
+  {
+   "n": 105,
+   "text_ru": "Геопарк Данься — в 30 км к западу от центра.",
+   "source_url": "https://en.wikipedia.org/wiki/Zhangye",
+   "source_title": "Zhangye — Wikipedia",
+   "quote": "The Zhangye Danxia National Geological Park, covering an area of 510 km2, is located in Linze and Sunan counties of Zhangye, 30 km west of the city center."
+  },
+  {
+   "n": 106,
+   "text_ru": "В английской версии Юла Маффео и Марко прожили здесь год, будучи в посольстве.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Messer Maffeo and Messer Marco Polo dwelt a whole year in this city when on a mission."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Чжанъе",
+ "status": "proposal",
+ "why": "Что статуя в храме Дафо — одна из тех, что видел Марко, предположение. Чем занимались Поло целый год, неизвестно. | Лицо места: Догадки о причинах годовой задержки намеренно не развиты: источника нет.",
+ "famous": {
+  "text": "Чжанъе славен храмом Великого Будды: тридцатипятиметровая лежащая фигура в деревянном зале времён Западной Ся сохранилась и сегодня. Для книги Марко город важен тем, что венецианцы провели здесь целый год.",
+  "src": [
+   101,
+   102,
+   106
+  ]
+ },
+ "interest": {
+  "text": "Смотреть стоило на огромные позолоченные статуи и три христианские церкви. Жили здесь по лунным месяцам, с постными днями, когда не режут ни зверя, ни птицу.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "today": {
+  "text": "Городской округ в Ганьсу; западнее — разноцветные горы Данься.",
+  "src": [
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Венецианцы провели здесь целый год по делу, о котором книга отказывается говорить. В части версий сказано, что Марко с дядей жили здесь по посольству, но по какому именно, неизвестно.",
+  "para": "§ 62.5",
+  "quote": "Николай, Матвей и Марко прожили целый год в этом городе по делу, о котором не стоит говорить."
+ },
+ "tagline": "Лежачий Будда и год жизни венецианцев"
+}

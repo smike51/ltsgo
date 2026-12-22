@@ -1,0 +1,272 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "camadi",
+ "year": 1272,
+ "lead": "Захиревший, но ещё живой город на жаркой равнине под горами Кермана. Вокруг шайки конных разбойников, от которых самому Марко пришлось бежать.",
+ "ident": {
+  "text": "Камади — вероятно, Кумадин, пригород старого Джируфта на реке Халиль-Руд: там нашли огромное поле битого кирпича. Название равнины «Реобарл» сходится с округом Рудбар, «приречным». Уверенности меньше, чем в больших городах: от Камади не осталось ни одной стены.",
+  "src": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город на жаре",
+   "text": "Спустившись с холодного перевала, путник попадает в другой климат: финики, фисташки, франколины. Город, по словам Марко, прежде был велик, но татарские набеги свели его на нет. От большого города на этом месте позже нашли только усыпанное кирпичом поле. Быки у жителей белые, с горбом между лопатками, и таких здесь видели ещё долго после Марко.",
+   "src": [
+    1,
+    3,
+    13
+   ]
+  },
+  {
+   "title": "Караунасы",
+   "text": "Разбойников Марко зовёт караунасами и объясняет, что это дети индианок и татар. Историки знают их как монголов, осевших в Афганистане; само имя связывают со словом «кара», «чёрный». Версию о смешанной крови Юл считает ошибкой. С ильханом Абагой они сталкивались до 1280 года.",
+   "src": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Тьма среди дня",
+   "text": "Марко уверяет, что грабители напускают мрак колдовством на семь дней пути. Это взгляд человека своего века, но за ним, похоже, настоящее явление. В Джируфте и Кермане после осеннего равноденствия бывает густой сухой туман. В такую мглу конные шайки могли подойти незаметно. Правда, позднейшие жители Джируфта уверяли, что у них таких бурь уже не бывает.",
+   "src": [
+    10,
+    15
+   ]
+  },
+  {
+   "title": "Побег в Каносальми",
+   "text": "Здесь — редкий случай, когда книга говорит о самом Марко: его едва не схватили, он укрылся в селении Каносальми, а из спутников спаслось, по одной из редакций, лишь семеро. Где это селение, спорят. Одни указывают на разрушенный Камасаль в Джируфте, Юл — на укреплённое место по дороге к Валашджирду.",
+   "src": [
+    11,
+    12,
+    16
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Спуск с перевала на равнину",
+   "value": "два дня",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1272",
+   "text": "Поло проходит равниной Камади и спасается от разбойников.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "до 1280",
+   "text": "Ильхан Абага ведёт мелкие стычки с караунасами.",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "На равнине после двухдневного спуска стоит город Камади, некогда большой и знатный, а теперь захиревший: татары не раз его разоряли.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "there is a city called CAMADI, which formerly was a great and noble place, but now is of little consequence"
+  },
+  {
+   "n": 2,
+   "text_ru": "Камади, по выводу Хутум-Шиндлера, — пригород Кумадин города Джируфта.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "we can safely identify Marco Polo’s Camadi with the suburb Qumādīn"
+  },
+  {
+   "n": 3,
+   "text_ru": "Сайкс нашёл на месте Камади огромное поле жёлтых кирпичей без единой уцелевшей стены; это остатки большого города.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "We came upon a huge area littered with yellow bricks eight inches square, while not even a broken wall is left to mark the site of what was formerly a great city"
+  },
+  {
+   "n": 4,
+   "text_ru": "Эбботт описал развалины на правом берегу реки Халиль-Руд, густо усыпанные обожжённым кирпичом и черепками.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The spot,” says Abbott, “is an elevated part of the plain on the right bank of the Hali Rúd, and is thickly strewn with kiln-baked bricks"
+  },
+  {
+   "n": 5,
+   "text_ru": "Название равнины «Реобарл» Юл связывает с Рудбаром — округом «у реки», который лежит как раз в нужном месте.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "there is a district of RUDBAR exactly in the required position."
+  },
+  {
+   "n": 6,
+   "text_ru": "Караунасы, или негудерийцы, — монголы, осевшие в Афганистане.",
+   "source_url": "https://en.wikipedia.org/wiki/Qara'unas",
+   "source_title": "Qara'unas — Wikipedia",
+   "quote": "The Qara'unas or Negüderi were the Mongols who settled in Afghanistan after moving from Turkestan and Mongolia."
+  },
+  {
+   "n": 7,
+   "text_ru": "Название караунасов производят от тюркско-монгольского слова «кара», «чёрный».",
+   "source_url": "https://en.wikipedia.org/wiki/Qara'unas",
+   "source_title": "Qara'unas — Wikipedia",
+   "quote": "The term Qarauna is derived from the Turkic and Mongolian word Qara, meaning black."
+  },
+  {
+   "n": 8,
+   "text_ru": "Юл и Ханыков считают объяснение Марко о происхождении разбойников от индианок и татар почти наверняка ошибкой.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "it seems almost necessarily a mistaken one."
+  },
+  {
+   "n": 9,
+   "text_ru": "Между Абагой и караунасами были мелкие стычки до 1280 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Abaqa_Khan",
+   "source_title": "Abaqa Khan — Wikipedia",
+   "quote": "There were small conflicts between Abaqa and the Qara'unas who were under the control of Chagatai nobles until 1280."
+  },
+  {
+   "n": 10,
+   "text_ru": "Густой сухой туман и пыльные бури бывают в этих местах после осеннего равноденствия; по мнению Сайкса, это и есть «колдовская тьма» Марко.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "there are a few days of what is best described as a dense dry fog. This was undoubtedly the haze referred to by Marco Polo."
+  },
+  {
+   "n": 11,
+   "text_ru": "Хутум-Шиндлер предположил, что крепость Каносальми — разрушенное селение Камасаль близ Кахнудж-и-Панче в Джируфте.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "is perhaps the ruined town or village Kamasal (Kahn-i-asal = the honey canal)"
+  },
+  {
+   "n": 12,
+   "text_ru": "Юл склонялся к другому: Каносальми — Канат уль-Шам, первый переход из Джируфта на Валашджирд.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "I am strongly disposed to identify Ḳanát-ul-Shám with his _castello_ or walled village of _Canosalmi_."
+  },
+  {
+   "n": 13,
+   "text_ru": "Горбатые белые быки и курдючные овцы описаны в этих местах и позднейшими путешественниками.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "White oxen, with short thick horns and a round hump between the shoulders"
+  },
+  {
+   "n": 14,
+   "text_ru": "С гор Кермана на равнину спускаются около двух дней.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "you find a great descent which occupies some two days to"
+  },
+  {
+   "n": 15,
+   "text_ru": "По словам людей, которых расспрашивали позже, в самом Джируфте таких бурь уже не бывает.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "to the people I questioned, such storms now never occur."
+  },
+  {
+   "n": 16,
+   "text_ru": "Уточнение, что из отряда Марко спаслись только семеро, есть лишь в одной из редакций (текст Потье).",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The specification that only _seven_ were saved from Marco’s"
+  },
+  {
+   "n": 101,
+   "text_ru": "Юл и Кордье: по пути из Кермана к заливу — равнина с финиками и тропическими плодами и разрушенный город Камади.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "with a ruined city of former note, called _Camadi_, near the head of the plain"
+  },
+  {
+   "n": 102,
+   "text_ru": "Овцы здесь величиной с осла, с такими жирными хвостами, что один весит фунтов тридцать.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "there are sheep here as big as asses; and their tails are so large and fat, that one tail shall weigh some 30 lbs."
+  },
+  {
+   "n": 103,
+   "text_ru": "Селения равнины обнесены высокими земляными стенами от разбойников.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "there are a number of villages and towns which have lofty walls of mud, made as a defence against the banditti"
+  },
+  {
+   "n": 104,
+   "text_ru": "Набеги белуджей и мекранцев здесь были известны задолго до караунасов и продолжались до времён Юла.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The raids of the Mekranis and Biluchis long preceded those of the Karaunas"
+  },
+  {
+   "n": 105,
+   "text_ru": "Караунасы захваченных стариков убивают, а молодых уводят и продают в рабство — так пишет Марко.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the young men and the women they sell for slaves in other countries"
+  },
+  {
+   "n": 106,
+   "text_ru": "Нынешний Джирофт стоит на очень плодородной земле и слывёт «маленькой Индией».",
+   "source_url": "https://en.wikipedia.org/wiki/Jiroft",
+   "source_title": "Jiroft — Wikipedia",
+   "quote": "on account of its being very fertile land it is famous as Hend-e-Koochak (the little India)."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B8%D1%80%D0%BE%D1%84%D1%82",
+ "status": "proposal",
+ "why": "Отождествление Камади и Каносальми предположительно. О побеге известно только из самой книги. | Лицо места: Сведения о Камади опираются почти целиком на Юла и исследователей XIX века.",
+ "famous": {
+  "text": "Для читателя книги это место, где Марко едва не попал в плен. А ещё земля фиников, белых горбатых быков и огромных овец.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Конные шайки караунасов хватают всех, кто оказался вне стен; стариков убивают, молодых продают в рабство. Оттого селения и обнесены высокими земляными валами. Грабили здесь и до караунасов: набеги из Мекрана и Белуджистана известны с давних пор.",
+  "src": [
+   105,
+   103,
+   104
+  ]
+ },
+ "interest": {
+  "text": "Ели финики и баранину, дивились зверью, какого в Италии не водится.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "today": {
+  "text": "Рядом вырос нынешний Джирофт: земля так плодородна, что его зовут «маленькой Индией».",
+  "src": [
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Дорога из Кермана в Ормуз идёт через эту равнину, и здесь с отрядом случается беда.",
+  "para": "§ 36.8",
+  "quote": "Сам Марко, скажу вам, был полонен ими, да бежал в крепость Каносальми"
+ },
+ "tagline": "Разбойники, колдовская тьма и бегство Марко"
+}

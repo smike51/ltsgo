@@ -1,0 +1,306 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "tenduc",
+ "year": 1275,
+ "lead": "Тендук — земля онгутов, тюркского народа у северной излучины Хуанхэ, где многие были христианами Церкви Востока. Марко связывает их с потомками попа Ивана; правил тогда, по книге, царь Георгий, родич великого хана по женской линии.",
+ "ident": {
+  "text": "Имя Тендук выводят из китайского названия военного округа Тяньдэ к северу от излучины Хуанхэ — так думал Клапрот, а позже Палладий. Где стоял сам город, неясно. Юл предполагал Куку-Хото (Хух-Хото), Рокхилл и Бонен — Тогто у Хуанхэ. Точка на карте поставлена у Тогто и Хух-Хото, то есть «вероятно».",
+  "src": [
+   1,
+   2,
+   3,
+   17
+  ]
+ },
+ "sections": [
+  {
+   "title": "Народ и власть",
+   "text": "Онгуты жили в нынешней Внутренней Монголии и при династии Цзинь охраняли северную границу. В начале XIII века их вождь предупредил Чингисхана о замыслах найманов и помог ему в войне с Цзинь, и с тех пор онгутские князья роднились с его домом. Царь Георгий, которого называет Марко, был сыном дочери Хубилая и сам женился на двух его внучках. Он воевал против Хайду, попал в плен и был казнён в 1298 году. Ещё Марко пишет о людях «аргон», смеси двух народов; Юл понимает это слово как потомков местных буддистов и мусульман-переселенцев.",
+   "src": [
+    4,
+    5,
+    6,
+    7,
+    15,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "title": "Вера",
+   "text": "Многие онгуты принадлежали к Церкви Востока — тем самым несторианам. Онгутом по происхождению называют монаха Раббан Сауму, путешественника и дипломата. Георгий в 1294 или 1295 году встретил францисканца Иоанна Монтекорвино, и тот обратил его в католичество и построил церковь. Возможно, это было в Олон-Суме, где сейчас археологический памятник. После смерти царя, по письму Монтекорвино, братья вернули подданных к несторианству.",
+   "src": [
+    8,
+    9,
+    10,
+    11,
+    21
+   ]
+  },
+  {
+   "title": "Поп Иван: легенда и факт",
+   "text": "О христианском царе-священнике на Востоке Европа говорила с XII века, после подложного письма около 1165 года. Позже его стали отождествлять с кераитским ханом Тогрулом, которого Чингисхан разгромил. Марко пишет, что Георгий из рода попа Ивана; Монтекорвино повторил то же. Но Юл отмечает, что восточные источники не знают, чтобы потомки Тогрула правили здесь: Георгий был из онгутского дома, а не из кераитского.",
+   "src": [
+    12,
+    13,
+    14,
+    11,
+    22
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Дата гибели Георгия",
+   "value": "1298",
+   "src": [
+    7
+   ]
+  },
+  {
+   "label": "От Монтекорвино (Пекин) до церкви царя Георгия",
+   "value": "двадцать дней пути",
+   "src": [
+    16
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1205",
+   "text": "Онгутский вождь переходит на сторону Чингисхана",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1294–1295",
+   "text": "Царь Георгий принимает католичество от Монтекорвино",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1298",
+   "text": "Георгий в плену казнён чагатайцами",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Клапрот связывал имя Тендука с округом Тяньдэ у северной излучины Хуанхэ.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "_Thianté_ or _Thianté-Kiun_ was the name\n  of a district or group of towns to the north of that bend"
+  },
+  {
+   "n": 2,
+   "text_ru": "Юл: не исключено, что городом Тендук был Куку-Хото.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "And it is not improbable that the city of Tenduc was Kuku-Khotan\n  itself"
+  },
+  {
+   "n": 3,
+   "text_ru": "Рокхилл помещал город Тендук в Тогто.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "we must look for the\n  city of Tenduc to _Tou Ch’eng_ or _Toto Ch’eng_, called _Togto_ or\n  _Tokto_ by the Mongols"
+  },
+  {
+   "n": 4,
+   "text_ru": "Онгуты при династии Цзинь были стражами границы к северу от Шаньси.",
+   "source_url": "https://en.wikipedia.org/wiki/Ongud",
+   "source_title": "Ongud — Wikipedia",
+   "quote": "They acted as wardens of the marches for the Jin dynasty (1115–1234) to the north of Shanxi."
+  },
+  {
+   "n": 5,
+   "text_ru": "Вождь онгутов Ала-Куш выдал замысел найманов и стал союзником Чингисхана.",
+   "source_url": "https://en.wikipedia.org/wiki/Ongud",
+   "source_title": "Ongud — Wikipedia",
+   "quote": "The Ongud chief Ala Kush Tegin revealed the Naimans plan to attack Genghis Khan in 1205 and allied with the Mongols."
+  },
+  {
+   "n": 6,
+   "text_ru": "Георгий был сыном дочери Хубилая и женился на двух его внучках.",
+   "source_url": "https://en.wikipedia.org/wiki/Ongud",
+   "source_title": "Ongud — Wikipedia",
+   "quote": "the Ongud ruler George was the son of Princess Yuelie, daughter of Kublai and married Kublai's two granddaughters"
+  },
+  {
+   "n": 7,
+   "text_ru": "В 1298 году Дува взял Георгия в плен и казнил.",
+   "source_url": "https://en.wikipedia.org/wiki/George_(Ongud_king)",
+   "source_title": "George (Ongud king) — Wikipedia",
+   "quote": "his garrison came under attack by the Chagatai leader Duwa; he was captured and executed."
+  },
+  {
+   "n": 8,
+   "text_ru": "Многие онгуты принадлежали к Церкви Востока.",
+   "source_url": "https://en.wikipedia.org/wiki/Ongud",
+   "source_title": "Ongud — Wikipedia",
+   "quote": "Many Ongud were members of the Church of the East."
+  },
+  {
+   "n": 9,
+   "text_ru": "Около 1294–1295 года Георгий принял католичество от Иоанна Монтекорвино.",
+   "source_url": "https://en.wikipedia.org/wiki/George_(Ongud_king)",
+   "source_title": "George (Ongud king) — Wikipedia",
+   "quote": "In 1294 or 1295, George met the Franciscan friar John of Montecorvino, who converted him to Catholicism."
+  },
+  {
+   "n": 10,
+   "text_ru": "Церковь, возможно, стояла в онгутской столице Олон-Суме.",
+   "source_url": "https://en.wikipedia.org/wiki/George_(Ongud_king)",
+   "source_title": "George (Ongud king) — Wikipedia",
+   "quote": "He gave John permission to construct a Catholic church in an Ongud capital, possibly Olon Süme."
+  },
+  {
+   "n": 11,
+   "text_ru": "Монтекорвино: после смерти Георгия братья вернули подданных к несторианству.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "his brothers, perfidious followers of the errors of Nestorius, perverted again all those whom he had brought over to the Church"
+  },
+  {
+   "n": 12,
+   "text_ru": "Легенда о попе Иване разошлась с подложным письмом около 1165 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Prester_John",
+   "source_title": "Prester John — Wikipedia",
+   "quote": "until about 1165, when copies of what was likely a forged Letter of Prester John started spreading throughout Europe."
+  },
+  {
+   "n": 13,
+   "text_ru": "Прообраз попа Ивана — кераитский хан Тогрул, христианин-несторианин, побеждённый Чингисханом.",
+   "source_url": "https://en.wikipedia.org/wiki/Prester_John",
+   "source_title": "Prester John — Wikipedia",
+   "quote": "The historical figure behind these accounts, Toghrul, was a Nestorian Christian monarch defeated by Genghis Khan."
+  },
+  {
+   "n": 14,
+   "text_ru": "Юл: восточные источники не подтверждают, что потомки Тогрула правили в этих местах.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "neither from\n  Chinese nor from other Oriental sources has any illustration yet\n  been produced of the existence of Aung Khan’s descendants"
+  },
+  {
+   "n": 15,
+   "text_ru": "Юл понимает «аргон» как полукровок от тендукских буддистов и мусульман.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the Argon were half-castes between the race of\n  the Tenduc Buddhists and that of the Mahomedan settlers."
+  },
+  {
+   "n": 16,
+   "text_ru": "По письму Монтекорвино, до церкви Георгия от него двадцать дней пути.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "which is twenty\n  days’ journey distant"
+  },
+  {
+   "n": 17,
+   "text_ru": "Палладий: имя Тендук отвечает военному посту Тяньдэ, место которого — нынешний Куку-Хото.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The name of Tenduc obviously corresponds to T’ien-te Kiun, a military post"
+  },
+  {
+   "n": 18,
+   "text_ru": "В 1211 году вождь онгутов поддержал Чингисхана в войне с Цзинь.",
+   "source_url": "https://en.wikipedia.org/wiki/Ongud",
+   "source_title": "Ongud — Wikipedia",
+   "quote": "When Genghis Khan invaded the Jin Dynasty in 1211, Ala Kush Tegin supported him."
+  },
+  {
+   "n": 19,
+   "text_ru": "Чингисхан выдал дочь за сына вождя онгутов.",
+   "source_url": "https://en.wikipedia.org/wiki/Ongud",
+   "source_title": "Ongud — Wikipedia",
+   "quote": "Genghis married his daughter Alakhai Bekhi to one of Ala Kush's sons."
+  },
+  {
+   "n": 20,
+   "text_ru": "Георгий воевал против Хайду; его убил Дува, ставленник Хайду.",
+   "source_url": "https://en.wikipedia.org/wiki/Ongud",
+   "source_title": "Ongud — Wikipedia",
+   "quote": "fought against Kaidu, whose protégé Duwa captured and killed him later in 1298"
+  },
+  {
+   "n": 21,
+   "text_ru": "Из онгутов происходил Раббан Саума, монах Церкви Востока, путешественник и дипломат.",
+   "source_url": "https://en.wikipedia.org/wiki/Ongud",
+   "source_title": "Ongud — Wikipedia",
+   "quote": "including the well-known traveler, diplomat, and monk of the Church of the East, Rabban Bar Sauma"
+  },
+  {
+   "n": 22,
+   "text_ru": "Монтекорвино называет Георгия потомком великого царя, прозванного попом Иоанном.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "of the illustrious lineage of that great king who was called Prester John of India"
+  },
+  {
+   "n": 101,
+   "text_ru": "В апреле 1297 года Георгий разбил чагатайцев, а зимой 1298 года попал в плен и был казнён.",
+   "source_url": "https://en.wikipedia.org/wiki/George_(Ongud_king)",
+   "source_title": "George (Ongud king) — Wikipedia",
+   "quote": "In April 1297, he defeated them at the battle of Bayasi. In the winter of 1298, however, his garrison came under attack by the Chagatai leader Duwa; he was captured and executed."
+  },
+  {
+   "n": 102,
+   "text_ru": "Дюальд (XVIII век): лазурь добывают в округе Датун в Шаньси.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "is\n  produced in the district of Tayton-fu"
+  },
+  {
+   "n": 103,
+   "text_ru": "Олон-Суме — археологический памятник во Внутренней Монголии.",
+   "source_url": "https://en.wikipedia.org/wiki/Olon_S%C3%BCme",
+   "source_title": "Olon Süme — Wikipedia",
+   "quote": "is an archaeological site in northern Darhan Muminggan United Banner"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Онгуты",
+ "status": "proposal",
+ "why": "Где стоял город, не установлено; серебро, ткани и лазурь известны только из книги. | Лицо места: Быт и торговля известны в основном из самой книги.",
+ "famous": {
+  "text": "Тендук знаменит в книге тем, что здесь, по словам Марко, правит род легендарного попа Ивана. На деле это онгуты, тюркский народ, породнившийся с Чингисидами. Их царь Георгий позже принял католичество.",
+  "src": [
+   6,
+   9,
+   13
+  ]
+ },
+ "danger": {
+  "text": "Опасность пришла из степной войны внутри самого монгольского дома: Георгий сражался против Хайду и в 1298 году погиб в плену у чагатайцев.",
+  "src": [
+   101,
+   7
+  ]
+ },
+ "interest": {
+  "text": "Марко называет золотые ткани, верблюжье сукно, серебряные копи, камни, из которых добывают лазурь, и охоту. Юл приводит позднее свидетельство, уже XVIII века, о лазури из округа Датун в Шаньси.",
+  "src": [
+   102
+  ]
+ },
+ "today": {
+  "text": "Где стоял Тендук, и сейчас спорят; в Олон-Суме, возможной столице онгутов, остался археологический памятник.",
+  "src": [
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Тендук — одна из остановок на пути к великому хану: отсюда семь дней до Катая и три дня до дворца в Чаганноре.",
+  "para": "§ 74.1",
+  "quote": "Царь здесь из роду попа Ивана, и сам он поп Иван, а зовется Георгием"
+ },
+ "tagline": "Христиане-онгуты и царь, которого Марко считал потомком попа Ивана"
+}

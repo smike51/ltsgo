@@ -936,6 +936,7 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
         ${p?.lead || c?.summary_ru ? `<p class="lead">${esc(p?.lead || c.summary_ru)}</p>` : ''}
         ${nums.length ? `<dl>${nums.map(([v, k, raw]) => `<dt>${esc(k)}</dt><dd>${raw ? v : esc(v)}</dd>`).join('')}</dl>` : ''}</div></div>
     ${p?.why_here ? `<h3>Зачем путешественник здесь</h3>${paras(p.why_here.text).join('')}${p.why_here.quote ? `<blockquote>«${esc(dash(p.why_here.quote).replace(/^«|»$/g, ''))}»<cite>${esc(p.why_here.para || '')}</cite></blockquote>` : ''}` : ''}
+    ${p?.ident ? `<h3>Почему это место</h3>${withRefs(p.ident.text, p.ident.src)}` : ''}
     ${p?.famous ? `<h3>Чем знаменито</h3>${withRefs(p.famous.text, p.famous.src)}` : ''}
     ${p?.danger ? `<h3 class="warnh">Чем было опасно</h3>${withRefs(p.danger.text, p.danger.src)}` : ''}
     ${p?.interest ? `<h3>Что было интересно путешественнику</h3>${withRefs(p.interest.text, p.interest.src)}` : ''}
@@ -1320,7 +1321,7 @@ function showLeg(i, at) {  // i = index of the stop the leg arrives at
   legPopup.on('close', () => { if (!st.playing && st.way != null && Number.isInteger(st.t)) renderLeg(null); });
 }
 map.on('click', 'route-hit', e => {
-  if (map.queryRenderedFeatures(e.point, {layers: ['stop-dot', 'wp-dot']}).length) return;
+  if (map.queryRenderedFeatures(e.point, {layers: ['stop-dot', 'wp-dot', 'near-dot'].filter(x => map.getLayer(x))}).length) return;
   showLeg(e.features[0].properties.idx, e.lngLat);
 });
 map.on('mouseenter', 'route-hit', () => { map.getCanvas().style.cursor = 'pointer'; });

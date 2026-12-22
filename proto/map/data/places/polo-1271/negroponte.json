@@ -1,0 +1,197 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "negroponte",
+ "year": 1295,
+ "lead": "Негропонт — последняя большая остановка перед домом: город на Эвбее, где венецианцы чувствовали себя почти у себя. Стоял он на проливе, в котором вода по нескольку раз в день поворачивает вспять.",
+ "ident": {
+  "text": "Марко называет Негропонт между Константинополем и Венецией — это Халкида на Эвбее. Имя города и всего острова пошло от греческого названия пролива Эврип; «мост» (ponte) в нём появился из народного переосмысления.",
+  "src": [
+   4
+  ]
+ },
+ "sections": [
+  {
+   "title": "Свой город на чужой земле",
+   "text": "Эвбею после Четвёртого крестового похода поделили на три баронии, ими правили родственные ломбардские семьи. Халкида была общим владением Венеции и веронских баронов. После того как венецианцев выставили из Константинополя, здесь стал центр их влияния в латинской Греции, а гавань служила ступенью на пути из Венеции к Чёрному морю.",
+   "src": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    11
+   ]
+  },
+  {
+   "title": "Война за остров",
+   "text": "Покоя тут не было: византийцы Михаила VIII с помощью Ликарио отобрали почти всю Эвбею, кроме самого города. Затем, при венецианской поддержке, латиняне возвращали своё, и к 1296 году Бонифаций Веронский выбил греков окончательно. Поло прибыли, когда это уже почти сделано.",
+   "src": [
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Пролив, который течёт туда и обратно",
+   "text": "Город знаменит Эврипом. В восточном Средиземноморье приливы почти незаметны, а здесь вода несётся то на север, то на юг, меняя направление около четырёх раз в сутки, и разгоняется до 12 километров в час. Небольшие суда против неё часто не идут. Парусному судну тут, надо думать, приходилось выбирать час.",
+   "src": [
+    9,
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Скорость течения",
+   "value": "до 12 км/ч",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1296",
+   "text": "Византийцы окончательно изгнаны с Эвбеи.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Негропонте — государство крестоносцев на Эвбее, разделённое на три баронии и быстро попавшее под влияние Венеции.",
+   "source_url": "https://en.wikipedia.org/wiki/Triarchy_of_Negroponte",
+   "source_title": "Triarchy of Negroponte — Wikipedia",
+   "quote": "was a crusader state established on the island of Euboea (Negroponte) after the partition of the Byzantine Empire following the Fourth Crusade."
+  },
+  {
+   "n": 2,
+   "text_ru": "Баронии управлялись родственными ломбардскими семьями.",
+   "source_url": "https://en.wikipedia.org/wiki/Triarchy_of_Negroponte",
+   "source_title": "Triarchy of Negroponte — Wikipedia",
+   "quote": "run by a few interrelated Lombard families, the island soon fell under the influence of the Republic of Venice."
+  },
+  {
+   "n": 3,
+   "text_ru": "Сам город был совладением Венеции и веронских баронов-триархов, живших здесь.",
+   "source_url": "https://en.wikipedia.org/wiki/Chalcis",
+   "source_title": "Chalcis — Wikipedia",
+   "quote": "The town was a condominium between Venice and the Veronese barons of the rest of Euboea, known as the \"triarchs\", who resided there."
+  },
+  {
+   "n": 4,
+   "text_ru": "Западное имя Негропонт получилось из греческого названия пролива Эврип, а «мост» в нём — народное переосмысление.",
+   "source_url": "https://en.wikipedia.org/wiki/Chalcis",
+   "source_title": "Chalcis — Wikipedia",
+   "quote": "became Negroponte in Italian by folk etymology, the ponte 'bridge' being interpreted as the bridge of Chalcis to Boeotia."
+  },
+  {
+   "n": 5,
+   "text_ru": "Византийцы при Михаиле VIII, ведомые Ликарио, заняли почти всю Эвбею, кроме Халкиды.",
+   "source_url": "https://en.wikipedia.org/wiki/Triarchy_of_Negroponte",
+   "source_title": "Triarchy of Negroponte — Wikipedia",
+   "quote": "Under Licario's command, Byzantine troops soon conquered most of Euboea, except Chalkis."
+  },
+  {
+   "n": 6,
+   "text_ru": "С помощью Венеции остров постепенно возвращался к латинянам, а к 1296 году Бонифаций Веронский вытеснил византийцев окончательно.",
+   "source_url": "https://en.wikipedia.org/wiki/Triarchy_of_Negroponte",
+   "source_title": "Triarchy of Negroponte — Wikipedia",
+   "quote": "By 1296, Boniface of Verona had completely expelled the Byzantines from Euboea."
+  },
+  {
+   "n": 7,
+   "text_ru": "После изгнания венецианцев из Константинополя Негропонт стал центром их влияния в латинской Греции.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "After the expulsion of the Venetians from Constantinople, Negropont was the centre of their influence in Romania."
+  },
+  {
+   "n": 8,
+   "text_ru": "Город был одной из гаваней на пути из Венеции в Константинополь, Тану и Трапезунд.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "It was one of the ports on the route from Venice to Constantinople, Tana, Trebizond."
+  },
+  {
+   "n": 9,
+   "text_ru": "Приливные течения в Эврипе меняют направление около четырёх раз в сутки, а на Средиземном море приливы обычно слабы.",
+   "source_url": "https://en.wikipedia.org/wiki/Euripus_Strait",
+   "source_title": "Euripus Strait — Wikipedia",
+   "quote": "The strait is subject to strong tidal currents which reverse direction approximately four times a day. Tidal flows are very weak in the Eastern Mediterranean, but the strait is a remarkable exception."
+  },
+  {
+   "n": 10,
+   "text_ru": "Вода идёт со скоростью до 12 км/ч, и малые суда часто не могут плыть против неё.",
+   "source_url": "https://en.wikipedia.org/wiki/Euripus_Strait",
+   "source_title": "Euripus Strait — Wikipedia",
+   "quote": "Water flow peaks at about 12 km/h, either northwards or southwards, and lesser vessels are often incapable of sailing against it."
+  },
+  {
+   "n": 11,
+   "text_ru": "Уже в XII веке здесь была венецианская фактория.",
+   "source_url": "https://en.wikipedia.org/wiki/Chalcis",
+   "source_title": "Chalcis — Wikipedia",
+   "quote": "By the 12th century, the town featured a Venetian trading station"
+  },
+  {
+   "n": 101,
+   "text_ru": "Мост между Эвбеей и материком был здесь ещё при Юстиниане, причём подвижный.",
+   "source_url": "https://en.wikipedia.org/wiki/Chalcis",
+   "source_title": "Chalcis — Wikipedia",
+   "quote": "In the time of Justinian the fixed bridge was replaced with a movable structure."
+  },
+  {
+   "n": 102,
+   "text_ru": "При смене направления в проливе образуются водовороты.",
+   "source_url": "https://en.wikipedia.org/wiki/Euripus_Strait",
+   "source_title": "Euripus Strait — Wikipedia",
+   "quote": "When nearing flow reversal, sailing is even more precarious because of vortex formation."
+  },
+  {
+   "n": 103,
+   "text_ru": "Негропонт играл заметную роль в истории франкской Греции: на него нападали и княжество Ахея, и позже другие.",
+   "source_url": "https://en.wikipedia.org/wiki/Chalcis",
+   "source_title": "Chalcis — Wikipedia",
+   "quote": "Negroponte played a significant role in the history of Frankish Greece"
+  },
+  {
+   "n": 104,
+   "text_ru": "Сегодня Халкиду с материком соединяют два моста.",
+   "source_url": "https://en.wikipedia.org/wiki/Chalcis",
+   "source_title": "Chalcis — Wikipedia",
+   "quote": "The town is now connected to mainland Greece by two bridges"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Халкида",
+ "why": "Что Поло здесь делали и сколько пробыли, неизвестно. О приливах — современные измерения: явление природное, но цифры не XIII века. | Лицо места: Покупки и еда 1295 года не подтверждены источниками.",
+ "status": "proposal",
+ "famous": {
+  "text": "Узкий Эврип у самых стен города знали с древности: мост через него был ещё в античности, а течение в нём меняется по нескольку раз в день.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Для лодок опасен сам пролив: перед поворотом течения в нём крутятся водовороты. Берег же был спорным: за остров воевали латиняне и греки.",
+  "src": [
+   102,
+   103
+  ]
+ },
+ "today": {
+  "text": "Город Халкида, с материком его соединяют два моста.",
+  "src": [
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Это последняя названная остановка перед Венецией, гавань, где венецианцы были среди своих. Марко ограничивается названием.",
+  "para": "§ 19.10",
+  "quote": "потом в Негропонт и, наконец, в Венецию, и было это в 1295 г ."
+ },
+ "tagline": "Венецианская гавань у пролива с переменным течением"
+}

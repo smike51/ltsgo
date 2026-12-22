@@ -1,0 +1,222 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "kollam",
+ "year": 1292,
+ "lead": "Коллам, у Марко Коилум, стоял на Малабарском берегу там, где кончается перечный край и начинается дорога к мысу Коморин. Сюда шли корабли из Китая, Аравии и Леванта, а город только что сменил хозяина.",
+ "ident": {
+  "text": "Коилум — это Каулам, сегодня Коллам (по-старому Квилон). Марко называет его раньше мыса Коморин, и это смущало некоторых издателей, искавших город по ту сторону мыса; Юл считает сомнения пустыми. Заходил ли туда флот, в книге не сказано: стоянка предполагается по дороге вокруг Индии.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Порт на краю перечной страны",
+   "text": "Каулам веками был одной из главных гаваней торговли Индии с Западной Азией, а в XIII веке его числили среди важнейших перевалочных портов мира. Ходили сюда и корабли из Китая: в 1280 году явились посланцы монгольского двора, а в 1282-м посольство из Коулана привезло в Китай редкости, в том числе чёрную обезьяну ростом с человека. Марко перечисляет гостей так же широко — Манзи, Аравия, Левант.",
+   "src": [
+    1,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Перец и краска",
+   "text": "Главное богатство — перец: его деревца сажают и поливают, а убирают в мае, июне и июле. Тут же знаменитое бразильское дерево и индиго, которое разваривают в воде и выпаривают на солнце. Правители Венада жили пряной торговлей. Вино из сахара у Марко пьянит быстрее виноградного, а жара такая, что яйцо в реке будто бы сварится, — это, разумеется, преувеличение.",
+   "src": [
+    9,
+    10
+   ]
+  },
+  {
+   "title": "Новая власть и старые общины",
+   "text": "Во второй половине XIII века пандьи взяли Венад под свою руку: около 1275 года Куласекхара покорил здешнего правителя и захватил Коллам, а записей о местных царях почти не осталось. Марко же говорит о царе, который никому не платит дани, — возможно, так было на слух приезжего. Кроме идолопоклонников он называет христиан и иудеев. Коллам был одним из главных центров христиан апостола Фомы; в XIII–XIV веках многие из них торговали перцем для местных правителей и служили сборщиками в портах.",
+   "src": [
+    6,
+    7,
+    8,
+    11,
+    12
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Уборка перца",
+   "value": "май — июль",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "около 1275",
+   "text": "Куласекхара Пандья берёт Коллам.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1280",
+   "text": "В Коллам приходят послы Юаней.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1282",
+   "text": "Посольство из Коулана прибывает в Цюаньчжоу.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Коилум Марко — Каулам, нынешний Коллам (Квилон), один из крупнейших портов торговли с Западной Азией.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "For ages Coilum, Kaulam, or, as we now write it, Quilon, and properly Kollam, was one of the greatest ports of trade with Western Asia."
+  },
+  {
+   "n": 2,
+   "text_ru": "Марко упоминает Коилум раньше мыса Коморин, из-за чего некоторые издатели искали его восточнее мыса; Юл это отвергает.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Futile doubts were raised by Baldelli Boni and Hugh Murray as to the position of COILUM"
+  },
+  {
+   "n": 3,
+   "text_ru": "В XIII веке Коллам называли одним из четырёх главных перевалочных портов мировой морской торговли.",
+   "source_url": "https://en.wikipedia.org/wiki/Kollam",
+   "source_title": "Kollam — Wikipedia",
+   "quote": "Kollam was considered one of the four early entrepots in global sea trade during the 13th century"
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1280 году в Коллам приходили послы юаньского Китая.",
+   "source_url": "https://en.wikipedia.org/wiki/Kollam",
+   "source_title": "Kollam — Wikipedia",
+   "quote": "in 1280, there is an instance of envoys of Yuan China coming to Kollam"
+  },
+  {
+   "n": 5,
+   "text_ru": "Послы из Коулана прибыли в Цюаньчжоу в 1282 году с редкими подарками, среди них чёрная обезьяна ростом с человека.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "arrival at T’swan-chau (or Zayton) in 1282 of envoys from KIULAN, an Indian State, bringing presents of various rarities, including a black ape as big as a man."
+  },
+  {
+   "n": 6,
+   "text_ru": "Мараварман Куласекхара Пандья взял Коллам войной.",
+   "source_url": "https://en.wikipedia.org/wiki/Kollam",
+   "source_title": "Kollam — Wikipedia",
+   "quote": "Maravarman Kulasekara Pandyan I, a Pandya ruler, fought a war in Venadu and captured the city of Kollam."
+  },
+  {
+   "n": 7,
+   "text_ru": "Около 1275 года Куласекхара покорил правителя Венада и взял Коллам.",
+   "source_url": "https://en.wikipedia.org/wiki/Venadu_kingdom",
+   "source_title": "Venadu kingdom — Wikipedia",
+   "quote": "\"the one who destroyed the Chera ruler and captured Kollam\" (c. 1275 CE)"
+  },
+  {
+   "n": 8,
+   "text_ru": "Записей о правителях Венада во второй половине XIII века почти нет.",
+   "source_url": "https://en.wikipedia.org/wiki/Venadu_kingdom",
+   "source_title": "Venadu kingdom — Wikipedia",
+   "quote": "Records of Venadu rulers are virtually nonexistent in the second half"
+  },
+  {
+   "n": 9,
+   "text_ru": "Перечные деревца не дикие: их сажают и поливают, перец убирают в мае, июне и июле.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "the pepper-trees are (not wild but) cultivated, being regularly planted and watered; and the pepper is gathered in the months of May, June, and July."
+  },
+  {
+   "n": 10,
+   "text_ru": "Правители Венада жили за счёт торговли пряностями с купцами Ближнего Востока и Восточной Азии.",
+   "source_url": "https://en.wikipedia.org/wiki/Venadu_kingdom",
+   "source_title": "Venadu kingdom — Wikipedia",
+   "quote": "derived their primary economic base from the Indian Ocean spice trade"
+  },
+  {
+   "n": 11,
+   "text_ru": "Христиане апостола Фомы в XIII–XIV веках торговали перцем от имени местных правителей и служили портовыми сборщиками.",
+   "source_url": "https://en.wikipedia.org/wiki/Saint_Thomas_Christians",
+   "source_title": "Saint Thomas Christians — Wikipedia",
+   "quote": "In the 13th and 14th centuries, many Saint Thomas Christians were involved in the pepper trade for the local rulers, and many were appointed as port revenue officers."
+  },
+  {
+   "n": 12,
+   "text_ru": "Коллам на протяжении всего средневековья был одним из главных центров христиан апостола Фомы.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Throughout the Middle Ages it appears to have been one of the chief seats of the St. Thomas Christians."
+  },
+  {
+   "n": 101,
+   "text_ru": "Коллам считался одним из важнейших портов XIII века наряду с Александрией, Каиром и Цюаньчжоу.",
+   "source_url": "https://en.wikipedia.org/wiki/Kollam",
+   "source_title": "Kollam — Wikipedia",
+   "quote": "along with Alexandria and Cairo in Egypt, the Chinese city of Quanzhou"
+  },
+  {
+   "n": 102,
+   "text_ru": "Есть предположение, что имя города происходит от санскритского слова, означающего перец.",
+   "source_url": "https://en.wikipedia.org/wiki/Kollam",
+   "source_title": "Kollam — Wikipedia",
+   "quote": "Another theory posits that the name originates from the Sanskrit word kollam, which means \"pepper,\""
+  },
+  {
+   "n": 103,
+   "text_ru": "Ещё в IX веке Коллам был гаванью, где огромные китайские суда перегружали товары на пути к Персидскому заливу.",
+   "source_url": "https://en.wikipedia.org/wiki/Kollam",
+   "source_title": "Kollam — Wikipedia",
+   "quote": "the only port in India used by the huge Chinese ships as their transshipment hub for goods on their way from China to the Persian Gulf."
+  },
+  {
+   "n": 104,
+   "text_ru": "Раскопки в порту обнаружили китайский фарфор и монеты.",
+   "source_url": "https://en.wikipedia.org/wiki/Kollam",
+   "source_title": "Kollam — Wikipedia",
+   "quote": "The team has uncovered arrays of antique artifacts, including Chinese porcelain and coins."
+  },
+  {
+   "n": 105,
+   "text_ru": "Сегодня Коллам стоит в Керале; раскопки в порту идут с 2014 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Kollam",
+   "source_title": "Kollam — Wikipedia",
+   "quote": "Excavations have been ongoing at the Kollam Port premises since February 2014."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Коллам",
+ "why": "Имя царя 1292 года неизвестно; сведения об уплате дани противоречат словам Марко. Заход флота не подтверждён. Перец и его уборка — только из книги. | Лицо места: Об опасностях и зрелищах источников не нашлось, кроме самой книги.",
+ "status": "proposal",
+ "famous": {
+  "text": "Коллам — город перца и встречи Китая с Аравией. Китайские суда перегружали здесь товары на пути в Персидский залив ещё за несколько веков до Марко, а раскопки в порту находят китайский фарфор и монеты.",
+  "src": [
+   101,
+   102,
+   103,
+   104
+  ]
+ },
+ "today": {
+  "text": "Город в Керале; в его порту ведутся раскопки.",
+  "src": [
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Корабли из Маабара огибали мыс Коморин, и Коллам лежал на пути в Персию. Марко описывает перец, индиго, чёрных «львов», белых и красных попугаев и людей, которые ходят нагими. Что флот здесь стоял, не сказано.",
+  "para": "§ 180.2",
+  "quote": "Приходят сюда купцы на своих судах из Манги, из Аравии, из Леванта"
+ },
+ "tagline": "Перечная гавань, куда ходили китайские джонки"
+}

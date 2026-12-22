@@ -1,0 +1,285 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "lop",
+ "year": 1274,
+ "lead": "Последний город перед великой пустыней: здесь караван неделю отдыхает, кормит скот и берёт припасы на месяц. Дальше — двадцать восемь источников, пески и голоса, зовущие отставших по имени.",
+ "ident": {
+  "text": "Город Лоб на краю пустыни — вероятно, Чарклык (Жоцян) или место рядом. Французский путешественник Грено считал, что Лоб стоял на месте самого Чарклыка: здесь сходились дороги из Кашгара, Урумчи, Дуньхуана, Лхасы и Хотана. Против говорит расстояние — Марко даёт от Черчена пять дней, а до Чарклыка семь; поэтому есть и другой кандидат, развалины Ваш-Шахри в пяти днях, но они похожи на деревню, а не на город.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Караванный двор перед пустыней",
+   "text": "Кому идти дальше, тот, пишет Марко, стоит здесь неделю: отдыхает сам, даёт набраться сил животным и грузит провизию на целый месяц. Пустыню, по слухам, вдоль не пройти и за год, а в самом узком месте на неё нужен месяц. Вода находится через каждые сутки пути, хватает её человек на пятьдесят-сто; всего источников двадцать восемь, в трёх-четырёх вода горькая (у Юла — двадцать восемь хороших и ещё четыре солоноватых). Зверей и птиц там нет — есть нечего.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Голоса пустыни",
+   "text": "Отставший ночью слышит, как духи говорят будто его товарищи, окликают по имени и уводят в сторону; слышатся и топот каравана, и барабаны. Марко не первый: буддийский паломник Фасянь писал о злых демонах этой пустыни, а Сюаньцзан видел движущиеся войска, «сотворённые демонами». Китайская история описывала то же пение и плач, из-за которых путники сбивались с дороги. Юл объясняет это страхом пустыни; приятель Кордье, его соавтора, думал об осыпающихся по ночам песчаных обрывах. Поющие пески известны и сегодня — это настоящий природный звук.",
+   "src": [
+    7,
+    8,
+    9,
+    10,
+    15,
+    16
+   ]
+  },
+  {
+   "title": "Как идут",
+   "text": "Путники держатся вместе, на шеи животным вешают колокольца, а перед сном ставят знак, в какую сторону идти утром. Китайцы звали эту пустыню «Текучими песками», и дорогу там, по старому описанию, отмечали лишь кости людей и скота да верблюжий помёт.",
+   "src": [
+    11,
+    12,
+    13
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Отдых в Лобе",
+   "value": "неделя",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Припасы на переход",
+   "value": "на месяц",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Источников в пустыне",
+   "value": "28 (у Минаева в 3–4 из них вода горькая)",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "VII век",
+   "text": "Сюаньцзан переходит пустыню и рассказывает о видениях войск",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1278",
+   "text": "Хубилай начинает укреплять край Тарима военными поселениями",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Грено: Лоб стоял на месте Чарклыка; туда сходились дороги Кашгара, Урумчи, Шачжоу, Лхасы и Хотана.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Lop was certainly the meeting point of the roads of Kashgar, Urumtsi, Shachau, L’Hasa, and Khotan"
+  },
+  {
+   "n": 2,
+   "text_ru": "Марко даёт пять дней, а до Чарклыка от Черчена семь.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Charkalyk is really seven days from Charchan"
+  },
+  {
+   "n": 3,
+   "text_ru": "Ваш-Шахри в пяти днях подходит по расстоянию, но это скорее деревня.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the ruins of Ouash Shahri are more of a hamlet than of a town"
+  },
+  {
+   "n": 4,
+   "text_ru": "В Лобе отдыхают неделю и берут припасы на месяц.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "take a week’s rest in this town to refresh themselves and their cattle; and then they make ready for the journey, taking with them a month’s supply for man and beast."
+  },
+  {
+   "n": 5,
+   "text_ru": "Около 28 мест с хорошей водой и четыре с солоноватой.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "in some 28 places altogether you will find good water, but in no great quantity; and in four places also you find brackish water."
+  },
+  {
+   "n": 6,
+   "text_ru": "Зверей нет, им нечего есть.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Beasts there are none; for there is nought for them to eat."
+  },
+  {
+   "n": 7,
+   "text_ru": "Фасянь: в пустыне много злых демонов и смертельные ветры.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "there are a great many evil demons; there are also sirocco winds, which kill all who encounter them."
+  },
+  {
+   "n": 8,
+   "text_ru": "Сюаньцзан видел видения войск с оружием и знамёнами.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "visions of troops marching and halting with gleaming arms and waving banners"
+  },
+  {
+   "n": 9,
+   "text_ru": "Китайский историк Ма Дуаньлинь: в пустыне слышны пение и плач, путники сбиваются.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "you hear sounds, sometimes of singing, sometimes of wailing"
+  },
+  {
+   "n": 10,
+   "text_ru": "Поющий песок — природное звуковое явление.",
+   "source_url": "https://en.wikipedia.org/wiki/Singing_sand",
+   "source_title": "Singing sand — Wikipedia",
+   "quote": "This is a natural sound phenomenon of up to 105 decibels, lasting as long as several minutes"
+  },
+  {
+   "n": 11,
+   "text_ru": "Путники держатся вместе, у животных на шее колокольчики, на ночь ставят знак направления.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "All the animals too have bells at their necks, so that they cannot easily get astray."
+  },
+  {
+   "n": 12,
+   "text_ru": "Древнее китайское имя пустыни — Люша, «Текучие пески».",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "This desert was known in China of old by the name of _Lew-sha_"
+  },
+  {
+   "n": 13,
+   "text_ru": "Дорогу здесь обозначают только кости людей и зверей и помёт верблюдов.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "travellers find nothing to guide them but the bones of men and beasts and the droppings of camels."
+  },
+  {
+   "n": 14,
+   "text_ru": "Хубилай ставил военные колонии по краю Тарима с 1278 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Kaidu",
+   "source_title": "Kaidu — Wikipedia",
+   "quote": "proceeded to establish a chain of postal stations and military colonies in Uighuria and along the edge of the Tarim Basin."
+  },
+  {
+   "n": 15,
+   "text_ru": "Юл: страх и пустота пустыни заставляли людей населять её злыми духами.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Terror, and the seeming absence of a beneficent Providence, are suggestions of the Desert which must have led men to associate it with evil spirits"
+  },
+  {
+   "n": 16,
+   "text_ru": "Приятель Кордье предположил, что шумы даёт внезапное осыпание песчаных обрывов при ночной смене температуры.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "They conjecture that they are caused by the sudden falling of cliffs of sand as the temperature changes at night time."
+  },
+  {
+   "n": 101,
+   "text_ru": "Духи говорят с отставшими и зовут по имени.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Sometimes the spirits will call him by name; and thus shall a traveller ofttimes be led astray"
+  },
+  {
+   "n": 102,
+   "text_ru": "Река Тарим меняла русло, и озеро называли «блуждающим».",
+   "source_url": "https://en.wikipedia.org/wiki/Lop_Desert",
+   "source_title": "Lop Desert — Wikipedia",
+   "quote": "The Tarim River changes its course through time, and therefore the location of the terminal lake also changes"
+  },
+  {
+   "n": 103,
+   "text_ru": "Многие так погибли.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "And in this way many have perished."
+  },
+  {
+   "n": 104,
+   "text_ru": "Вода встречается раз в сутки пути.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "after riding for a day and a night you find fresh water"
+  },
+  {
+   "n": 105,
+   "text_ru": "Берут припасы на месяц для людей и скота.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "taking with them a month’s supply for man and beast."
+  },
+  {
+   "n": 106,
+   "text_ru": "Уезд Жоцян — крупнейшее по площади образование уездного уровня в стране.",
+   "source_url": "https://en.wikipedia.org/wiki/Ruoqiang_County",
+   "source_title": "Ruoqiang County — Wikipedia",
+   "quote": "making it the largest county-level division in the country"
+  },
+  {
+   "n": 107,
+   "text_ru": "Озеро Лоп теперь обычно сухое.",
+   "source_url": "https://en.wikipedia.org/wiki/Ruoqiang_County",
+   "source_title": "Ruoqiang County — Wikipedia",
+   "quote": "The well known Lop Lake, these days usually dry"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Чарклык_(уезд)",
+ "status": "proposal",
+ "why": "Отождествление вероятное. Объяснения «голосов» — догадки комментаторов. | Лицо места: Провёл ли Марко в Лобе всю неделю, книга прямо не говорит.",
+ "famous": {
+  "text": "Лоб знаменит пустыней, которая начинается за его воротами, и рассказом о голосах, сбивающих путников. Рядом лежит Лобнор — озеро, которое меняло место и из-за этого путало путешественников.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Отстать ночью: голоса зовут по имени и уводят туда, откуда не выбраться.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "interest": {
+  "text": "Здесь не столько покупали, сколько запасались: еда для людей и корм для скота на месяц вперёд.",
+  "src": [
+   105
+  ]
+ },
+ "today": {
+  "text": "Уезд Жоцян — самый большой по площади уезд Китая; озеро Лоп в нём теперь обычно сухое.",
+  "src": [
+   106,
+   107
+  ]
+ },
+ "why_here": {
+  "text": "Караван Поло входит в пустыню отсюда. Книга описывает неделю отдыха и сборы — порядок для всех, кто идёт через пески.",
+  "para": "§ 57.1",
+  "quote": "тот останавливается тут на неделю — самому отдохнуть, да и скоту дать набраться сил"
+ },
+ "tagline": "Последний отдых перед пустыней духов"
+}

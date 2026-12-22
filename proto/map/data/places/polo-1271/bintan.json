@@ -1,0 +1,273 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "bintan",
+ "year": 1291,
+ "lead": "Бинтан лежит там, где Малаккский пролив кончается и корабли из Китайского моря протискиваются между островами. Для флота, шедшего в 1291 году на запад, это были ворота: мелкий проход, пахучие леса по берегам и слава морских разбойников.",
+ "ident": {
+  "text": "Марко зовёт остров Пентам, в других рукописях Пентан; Юл без колебаний узнаёт в нём Бинтан (Бентан). Сходится и путь: шестьдесят миль мелководья «между двух островов» — это Сингапурский пролив, длиной как раз около шестидесяти миль. Вторым «островом» Марко, по мнению Юла, считал Малайский полуостров.",
+  "src": [
+   1,
+   2,
+   3,
+   14
+  ]
+ },
+ "sections": [
+  {
+   "title": "Ворота из моря в море",
+   "text": "Сойдя с широкой воды, корабли попадали в тесный проход: по одну руку полуостров и остров Сингапур, по другую Бинтан и Батам. Марко запомнил глубину — всего четыре «шага», а венецианский шаг равнялся пяти футам. Большим судам приходилось поднимать руль, и на китайских джонках это было обычным приёмом.",
+   "src": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Чей остров",
+   "text": "Бинтан в XII–XIII веках, по Википедии, входил в круг Шривиджаи — морской державы с центром на Суматре. Ко времени плавания Марко её могущество было в прошлом, а на островах ходило предание о палембангском князе Шри Три Буане: в 1290 году он будто бы приплыл на Риау и заключил союз с королевой Бинтана. Это предание, а не документ. Царя и «свой особенный язык» Марко называет уже у другого царства, за проливом, и имён не даёт.",
+   "src": [
+    7,
+    8,
+    15
+   ]
+  },
+  {
+   "title": "Люди моря и пираты",
+   "text": "Вокруг архипелага жили оранг-лауты — «люди моря», не расстававшиеся с лодками. Они ловили рыбу, собирали дары моря и торговали ими. Шривиджае они служили морской стражей: гоняли чужих разбойников и заворачивали купцов в нужные гавани. А Бинтан слыл пиратским островом: малайцы силой загоняли суда в порт торговать или грабили их.",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Что видел Марко и что под вопросом",
+   "text": "О самом Пентаме у него только это: «место очень дикое», где все деревья пахучие. Зато за проливом он помещает знатный торговый город на острове, полный пряностей. Где этот Малайур, спорят: Юл выбирает между Палембангом и его колонией Сингапуром и думает, что город мог попасть в книгу с чужих слов или из прежней поездки. Само слово «Малайу» в те годы хорошо известно: оно есть в суматранской надписи 1286 года и в китайском приказе 1295 года.",
+   "src": [
+    5,
+    6,
+    12,
+    13
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Длина пролива",
+   "value": "около 60 географических миль",
+   "src": [
+    3
+   ]
+  },
+  {
+   "label": "Глубина по Марко",
+   "value": "четыре «шага», по пять футов каждый",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1286",
+   "text": "Надпись из Паданг-Роко называет «землю Малайу».",
+   "src": [
+    12
+   ]
+  },
+  {
+   "date": "1290",
+   "text": "По преданию, Шри Три Буана приплывает на Риау.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1295",
+   "text": "Посол Юаней велит тайскому королю не вредить Ма-ли-юй-эр.",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Пентам — это Бинтан (правильнее Бентан), крупный остров у восточного конца Малаккского пролива.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "_Pentam_, or as in Ram. _Pentan_, is no doubt the Bintang of our maps, more properly BENTĂN, a considerable Island at the eastern extremity of the Straits of Malacca."
+  },
+  {
+   "n": 2,
+   "text_ru": "Пролив, о котором говорит Марко, — Сингапурский: с одной стороны полуостров и остров Сингапур, с другой — Бинтан и Батам.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The passage in question is the Strait of Singapore, or as the old navigators called it, the Straits of Gobernador"
+  },
+  {
+   "n": 3,
+   "text_ru": "Длина пролива — примерно 60 географических миль, как и у Марко.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The length of the strait is roughly 60 geographical miles, or a little more"
+  },
+  {
+   "n": 4,
+   "text_ru": "Венецианский «шаг» равнялся пяти футам; китайские джонки на мелководье поднимали руль.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The Venetian _passo_ was 5 feet. Marco here alludes to the well-known practice with the Chinese junks of raising the rudder"
+  },
+  {
+   "n": 5,
+   "text_ru": "Какой город Марко называет Малайуром, не установлено: Юл колеблется между Палембангом и его колонией Сингапуром и склоняется к первому.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Probabilities seem to me to be divided between _Palembang_, and its colony _Singhapura_."
+  },
+  {
+   "n": 6,
+   "text_ru": "Юл допускает, что Малайур попал в рассказ со слов других или из прежнего плавания.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "the introduction of the latter is perhaps a digression from the route, on information derived either from hearsay or from a former voyage"
+  },
+  {
+   "n": 7,
+   "text_ru": "По Википедии, в XII–XIII веках Бинтаном владела суматранская Шривиджая.",
+   "source_url": "https://en.wikipedia.org/wiki/Bintan_Island",
+   "source_title": "Bintan Island — Wikipedia",
+   "quote": "From the 12th to 13th centuries, the Srivijaya Empire of Sumatra held sway over Bintan island."
+  },
+  {
+   "n": 8,
+   "text_ru": "По преданию, в 1290 году палембангский князь Шри Три Буана посетил острова Риау и заключил союз с королевой Бинтана.",
+   "source_url": "https://en.wikipedia.org/wiki/Bintan_Island",
+   "source_title": "Bintan Island — Wikipedia",
+   "quote": "Sri Tri Buana, a member of the royal family of Palembang, had visited Riau Islands in 1290."
+  },
+  {
+   "n": 9,
+   "text_ru": "Бинтан и его проливы слыли пиратскими: малайцы силой заставляли суда заходить в порт торговать или грабили их.",
+   "source_url": "https://en.wikipedia.org/wiki/Bintan_Island",
+   "source_title": "Bintan Island — Wikipedia",
+   "quote": "Bintan and its straits got the reputation as a pirate island due to the Malay pirates who seized many ships by forcing them to the port to trade and or loot the cargo carried by them."
+  },
+  {
+   "n": 10,
+   "text_ru": "Оранг-лауты, «люди моря», жили в лодках и кормились рыбной ловлей, собирательством и торговлей дарами моря.",
+   "source_url": "https://en.wikipedia.org/wiki/Orang_Laut",
+   "source_title": "Orang Laut — Wikipedia",
+   "quote": "The Orang Laut live and travel in their boats on the sea. They made their living from fishing, foraging and trading sea products."
+  },
+  {
+   "n": 11,
+   "text_ru": "Оранг-лауты служили Шривиджае: охраняли воды, отгоняли пиратов и направляли купцов в порты своего государя.",
+   "source_url": "https://en.wikipedia.org/wiki/Orang_Laut",
+   "source_title": "Orang Laut — Wikipedia",
+   "quote": "They patrolled the adjacent sea areas, repelling pirates, directing traders to their employers' ports and maintaining those ports' dominance in the area."
+  },
+  {
+   "n": 12,
+   "text_ru": "Надпись 1286 года называет землю Малайу и связывает её с царством Дхармашрайя на Суматре.",
+   "source_url": "https://en.wikipedia.org/wiki/Melayu_Kingdom",
+   "source_title": "Melayu Kingdom — Wikipedia",
+   "quote": "The word bhūmi Mālayu (literally \"Land of Malayu\") is inscribed on the Padang Roco Inscription, dated 1286"
+  },
+  {
+   "n": 13,
+   "text_ru": "В 1295 году посол Юаней требовал от тайского короля не вредить Ма-ли-юй-эр; возможно, это тот же Малайур.",
+   "source_url": "https://en.wikipedia.org/wiki/Melayu_Kingdom",
+   "source_title": "Melayu Kingdom — Wikipedia",
+   "quote": "In response to the Sukhothai's move, a Chinese envoy arrived at the Ram Khamhaeng's court in 1295 bearing an imperial order"
+  },
+  {
+   "n": 14,
+   "text_ru": "Юл: вторым «островом» Марко, видимо, считал Малайский полуостров.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "I imagine the other “island” in the traveller’s mind to be the continuation of the same Locac, _i.e._ the Malay Peninsula"
+  },
+  {
+   "n": 15,
+   "text_ru": "К XIII веку держава Шривиджаи распалась.",
+   "source_url": "https://en.wikipedia.org/wiki/Samudera_Pasai_Sultanate",
+   "source_title": "Samudera Pasai Sultanate — Wikipedia",
+   "quote": "By the 13th century the collapse of Srivijayan power"
+  },
+  {
+   "n": 101,
+   "text_ru": "Пентам Марко — Бинтан у восточного конца Малаккского пролива.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "a considerable Island at the eastern extremity of the Straits of Malacca"
+  },
+  {
+   "n": 102,
+   "text_ru": "Бинтан слыл пиратским островом из-за малайских разбойников, захватывавших торговые суда.",
+   "source_url": "https://en.wikipedia.org/wiki/Bintan_Island",
+   "source_title": "Bintan Island — Wikipedia",
+   "quote": "Bintan and its straits got the reputation as a pirate island due to the Malay pirates who seized many ships"
+  },
+  {
+   "n": 103,
+   "text_ru": "Уже в XII веке Бинтан называли «Пиратским островом».",
+   "source_url": "https://en.wikipedia.org/wiki/Bintan_Island",
+   "source_title": "Bintan Island — Wikipedia",
+   "quote": "In the 12th century, the Bintan island in the Strait of Malacca was known as the \"Pirate Island\""
+  },
+  {
+   "n": 104,
+   "text_ru": "На Бинтане нашли много китайской керамики, часть — начала эпохи Сун (960–1127).",
+   "source_url": "https://en.wikipedia.org/wiki/Bintan_Island",
+   "source_title": "Bintan Island — Wikipedia",
+   "quote": "Large quantities of Chinese ceramics were recovered on Bintan, some traced to the early Song dynasty (960–1127)."
+  },
+  {
+   "n": 105,
+   "text_ru": "Бинтан издавна был торговой стоянкой на пути между Китаем и Индией.",
+   "source_url": "https://en.wikipedia.org/wiki/Bintan_Island",
+   "source_title": "Bintan Island — Wikipedia",
+   "quote": "The island flourished as a trading post on the route between China and India"
+  },
+  {
+   "n": 106,
+   "text_ru": "Сегодня на Бинтане лежит город Танджунгпинанг, столица индонезийской провинции Острова Риау.",
+   "source_url": "https://en.wikipedia.org/wiki/Bintan_Island",
+   "source_title": "Bintan Island — Wikipedia",
+   "quote": "Tanjungpinang is located on the southwestern part of Bintan island and is the capital and largest town of the Indonesian province of Riau Islands."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Бинтан",
+ "why": "Был ли флот на самом Бинтане, не сказано: Марко описывает проход мимо. Союз 1290 года известен по преданию. Город Малайур не отождествлён. Пахучие деревья (по Шлегелю, вероятно санталовые) не проверены. | Лицо места: О товарах и еде на Бинтане конца XIII века источников не нашлось.",
+ "status": "proposal",
+ "famous": {
+  "text": "Бинтан — сторож восточного входа в Малаккский пролив. Мимо него шёл путь между Китаем и Индией, и остров издавна служил торговой стоянкой. Память об этой торговле лежит в земле: черепки китайской посуды, часть из них старше Марко на два-три столетия.",
+  "src": [
+   101,
+   104,
+   105
+  ]
+ },
+ "danger": {
+  "text": "Здесь опасались людей не меньше, чем отмелей. Остров ещё с XII века называли пиратским: малайские лодки перехватывали купеческие суда, гнали их в свой порт или отбирали груз.",
+  "src": [
+   102,
+   103
+  ]
+ },
+ "today": {
+  "text": "Индонезийский остров; на нём Танджунгпинанг, столица провинции Острова Риау.",
+  "src": [
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Бинтан лежал на дороге ханского флота к Суматре. Марко запомнил дикий лесистый берег, пахучие деревья и мелкую воду, из-за которой поднимали рули. Стояли ли здесь на якоре, он не говорит.",
+  "para": "§ 165.2",
+  "quote": "Воды тут четыре шага в глубину; большие суда, когда проходят здесь, поднимают руль"
+ },
+ "tagline": "Остров у мелкого пролива, которого побаивались купцы"
+}

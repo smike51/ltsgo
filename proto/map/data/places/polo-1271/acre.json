@@ -1,0 +1,375 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "acre",
+ "year": 1271,
+ "lead": "Главный порт и столица того, что осталось от королевства крестоносцев. Здесь Поло дважды говорят с папским легатом Теобальдом и отсюда уходят в глубь Азии. Вокруг — узкая полоса побережья и мамлюки султана Бейбарса.",
+ "ident": {
+  "text": "Акра книги — нынешний Акко на севере Израиля, у края Хайфского залива. Имя в европейских языках почти не менялось, и спорить не о чем.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Столица на краю моря",
+   "text": "Старая часть Акры выдаётся в море узкой полосой земли: с двух сторон вода, подойти с суши можно только по тесному перешейку, и оборонять город удобно. Крестоносцы сделали город главным портом своего королевства, а после потери Иерусалима — и столицей. Само королевство к тому времени сжалось в узкую полосу сирийского берега. С 1269 года его королём считался Гуго III, он же король Кипра.",
+   "src": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    17
+   ]
+  },
+  {
+   "title": "Город с кварталами-соперниками",
+   "text": "Торговлю держали выходцы из итальянских городов, каждый со своим участком и рынками: венецианцы, генуэзцы, пизанцы. В 1255 году спор из-за старой церкви святого Саввы, стоявшей на границе венецианских и генуэзских владений, перерос в войну, охватившую всю Сирию. Венеция взяла верх и вытеснила генуэзцев из Акры. Свой квартал они получили обратно только в 1288 году. Так что в 1271 году молодой венецианец ходил по городу, где его соотечественники были победителями.",
+   "src": [
+    6,
+    7,
+    8,
+    18
+   ]
+  },
+  {
+   "title": "Мамлюки у ворот",
+   "text": "Бейбарс в 1265 году отнял у крестоносцев Кесарию, Хайфу и Арсуф, а в 1268-м взял Антиохию. Из Европы на помощь приходили лишь небольшие экспедиции: в мае 1271 года в Акру прибыл английский принц Эдуард и искал союза с монголами против султана. Окончательно город пал ещё через двадцать лет, в 1291 году.",
+   "src": [
+    9,
+    10,
+    11,
+    19
+   ]
+  },
+  {
+   "title": "Легат, который стал папой",
+   "text": "Теобальд из Пьяченцы, архидьякон Льежа, приехал в Святую землю и близко сошёлся там с принцем Эдуардом. Папы не было с ноября 1268 года: кардиналы спорили в Витербо. 1 сентября 1271 года выбрали Теобальда, и он принял имя Григория X. По книге, гонец догнал Поло в Лаясе; они вернулись в Акру и получили от нового папы письма и двух монахов-проповедников.",
+   "src": [
+    12,
+    13,
+    14,
+    20,
+    21
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Квартал генуэзцев возвращён",
+   "value": "в 1288 году",
+   "src": [
+    8
+   ]
+  },
+  {
+   "label": "Без папы до выборов",
+   "value": "почти три года",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1255",
+   "text": "Начинается война за участок у церкви святого Саввы.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1269, апрель",
+   "text": "Николай и Матвей приходят в Акру и узнают о смерти папы.",
+   "src": [
+    12
+   ]
+  },
+  {
+   "date": "1270",
+   "text": "Мир в Кремоне между Венецией и Генуей.",
+   "src": [
+    15
+   ]
+  },
+  {
+   "date": "1271, май",
+   "text": "В Акру прибывает принц Эдуард.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1271, 1 сентября",
+   "text": "Теобальд избран папой.",
+   "src": [
+    13
+   ]
+  },
+  {
+   "date": "1271, ноябрь–декабрь",
+   "text": "Григорий X отплывает из Акры.",
+   "src": [
+    16
+   ]
+  },
+  {
+   "date": "1291",
+   "text": "Акру берут мамлюки.",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Город стоит в естественной гавани у края Хайфского залива.",
+   "source_url": "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "source_title": "Acre, Israel — Wikipedia",
+   "quote": "sitting in a natural harbour at the extremity of Haifa Bay"
+  },
+  {
+   "n": 2,
+   "text_ru": "Старый город с гаванью выдаётся в море, узкий перешеек облегчал оборону.",
+   "source_url": "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "source_title": "Acre, Israel — Wikipedia",
+   "quote": "The old part of the city, where the port and fortified city were located, protrudes from the coastline"
+  },
+  {
+   "n": 3,
+   "text_ru": "Крестоносцы сделали Акру главным портом королевства.",
+   "source_url": "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "source_title": "Acre, Israel — Wikipedia",
+   "quote": "The Crusaders made the town their chief port in the Kingdom of Jerusalem."
+  },
+  {
+   "n": 4,
+   "text_ru": "Королевство сжалось до полосы сирийского побережья, столицу перенесли в Акру.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Jerusalem",
+   "source_title": "Kingdom of Jerusalem — Wikipedia",
+   "quote": "the Kingdom of Jerusalem remained a tiny kingdom hugging the Syrian coastline. Its capital was moved to Acre"
+  },
+  {
+   "n": 5,
+   "text_ru": "Гуго III унаследовал Иерусалимское королевство в 1269 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Jerusalem",
+   "source_title": "Kingdom of Jerusalem — Wikipedia",
+   "quote": "Hugh III inherited the Kingdom of Jerusalem as well in 1269."
+  },
+  {
+   "n": 6,
+   "text_ru": "В средневековой Акре были кварталы и рынки купцов из Пизы и Амальфи.",
+   "source_url": "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "source_title": "Acre, Israel — Wikipedia",
+   "quote": "There were also residential quarters and marketplaces run by merchants from Pisa and Amalfi in Crusader and medieval Acre."
+  },
+  {
+   "n": 7,
+   "text_ru": "Юл: ссора из-за церкви святого Саввы на границе венецианских и генуэзских владений стала многолетней войной.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "It began in a quarrel about a very old church called St. Sabba’s, which stood on the common boundary of the Venetian and Genoese estates in Acre"
+  },
+  {
+   "n": 8,
+   "text_ru": "Генуэзцы вернули свой квартал в Акре только в 1288 году.",
+   "source_url": "https://en.wikipedia.org/wiki/War_of_Saint_Sabas",
+   "source_title": "War of Saint Sabas — Wikipedia",
+   "quote": "It was not until 1288 the Genoese regained their quarter in Acre."
+  },
+  {
+   "n": 9,
+   "text_ru": "Бейбарс взял Кесарию, Хайфу и Арсуф в 1265 году и Антиохию в 1268-м.",
+   "source_url": "https://en.wikipedia.org/wiki/Siege_of_Acre_(1291)",
+   "source_title": "Siege of Acre (1291) — Wikipedia",
+   "quote": "Baibars captured Caesarea, Haifa, and Arsuf in 1265, all the important Crusader holdings in Galilee the following year, and then Antioch in 1268."
+  },
+  {
+   "n": 10,
+   "text_ru": "Принц Эдуард прибыл в Акру в мае 1271 года и пытался заключить союз с монголами против Бейбарса.",
+   "source_url": "https://en.wikipedia.org/wiki/Baybars",
+   "source_title": "Baybars — Wikipedia",
+   "quote": "Prince Edward of England, who arrived in Acre in May 1271 and attempted to ally himself with the Mongols against Baybars."
+  },
+  {
+   "n": 11,
+   "text_ru": "В 1291 году султан аль-Ашраф Халиль взял Акру после кровавой осады.",
+   "source_url": "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "source_title": "Acre, Israel — Wikipedia",
+   "quote": "was conquered by Mamluk sultan al-Ashraf Khalil in a bloody siege in 1291."
+  },
+  {
+   "n": 12,
+   "text_ru": "Юл: Теобальд в Святой земле тесно сдружился с принцем Эдуардом; братья прибыли в Акру в апреле 1269 года и не застали папы.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "during his stay there he contracted great intimacy with Prince Edward of England"
+  },
+  {
+   "n": 13,
+   "text_ru": "Юл: Климент IV умер 29 ноября 1268 года, Теобальда избрали только 1 сентября 1271 года.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "did not take place till 1st September, 1271, owing to the factions among the cardinals."
+  },
+  {
+   "n": 14,
+   "text_ru": "Юл: папа Григорий X дал Поло двух доминиканцев.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the new Pope, Gregory X., could supply but two Dominicans"
+  },
+  {
+   "n": 15,
+   "text_ru": "Война святого Саввы закончилась в 1270 году миром в Кремоне.",
+   "source_url": "https://en.wikipedia.org/wiki/War_of_Saint_Sabas",
+   "source_title": "War of Saint Sabas — Wikipedia",
+   "quote": "The War of Saint Sabas was settled in 1270 with the Peace of Cremona"
+  },
+  {
+   "n": 16,
+   "text_ru": "Юл: Григорий покинул Акру в ноябре или декабре 1271 года.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Pope Gregory left Acre in November or December, 1271"
+  },
+  {
+   "n": 17,
+   "text_ru": "Старая часть с портом и крепостью выступает в море, узкий вход на этот выступ служил естественной защитой.",
+   "source_url": "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "source_title": "Wikipedia: Acre, Israel",
+   "quote": "the narrow entrance to this protrusion served as a natural and easy defense to the city"
+  },
+  {
+   "n": 18,
+   "text_ru": "Юл: Венеция обычно брала верх и вовсе вытеснила Геную из Акры.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "beating Genoa by land and sea, and driving her from Acre altogether"
+  },
+  {
+   "n": 19,
+   "text_ru": "Европейцы посылали в помощь лишь небольшие крестоносные экспедиции.",
+   "source_url": "https://en.wikipedia.org/wiki/Siege_of_Acre_(1291)",
+   "source_title": "Wikipedia: Siege of Acre (1291)",
+   "quote": "European states launched a number of minor Crusading expeditions to reinforce the Crusader states"
+  },
+  {
+   "n": 20,
+   "text_ru": "Юл: кардиналы в Витербо всё не могли договориться о папе.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "yet the Cardinals at Viterbo had come to no agreement"
+  },
+  {
+   "n": 21,
+   "text_ru": "Юл: Теобальд был архидьяконом Льежа.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "TEDALDO (or Tebaldo) VISCONTI, Archdeacon of Liège"
+  },
+  {
+   "n": 101,
+   "text_ru": "Акра была морской опорой крестоносцев на побережье южного Леванта.",
+   "source_url": "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "source_title": "Acre, Israel — Wikipedia",
+   "quote": "Acre was a hugely important city during the Crusades as a maritime foothold on the Mediterranean coast"
+  },
+  {
+   "n": 102,
+   "text_ru": "Около 1170 года Акра стала главным портом восточного Средиземноморья.",
+   "source_url": "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "source_title": "Acre, Israel — Wikipedia",
+   "quote": "Around 1170 it became the main port of the eastern Mediterranean"
+  },
+  {
+   "n": 103,
+   "text_ru": "Мамлюкские султаны отвоевали все оставшиеся крепости крестоносцев.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Jerusalem",
+   "source_title": "Kingdom of Jerusalem — Wikipedia",
+   "quote": "The Mamluk sultans Baibars (reigned 1260–1277) and al-Ashraf Khalil (reigned 1290–1293) eventually reconquered all the remaining Crusader strongholds"
+  },
+  {
+   "n": 104,
+   "text_ru": "Война святого Саввы была борьбой Генуи и Венеции за контроль над Акрой.",
+   "source_url": "https://en.wikipedia.org/wiki/War_of_Saint_Sabas",
+   "source_title": "War of Saint Sabas — Wikipedia",
+   "quote": "over control of Acre, in the Kingdom of Jerusalem."
+  },
+  {
+   "n": 105,
+   "text_ru": "Юл: Гильом Триполийский служил в доминиканском монастыре Акры с 1250 года.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Friar William, of Tripoli, of the Dominican convent at Acre, appears to have served there as early as 1250."
+  },
+  {
+   "n": 106,
+   "text_ru": "Юл: Гильом известен книгой о сарацинах, посвящённой Теобальду.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "He is known as the author of a book, De Statu Saracenorum post Ludovici Regis de Syriâ reditum"
+  },
+  {
+   "n": 107,
+   "text_ru": "Акко — город на прибрежной равнине Северного округа Израиля.",
+   "source_url": "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "source_title": "Acre, Israel — Wikipedia",
+   "quote": "is a city in the coastal plain region of the Northern District of Israel."
+  },
+  {
+   "n": 108,
+   "text_ru": "Город занимает стратегическое положение в естественной гавани.",
+   "source_url": "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "source_title": "Acre, Israel — Wikipedia",
+   "quote": "The city occupies a strategic location, sitting in a natural harbour"
+  },
+  {
+   "n": 109,
+   "text_ru": "Иерусалимское королевство считали на Западе чрезвычайно богатым прежде всего из-за Акры.",
+   "source_url": "https://en.wikipedia.org/wiki/Acre,_Israel",
+   "source_title": "Wikipedia: Acre, Israel",
+   "quote": "the kingdom of Jerusalem was regarded in the west as enormously wealthy above all because of Acre"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%BA%D0%BE",
+ "status": "proposal",
+ "why": "Численность Акры в 1270-х годах не найдена (данные английской статьи относятся к XII веку и не взяты). Жил ли в Акре в 1271 году генуэзский купец — не проверено. | Лицо места: Оценка богатства королевства относится к XII веку.",
+ "famous": {
+  "text": "Акра была одним из главных городов эпохи крестовых походов: морская опора европейцев на берегу Леванта. Около 1170 года она стала главным портом восточного Средиземноморья, и тогда на Западе королевство считали баснословно богатым прежде всего из-за неё.",
+  "src": [
+   101,
+   102,
+   109
+  ]
+ },
+ "danger": {
+  "text": "Город жил между морем и сильным противником: Бейбарс отнимал у крестоносцев крепость за крепостью. Свои тоже дрались — венецианцы и генуэзцы годами воевали прямо из-за кварталов Акры.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "interest": {
+  "text": "Смотреть стоило на сам порт и на итальянские кварталы со своими рынками. В городе был доминиканский монастырь, где служил Гильом Триполийский, знаток мусульман, которого папа потом послал с Поло.",
+  "src": [
+   105,
+   106
+  ]
+ },
+ "today": {
+  "text": "Акко — город на прибрежной равнине Северного округа Израиля. Старый город с гаванью по-прежнему выступает в море.",
+  "src": [
+   107,
+   108
+  ]
+ },
+ "why_here": {
+  "text": "Акра для Поло — точка, где решается, ехать ли без папы. Братья с Марко приходят к легату Теобальду, отпрашиваются в Иерусалим за маслом, берут письма и уходят, а потом возвращаются уже к нему как к папе.",
+  "para": "§ 11.1",
+  "quote": "вышли из Венеции прямо в Акру, а там они нашли опять того самого легата"
+ },
+ "tagline": "Последняя столица крестоносцев и ворота купцов на Восток"
+}

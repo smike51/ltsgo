@@ -1,0 +1,269 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "sivas",
+ "year": 1272,
+ "lead": "Крупный торговый город Румского султаната на высоком плато, в долине Кызыл-Ирмака. Как раз в 1271–1272 годах здесь выросли сразу три медресе, а над султанами стояли монголы.",
+ "ident": {
+  "text": "«Севасто» книги — Сивас, древняя Себастия: Юл объясняет это армянской формой имени. Марко только называет его среди городов «Туркмении» и не говорит, что проезжал. Юл во введении ведёт Поло из Аяса через Сивас дальше на Мардин, Мосул и Багдад; с этим спорят, но именно через Сивас шла и торговая дорога из Аяса в Тебриз.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город султанов под монголами",
+   "text": "В долине Кызыл-Ирмака, на высоте около 1280 метров, стоял город с цитаделью, мечетями и медресе — важный торговый центр на Шёлковом пути. Им правили сельджукские султаны Рума, но после поражения 1243 года они стали вассалами ильханов. К 1272 году султаном числился Кей-Хосров III, а настоящую силу имели монголы и влиятельные регенты. При ильханском влиянии, в 1271–1272 годах, соперничающие вельможи возвели три медресе: Буруджие, Чифте-Минаре и Гёк, «голубую».",
+   "src": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Что пишет Марко",
+   "text": "Сивас у него — одно имя в перечне: Конья, Кайсери, Сивас «и много других городов». Про всю страну Марко говорит, что в горах и на равнинах кочуют туркмены-скотоводы, а в городах рядом живут армяне и греки, торгующие и ремесленничающие. Из товаров он хвалит добрых коней, дорогих мулов и самые тонкие и красивые ковры. Юл замечает, что в его время ковры по-прежнему делали в Конье, а знаменитых коней уже не стало.",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Высота города над морем",
+   "value": "1278 м",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Новых медресе за 1271–1272 годы",
+   "value": "три",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1243",
+   "text": "Монголы побеждают султана при Кёсе-даге; султанат становится вассалом.",
+   "src": [
+    12
+   ]
+  },
+  {
+   "date": "1265",
+   "text": "Номинальным султаном становится Кей-Хосров III.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1271–1272",
+   "text": "В Сивасе строят три медресе.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1277",
+   "text": "Бейбарс вторгается в Анатолию и бьёт монголов при Эльбистане.",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Юл: «Саваст» — армянская форма имени Себастии, нынешний Сивас.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "of Sebaste, the modern SIVAS."
+  },
+  {
+   "n": 2,
+   "text_ru": "Юл: вероятно, Поло шли через Аяс и Сивас, затем Мардин, Мосул и Багдад.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "proceeded by Ayas and Sivas, and then by Mardin, Mosul, and Baghdad, to Hormuz"
+  },
+  {
+   "n": 3,
+   "text_ru": "Юл: главная торговля Аяса шла с Тебризом через Сивас, Эрзинджан и Эрзурум.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The great trade of Ayas was with Tabriz, viâ Sivas, Erzingan, and Erzrum"
+  },
+  {
+   "n": 4,
+   "text_ru": "Город лежит в долине Кызыл-Ирмака на высоте 1278 м.",
+   "source_url": "https://en.wikipedia.org/wiki/Sivas",
+   "source_title": "Sivas — Wikipedia",
+   "quote": "lies at an elevation of 1278 m in the broad valley of the Kızılırmak river"
+  },
+  {
+   "n": 5,
+   "text_ru": "При сельджуках Сивас был торговым центром на Шёлковом пути с цитаделью, мечетями и медресе.",
+   "source_url": "https://en.wikipedia.org/wiki/Sivas",
+   "source_title": "Sivas — Wikipedia",
+   "quote": "Under Seljuk rule, Sivas was an important center of trade along the Silk Road and site of a citadel"
+  },
+  {
+   "n": 6,
+   "text_ru": "После 1243 года и до конца XIII века сельджукские султаны были вассалами ильханов.",
+   "source_url": "https://en.wikipedia.org/wiki/Sultanate_of_Rum",
+   "source_title": "Sultanate of Rum — Wikipedia",
+   "quote": "For the remainder of the 13th century, the Seljuks acted as vassals of the Ilkhanate."
+  },
+  {
+   "n": 7,
+   "text_ru": "Кей-Хосров III был номинальным правителем Анатолии, власть держали монголы или регенты.",
+   "source_url": "https://en.wikipedia.org/wiki/Sultanate_of_Rum",
+   "source_title": "Sultanate of Rum — Wikipedia",
+   "quote": "Kaykhusraw III (1265–1284) became the nominal ruler of all of Anatolia, with the tangible power exercised either by the Mongols or the sultan's influential regents."
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1271–1272 годах построены три медресе: Буруджие, Чифте-Минаре и Гёк.",
+   "source_url": "https://en.wikipedia.org/wiki/Sivas",
+   "source_title": "Sivas — Wikipedia",
+   "quote": "In 1271–1272, when the city was under Ilkhanid influence, three different madrasas were built by competing patrons"
+  },
+  {
+   "n": 9,
+   "text_ru": "Юл: три города — Конья, Кайсери, Сивас — были митрополиями католикоса Сиса.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Caesareia, and Sebaste, were metropolitan sees under the Catholicos"
+  },
+  {
+   "n": 10,
+   "text_ru": "Юл: тонкие ковры и шёлковые ткани здесь, похоже, уже не делают, как и отличных коней.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The fine carpets and silk fabrics appear to be no longer produced here"
+  },
+  {
+   "n": 11,
+   "text_ru": "Юл (по Кюине): тонкие ковры всё же делают в Конье.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "that fine carpets are still manufactured at Koniah"
+  },
+  {
+   "n": 12,
+   "text_ru": "В 1243 году султана разбил Байджу при Кёсе-даге.",
+   "source_url": "https://en.wikipedia.org/wiki/Sultanate_of_Rum",
+   "source_title": "Sultanate of Rum — Wikipedia",
+   "quote": "in 1243, the sultan was crushed by Baiju in the Battle of Köse Dağ"
+  },
+  {
+   "n": 13,
+   "text_ru": "В 1277 году Бейбарс вторгся в Анатолию и победил монголов при Эльбистане.",
+   "source_url": "https://en.wikipedia.org/wiki/Sultanate_of_Rum",
+   "source_title": "Sultanate of Rum — Wikipedia",
+   "quote": "In 1277, responding to a call from Anatolia, the Mamluk Sultan Baibars raided Anatolia and defeated the Mongols at the Battle of Elbistan"
+  },
+  {
+   "n": 101,
+   "text_ru": "В Сивасе много сельджукских памятников XII–XIII веков.",
+   "source_url": "https://en.wikipedia.org/wiki/Sivas",
+   "source_title": "Sivas — Wikipedia",
+   "quote": "Sivas contains many examples of 12th and 13th-century Seljuk architecture."
+  },
+  {
+   "n": 102,
+   "text_ru": "Медресе Шифаие (1217–1218) служило больницей и медицинской школой.",
+   "source_url": "https://en.wikipedia.org/wiki/Sivas",
+   "source_title": "Sivas — Wikipedia",
+   "quote": "The Sifaiye Medresesi was completed in 1217–1218 and served as a darüşşifa (hospital and medical school)."
+  },
+  {
+   "n": 103,
+   "text_ru": "В 1271–1272 годах построены три новых медресе.",
+   "source_url": "https://en.wikipedia.org/wiki/Sivas",
+   "source_title": "Sivas — Wikipedia",
+   "quote": "three different madrasas were built by competing patrons"
+  },
+  {
+   "n": 104,
+   "text_ru": "В 1277 году Бейбарс разбил монголов в Анатолии и временно их сменил.",
+   "source_url": "https://en.wikipedia.org/wiki/Sultanate_of_Rum",
+   "source_title": "Sultanate of Rum — Wikipedia",
+   "quote": "defeated the Mongols at the Battle of Elbistan, temporarily replacing them as the administrator of the Seljuk realm."
+  },
+  {
+   "n": 105,
+   "text_ru": "Портал медресе-госпиталя украшен тонкой резьбой.",
+   "source_url": "https://en.wikipedia.org/wiki/Sivas",
+   "source_title": "Sivas — Wikipedia",
+   "quote": "is fronted by an elaborately carved entrance portal."
+  },
+  {
+   "n": 106,
+   "text_ru": "Юл: главная торговля Аяса шла с Тебризом через Сивас, Эрзинджан и Эрзурум.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The great trade of Ayas was with Tabriz, viâ Sivas, Erzingan, and Erzrum"
+  },
+  {
+   "n": 107,
+   "text_ru": "Сивас — город в центре Турции, центр провинции.",
+   "source_url": "https://en.wikipedia.org/wiki/Sivas",
+   "source_title": "Sivas — Wikipedia",
+   "quote": "Sivas is a city in central Turkey."
+  },
+  {
+   "n": 108,
+   "text_ru": "Железная дорога связывает Сивас с Анкарой, Кайсери, Самсуном и Эрзурумом.",
+   "source_url": "https://en.wikipedia.org/wiki/Sivas",
+   "source_title": "Sivas — Wikipedia",
+   "quote": "linking the cities of Ankara, Kayseri, Samsun, and Erzurum."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B2%D0%B0%D1%81",
+ "status": "proposal",
+ "why": "Проезжал ли Марко Сивас, не установлено. Дальнейший маршрут Юла (Мардин — Багдад) не совпадает с дорогой Эрзинджан — Эрзурум; спорит с ним Сайкс. | Лицо места: Выбор «достопримечательностей» — наш, по источникам о памятниках.",
+ "famous": {
+  "text": "Сивас знаменит сельджукской архитектурой XII–XIII веков. Здесь был большой медицинский медресе-госпиталь начала XIII века, а в 1271–1272 годах добавились ещё три школы.",
+  "src": [
+   101,
+   102,
+   103
+  ]
+ },
+ "danger": {
+  "text": "Анатолия жила под монголами, а с юга грозил Бейбарс: в 1277 году он разбил их при Эльбистане, и власть в стране на время переменилась.",
+  "src": [
+   104
+  ]
+ },
+ "interest": {
+  "text": "Смотреть было что: портал медресе-госпиталя с богатой резьбой, цитадель, мечети. Через город шла торговля Аяса с Тебризом.",
+  "src": [
+   105,
+   106
+  ]
+ },
+ "today": {
+  "text": "Сивас — центр одноимённой провинции в центре Турции, торговый и промышленный город, связанный железной дорогой с Анкарой и Эрзурумом.",
+  "src": [
+   107,
+   108
+  ]
+ },
+ "why_here": {
+  "text": "Марко называет Сивас среди городов «Туркмении», подвластных левантским татарам, и больше ничего о нём не говорит.",
+  "para": "§ 21.4",
+  "quote": "Города тут зовутся: Комо, Кассери, Севасто"
+ },
+ "tagline": "Город трёх новых медресе на Шёлковом пути"
+}

@@ -1,0 +1,496 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "places": [
+  {
+   "key": "crete",
+   "name": "Крит",
+   "name_then": "Кандия",
+   "kind": "остров",
+   "lat": 35.2,
+   "lon": 24.9,
+   "leg": "acre",
+   "rel": "passed"
+  },
+  {
+   "key": "cyprus",
+   "name": "Кипр",
+   "name_then": "Кипр",
+   "kind": "остров",
+   "lat": 35.0,
+   "lon": 33.2,
+   "leg": "acre",
+   "rel": "passed"
+  },
+  {
+   "key": "baghdad",
+   "name": "Багдад",
+   "name_then": "Бодак",
+   "kind": "город",
+   "lat": 33.33,
+   "lon": 44.4,
+   "leg": "tabriz",
+   "rel": "told"
+  },
+  {
+   "key": "mosul",
+   "name": "Мосул",
+   "name_then": "Мосул",
+   "kind": "город",
+   "lat": 36.34,
+   "lon": 43.13,
+   "leg": "tabriz",
+   "rel": "told"
+  },
+  {
+   "key": "georgia",
+   "name": "Грузия",
+   "name_then": "Грузия",
+   "kind": "страна",
+   "lat": 41.7,
+   "lon": 44.8,
+   "leg": "tabriz",
+   "rel": "told"
+  },
+  {
+   "key": "ararat",
+   "name": "Арарат",
+   "name_then": "гора с Ноевым ковчегом",
+   "kind": "гора",
+   "lat": 39.7,
+   "lon": 44.3,
+   "leg": "tabriz",
+   "rel": "told"
+  },
+  {
+   "key": "alamut",
+   "name": "Аламут",
+   "name_then": "Мулект",
+   "kind": "крепость",
+   "lat": 36.445,
+   "lon": 50.586,
+   "leg": "tun",
+   "rel": "told"
+  },
+  {
+   "key": "bukhara",
+   "name": "Бухара",
+   "name_then": "Бухара",
+   "kind": "город",
+   "lat": 39.77,
+   "lon": 64.42,
+   "leg": "sheberghan",
+   "rel": "told"
+  },
+  {
+   "key": "kashmir",
+   "name": "Кашмир",
+   "name_then": "Шесмюр",
+   "kind": "страна",
+   "lat": 34.09,
+   "lon": 74.8,
+   "leg": "pamir",
+   "rel": "told"
+  },
+  {
+   "key": "samarkand",
+   "name": "Самарканд",
+   "name_then": "Санмаркан",
+   "kind": "город",
+   "lat": 39.65,
+   "lon": 66.97,
+   "leg": "yarkand",
+   "rel": "told"
+  },
+  {
+   "key": "hami",
+   "name": "Хами",
+   "name_then": "Камул",
+   "kind": "город",
+   "lat": 42.83,
+   "lon": 93.51,
+   "leg": "zhangye",
+   "rel": "told"
+  },
+  {
+   "key": "khara-khoto",
+   "name": "Хара-Хото",
+   "name_then": "Езина",
+   "kind": "город",
+   "lat": 41.765,
+   "lon": 101.145,
+   "leg": "wuwei",
+   "rel": "told"
+  },
+  {
+   "key": "karakorum",
+   "name": "Каракорум",
+   "name_then": "Каракорон",
+   "kind": "город",
+   "lat": 47.2,
+   "lon": 102.83,
+   "leg": "wuwei",
+   "rel": "told"
+  },
+  {
+   "key": "lugou",
+   "name": "Мост Лугоу",
+   "name_then": "Пулисанчин",
+   "kind": "мост",
+   "lat": 39.849,
+   "lon": 116.213,
+   "leg": "hangzhou",
+   "rel": "told"
+  },
+  {
+   "key": "xian",
+   "name": "Сиань",
+   "name_then": "Кенжин-фу",
+   "kind": "город",
+   "lat": 34.26,
+   "lon": 108.94,
+   "leg": "hangzhou",
+   "rel": "told"
+  },
+  {
+   "key": "chengdu",
+   "name": "Чэнду",
+   "name_then": "Синда-фу",
+   "kind": "город",
+   "lat": 30.66,
+   "lon": 104.066,
+   "leg": "hangzhou",
+   "rel": "told"
+  },
+  {
+   "key": "tibet",
+   "name": "Тибет",
+   "name_then": "Тебет",
+   "kind": "страна",
+   "lat": 31.0,
+   "lon": 98.0,
+   "leg": "hangzhou",
+   "rel": "told"
+  },
+  {
+   "key": "dali",
+   "name": "Юньнань",
+   "name_then": "Караиан",
+   "kind": "страна",
+   "lat": 25.69,
+   "lon": 100.19,
+   "leg": "hangzhou",
+   "rel": "told"
+  },
+  {
+   "key": "pagan",
+   "name": "Паган",
+   "name_then": "Мян",
+   "kind": "город",
+   "lat": 21.17,
+   "lon": 94.86,
+   "leg": "hangzhou",
+   "rel": "told"
+  },
+  {
+   "key": "bengal",
+   "name": "Бенгалия",
+   "name_then": "Бангала",
+   "kind": "страна",
+   "lat": 23.5,
+   "lon": 88.5,
+   "leg": "hangzhou",
+   "rel": "told"
+  },
+  {
+   "key": "xiangyang",
+   "name": "Сянъян",
+   "name_then": "Саианфу",
+   "kind": "город",
+   "lat": 32.02,
+   "lon": 112.14,
+   "leg": "hangzhou",
+   "rel": "told"
+  },
+  {
+   "key": "yangzhou",
+   "name": "Янчжоу",
+   "name_then": "Янгуи",
+   "kind": "город",
+   "lat": 32.39,
+   "lon": 119.43,
+   "leg": "hangzhou",
+   "rel": "passed"
+  },
+  {
+   "key": "zhenjiang",
+   "name": "Чжэньцзян",
+   "name_then": "Чингианфу",
+   "kind": "город",
+   "lat": 32.2,
+   "lon": 119.45,
+   "leg": "hangzhou",
+   "rel": "passed"
+  },
+  {
+   "key": "suzhou",
+   "name": "Сучжоу",
+   "name_then": "Синги",
+   "kind": "город",
+   "lat": 31.3,
+   "lon": 120.62,
+   "leg": "hangzhou",
+   "rel": "passed"
+  },
+  {
+   "key": "japan",
+   "name": "Япония",
+   "name_then": "Чипингу",
+   "kind": "остров",
+   "lat": 33.6,
+   "lon": 130.4,
+   "leg": "champa",
+   "rel": "told"
+  },
+  {
+   "key": "java",
+   "name": "Ява",
+   "name_then": "Ява",
+   "kind": "остров",
+   "lat": -7.6,
+   "lon": 112.6,
+   "leg": "bintan",
+   "rel": "told"
+  },
+  {
+   "key": "condao",
+   "name": "Кондао",
+   "name_then": "Сардан и Кандур",
+   "kind": "остров",
+   "lat": 8.69,
+   "lon": 106.6,
+   "leg": "bintan",
+   "rel": "passed"
+  },
+  {
+   "key": "perlak",
+   "name": "Перлак",
+   "name_then": "Ферлек",
+   "kind": "берег",
+   "lat": 4.85,
+   "lon": 97.8,
+   "leg": "samudra",
+   "rel": "passed"
+  },
+  {
+   "key": "lambri",
+   "name": "Ламбри",
+   "name_then": "Ламбрин",
+   "kind": "берег",
+   "lat": 5.6,
+   "lon": 95.35,
+   "leg": "nicobar",
+   "rel": "passed"
+  },
+  {
+   "key": "barus",
+   "name": "Барус",
+   "name_then": "Фансур",
+   "kind": "берег",
+   "lat": 2.01,
+   "lon": 98.4,
+   "leg": "nicobar",
+   "rel": "told"
+  },
+  {
+   "key": "andaman",
+   "name": "Андаманские острова",
+   "name_then": "Ангаман",
+   "kind": "остров",
+   "lat": 12.0,
+   "lon": 92.75,
+   "leg": "ceylon",
+   "rel": "told"
+  },
+  {
+   "key": "adams-peak",
+   "name": "Адамов пик",
+   "name_then": "гора на Цейлоне",
+   "kind": "гора",
+   "lat": 6.81,
+   "lon": 80.5,
+   "leg": "kayal",
+   "rel": "told"
+  },
+  {
+   "key": "mylapore",
+   "name": "Майлапур",
+   "name_then": "место мощей св. Фомы",
+   "kind": "город",
+   "lat": 13.03,
+   "lon": 80.27,
+   "leg": "kayal",
+   "rel": "told"
+  },
+  {
+   "key": "comorin",
+   "name": "мыс Коморин",
+   "name_then": "Комари",
+   "kind": "берег",
+   "lat": 8.08,
+   "lon": 77.55,
+   "leg": "kollam",
+   "rel": "passed"
+  },
+  {
+   "key": "ely",
+   "name": "Эжимала",
+   "name_then": "Ели",
+   "kind": "берег",
+   "lat": 12.03,
+   "lon": 75.2,
+   "leg": "hormuz-old#2",
+   "rel": "passed"
+  },
+  {
+   "key": "thane",
+   "name": "Тхана",
+   "name_then": "Тана",
+   "kind": "берег",
+   "lat": 19.2,
+   "lon": 72.97,
+   "leg": "hormuz-old#2",
+   "rel": "passed"
+  },
+  {
+   "key": "khambhat",
+   "name": "Камбей",
+   "name_then": "Канбает",
+   "kind": "берег",
+   "lat": 22.31,
+   "lon": 72.62,
+   "leg": "hormuz-old#2",
+   "rel": "passed"
+  },
+  {
+   "key": "somnath",
+   "name": "Сомнатх",
+   "name_then": "Семенат",
+   "kind": "берег",
+   "lat": 20.89,
+   "lon": 70.4,
+   "leg": "hormuz-old#2",
+   "rel": "passed"
+  },
+  {
+   "key": "makran",
+   "name": "Мекран",
+   "name_then": "Кесмакоран",
+   "kind": "берег",
+   "lat": 25.4,
+   "lon": 62.5,
+   "leg": "hormuz-old#2",
+   "rel": "passed"
+  },
+  {
+   "key": "male-female",
+   "name": "Мужской и Женский острова",
+   "name_then": "Мужской и Женский острова",
+   "kind": "остров",
+   "lat": 20.5,
+   "lon": 61.5,
+   "leg": "hormuz-old#2",
+   "rel": "told"
+  },
+  {
+   "key": "socotra",
+   "name": "Сокотра",
+   "name_then": "Скотра",
+   "kind": "остров",
+   "lat": 12.5,
+   "lon": 53.9,
+   "leg": "hormuz-old#2",
+   "rel": "told"
+  },
+  {
+   "key": "madagascar",
+   "name": "Мадагаскар",
+   "name_then": "Мадейгаскар",
+   "kind": "остров",
+   "lat": -19.0,
+   "lon": 47.0,
+   "leg": "hormuz-old#2",
+   "rel": "told"
+  },
+  {
+   "key": "zanzibar",
+   "name": "Занзибар",
+   "name_then": "Зангибар",
+   "kind": "остров",
+   "lat": -6.1,
+   "lon": 39.3,
+   "leg": "hormuz-old#2",
+   "rel": "told"
+  },
+  {
+   "key": "ethiopia",
+   "name": "Эфиопия",
+   "name_then": "Абасия",
+   "kind": "страна",
+   "lat": 12.0,
+   "lon": 39.0,
+   "leg": "hormuz-old#2",
+   "rel": "told"
+  },
+  {
+   "key": "aden",
+   "name": "Аден",
+   "name_then": "Аден",
+   "kind": "город",
+   "lat": 12.79,
+   "lon": 45.03,
+   "leg": "hormuz-old#2",
+   "rel": "told"
+  },
+  {
+   "key": "dhofar",
+   "name": "Дофар",
+   "name_then": "Дуфар",
+   "kind": "берег",
+   "lat": 17.0,
+   "lon": 54.13,
+   "leg": "hormuz-old#2",
+   "rel": "told"
+  },
+  {
+   "key": "kalhat",
+   "name": "Калхат",
+   "name_then": "Калату",
+   "kind": "берег",
+   "lat": 22.69,
+   "lon": 59.37,
+   "leg": "hormuz-old#2",
+   "rel": "told"
+  },
+  {
+   "key": "sudak",
+   "name": "Судак",
+   "name_then": "Солдадия",
+   "kind": "город",
+   "lat": 44.85,
+   "lon": 34.97,
+   "leg": "constantinople",
+   "rel": "told"
+  },
+  {
+   "key": "russia",
+   "name": "Русь",
+   "name_then": "Росия",
+   "kind": "страна",
+   "lat": 56.0,
+   "lon": 38.0,
+   "leg": "constantinople",
+   "rel": "told"
+  }
+ ]
+}

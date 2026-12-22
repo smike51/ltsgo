@@ -1,0 +1,258 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "dunhuang",
+ "year": 1274,
+ "lead": "Первый город по ту сторону пустыни и первый в стране тангутов: хлебный оазис с буддийскими монастырями, несторианами и мусульманами. Неподалёку — пещерные храмы, о которых Марко не говорит ни слова.",
+ "ident": {
+  "text": "Сасион (у Юла Sachiu) — это Шачжоу, «песчаный округ», старый форпост Китая на восточном краю самой тяжёлой пустыни; сегодня город зовут Дуньхуаном. Сходится и имя, и место: после перехода через пески караван выходит именно к этому оазису.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Ворота коридора",
+   "text": "Здесь Шёлковый путь упирался в узкий коридор Хэси, ведущий в глубь Китая, и здесь же проходила дорога из Индии через Лхасу в Монголию. До 1227 года городом владело тангутское государство Си Ся; монголы захватили и разорили Дуньхуан и уничтожили саму Западную Ся. При Хубилае это уже земля империи Юань.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Народ, вера и обряды",
+   "text": "Жители, по книге, не торговцы, а хлебопашцы. Большинство молится «идолам» — так Марко называет буддистов, — есть несториане и мусульмане. Он подробно и с изумлением описывает жертвенного барана за здоровье детей и похороны: тело ждёт дня, назначенного астрологом, порой полгода, а вместе с ним жгут бумажных коней, верблюдов, слуг и деньги. Юл замечает, что «свой собственный язык» этих буддистов мог быть тибетским, хотя, возможно, это и китайский говор.",
+   "src": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Пещеры, которых нет в книге",
+   "text": "В стороне от города тянутся пещеры Могао — сотни буддийских святилищ с росписями и статуями. Первые вырубили в 366 году, новые прибавляли до XIV века, так что при Марко это было живое место паломничества. Одна замурованная келья с огромным собранием рукописей простояла нетронутой с XI века до 1900 года.",
+   "src": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "title": "Что увидел Марко и что было на самом деле",
+   "text": "Описание похорон не выглядит выдумкой. Юл показывает, что это во многом китайские обычаи: толстый гроб дома, еда перед ним, бумажные рабы и кони; китайцев в Шачжоу было много уже в X веке, и в Тангуте путник, вероятно, впервые увидел их уклад вблизи. Неверно другое: будто все «идолопоклонники на свете» сжигают покойников — даже у тибетцев и монголов это лишь один из обычаев. А что идол ест мясо, Марко передаёт со слов самих жителей: так они понимают жертвенную трапезу.",
+   "src": [
+    8,
+    13,
+    14,
+    15,
+    16
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Пещер в Могао",
+   "value": "735, росписи и скульптура",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "366",
+   "text": "вырублены первые пещеры Могао",
+   "src": [
+    11
+   ]
+  },
+  {
+   "date": "1227",
+   "text": "монголы берут Дуньхуан и уничтожают Западную Ся",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Sachiu — это Шачжоу, «песчаный округ», форпост Китая на восточном краю пустыни.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "_Sachiu_ is SHACHAU, “Sand-district,” an outpost of China Proper, at the eastern verge of the worst part of the Sandy Desert."
+  },
+  {
+   "n": 2,
+   "text_ru": "Имя Шачжоу дано в 622 году; при Хань город назывался Дуньхуан.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "it was called T’ung hoang (B.C. 111), a name still given to Shachau"
+  },
+  {
+   "n": 3,
+   "text_ru": "Дуньхуан на перекрёстке Шёлкового пути и дороги из Индии через Лхасу, у входа в коридор Хэси.",
+   "source_url": "https://en.wikipedia.org/wiki/Dunhuang",
+   "source_title": "Dunhuang — Wikipedia",
+   "quote": "Dunhuang commands a strategic position at the crossroads of the ancient Southern Silk Route and the main road leading from India via Lhasa to Mongolia"
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1227 году монголы разбили Западную Ся, захватили и разрушили Дуньхуан.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%BD%D1%8C%D1%85%D1%83%D0%B0%D0%BD",
+   "source_title": "Дуньхуан — Википедия",
+   "quote": "В 1227 году они разбили войска Западной Ся, после чего захватили и разрушили Дуньхуан."
+  },
+  {
+   "n": 5,
+   "text_ru": "Дуньхуан вошёл в империю Юань после завоевания Китая Хубилаем.",
+   "source_url": "https://en.wikipedia.org/wiki/Dunhuang",
+   "source_title": "Dunhuang — Wikipedia",
+   "quote": "became part of the Mongol Empire in the wake of Kublai Khan's conquest of China under the Yuan dynasty."
+  },
+  {
+   "n": 6,
+   "text_ru": "Народ — в основном идолопоклонники, есть несториане и сарацины; живут земледелием.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The people are for the most part Idolaters, but there are also some Nestorian Christians and some Saracens."
+  },
+  {
+   "n": 7,
+   "text_ru": "Юл: «идолопоклонники» у Поло — это буддисты; особый язык мог быть тибетским.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "By _Idolaters_, Polo here means Buddhists, as generally."
+  },
+  {
+   "n": 8,
+   "text_ru": "Тело держат до дня, назначенного астрологами, иногда полгода.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "’tis sometimes a matter of six months, more or less, before it comes to be burnt."
+  },
+  {
+   "n": 9,
+   "text_ru": "Юл допускает, что язык мог быть и китайским диалектом.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The language intended by Polo may, however, have been a Chinese dialect."
+  },
+  {
+   "n": 10,
+   "text_ru": "В Могао 735 пещер, известных буддийским искусством.",
+   "source_url": "https://en.wikipedia.org/wiki/Dunhuang",
+   "source_title": "Dunhuang — Wikipedia",
+   "quote": "There are 735 caves in Mogao, and the caves in Mogao are particularly noted for their Buddhist art"
+  },
+  {
+   "n": 11,
+   "text_ru": "Первые пещеры вырублены в 366 году; строили до XIV века; место паломничества.",
+   "source_url": "https://en.wikipedia.org/wiki/Mogao_Caves",
+   "source_title": "Mogao Caves — Wikipedia",
+   "quote": "The first caves were dug out in 366 CE as places of Buddhist meditation and worship; later the caves became a place of pilgrimage, and caves continued to be built at the site until the 14th century."
+  },
+  {
+   "n": 12,
+   "text_ru": "Пещера-библиотека замурована в начале XI века; найдена в 1900 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Mogao_Caves",
+   "source_title": "Mogao Caves — Wikipedia",
+   "quote": "An important cache of documents was discovered in 1900 in the so-called \"Library Cave\", which had been walled-up in the 11th century."
+  },
+  {
+   "n": 13,
+   "text_ru": "По Марко, все идолопоклонники на свете сжигают мёртвых.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "And you must know that all the Idolaters in the world burn their dead."
+  },
+  {
+   "n": 14,
+   "text_ru": "Юл: ряд обычаев Тангута по сути китайские; китайцев в Шачжоу было много уже в X веке.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Several of the customs of Tangut mentioned in this chapter are essentially Chinese"
+  },
+  {
+   "n": 15,
+   "text_ru": "Китайских поселенцев в Шачжоу было очень много уже в X веке.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Chinese settlers were very numerous at Shachau and the neighbouring Kwachau, even in the 10th century."
+  },
+  {
+   "n": 16,
+   "text_ru": "Юл: даже у тибетцев и монголов сожжение — лишь один из способов; иногда покойников хоронят или оставляют под открытым небом.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Even among the Tibetans and Mongols burning is only one of the modes of disposing of the dead."
+  },
+  {
+   "n": 101,
+   "text_ru": "Самая ранняя датированная печатная книга среди находок — «Алмазная сутра» 868 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Mogao_Caves",
+   "source_title": "Mogao Caves — Wikipedia",
+   "quote": "the earliest dated printed book, the Diamond Sutra from 868"
+  },
+  {
+   "n": 102,
+   "text_ru": "К югу от города — «гремящая песчаная гора» Минша: песок, скатываясь, гудит как далёкий гром.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The sand, in rolling down the hill, produces a particular sound, similar to that of distant thunder."
+  },
+  {
+   "n": 103,
+   "text_ru": "Много монастырей с идолами.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "They have a great many abbeys and minsters full of idols of sundry fashions"
+  },
+  {
+   "n": 104,
+   "text_ru": "Пещеры во времена Марко посещали многочисленные богомольцы.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "caves were in Marco Polo’s time the resort of numerous worshippers"
+  },
+  {
+   "n": 105,
+   "text_ru": "Дуньхуан стоит в оазисе с Полумесячным озером и поющими дюнами.",
+   "source_url": "https://en.wikipedia.org/wiki/Dunhuang",
+   "source_title": "Dunhuang — Wikipedia",
+   "quote": "Dunhuang is situated in an oasis containing Crescent Lake and the Singing Sand Dunes."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Дуньхуан",
+ "status": "proposal",
+ "why": "Заключение о достоверности похоронных обрядов — общее: Юл разбирает не каждую деталь. Сведений о жизни города в 1270-х вне книги мало. | Лицо места: Что Марко сам видел пещеры, ниоткуда не следует.",
+ "famous": {
+  "text": "Больше всего Дуньхуан славен пещерами Могао: тысячелетие росписей и статуй, а в замурованной келье — древнейшая датированная печатная книга, «Алмазная сутра» 868 года. Рядом поют пески: по склону бархана у южной окраины города катится гул, похожий на далёкий гром.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "interest": {
+  "text": "Смотреть было на монастыри с множеством идолов и на похоронные шествия с музыкой. Пещеры с буддами в долине тогда посещали богомольцы.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "today": {
+  "text": "Город в Ганьсу в оазисе с Полумесячным озером и поющими дюнами.",
+  "src": [
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Это первый город после тридцати дней пустыни и ворота в страну тангутов. Книга не говорит о делах Поло здесь: она занята здешними обрядами, особенно похоронными.",
+  "para": "§ 58.1",
+  "quote": "Как проедешь тридцать дней по той степи, о которой я говорил, тут город великого хана Сасион."
+ },
+ "tagline": "Оазис за пустыней и тысяча будд в пещерах"
+}

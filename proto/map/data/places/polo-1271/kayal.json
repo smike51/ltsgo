@@ -1,0 +1,237 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "kayal",
+ "year": 1292,
+ "lead": "Южный Коромандель, который Марко называет Маабаром, был тогда страной пандьев, жемчуга и арабских коней. Его порт Каил принимал суда из Ормуза, Киша и Адена, а в XIX веке от большого города оставалась лишь деревня вдали от моря.",
+ "ident": {
+  "text": "Юл видит в марковском Каиле старый Каял в устье реки Тамрапарни; его же как порт Маабара называет Рашид ад-Дин. Нынешний Каяльпаттинам с этим именем Юл и Колдуэлл считают более поздним городом, хотя Википедия отождествляет с ним древний порт. Заходил ли сюда ханский флот, в книге не сказано — это вероятно, но не более.",
+  "src": [
+   1,
+   2,
+   5,
+   6,
+   14
+  ]
+ },
+ "sections": [
+  {
+   "title": "Гавань для коней и купцов",
+   "text": "Сюда, по Марко, заходят все суда с запада — из Ормуза, Киша, Адена и Аравии, с товарами и лошадьми. Порт был связан с Цейлоном и с жемчужными банками Маннарского залива. Земля на месте города это подтверждает: целая равнина в черепках, по большей части китайских, с раковинами жемчужниц и монетами. Потом река занесла гавань песком, и город ушёл в прошлое.",
+   "src": [
+    1,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "title": "Пять братьев и старший из них",
+   "text": "Власть пандьев была общей: несколько царей-братьев, из которых старшим был Мараварман Куласекхара — у Марко он Асчар. В 1279 году он разбил чолов и хойсалов и покончил с многовековым господством Чола. Марко с сочувствием пишет о его справедливости к чужеземным купцам и о матери, которая мирит сыновей, занося нож над собственной грудью, — и предсказывает, что после её смерти братья перессорятся. Персидский историк Вассаф тоже хвалит эту страну, но сам он в Индии не был.",
+   "src": [
+    7,
+    8,
+    9,
+    13,
+    15
+   ]
+  },
+  {
+   "title": "Жемчуг и лошади",
+   "text": "Ныряльщики Маннарского залива добывали жемчуг тысячелетиями, и описание лова у Марко Юл признаёт в основном верным. Купцы собираются в товарищества, нанимают людей на апрель и половину мая, царь берёт десятую долю, а заклинатели получают двадцатую за то, что заговаривают хищных рыб. Коней же здесь не разводят: их везут морем, а они, по Марко, мрут от плохого ухода. Вассаф говорит о десяти тысячах коней в год, которые из Персии шли в Маабар и соседние порты.",
+   "src": [
+    11,
+    12,
+    16
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "От устья реки до старого Каяла",
+   "value": "около полутора миль",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1268",
+   "text": "Вступает на престол Мараварман Куласекхара I.",
+   "src": [
+    13
+   ]
+  },
+  {
+   "date": "1279",
+   "text": "Победа над чолами и хойсалами.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Каил Марко — давно забытый, а некогда знаменитый порт на побережье нынешнего округа Тирунелвели.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "KAIL, now forgotten, was long a famous port on the coast of what is now the Tinnevelly District"
+  },
+  {
+   "n": 2,
+   "text_ru": "Каил как порт Маабара упоминает и Рашид ад-Дин, современник Марко.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "It is mentioned as a port of Ma’bar by our author’s contemporary Rashiduddin"
+  },
+  {
+   "n": 3,
+   "text_ru": "Колдуэлл помещает настоящий Каял на реке Тамрапарни в полутора милях от устья; песок занёс старую гавань.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "the sand carried down by the river having silted up the ancient harbour"
+  },
+  {
+   "n": 4,
+   "text_ru": "На месте старого Каяла нашли черепки, в основном китайские, раковины жемчужниц и монеты.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "the whole plain is covered with broken tiles and remnants of pottery, chiefly of China manufacture"
+  },
+  {
+   "n": 5,
+   "text_ru": "Каяльпаттанам — по мнению Колдуэлла, город позднейший, а не тот самый Каял.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "it is admitted by its inhabitants to be a place of recent origin, which came into existence after the abandonment of the true Káyal."
+  },
+  {
+   "n": 6,
+   "text_ru": "Каял на восточном берегу был связан с Цейлоном и жемчужными ловами Маннарского залива.",
+   "source_url": "https://en.wikipedia.org/wiki/Kayalpatnam",
+   "source_title": "Kayalpatnam — Wikipedia",
+   "quote": "Korkai/Kayal on the east coast connected to Ceylon, as well as the pearl fisheries in the Gulf of Mannar."
+  },
+  {
+   "n": 7,
+   "text_ru": "В записках Марко Куласекхара назван Асчаром.",
+   "source_url": "https://en.wikipedia.org/wiki/Maravarman_Kulasekara_Pandyan_I",
+   "source_title": "Maravarman Kulasekara Pandyan I — Wikipedia",
+   "quote": "His accounts refer to Kulasekaran as Asciar or Ashcar."
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1279 году Куласекхара разбил чолов и хойсалов и положил конец власти Чола.",
+   "source_url": "https://en.wikipedia.org/wiki/Maravarman_Kulasekara_Pandyan_I",
+   "source_title": "Maravarman Kulasekara Pandyan I — Wikipedia",
+   "quote": "He defeated them both in 1279 CE and ended the nearly 440 years long (840-1280 AD) Chola rule."
+  },
+  {
+   "n": 9,
+   "text_ru": "Персидский историк Вассаф (сам в Индии не бывавший) называл страну при нём самым приятным местом на земле.",
+   "source_url": "https://en.wikipedia.org/wiki/Maravarman_Kulasekara_Pandyan_I",
+   "source_title": "Maravarman Kulasekara Pandyan I — Wikipedia",
+   "quote": "describes the country under Kulasekaran as the most agreeable abode on earth"
+  },
+  {
+   "n": 11,
+   "text_ru": "Веками морской жемчуг добывали ныряльщики в Персидском заливе, Красном море и Маннарском заливе.",
+   "source_url": "https://en.wikipedia.org/wiki/Pearl_hunting",
+   "source_title": "Pearl hunting — Wikipedia",
+   "quote": "For thousands of years, most seawater pearls were retrieved by divers working in the Indian Ocean, in areas such as the Persian Gulf, the Red Sea, and in the Gulf of Mannar"
+  },
+  {
+   "n": 12,
+   "text_ru": "Юл указывает, что описание лова у Марко в основном верно и по сей день.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Marco’s account of the pearl-fishery is still substantially correct."
+  },
+  {
+   "n": 13,
+   "text_ru": "Мараварман Куласекхара I правит с 1268 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Pandya_dynasty",
+   "source_title": "Pandya dynasty — Wikipedia",
+   "quote": "Maravarman Kulasekhara I (1268)"
+  },
+  {
+   "n": 14,
+   "text_ru": "Каял ужался в маленькую деревню; гавань занесло, и он оказался милях в полутора от моря.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "It has now shrunk into a petty village"
+  },
+  {
+   "n": 15,
+   "text_ru": "Сам Вассаф в Индии не бывал.",
+   "source_url": "https://en.wikipedia.org/wiki/Maravarman_Kulasekara_Pandyan_I",
+   "source_title": "Maravarman Kulasekara Pandyan I — Wikipedia",
+   "quote": "Wassaf himself never visited any part of India"
+  },
+  {
+   "n": 16,
+   "text_ru": "Вассаф: из Персии в Маабар и соседние порты вывозили по 10 000 коней в год.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "10,000 horses were annually exported from these places to Ma’bar"
+  },
+  {
+   "n": 101,
+   "text_ru": "Жемчужный лов был главным источником славы страны пандьев.",
+   "source_url": "https://en.wikipedia.org/wiki/Pandya_dynasty",
+   "source_title": "Pandya dynasty — Wikipedia",
+   "quote": "The early historic Pandya country was famous for its supply of pearls."
+  },
+  {
+   "n": 103,
+   "text_ru": "По версии Рамузио, самое тяжкое оскорбление здесь — плюнуть в лицо соком бетеля; за это бьются на мечах до смерти.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "If any one desires to offer a gross insult to another, when he meets him he spits this leaf or its juice in his face."
+  },
+  {
+   "n": 106,
+   "text_ru": "Сегодня Каяльпаттинам — приморский город в округе Тутикорин штата Тамилнад.",
+   "source_url": "https://en.wikipedia.org/wiki/Kayalpatnam",
+   "source_title": "Kayalpatnam — Wikipedia",
+   "quote": "is a town in the Thoothukudi district of the Indian state of Tamil Nadu."
+  },
+  {
+   "n": 107,
+   "text_ru": "Из Персии в Маабар и соседние порты каждый год вывозили тысячи коней.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "10,000 horses were annually exported from these places to Ma’bar"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Kayalpatnam",
+ "why": "Отождествление старого Каяла с городом Марко держится на изысканиях XIX века; заход флота не подтверждён. О доле царя и заклинателях — только из книги. | Лицо места: Раздел о том, что здесь ели и покупали, не подтверждён отдельно; бетель — только у Рамузио.",
+ "status": "proposal",
+ "famous": {
+  "text": "Страна пандьев издавна славилась жемчугом, а её порты — ввозом коней из Аравии и Персии. Каил, по Марко, принимал все корабли с запада.",
+  "src": [
+   101,
+   107
+  ]
+ },
+ "danger": {
+  "text": "Здесь блюли честь: по версии Рамузио, плевок бетельным соком в лицо кончался поединком на мечах с ведома царя.",
+  "src": [
+   103
+  ]
+ },
+ "today": {
+  "text": "Город Каяльпаттинам в округе Тутикорин штата Тамилнад; Юл и Колдуэлл не считают его тем самым Каялом.",
+  "src": [
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Каил — главная гавань Маабара для кораблей из Персии и Аравии, а путь Марко лежал именно в Персию. Он хвалит царя, при котором купцы идут сюда охотно, и пересказывает, как мать удерживает братьев от войны. Был ли он здесь на этом плавании, не говорит.",
+  "para": "§ 179.1",
+  "quote": "тут пристанище для всех судов, что приходят с запада, из Курмоза, Киша, Адена и Аравии, с товарами и лошадьми"
+ },
+ "tagline": "Жемчужная гавань царей пандьев"
+}

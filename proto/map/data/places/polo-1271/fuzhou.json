@@ -1,0 +1,209 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "fuzhou",
+ "year": 1290,
+ "lead": "Фуги Марко — это Фучжоу, главный город Фуцзяни на реке Миньцзян, в тот год город империи Юань с большим гарнизоном. Книга хвалит здешние сахар и торговлю жемчугом, а сам путь семьи Поло через него остаётся догадкой.",
+ "ident": {
+  "text": "Марко называет Фуги столицей царства Шонша в пяти днях от Зайтона через реку и горы. Юл отождествляет его с Фучжоу и отвергает мнение Филлипса и Дугласа, будто это Цюаньчжоу: расстояния в днях пути сходятся. То, что Поло шли к кораблям именно этой дорогой в 1290–1291 годах, — догадка по порядку глав.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город на реке",
+   "text": "Ещё в 1276 году, когда пала сунская столица, здесь короновали юного императора Дуаньцзуна и объявили город временной столицей. Вскоре всё досталось монголам. Марко пишет о широкой реке, о судах, которые здесь строят, и о том, что сахара здесь делают без счёта. Оживлённая торговля индийскими товарами и жемчугом, по его словам, связана с гаванью Зайтон, откуда товары поднимаются по реке.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Гарнизон и горные племена",
+   "text": "По книге, в стране часто бунтуют, и в городе стоит много войск хана. Про здешний народ Марко пишет страшное: перед войной красят лица в синий цвет, убивают людей, пьют кровь и едят мясо. Это слова человека XIII века о чужих народах. Юл полагает, что всё это относится не к горожанам, а к какому-то коренному племени, ещё державшемуся в горах на границе Фуцзяни и соседних провинций; других подтверждений людоедства у нас нет.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "title": "Вера и власть",
+   "text": "Церковь Востока при Юане вернулась в Китай и достигла большей силы, чем когда-либо прежде; монголы называли её христиан «аркаунами». В этой части книги о здешней общине ничего не говорится. Власти провинции в 1281–1283 годах по китайским летописям, не раз переезжали между Фучжоу и Цюаньчжоу.",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Коронация Дуаньцзуна",
+   "value": "1276",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "До Зайтона по Марко",
+   "value": "5 дней",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1276",
+   "text": "Город временной столицей Сун",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1281–1283",
+   "text": "Провинциальный центр переезжает между Фучжоу и Цюаньчжоу",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Юл считает Фуги Фучжоу и не принимает доводы, что это Цюаньчжоу.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "I do not in\n  the least accept these views about Fuju."
+  },
+  {
+   "n": 2,
+   "text_ru": "Филлипс пытался доказать, что Фуги — не Фучжоу, а Цюаньчжоу.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "has tried to prove that Polo’s Fuju is not Fu-chau\n  (_Foochow_ is his spelling), but T’swan-chau."
+  },
+  {
+   "n": 3,
+   "text_ru": "Расстояния Марко (три дня до Фуги, пять от Фуги до Зайтона) сходятся с Фучжоу.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "the distances as given by Polo (three days from\n  Quelinfu to Fuju, five days from Fuju to Zayton) do correspond well"
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1276 году здесь взошёл на трон юный император Дуаньцзун.",
+   "source_url": "https://en.wikipedia.org/wiki/Fuzhou",
+   "source_title": "Fuzhou — Wikipedia",
+   "quote": "until 1276, when it was renamed Fu'an Prefecture and designated the temporary imperial capital, when young Emperor Duanzong ascended the throne there."
+  },
+  {
+   "n": 5,
+   "text_ru": "Марко упоминает Фучжоу под именем Фуги.",
+   "source_url": "https://en.wikipedia.org/wiki/Fuzhou",
+   "source_title": "Fuzhou — Wikipedia",
+   "quote": "Marco Polo mentioned the city as Fugiu."
+  },
+  {
+   "n": 6,
+   "text_ru": "Река Миньцзян впадает в море в пределах Фучжоу.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%83%D1%87%D0%B6%D0%BE%D1%83",
+   "source_title": "Фучжоу — Википедия",
+   "quote": "На территории городского округа Фучжоу впадает в Восточно-Китайское море река Миньцзян."
+  },
+  {
+   "n": 7,
+   "text_ru": "Юл: обвинения в людоедстве относятся к какому-то горному племени.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "apparently apply to some aboriginal\n  tribe which still maintained its ground in the mountains between\n  Fo-kien and Che-kiang or Kiang-si"
+  },
+  {
+   "n": 9,
+   "text_ru": "Церковь Востока при Юане вернулась в Китай и достигла большой силы.",
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_the_East_in_China",
+   "source_title": "Church of the East in China — Wikipedia",
+   "quote": "The rise of the Mongol-led Yuan dynasty in the 13th century allowed the church to return to China, and rise to a greater status than it had ever had before."
+  },
+  {
+   "n": 10,
+   "text_ru": "Монголы называли христиан Церкви Востока «аркаун».",
+   "source_url": "https://en.wikipedia.org/wiki/Church_of_the_East_in_China",
+   "source_title": "Church of the East in China — Wikipedia",
+   "quote": "The Mongols called Church of the East Christians (or Christian priests in particular) Arka′un or Erke′un"
+  },
+  {
+   "n": 11,
+   "text_ru": "Центр провинции в 1281–1283 годах переносили то в Цюаньчжоу, то в Фучжоу.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "in 1281, at T’swan-chau, but was then transferred to\n  Fu-chau. In 1282 it was removed back to T’swan-chau, and in 1283\n  recalled to Fu-chau."
+  },
+  {
+   "n": 101,
+   "text_ru": "Сунские лоялисты сделали город временной столицей.",
+   "source_url": "https://en.wikipedia.org/wiki/Fuzhou",
+   "source_title": "Fuzhou — Wikipedia",
+   "quote": "designated the temporary imperial capital"
+  },
+  {
+   "n": 102,
+   "text_ru": "Юл: речь о раскрашенных разбойниках, которых обвиняли в людоедстве.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "caterans accused of cannibalism"
+  },
+  {
+   "n": 103,
+   "text_ru": "Марко: здешние куры без перьев, покрыты только волосом.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "they have a kind of fowls which have no feathers, but hair only"
+  },
+  {
+   "n": 104,
+   "text_ru": "Фучжоу — место властей провинции Фуцзянь.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%83%D1%87%D0%B6%D0%BE%D1%83",
+   "source_title": "Фучжоу — Википедия",
+   "quote": "место пребывания властей провинции"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Фучжоу",
+ "status": "proposal",
+ "why": "О самом Фучжоу 1290 года источников мало; куры с «кошачьей шерстью», три моста и цены на имбирь известны только из книги. | Лицо места: Бытовые подробности есть только в книге.",
+ "famous": {
+  "text": "Для Марко Фуги славен сахаром, которого делают без счёта, и бойкой торговлей жемчугом и камнями, что приходят из Индии через Зайтон. Город был временной столицей сунских лоялистов в 1276 году.",
+  "src": [
+   4,
+   101
+  ]
+ },
+ "danger": {
+  "text": "Марко рассказывает о частых восстаниях, после которых войска брали и разоряли города, и о свирепых воинах этой страны. Для гарнизона это был неспокойный край.",
+  "src": [
+   102,
+   7
+  ]
+ },
+ "interest": {
+  "text": "В царстве Фуги Марко отмечает чёрных кур с «кошачьей шерстью», обилие дичи и имбирь, которого на венецианский грош дают добрых восемьдесят фунтов.",
+  "src": [
+   103
+  ]
+ },
+ "today": {
+  "text": "Фучжоу — главный город провинции Фуцзянь.",
+  "src": [
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Город на дороге из бывшей сунской столицы к порту Зайтон; Марко перечисляет его товары и идёт дальше.",
+  "para": "§ 156.1",
+  "quote": "Здесь, знайте, войск великого хана много"
+ },
+ "tagline": "Город сахара и жемчуга на реке Миньцзян с большим гарнизоном"
+}

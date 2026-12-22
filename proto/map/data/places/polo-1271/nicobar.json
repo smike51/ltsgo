@@ -1,0 +1,255 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "nicobar",
+ "year": 1292,
+ "lead": "К северу от Суматры корабли проходили мимо цепи лесистых островов, где не было ни царя, ни города. Марко уделяет им несколько строк: нагие люди и леса, полные дорогих деревьев.",
+ "ident": {
+  "text": "Имя Некуверан почти не изменилось: это Никобарские острова, а парный им Ангаман — Андаманы. След той же формы Юл видит в названии одного из островов, Нанкаури. Ещё раньше, около 1050 года, чольская надпись называет их Наккаварам, «землёй нагих людей».",
+  "src": [
+   2,
+   3,
+   4,
+   14
+  ]
+ },
+ "sections": [
+  {
+   "title": "Где это и как сюда плыли",
+   "text": "Никобары лежат всего в полутора сотнях километров к северо-западу от северной оконечности Суматры. Марко считает эти мили от царства Ламбри и называет два острова, из которых описывает один. Начало главы в рукописях спутано: Юл полагает, что диктовка прервалась, и Марко забыл рассказать про обещанный островок у мыса Ачех, перескочив сразу на север.",
+   "src": [
+    1,
+    5
+   ]
+  },
+  {
+   "title": "Люди без царя",
+   "text": "Здесь нет ни царя, ни начальника, люди ходят голыми и чтут идолов — вот всё, что книга говорит о самих людях. Приговор «словно звери» — мерка человека XIII века, для которого отсутствие города и одежды значило дикость. Арабские авторы задолго до него добавляют важное: островитяне тоже ходят нагими, но выплывают навстречу судам на лодках и деловито меняют амбру и кокосы на железо. Говорят никобарцы на языках, родственных кхмерскому, и живут на островах тысячи лет.",
+   "src": [
+    6,
+    11,
+    12
+   ]
+  },
+  {
+   "title": "Что растёт в этих лесах",
+   "text": "Марко перечисляет красный сандал, индийские орехи, гвоздику и бразильское дерево. С орехами он прав без оговорок: острова всегда славились кокосами. Кормил жителей ещё и пандан, из плодов которого добывали съедобную мякоть. Насчёт гвоздики есть сомнения: знаток соседних Андаман в XIX веке писал, что не верит в неё, зато дикого мускатного ореха и бразильского дерева там вдоволь.",
+   "src": [
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "title": "Что было на самом деле",
+   "text": "Слава у островов была дурная: китайцы звали их жителей ракшасами, демонами-людоедами. Марко людоедства на Некуверане не утверждает — эту славу он отдаёт соседним Андаманам. Высаживался ли он здесь, неизвестно: ни цифр, ни случаев из жизни в рассказе нет, и похоже на то, что остров видели с борта или знали по расспросам моряков.",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "От Суматры",
+   "value": "около 150 км",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "около 1050",
+   "text": "Танджавурская надпись называет острова Наккаварам.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Никобары лежат в 150 км к северо-западу от Ачеха на Суматре.",
+   "source_url": "https://en.wikipedia.org/wiki/Nicobar_Islands",
+   "source_title": "Nicobar Islands — Wikipedia",
+   "quote": "They are located in Southeast Asia, 150 km northwest of Aceh on Sumatra"
+  },
+  {
+   "n": 2,
+   "text_ru": "Некувераном и Ангаманом Юл считает две группы островов — Никобарскую и Андаманскую.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The two islands (or rather groups of islands) _Necuveran_ and _Angamanain_ are the Nicobar and Andaman groups."
+  },
+  {
+   "n": 3,
+   "text_ru": "Форма имени, близкая к Некувераму, сохранилась, возможно, в названии острова Нанкаури.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "is perhaps preserved in _Nancouri_, the existing name of one of the islands."
+  },
+  {
+   "n": 4,
+   "text_ru": "Имя Наккаварам стоит в танджавурской надписи 1050 года; по-тамильски это «земля нагих людей».",
+   "source_url": "https://en.wikipedia.org/wiki/Nicobar_Islands",
+   "source_title": "Nicobar Islands — Wikipedia",
+   "quote": "which is inscribed on the Thanjavur (Tanjore) inscription of 1050 CE."
+  },
+  {
+   "n": 5,
+   "text_ru": "Юл объясняет путаницу начала главы сбоем диктовки: Марко забыл обещанный островок Гауэнисполу и перешёл к двум северным.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Something has interrupted the dictation after the last chapter."
+  },
+  {
+   "n": 6,
+   "text_ru": "Арабские авторы задолго до Марко писали: жители ходят голыми, выплывают в лодках и меняют амбру и кокосы на железо.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "When a ship passes near, the men come out in boats of various sizes and barter ambergris and coco-nuts for iron"
+  },
+  {
+   "n": 7,
+   "text_ru": "Острова издавна славились кокосовыми орехами — их много и они хороши.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The islands have always been famous for the quality and abundance of their “Indian Nuts,” _i.e._ cocos."
+  },
+  {
+   "n": 8,
+   "text_ru": "Второе по важности дерево островитян — вид пандана, из плодов которого добывают съедобную массу.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The tree of next importance to the natives is a kind of Pandanus, from the cooked fruit of which they express an edible substance called Melori"
+  },
+  {
+   "n": 9,
+   "text_ru": "Английский офицер XIX века сомневался в гвоздике на соседних Андаманах: дикого мускатного ореха там много, а гвоздику он не признаёт.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "I do not believe in _cloves_, but we have lots of the wild nutmeg."
+  },
+  {
+   "n": 10,
+   "text_ru": "Китайцы знали Никобары под именем ракшасов — демонов-людоедов — из-за веры в людоедство жителей.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "the belief that their inhabitants were anthropophagi."
+  },
+  {
+   "n": 11,
+   "text_ru": "Никобарцы говорят на языках австроазиатской семьи, родственных монскому и кхмерскому.",
+   "source_url": "https://en.wikipedia.org/wiki/Nicobar_Islands",
+   "source_title": "Nicobar Islands — Wikipedia",
+   "quote": "Six indigenous Nicobarese languages are spoken on the islands, which are part of the Austroasiatic language family"
+  },
+  {
+   "n": 12,
+   "text_ru": "Считается, что острова населены несколько тысяч лет.",
+   "source_url": "https://en.wikipedia.org/wiki/Nicobar_Islands",
+   "source_title": "Nicobar Islands — Wikipedia",
+   "quote": "The Nicobar Islands are believed to have been inhabited for several thousands of years."
+  },
+  {
+   "n": 13,
+   "text_ru": "Саподанное дерево (бразильское у Марко) на соседних Андаманах растёт в изобилии.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Sapan wood (_i.e._ Polo’s _Brazil_) is in abundance"
+  },
+  {
+   "n": 14,
+   "text_ru": "Название, вероятно, происходит от чольского «Наккаварам» — «земля нагих людей».",
+   "source_url": "https://en.wikipedia.org/wiki/Nicobar_Islands",
+   "source_title": "Nicobar Islands — Wikipedia",
+   "quote": "The modern name is likely derived from the Chola name for the islands, Nakkavaram"
+  },
+  {
+   "n": 101,
+   "text_ru": "Чольское имя островов — «земля нагих людей».",
+   "source_url": "https://en.wikipedia.org/wiki/Nicobar_Islands",
+   "source_title": "Nicobar Islands — Wikipedia",
+   "quote": "\"naked man's land\" from nakka \"naked\""
+  },
+  {
+   "n": 102,
+   "text_ru": "Марко Поло называл острова Necuverann.",
+   "source_url": "https://en.wikipedia.org/wiki/Nicobar_Islands",
+   "source_title": "Nicobar Islands — Wikipedia",
+   "quote": "Marco Polo (12th-13th century) also referred to this island as 'Necuverann'."
+  },
+  {
+   "n": 103,
+   "text_ru": "Арабские мореходы описывали меновую торговлю: амбра и кокосы за железо.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "barter ambergris and coco-nuts for iron"
+  },
+  {
+   "n": 104,
+   "text_ru": "Острова славились обилием и качеством кокосов.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The islands have always been famous for the quality and abundance of their “Indian Nuts,”"
+  },
+  {
+   "n": 105,
+   "text_ru": "Китайцы называли острова именем демонов-людоедов.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "The Nicobar Islands “are generally known by the Chinese under the name of _Râkchas_ or Demons who devour men"
+  },
+  {
+   "n": 106,
+   "text_ru": "Сегодня Никобары — округ в составе индийской союзной территории Андаманские и Никобарские острова.",
+   "source_url": "https://en.wikipedia.org/wiki/Nicobar_Islands",
+   "source_title": "Nicobar Islands — Wikipedia",
+   "quote": "they are part of India, as the Nicobar district within the union territory of the Andaman and Nicobar Islands."
+  },
+  {
+   "n": 107,
+   "text_ru": "26 декабря 2004 года берега островов опустошило цунами.",
+   "source_url": "https://en.wikipedia.org/wiki/Nicobar_Islands",
+   "source_title": "Nicobar Islands — Wikipedia",
+   "quote": "On 26 December 2004, the coast of the Nicobar Islands was devastated"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Никобарские_острова",
+ "why": "О власти и жизни островов именно в 1290-х источников нет; арабские свидетельства старше на несколько веков, наблюдения о растениях — XIX века. Заход на остров не подтверждён. | Лицо места: Амбра и железо — по арабским авторам задолго до 1292 года.",
+ "status": "proposal",
+ "famous": {
+  "text": "Моряки Индийского океана знали эти острова веками. Само имя у тамилов значило «земля нагих людей», а сами острова славились кокосами, которых тут было много и отменного качества.",
+  "src": [
+   101,
+   102,
+   104
+  ]
+ },
+ "danger": {
+  "text": "Репутация у островов была пугающая: китайцы называли жителей демонами, пожирающими людей. Это молва, а не наблюдение.",
+  "src": [
+   105
+  ]
+ },
+ "interest": {
+  "text": "Торговали меной: лодки подходили к судну, и островитяне отдавали амбру и кокосы за железо.",
+  "src": [
+   103
+  ]
+ },
+ "today": {
+  "text": "Округ в составе индийской территории Андаманские и Никобарские острова; в 2004 году их берега опустошило цунами.",
+  "src": [
+   106,
+   107
+  ]
+ },
+ "why_here": {
+  "text": "Острова лежали на пути флота от Суматры через Бенгальский залив. Марко отмечает нагих жителей без царя и ценные деревья — и тут же плывёт дальше. О высадке он не говорит.",
+  "para": "§ 171.1",
+  "quote": "Царя тут нет, и народ словно звери: и мужчины и женщины ходят голыми"
+ },
+ "tagline": "«Земля нагих людей» с кокосовыми лесами"
+}

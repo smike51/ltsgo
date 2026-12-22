@@ -1,0 +1,395 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "khanbaliq",
+ "year": 1275,
+ "lead": "Ханбалык, «город хана», — столица Хубилая на месте нынешнего Пекина. В 1275 году новый город ещё строился: стены поднимали с 1264 года, дворец — с 1274-го. Марко, по его словам, прослужил великому хану семнадцать лет.",
+ "ident": {
+  "text": "Марко называет город Камбалу, а новую столицу — Тайду, и сам переводит первое имя как «царский город». Юл подтверждает: это тюркское Каан-балык, «город хана», и китайское Даду. Нынешний Пекин стоит на месте юаньского города, а остатки северных стен Даду видны до сих пор, так что спора о месте нет.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Два города и стены",
+   "text": "Монголы взяли и сожгли прежнюю столицу Цзинь в 1215 году, а в 1264 году Хубилай решил строить рядом новую. Площадку выбрали вокруг озера с Нефритовым островом, где хану понравился старый загородный дворец. Планировал город Лю Бинчжун, ему помогали Го Шоуцзин и мусульманин Ихтияр ад-Дин. Имя Даду и звание столицы город получил в 1272 году, а отдельные работы шли до 1293 года. Марко пишет о квадрате с двенадцатью воротами и прямыми улицами; по расчётам Юла, периметр был около 18 английских миль, меньше двадцати четырёх миль, названных у Марко.",
+   "src": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    24,
+    25
+   ]
+  },
+  {
+   "title": "Дворец и Зелёный холм",
+   "text": "Дворец Хубилая Марко описывает как квадрат в квадрате: стены, склады оружия по углам, залы в золоте и росписях. К северу насыпан холм с вечнозелёными деревьями, и на нём зелёный дворец. Нынешнюю гору Цзиншань сюда относить не стоит: по сведениям Юла, она, возможно, насыпана уже при Мин. Бретшнайдер полагал, что холм Марко — это остров Цюнхуа, переименованный в 1271 году в гору Ваньсуй.",
+   "src": [
+    9,
+    10,
+    26
+   ]
+  },
+  {
+   "title": "Бумажные деньги",
+   "text": "Марко поражён тем, что хан платит бумагой из коры тутовых деревьев с печатью, а за отказ её принимать грозит смерть. Бумажные деньги не выдумка: в Китае их знали задолго до Хубилая, он же в 1260 году выпустил первые единые ассигнации, которые имели обеспечение серебром и золотом и принимались в уплату налогов. Но выпуск на войны разогнал цены: с 1273 по 1276 год объём эмиссии вырос с 110 тысяч до 1,42 миллиона дин. Марко об обесценении не пишет.",
+   "src": [
+    11,
+    12,
+    13,
+    14,
+    27
+   ]
+  },
+  {
+   "title": "Дороги, почта и уголь",
+   "text": "По словам Марко, от столицы расходятся дороги с почтовыми станциями, а гонцы меняют лошадей. Ямская служба на деле существовала: монголы создавали станции по всей империи и встроили в них китайские. Чёрные камни, которые горят вместо дров и так удивили Марко, — каменный уголь; в Китае им пользовались ещё до нашей эры.",
+   "src": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "title": "Власть и заговор 1282 года",
+   "text": "Выше всех в империи стояли монголы и выходцы из Средней Азии, «семуры», а китайцы числились ниже. Ахмед из Фенакета, при дворе с начала 1260-х, ведал финансами и долго держал хана в руках, его ненавидели. Весной 1282 года, пока двор был в Шанду, офицер Ванчу с сообщником заманили его во дворец и убили — по китайским летописям, медной булавой. Марко рассказывает о том же с другими подробностями, называет заговорщиков Ванху и Ченху и заверяет, что был при этом в городе. Сходятся имя главного заговорщика и общий ход событий; а слово «баило», которым Марко называет Ахмеда, по Юлу, смешал с похожим восточным титулом.",
+   "src": [
+    18,
+    19,
+    20,
+    21,
+    22
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Начало стен",
+   "value": "1264",
+   "src": [
+    5
+   ]
+  },
+  {
+   "label": "Начало дворца",
+   "value": "1274",
+   "src": [
+    6
+   ]
+  },
+  {
+   "label": "Окружность по «Юань ши»",
+   "value": "60 ли",
+   "src": [
+    23
+   ]
+  },
+  {
+   "label": "Эмиссия 1273–1276",
+   "value": "со 110 000 до 1 420 000 дин",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1215",
+   "text": "Монголы берут и жгут старую столицу",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1264",
+   "text": "Хубилай начинает строить новый город",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1271",
+   "text": "Провозглашена династия Юань",
+   "src": [
+    24
+   ]
+  },
+  {
+   "date": "1282",
+   "text": "Убийство министра Ахмеда",
+   "src": [
+    19,
+    20
+   ]
+  },
+  {
+   "date": "1293",
+   "text": "Завершены основные работы",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В 1215 году монголы взяли и сожгли прежний город.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BD%D0%B1%D0%B0%D0%BB%D1%8B%D0%BA",
+   "source_title": "Ханбалык — Википедия",
+   "quote": "В 1215 году был взят и сожжён монголами"
+  },
+  {
+   "n": 2,
+   "text_ru": "Юл: Камбалу — «Каан-балык», «город хана».",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Polo correctly explains the name _Cambaluc_, _i.e._ _Kaan-baligh_,"
+  },
+  {
+   "n": 3,
+   "text_ru": "Остатки юаньских стен Даду сохранились.",
+   "source_url": "https://en.wikipedia.org/wiki/Dadu_(Beijing)",
+   "source_title": "Dadu (Beijing) — Wikipedia",
+   "quote": "Ruins of the Yuan-era walls of Dadu are still extant and are known as the Tucheng"
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1264 году Хубилай увидел дворец на Нефритовом острове и велел строить столицу вокруг сада.",
+   "source_url": "https://en.wikipedia.org/wiki/Dadu_(Beijing)",
+   "source_title": "Dadu (Beijing) — Wikipedia",
+   "quote": "In 1264, Kublai Khan visited the Daming Palace on Jade Island in Taiye Lake and was so enchanted with the site that he directed his capital to be constructed around the garden."
+  },
+  {
+   "n": 5,
+   "text_ru": "Стены начали строить в 1264 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Dadu_(Beijing)",
+   "source_title": "Dadu (Beijing) — Wikipedia",
+   "quote": "The construction of the walls of the city began in the same year, while the main imperial palace was built from 1274 onwards."
+  },
+  {
+   "n": 6,
+   "text_ru": "Ханский дворец строили с 1274 года.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BD%D0%B1%D0%B0%D0%BB%D1%8B%D0%BA",
+   "source_title": "Ханбалык — Википедия",
+   "quote": "строительство ханского дворца велось с 1274 года."
+  },
+  {
+   "n": 7,
+   "text_ru": "Главный архитектор — Лю Бинчжун; участвовали Го Шоуцзин и Ихтияр ад-Дин.",
+   "source_url": "https://en.wikipedia.org/wiki/Dadu_(Beijing)",
+   "source_title": "Dadu (Beijing) — Wikipedia",
+   "quote": "The chief architect and planner of the capital was Liu Bingzhong, who also served as supervisor of its construction. His student Guo Shoujing and the Muslim Ikhtiyar al-Din were also involved."
+  },
+  {
+   "n": 8,
+   "text_ru": "Строительство завершилось лишь в 1293 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Dadu_(Beijing)",
+   "source_title": "Dadu (Beijing) — Wikipedia",
+   "quote": "The construction was not fully completed until 1293."
+  },
+  {
+   "n": 9,
+   "text_ru": "Юл: нынешняя Цзиншань, по Локхарту, насыпана уже при Мин.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "it is not so, but was formed by the Ming\n  Emperors"
+  },
+  {
+   "n": 10,
+   "text_ru": "Бретшнайдер: дворец на Зелёном холме Марко — это павильон на горе Ваньсуй, бывшем острове Цюнхуа.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "that Marco Polo’s handsome palace on the top of the Green Mount is the same as the _Kuang-han tien_"
+  },
+  {
+   "n": 11,
+   "text_ru": "Бумажные деньги в Китае известны по меньшей мере с начала IX века.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The issue of paper-money in China is at least as old as the\n  beginning of the 9th century."
+  },
+  {
+   "n": 12,
+   "text_ru": "В 1260 году Хубилай ввёл первую единую бумажную валюту — цзяочао.",
+   "source_url": "https://en.wikipedia.org/wiki/Kublai_Khan",
+   "source_title": "Kublai Khan — Wikipedia",
+   "quote": "In August 1260, Kublai created the first unified paper currency called Jiaochao"
+  },
+  {
+   "n": 13,
+   "text_ru": "Ассигнации обменивались на серебро и золото и принимались в уплату налогов.",
+   "source_url": "https://en.wikipedia.org/wiki/Kublai_Khan",
+   "source_title": "Kublai Khan — Wikipedia",
+   "quote": "the currency was convertible with silver and gold, and the government accepted tax payments in paper currency."
+  },
+  {
+   "n": 14,
+   "text_ru": "С 1273 по 1276 год выпуск вырос с 110 000 до 1 420 000 дин.",
+   "source_url": "https://en.wikipedia.org/wiki/Kublai_Khan",
+   "source_title": "Kublai Khan — Wikipedia",
+   "quote": "From 1273 to 1276, the war against the Southern Song dynasty and Japan made the issue of paper currency expand from 110,000 ding to 1,420,000 ding."
+  },
+  {
+   "n": 15,
+   "text_ru": "Ям — монгольская почтовая служба с перекладными лошадьми.",
+   "source_url": "https://en.wikipedia.org/wiki/Yam_(route)",
+   "source_title": "Yam (route) — Wikipedia",
+   "quote": "Relay stations provided food, shelter and spare horses for Mongol army messengers."
+  },
+  {
+   "n": 16,
+   "text_ru": "В состав яма вошли прежние цзиньские почты.",
+   "source_url": "https://en.wikipedia.org/wiki/Yam_(route)",
+   "source_title": "Yam (route) — Wikipedia",
+   "quote": "the existing Jin posts were incorporated into the yam system."
+  },
+  {
+   "n": 17,
+   "text_ru": "Уголь был в употреблении в Китае ещё до нашей эры.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "It was in use, according to citations of\n  Pauthier’s, before the Christian era."
+  },
+  {
+   "n": 18,
+   "text_ru": "Ахмад Фенакети при дворе Хубилая; уже в 1264 году он занимал высокий финансовый пост.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "we find him already employed in\n  high financial office in 1264."
+  },
+  {
+   "n": 19,
+   "text_ru": "Весной 1282 года двор уехал в Шанду, и Ахмед остался править столицей.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "In the spring of 1282 (Gaubil, 1281) Kúblái and Prince Chingkim\n  had gone off as usual to Shangtu, leaving Ahmad in charge at the\n  Capital."
+  },
+  {
+   "n": 20,
+   "text_ru": "По китайским летописям, Ванчу убил Ахмеда медной булавой.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "as he entered the Palace Wangchu struck\n  him heavily with a copper mace and stretched him dead."
+  },
+  {
+   "n": 21,
+   "text_ru": "При Юане монголы и «семуры» имели преимущества.",
+   "source_url": "https://en.wikipedia.org/wiki/Yuan_dynasty",
+   "source_title": "Yuan dynasty — Wikipedia",
+   "quote": "The Mongols and Semu were given certain advantages in the dynasty"
+  },
+  {
+   "n": 22,
+   "text_ru": "Юл: Марко, похоже, спутал «баило» с восточным словом вроде «вали».",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "it looks as if Marco had confounded the word\n  in his own mind with some Oriental term of like sound"
+  },
+  {
+   "n": 23,
+   "text_ru": "«Юань ши»: окружность Даду — 60 ли.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "_Ta-tu_ was 60 _li_ in circumference."
+  },
+  {
+   "n": 24,
+   "text_ru": "В 1272 году Хубилай объявил город столицей под именем Даду.",
+   "source_url": "https://en.wikipedia.org/wiki/Dadu_(Beijing)",
+   "source_title": "Dadu (Beijing) — Wikipedia",
+   "quote": "A year after the 1271 establishment of the Yuan dynasty, Kublai Khan proclaimed the city his capital under the name Dadu"
+  },
+  {
+   "n": 25,
+   "text_ru": "Юл: периметр Даду был около 18 английских миль.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Hence the whole perimeter was just about 18 English miles"
+  },
+  {
+   "n": 26,
+   "text_ru": "Остров Цюнхуа в 1271 году получил имя горы Ваньсуй.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "island called _K’iung-hua_ at the time of the Kin; in 1271 it received the name of _Wan-sui shan_"
+  },
+  {
+   "n": 27,
+   "text_ru": "Траты на войны и бумажные деньги вызвали инфляцию.",
+   "source_url": "https://en.wikipedia.org/wiki/Kublai_Khan",
+   "source_title": "Kublai Khan — Wikipedia",
+   "quote": "These costly invasions and conquests and the introduction of paper currency caused inflation."
+  },
+  {
+   "n": 101,
+   "text_ru": "Ванчу и его сообщников публично казнили в старом городе.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Wangchu,\n  Chang-y, and Kao Hoshang were publicly executed at the Old City"
+  },
+  {
+   "n": 102,
+   "text_ru": "В Северном Китае много жгут угля, особенно в кирпичных печах даже в бедных домах.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "There is a great consumption of coal in Northern China,\n  especially in the brick stoves"
+  },
+  {
+   "n": 103,
+   "text_ru": "Часть старой северной стены сохраняет парк Тучэн.",
+   "source_url": "https://en.wikipedia.org/wiki/Dadu_(Beijing)",
+   "source_title": "Dadu (Beijing) — Wikipedia",
+   "quote": "Tucheng Park preserves part of the old northern walls"
+  },
+  {
+   "n": 104,
+   "text_ru": "Нынешний Татарский город Пекина стоит на месте Тайду.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "stands on\n  the site of Taidu, and represents it."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Ханбалык",
+ "status": "proposal",
+ "why": "Население и число жителей дворца по источникам не найдены; был ли Марко очевидцем заговора, подтверждается только его словами. | Лицо места: Сроки службы Марко при дворе известны из его книги; независимых сведений о его поручениях нет.",
+ "famous": {
+  "text": "Здесь, по книге, великий хан проводил зимние месяцы и держал монетный двор. Марко описал бумажные деньги, почту с подменными лошадьми и камни, что горят вместо дров.",
+  "src": [
+   6,
+   12,
+   15,
+   17
+  ]
+ },
+ "danger": {
+  "text": "Заговор 1282 года кончился казнями: по рассказу Марко, Хубилай велел выбросить тело Ахмеда собакам, а с его сыновей содрать кожу. Китайские источники под рукой рассказывают о казни самих заговорщиков.",
+  "src": [
+   101
+  ]
+ },
+ "interest": {
+  "text": "Марко перечисляет, что покупают на бумажные деньги: жемчуг, самоцветы, золото, серебро и прочие товары. В городе он отмечает широкие прямые улицы и хорошие гостиницы, а топят здесь, по его словам, и чёрными камнями — углём.",
+  "src": [
+   13,
+   17
+  ]
+ },
+ "today": {
+  "text": "Пекин стоит на месте Даду; остатки северной стены сохраняет парк Тучэн.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Марко, по книге, прожил при великом хане семнадцать лет и ходил по его поручениям; отсюда он рассказывает о дворе, деньгах и дорогах.",
+  "para": "§ 17.2",
+  "quote": "прожил Марко с великим ханом семнадцать лет и все это время хаживал в посольствах"
+ },
+ "tagline": "Столица Хубилая: дворцы, бумажные деньги и уголь, который горит вместо дров"
+}

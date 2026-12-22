@@ -1,0 +1,257 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "trebizond",
+ "year": 1294,
+ "lead": "Трапезунд был для возвращавшихся из Персии воротами домой: здесь кончалась сухопутная дорога и начиналось море. Столица маленькой греческой империи жила пошлинами с караванов из Тебриза и судами итальянцев.",
+ "ident": {
+  "text": "Трепизонд книги — Трапезунд, сегодня Трабзон на черноморском берегу Турции. Отождествление не вызывает вопросов: Марко называет его между дорогой из Персии и Константинополем.",
+  "src": [
+   11
+  ]
+ },
+ "sections": [
+  {
+   "title": "Узкая империя между горами и морем",
+   "text": "Трапезундская империя — один из осколков Византии после 1204 года: полоса побережья, прижатая Понтийскими горами. Её правители звались Великими Комнинами. Иоанн II, правивший с 1280 года, поехал в Константинополь, снял императорские регалии у стен города и женился на дочери Михаила VIII, согласившись на титул деспота. Так спор о том, кто настоящий император ромеев, был замят.",
+   "src": [
+    1,
+    2,
+    5,
+    6,
+    13,
+    14
+   ]
+  },
+  {
+   "title": "Конец дороги из Тебриза",
+   "text": "Богатство принесли монголы. После падения Багдада в 1258 году западный конец караванного пути повернул на север, к Чёрному морю, а Трапезунд был связан с Тебризом, где правили монгольские государи Персии. Товары из Персии в Европу шли через здешнюю гавань, и казна брала с них пошлину. Город вошёл в богатую пору под покровительством монголов.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Итальянцы на набережной",
+   "text": "Море держали генуэзцы: после договора с Византией 1261 года их монополия на Чёрном море была почти полной. Около 1290 года в Трапезунде, возможно, уже была генуэзская колония, венецианцы тоже приезжали, хоть и реже. Тогда же здесь обосновались францисканцы, а папа в 1291 году звал императора в крестовый поход и в посредники с монголами.",
+   "src": [
+    7,
+    8,
+    10,
+    12
+   ]
+  },
+  {
+   "title": "Что здесь увидел бы путник",
+   "text": "Книга о городе молчит, кроме одной строки. Зато сохранился штрих тех лет: английскому посольству, ехавшему к монголам в 1292 году, император почти ничем не помог — разве что одолжил своего дворцового повара, чтобы тот показал, как готовят местные лакомства.",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Правление Иоанна II",
+   "value": "1280–1297",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1258",
+   "text": "Падение Багдада поворачивает караванный путь к Чёрному морю.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1282",
+   "text": "Иоанн II женится на дочери византийского императора.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1295",
+   "text": "Через Трапезунд возвращаются Поло.",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Трапезундская империя — одно из трёх государств-наследников Византии на юге Чёрного моря.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Empire of Trebizond — Wikipedia",
+   "quote": "was one of the three Byzantine rump states of the Byzantine Empire that existed between the 13th and 15th centuries."
+  },
+  {
+   "n": 2,
+   "text_ru": "Империя занимала узкую полосу вдоль южного берега моря и западную половину Понтийских гор.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Empire of Trebizond — Wikipedia",
+   "quote": "consisted of the narrow strip along the southern coast of the Black Sea and the western half of the Pontic Mountains"
+  },
+  {
+   "n": 3,
+   "text_ru": "Взятие Багдада в 1258 году повернуло западный конец Шёлкового пути к Чёрному морю; Трапезунд разбогател под верховенством монголов.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Empire of Trebizond — Wikipedia",
+   "quote": "diverted the western terminus of the Silk Road north to the Black Sea, and due to its link with their local capital at Tabriz, Trebizond accumulated tremendous wealth under the suzerainty of the Mongols."
+  },
+  {
+   "n": 4,
+   "text_ru": "Город богател на пошлинах с товаров, шедших между Персией и Европой.",
+   "source_url": "https://en.wikipedia.org/wiki/Trabzon",
+   "source_title": "Trabzon — Wikipedia",
+   "quote": "the city gained great wealth from the taxes it levied on the goods traded between Persia and Europe via the Black Sea."
+  },
+  {
+   "n": 5,
+   "text_ru": "Иоанн II (1280–1297) помирился с восстановленной Византией и отказался от притязаний на Константинополь.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Empire of Trebizond — Wikipedia",
+   "quote": "included a reconciliation with the restored Byzantine Empire and the end of Trapezuntine claims to Constantinople."
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1282 году Иоанн II у стен Константинополя снял императорские регалии и женился на дочери Михаила VIII, приняв титул деспота.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Empire of Trebizond — Wikipedia",
+   "quote": "In 1282, John II Komnenos, as a result of a treaty with Michael, stripped off his imperial regalia before the walls of Constantinople before entering to marry Michael's daughter"
+  },
+  {
+   "n": 7,
+   "text_ru": "С договора 1261 года генуэзцы получили в Чёрном море почти полную торговую монополию.",
+   "source_url": "https://en.wikipedia.org/wiki/Alexios_II_of_Trebizond",
+   "source_title": "Alexios II of Trebizond — Wikipedia",
+   "quote": "the Genoese, who had established virtual economic monopoly in the Black Sea area following the Treaty of Nymphaeum with Michael VIII Palaiologos in 1261."
+  },
+  {
+   "n": 8,
+   "text_ru": "Около 1290 года в Трапезунде, по-видимому, появилась генуэзская колония; тогда же открылся францисканский монастырь.",
+   "source_url": "https://en.wikipedia.org/wiki/John_II_of_Trebizond",
+   "source_title": "John II of Trebizond — Wikipedia",
+   "quote": "About this time a Genoese colony was established in Trebizond, perhaps as early as 1290"
+  },
+  {
+   "n": 9,
+   "text_ru": "Английское посольство к монголам, проехавшее через Трапезунд в 1292 году, получило от императора лишь повара, чтобы показать местные блюда.",
+   "source_url": "https://en.wikipedia.org/wiki/John_II_of_Trebizond",
+   "source_title": "John II of Trebizond — Wikipedia",
+   "quote": "his palace chef to show how the local delicacies of the Empire were cooked."
+  },
+  {
+   "n": 10,
+   "text_ru": "Генуэзцы и, в меньшей степени, венецианцы регулярно приходили торговать.",
+   "source_url": "https://en.wikipedia.org/wiki/Trabzon",
+   "source_title": "Trabzon — Wikipedia",
+   "quote": "Genoese and to a lesser extent Venetian traders regularly came to Trebizond."
+  },
+  {
+   "n": 11,
+   "text_ru": "Марко Поло вернулся в Европу в 1295 году через Трапезунд.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Empire of Trebizond — Wikipedia",
+   "quote": "Marco Polo, who returned to Europe in 1295 by way of Trebizond."
+  },
+  {
+   "n": 12,
+   "text_ru": "Папа Николай IV в 1291 году звал Иоанна II в новый крестовый поход и в посредники с монголами.",
+   "source_url": "https://en.wikipedia.org/wiki/John_II_of_Trebizond",
+   "source_title": "John II of Trebizond — Wikipedia",
+   "quote": "Pope Nicholas IV wrote two letters in 1291 inviting John II to convert to Catholicism, join in a new crusade"
+  },
+  {
+   "n": 13,
+   "text_ru": "Трапезундская империя образовалась в 1204 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Empire of Trebizond — Wikipedia",
+   "quote": "The Trapezuntine Empire was formed in 1204"
+  },
+  {
+   "n": 14,
+   "text_ru": "Правящий род звали Великими Комнинами.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Empire of Trebizond — Wikipedia",
+   "quote": "marrying the princesses of the Grand Komnenos"
+  },
+  {
+   "n": 101,
+   "text_ru": "Трапезунд называли главным местом перевалки византийских шелков в мусульманские страны ещё в X веке.",
+   "source_url": "https://en.wikipedia.org/wiki/Trabzon",
+   "source_title": "Trabzon — Wikipedia",
+   "quote": "as the main source transshipping Byzantine silks into eastern Muslim countries."
+  },
+  {
+   "n": 102,
+   "text_ru": "Город основан в 756 году до нашей эры как Трапезунт греками из Милета.",
+   "source_url": "https://en.wikipedia.org/wiki/Trabzon",
+   "source_title": "Trabzon — Wikipedia",
+   "quote": "the city was founded in 756 BC as Trapezous"
+  },
+  {
+   "n": 103,
+   "text_ru": "Мануил I первым из здешних правителей чеканил серебряную монету — аспры.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Empire of Trebizond — Wikipedia",
+   "quote": "He was the first ruler to issue silver coins, which were known as aspers."
+  },
+  {
+   "n": 104,
+   "text_ru": "Большую часть XIII века империя лавировала между сельджуками, Константинополем и Генуей.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Empire of Trebizond — Wikipedia",
+   "quote": "For most of the 13th century Trebizond was in continual conflict with the Seljuk Sultanate of Rûm"
+  },
+  {
+   "n": 105,
+   "text_ru": "Дочерей правителей славили за красоту и выдавали за турецких владык внутренней Анатолии.",
+   "source_url": "https://en.wikipedia.org/wiki/Empire_of_Trebizond",
+   "source_title": "Empire of Trebizond — Wikipedia",
+   "quote": "offering the daughters of its rulers, who were famed for their beauty, for marriage with generous dowries"
+  },
+  {
+   "n": 106,
+   "text_ru": "Главная достопримечательность нынешнего Трабзона — византийская церковь Святой Софии, теперь мечеть.",
+   "source_url": "https://en.wikipedia.org/wiki/Trabzon",
+   "source_title": "Trabzon — Wikipedia",
+   "quote": "The Hagia Sophia (formerly Ayasofya Müzesi, now a mosque), a stunning Byzantine church"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Трапезундская_империя",
+ "why": "Что именно делали Поло в Трапезунде, источники (кроме самой книги) не говорят. | Лицо места: О еде и зрелищах 1295 года источников нет.",
+ "status": "proposal",
+ "famous": {
+  "text": "Греки из Милета основали Трапезунт ещё в VIII веке до нашей эры, и город издавна был перевалочным: здесь восточные товары переходили на корабли, а византийские шелка — к мусульманским купцам. Здесь чеканили свою серебряную монету — аспры, а царевен за красоту сватали соседние владыки.",
+  "src": [
+   101,
+   102,
+   103,
+   105
+  ]
+ },
+ "danger": {
+  "text": "Империя жила среди врагов и соперников: сельджуки, Константинополь, генуэзцы. Выживала она тем, что сталкивала их друг с другом и заключала браки.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "today": {
+  "text": "Трабзон в Турции; главный памятник византийских времён здесь — церковь Святой Софии, ныне мечеть.",
+  "src": [
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Это конец сухопутного пути домой: из Персии ехали верхом, а дальше — морем. Марко упоминает город одной строкой, в перечне обратной дороги.",
+  "para": "§ 19.10",
+  "quote": "ехали каждый день, пока не добрались до Трепизонда, оттуда в Константинополь, потом в Негропонт"
+ },
+ "tagline": "Черноморская гавань, где кончался путь из Персии"
+}

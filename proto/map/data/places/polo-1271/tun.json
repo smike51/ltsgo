@@ -1,0 +1,200 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "tun",
+ "year": 1272,
+ "lead": "Для Марко это край Персии на севере, куда выходят после восьми дней безводной пустыни. В предыдущие десятилетия область не раз разоряли монголы — в последний раз лет за шестнадцать до него.",
+ "ident": {
+  "text": "«Тонокаин» у Марко — это Тун и Каин, два главных города Кухистана, соединённые в одно имя. Точка на карте — Тун, нынешний Фердоус, и это лишь вероятно: сам Марко города не называет, а Юл считает, что в область он вошёл западнее, около Табаса.",
+  "src": [
+   1,
+   4,
+   5,
+   6
+  ]
+ },
+ "sections": [
+  {
+   "title": "Горный край на краю пустыни",
+   "text": "Кухистан — старая «горная страна», южная часть Хорасана. Тун и Каин были здесь самыми заметными городами, и ещё в XI веке Тун называли большим городом. И сегодня через него идёт большая дорога из Йезда и Кермана в Мешхед. Марко пишет о множестве городов и замков, ровном климате и красивом народе, особенно о женщинах.",
+   "src": [
+    2,
+    8,
+    12
+   ]
+  },
+  {
+   "title": "После монголов и ассасинов",
+   "text": "Мирным этот край не назовёшь. В 1239 году монголы разграбили Тун. В 1253-м они взяли многие крепости исмаилитов Кухистана — тех самых, кого Марко называет асасинами, — а в 1256 году штурм Туна кончился резнёй. Потом людей тысячами созывали на сходы и убивали. Марко проезжает здесь лет через шестнадцать и ничего об этом разорении не говорит, хотя о горном старце рассказывает тут же.",
+   "src": [
+    3,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Сухое дерево",
+   "text": "Главная диковина области у Марко — одинокое дерево на равнине, которое христиане звали сухим; где-то неподалёку, по рассказам местных, бились Александр с Дарием. Описание толстого ствола, двуцветных листьев и пустых «каштанов» Марсден и Юл сочли портретом чинара, восточного платана. Где именно стояло это дерево, по тексту не определить.",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1239",
+   "text": "Монголы разрушают Тун",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1253",
+   "text": "Монголы берут крепости исмаилитов в Кухистане",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1256",
+   "text": "Резня в Туне",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Город в исламское время называли Тун; имя Фердоус он получил в 1929 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Ferdows",
+   "source_title": "Ferdows — Wikipedia",
+   "quote": "In the Islamic era it became known as Toon or Tūn, a name retained until 1929, when it was changed to Ferdows."
+  },
+  {
+   "n": 2,
+   "text_ru": "Тун и Каин были самыми заметными городами Кухистана.",
+   "source_url": "https://en.wikipedia.org/wiki/Ferdows",
+   "source_title": "Ferdows — Wikipedia",
+   "quote": "It was one of the most prominent cities of Quhistan, along with Qaen; Nasir Khusraw mentioned Toon as a large city in the 11th century."
+  },
+  {
+   "n": 3,
+   "text_ru": "Монголы разграбили и разрушили Тун в 1239 году, позже город поднялся.",
+   "source_url": "https://en.wikipedia.org/wiki/Ferdows",
+   "source_title": "Ferdows — Wikipedia",
+   "quote": "However, Toon was plundered and destroyed by the Mongols in 1239."
+  },
+  {
+   "n": 4,
+   "text_ru": "Юл читает «Тонокаин» как Тун-о-Каин — восточный Кухистан Персии с главными городами Тун и Каин.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the eastern Kuhistán or Hill country of Persia, of which Tún and Káin are chief cities."
+  },
+  {
+   "n": 5,
+   "text_ru": "По Юлу, Марко не называет ни одного города этой области, где бы он бывал.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "No city in particular is indicated as visited by the traveller"
+  },
+  {
+   "n": 6,
+   "text_ru": "Юл полагает, что Марко достиг провинции Тун-о-Каин в районе Табаса.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "would lead me to suppose that he reached the Province of TUN-O-KAIN about Tabbas."
+  },
+  {
+   "n": 7,
+   "text_ru": "Дерево, описанное в главе, по Марсдену и Юлу — чинар, восточный платан.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "a Chínár or Oriental Plane"
+  },
+  {
+   "n": 8,
+   "text_ru": "Кухистан — средневековая область Персии, по существу южная часть Хорасана.",
+   "source_url": "https://en.wikipedia.org/wiki/Quhistan",
+   "source_title": "Quhistan — Wikipedia",
+   "quote": "was a region of medieval Persia, essentially the southern part of Khurasan."
+  },
+  {
+   "n": 9,
+   "text_ru": "В 1253 году монголы взяли многие крепости исмаилитов Кухистана.",
+   "source_url": "https://en.wikipedia.org/wiki/Alamut_Castle",
+   "source_title": "Alamut Castle — Wikipedia",
+   "quote": "The first Mongol attack on the Ismailis came in April 1253, when many of the Quhistani fortresses were lost"
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1256 году при штурме Туна случилась резня.",
+   "source_url": "https://en.wikipedia.org/wiki/Alamut_Castle",
+   "source_title": "Alamut Castle — Wikipedia",
+   "quote": "After the massacres at Tun in 1256, Hulegu became directly involved in the Mongol campaign to eliminate the Ismaili centres of power."
+  },
+  {
+   "n": 11,
+   "text_ru": "Позже в Кухистане исмаилитов тысячами созывали на большие сходы и там убивали.",
+   "source_url": "https://en.wikipedia.org/wiki/Alamut_Castle",
+   "source_title": "Alamut Castle — Wikipedia",
+   "quote": "Subsequently, in Quhistan, the Ismailis were called by thousands to attend large gatherings, where they were massacred."
+  },
+  {
+   "n": 12,
+   "text_ru": "Тун лежит на оси дорог, связывающих Йезд, Керман и другие области с Мешхедом.",
+   "source_url": "https://en.wikipedia.org/wiki/Ferdows",
+   "source_title": "Ferdows — Wikipedia",
+   "quote": "Ferdows is on the main axis connecting Yazd, Kerman, Isfahan, Bushehr, Hormozgan and Fars provinces to Mashhad."
+  },
+  {
+   "n": 101,
+   "text_ru": "Город пришёл в упадок после разрушительного землетрясения 1968 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Ferdows",
+   "source_title": "Ferdows — Wikipedia",
+   "quote": "the city experienced significant decline following a devastating earthquake in 1968."
+  },
+  {
+   "n": 102,
+   "text_ru": "Фердоус известен как важный центр вывоза шафрана и гранатов.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%B4%D0%BE%D1%83%D1%81_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+   "source_title": "Фердоус (город) — Википедия",
+   "quote": "Город известен как важный центр экспорта шафрана и гранатов."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Фердоус_(город)",
+ "status": "proposal",
+ "why": "Неизвестно, был ли Марко в самом Туне. Даты разгрома (1239 и 1256) взяты из разных статей и друг с другом не сверены. Про правителя и торговлю Туна в 1272 году источников нет. | Лицо места: Про то, что здесь покупали и ели в XIII веке, источников нет.",
+ "famous": {
+  "text": "Кухистан знали как горную страну с городами Тун и Каин. Марко запомнил её по равнине с одиноким деревом и по рассказам о битве Александра с Дарием. Христиане, по его словам, звали это дерево сухим.",
+  "src": [
+   4,
+   8,
+   7
+  ]
+ },
+ "danger": {
+  "text": "Переход из Кермана шёл по безводной пустыне. Саму область незадолго до того разорили монголы, воюя с исмаилитами.",
+  "src": [
+   9,
+   10
+  ]
+ },
+ "today": {
+  "text": "Тун с 1929 года называется Фердоус; в 1968 году его сильно разрушило землетрясение, город известен шафраном и гранатами.",
+  "src": [
+   1,
+   101,
+   102
+  ]
+ },
+ "why_here": {
+  "text": "Здесь кончается восьмидневная пустыня и начинается обжитая северная окраина Персии. Марко перечисляет города и замки, рассказывает о дереве и переходит к горному старцу.",
+  "para": "§ 40.2",
+  "quote": "Через восемь дней приезжаешь в область Тонокаин."
+ },
+ "tagline": "Горный край за пустыней и легенда о сухом дереве"
+}

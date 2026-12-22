@@ -1,0 +1,248 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "erzincan",
+ "year": 1272,
+ "lead": "Ворота Великой Армении, как пишет Марко: армянский город с архиепископом, знаменитый тканью «бокаран», банями и источниками. За тридцать лет до этого его разорила война.",
+ "ident": {
+  "text": "«Арзинга» — Эрзинджан на востоке Турции: имя узнаётся легко, и Юл отождествляет его без колебаний. Проезжал ли здесь Марко, книга не говорит. Город стоял на торговой дороге из Аяса в Тебриз; сам Юл во введении ведёт Поло другим путём, через Мардин и Багдад.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Армянский город под монголами",
+   "text": "Марко пишет, что жители здесь армяне, подвластные татарам, а город — самый отменный в стране, с архиепископом. Война между сельджуками и монголами 1243 года разрушила город, но люди вернулись. В эту пору им почти самостоятельно управляли армянские князья, хотя над всей Анатолией стояли монголы.",
+   "src": [
+    4,
+    5,
+    6,
+    11
+   ]
+  },
+  {
+   "title": "Бокаран и бани",
+   "text": "Самое известное здесь — ткань «бокаран», по-латыни и по-французски «буккерам». Современный бортовочный коленкор тут ни при чём: в средние века так называли ткань дорогую и тонкую, и что это было в точности, Юл признаёт неясным — возможно, стёганая хлопковая материя. Буккерамы из Арзинги позже, в XIV–XV веках, упоминают итальянские торговые руководства. Про горячие источники и бани Марко говорит с восторгом; Юл замечает, что новые путешественники их в самом Эрзинджане не отмечают, хотя армяне уверяли, что они есть.",
+   "src": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "title": "Трясучая земля",
+   "text": "Город лежит в сейсмической зоне и много раз страдал от землетрясений. Монах Вильгельм Рубрук, проходивший здесь около 1254 года, сообщает, что землетрясение унесло больше десяти тысяч жизней.",
+   "src": [
+    11,
+    12
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жертвы землетрясения по Рубруку",
+   "value": "более 10 000",
+   "src": [
+    11
+   ]
+  },
+  {
+   "label": "Разрушительных землетрясений за последние 800 лет",
+   "value": "свыше 25",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1243",
+   "text": "Город разрушен в войне сельджуков с монголами.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1254",
+   "text": "Рубрук сообщает о землетрясении.",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Юл (по Кордье): Эрзинджан, Эрзинга или Эриза в вилайете Эрзурум.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "ERZINJAN, Erzinga, or Eriza, in the vilayet of Erzrum"
+  },
+  {
+   "n": 2,
+   "text_ru": "Юл: главная торговля Аяса шла с Тебризом через Сивас, Эрзинджан и Эрзурум.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The great trade of Ayas was with Tabriz, viâ Sivas, Erzingan, and Erzrum"
+  },
+  {
+   "n": 3,
+   "text_ru": "Юл во введении: вероятно, Поло шли через Аяс и Сивас, затем через Мардин, Мосул и Багдад.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "proceeded by Ayas and Sivas, and then by Mardin, Mosul, and Baghdad, to Hormuz"
+  },
+  {
+   "n": 4,
+   "text_ru": "Поло писал, что жители страны армяне, а город «благороднейший» и имеет кафедру архиепископа.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzincan",
+   "source_title": "Erzincan — Wikipedia",
+   "quote": "said that the \"people of the country are Armenians\" and that Erzincan was the \"noblest of cities\" which contained the see of an archbishop."
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1243 году город разрушен в боях сельджуков и монголов.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzincan",
+   "source_title": "Erzincan — Wikipedia",
+   "quote": "In 1243 it was destroyed in fighting between the Seljuks under Kaykhusraw II and the Mongols."
+  },
+  {
+   "n": 6,
+   "text_ru": "В эту пору город добился полусамостоятельности под армянскими князьями.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzincan",
+   "source_title": "Erzincan — Wikipedia",
+   "quote": "During this period, the city reached a level of semi-independence under the rule of Armenian princes."
+  },
+  {
+   "n": 7,
+   "text_ru": "Юл: буккерамы Арзинги упоминают Пеголотти (около 1340) и Уццано (1442).",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The Buckrams of Arzinga are mentioned both by Pegolotti"
+  },
+  {
+   "n": 8,
+   "text_ru": "Юл: современный буккерам — грубая проклеенная ткань, а в средние века смысл был другой.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "But this was certainly not the mediæval sense."
+  },
+  {
+   "n": 9,
+   "text_ru": "Юл: ряд мест источников указывает на стёганый материал.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "A number of passages seem to point to a quilted material."
+  },
+  {
+   "n": 10,
+   "text_ru": "Юл: горячих источников новые путешественники не отмечают, но армяне уверяли Лазари, что они есть.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Lazari says Armenians assured him of their existence."
+  },
+  {
+   "n": 11,
+   "text_ru": "Рубрук около 1254 года: землетрясение убило больше 10 000 человек.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzincan",
+   "source_title": "Erzincan — Wikipedia",
+   "quote": "by 1254 its population had recovered enough that William of Rubruck was able to say an earthquake had killed more than 10,000 people."
+  },
+  {
+   "n": 12,
+   "text_ru": "За 800 лет здесь было больше 25 разрушительных землетрясений.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B7%D0%B8%D0%BD%D0%B4%D0%B6%D0%B0%D0%BD",
+   "source_title": "Эрзинджан — Википедия",
+   "quote": "Здесь на протяжении последних 800 лет произошло свыше 25 разрушительных землетрясений."
+  },
+  {
+   "n": 101,
+   "text_ru": "Марко, по статье, писал: Эрзинджан — «благороднейший» город с архиепископом.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzincan",
+   "source_title": "Erzincan — Wikipedia",
+   "quote": "Erzincan was the \"noblest of cities\" which contained the see of an archbishop."
+  },
+  {
+   "n": 102,
+   "text_ru": "Город стоит в сейсмически активной зоне и не раз страдал от тяжёлых землетрясений.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B7%D0%B8%D0%BD%D0%B4%D0%B6%D0%B0%D0%BD",
+   "source_title": "Эрзинджан — Википедия",
+   "quote": "Эрзинджан расположен в сейсмически активной зоне и за свою историю не раз переживал тяжёлые землетрясения."
+  },
+  {
+   "n": 103,
+   "text_ru": "В 1243 году город разрушен.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzincan",
+   "source_title": "Erzincan — Wikipedia",
+   "quote": "In 1243 it was destroyed in fighting"
+  },
+  {
+   "n": 104,
+   "text_ru": "Юл: буккерам Арзинги известен торговым руководствам.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The Buckrams of Arzinga are mentioned"
+  },
+  {
+   "n": 105,
+   "text_ru": "Юл: другие горячие источники есть на пути Поло, например в Илидже.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "There are plenty of others in Polo’s route"
+  },
+  {
+   "n": 106,
+   "text_ru": "Эрзинджан — столица одноимённой провинции на востоке Турции.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzincan",
+   "source_title": "Erzincan — Wikipedia",
+   "quote": "is the capital of Erzincan Province in eastern Turkey."
+  },
+  {
+   "n": 107,
+   "text_ru": "Население в 2022 году — 150 714 человек.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzincan",
+   "source_title": "Erzincan — Wikipedia",
+   "quote": "The city had a population of 150,714 in 2022"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B7%D0%B8%D0%BD%D0%B4%D0%B6%D0%B0%D0%BD",
+ "status": "proposal",
+ "why": "Был ли Марко в городе, не установлено. Статус «полусамостоятельности» и дата Рубрука взяты из английской статьи без деталей.",
+ "famous": {
+  "text": "Марко называет Арзингу самым отменным городом Великой Армении: здесь жил архиепископ и ткали лучший в свете бокаран. Страна, по его словам, начинается именно отсюда.",
+  "src": [
+   101
+  ]
+ },
+ "danger": {
+  "text": "Главная беда здешних мест — земля: город много раз разрушали землетрясения. А в 1243 году его сломала война.",
+  "src": [
+   102,
+   103
+  ]
+ },
+ "interest": {
+  "text": "Здесь ткали буккерам, который позже знали и итальянские купцы; Марко хвалит бани и источники.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "today": {
+  "text": "Эрзинджан — столица провинции на востоке Турции, около 150 тысяч жителей.",
+  "src": [
+   106,
+   107
+  ]
+ },
+ "why_here": {
+  "text": "С Арзинги Марко начинает рассказ о Великой Армении: город, архиепископ, ткань, бани. О своём пребывании здесь он ничего не говорит.",
+  "para": "§ 22.2",
+  "quote": "Самый отменный город — Арзинга. Там живет архиепископ."
+ },
+ "tagline": "Армянский город тонкого «бокарана», бань и землетрясений"
+}

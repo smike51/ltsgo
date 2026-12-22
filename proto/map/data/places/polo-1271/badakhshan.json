@@ -1,0 +1,279 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "badakhshan",
+ "year": 1273,
+ "lead": "Горное царство, где царь держит копи красных камней под замком, где добывают лучшую в свете лазурь и где, по одной редакции, Марко переболел и выздоровел.",
+ "ident": {
+  "text": "«Баласиан» — это Бадахшан: отсюда и имя камня-балаша. Точка на карте — Файзабад, нынешний главный город, но он вырос позже; по Юлу, столица, которую Марко звал Бадахшаном, стояла, вероятно, на равнине Бахарак.",
+  "src": [
+   3,
+   9,
+   10,
+   17
+  ]
+ },
+ "sections": [
+  {
+   "title": "Цари от Александра",
+   "text": "Бадахшаном правил род, который вёл себя от Александра Македонского и дочери Дария и звался Зуль-Карнайн, «двурогий». Марко пересказывает это как факт. Юл считает, что за легендой стоит смутная память о Греко-Бактрийском царстве, а настоящие предки древних правителей на Амударье — скорее тохары и эфталиты. Бадахшан в 1221 году тоже прошли монголы.",
+   "src": [
+    1,
+    2,
+    13,
+    19
+   ]
+  },
+  {
+   "title": "Рубины-балаши",
+   "text": "Красные камни из гор Шигнана Европа звала балашами по имени этой страны. Сегодня их относят не к рубинам, а к шпинели, и по качеству они уступают настоящему рубину. Марко пишет, что копать их можно только по царскому приказу и для царя, а самовольного копателя и вывозящего камни ждёт смерть: так держат цену. Юл замечает, что эта монополия сохранялась ещё и в его время.",
+   "src": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Лазурь и серебро",
+   "text": "Вторая гора даёт лазурь. Это копи в верхней долине Кокчи, откуда лазурит шёл ещё в древнее Междуречье и Египет. Марко называет и серебро, но Юл не знает здесь серебряных копей ближе Панджшера.",
+   "src": [
+    7,
+    8,
+    18
+   ]
+  },
+  {
+   "title": "Год в горах",
+   "text": "Есть место, которого нет в старой франко-итальянской рукописи: Марко якобы прохворал здесь около года и выздоровел сразу, как поднялся на горное плато с чистой водой и травой. Юл уверен, что это подлинные воспоминания путешественника, но сохранились они только у венецианца Рамузио.",
+   "src": [
+    11,
+    12
+   ]
+  },
+  {
+   "title": "Кони и люди",
+   "text": "Марко хвалит выносливых неподкованных коней, соколов, пшеницу и ячмень без шелухи, а ещё описывает женские штаны из сотни аршин ткани, чтобы бёдра казались пышнее. Горные проходы здесь трудны, поселения стоят высоко, и народ не боится нашествий. Юл возражает: мало какая страна столько раз страдала от них.",
+   "src": [
+    15,
+    16
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Болезнь Марко по Рамузио",
+   "value": "около года",
+   "src": [
+    12
+   ]
+  },
+  {
+   "label": "Штаны знатной женщины по книге",
+   "value": "60–100 локтей ткани (у Минаева — аршины)",
+   "src": [
+    15
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1221",
+   "text": "Монголы вторгаются в Бадахшан",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Правители Бадахшана вели свой род от Александра Македонского и дочери Дария.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "All those of the royal blood are descended from King Alexander and the daughter of King Darius"
+  },
+  {
+   "n": 2,
+   "text_ru": "Юл считает, что эта память шла от Греко-Бактрийского царства, а настоящие предки древних династий на Оксе — скорее тохары и эфталиты.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The traditional claims to Alexandrian descent were probably due to a genuine memory of the Græco-Bactrian kingdom"
+  },
+  {
+   "n": 3,
+   "text_ru": "Красные шпинели называли рубинами-балашами, а слово «балаш» происходит от Баласии — старого имени Бадахшана.",
+   "source_url": "https://en.wikipedia.org/wiki/Spinel",
+   "source_title": "Spinel — Wikipedia",
+   "quote": "\"Balas\" derives from Balascia, the ancient name for Badakhshan"
+  },
+  {
+   "n": 4,
+   "text_ru": "Копи в нынешнем Горном Бадахшане (Таджикистан) веками были главным источником красной и розовой шпинели.",
+   "source_url": "https://en.wikipedia.org/wiki/Spinel",
+   "source_title": "Spinel — Wikipedia",
+   "quote": "Mines in the Gorno Badakhshan region of present-day Tajikistan constituted for centuries the main source for red and pink spinels."
+  },
+  {
+   "n": 5,
+   "text_ru": "Балас-рубин, как и шпинель, ценой и качеством ниже настоящего рубина из Авы.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The Balais or Balas Ruby is, like the Spinel, a kind inferior to the real Ruby of Ava."
+  },
+  {
+   "n": 6,
+   "text_ru": "Рассказ Марко о царской монополии на копи оставался верным и много веков спустя.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The account of the royal monopoly in working the mines, etc., has continued accurate down to our own day."
+  },
+  {
+   "n": 7,
+   "text_ru": "Лазуритовые копи лежат в верхней долине Кокчи, их осматривал Вуд в 1838 году.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "They lie in the Upper Valley of the Kokcha, called Korán, within the Tract called _Yamgán_"
+  },
+  {
+   "n": 8,
+   "text_ru": "Копи Сар-и-Санг давали лазурит с древности, оттуда камень из гробницы Тутанхамона.",
+   "source_url": "https://en.wikipedia.org/wiki/Sar-i_Sang",
+   "source_title": "Sar-i Sang — Wikipedia",
+   "quote": "This was the main source of lapis lazuli in the ancient world, with lapis from here occurring in such famous archaeological discoveries as the Royal Treasure of Ur and the Tomb of Tutankhamun."
+  },
+  {
+   "n": 9,
+   "text_ru": "Нынешняя столица Файзабад основана позже; древняя столица стояла на равнине Бахарак, и, вероятно, её Марко и зовёт Бадахшаном.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "This was probably the city called Badakhshan by our traveller."
+  },
+  {
+   "n": 10,
+   "text_ru": "До 1680 года Файзабад называли Джауз-Гун.",
+   "source_url": "https://en.wikipedia.org/wiki/Fayzabad,_Badakhshan",
+   "source_title": "Fayzabad, Badakhshan — Wikipedia",
+   "quote": "The city was called Jauz Gun until 1680 because of the many walnut (\"jauz\") farms in the area."
+  },
+  {
+   "n": 11,
+   "text_ru": "Рассказ о болезни Марко и о целебном горном воздухе есть только у Рамузио, но Юл не сомневается, что он подлинный.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "This pleasant passage is only in Ramusio, but it would be heresy to doubt its genuine character."
+  },
+  {
+   "n": 12,
+   "text_ru": "По этому рассказу, Марко болел там около года и поправился, поднявшись в горы.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "when in those parts he had been ill for about a year, but as soon as he was advised to visit that mountain, he did so and got well at once."
+  },
+  {
+   "n": 13,
+   "text_ru": "Монголы пришли в Бадахшан в 1221 году.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "In 1221, the Mongols invaded the country"
+  },
+  {
+   "n": 14,
+   "text_ru": "Пятнадцать соседних областей держали родичи мира или наследственные правители на феодальной службе.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "are dependencies “held by the _relations of the Mír_, or by hereditary rulers, on a feudal tenure"
+  },
+  {
+   "n": 15,
+   "text_ru": "Знатные женщины носят штаны из хлопка, на которые уходит до ста локтей ткани.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "into the making of these some will put 60, 80, or even 100 ells of stuff."
+  },
+  {
+   "n": 16,
+   "text_ru": "Вопреки словам о неприступности, мало какая страна столько раз страдала от нашествий.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Yet scarcely any country in the world has suffered so terribly and repeatedly from invasion."
+  },
+  {
+   "n": 17,
+   "text_ru": "Древняя столица Бадахшана стояла на равнине Бахарак.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The ancient capital of Badakhshan stood in the Dasht (or Plain) of Bahárak"
+  },
+  {
+   "n": 18,
+   "text_ru": "Юл не знает здесь серебряных копей ближе, чем в долине Панджшера.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "But I do not learn of any silver mines nearer than those of Paryán in the Valley of Panjshir"
+  },
+  {
+   "n": 19,
+   "text_ru": "«Зу-ль-Карнайн», «двурогий», — арабское прозвище Александра.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "_Zu-’lḳarnain_, “the Two-Horned,” is an Arabic epithet of Alexander"
+  },
+  {
+   "n": 101,
+   "text_ru": "Проходы в этой стране узкие и опасные, и народ не боится вторжений.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "there are many strait and perilous passes, so difficult to force that the people have no fear of invasion."
+  },
+  {
+   "n": 102,
+   "text_ru": "Царь отсылает камни другим государям как дань или подарок и продаёт лишь столько, сколько пожелает.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "sends them to other kings when he has tribute to render, or when he desires to offer a friendly present"
+  },
+  {
+   "n": 103,
+   "text_ru": "Город стал столицей Бадахшана, сменив Мунджан.",
+   "source_url": "https://en.wikipedia.org/wiki/Fayzabad,_Badakhshan",
+   "source_title": "Fayzabad, Badakhshan — Wikipedia",
+   "quote": "At that time the city replaced Munjan as the capital of Badakhshan."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Бадахшан",
+ "status": "proposal",
+ "why": "Кому Бадахшан подчинялся в 1273 году, источники не говорят. Сообщение о болезни есть только в редакции Рамузио. Где была древняя столица, известно предположительно. | Лицо места: Про болезнь Марко знаем только из редакции Рамузио.",
+ "famous": {
+  "text": "Отсюда шли два камня, известных всей Европе и Востоку: красные балаши и синяя лазурь. Балаш получил имя от самой страны, а лазурит из долины Кокчи знали ещё фараоны.",
+  "src": [
+   3,
+   8
+  ]
+ },
+ "danger": {
+  "text": "Марко пишет, что проходы тут узкие и опасные, а самовольная добыча камней грозит смертью. Страна, по книге, холодная.",
+  "src": [
+   101,
+   6
+  ]
+ },
+ "interest": {
+  "text": "Камни были царским товаром: их дарили и продавали за золото и серебро. Марко хвалит охоту, соколов и коней без подков.",
+  "src": [
+   102
+  ]
+ },
+ "today": {
+  "text": "Файзабад — главный город провинции Бадахшан на северо-востоке Афганистана.",
+  "src": [
+   103
+  ]
+ },
+ "why_here": {
+  "text": "В этой стране, по редакции Рамузио, Марко долго болел. Книга подробно описывает царя, копи, коней и нравы.",
+  "para": "§ 47.2",
+  "quote": "В той области водятся драгоценные камни балаши; красивые и дорогие камни; родятся они в горных скалах."
+ },
+ "tagline": "Царские копи балашей и лучшая лазурь на свете"
+}

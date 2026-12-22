@@ -1,0 +1,278 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "samudra",
+ "year": 1291,
+ "lead": "В Самудре на севере Суматры Марко, по собственным словам, задержался на пять месяцев: флот ждал погоды. В эти годы здешнее княжество только входило в большую торговлю и в ислам, а через век его имя перейдёт на весь остров.",
+ "ident": {
+  "text": "Книга называет царство «Самара», но Юл почти не сомневается, что Марко произнёс «Саматра» — Самудра. Сам город он предлагает искать в глубине залива Пасей, у нынешнего Лхоксеумаве: там можно укрыть флот от юго-западного муссона, а лес у берега годится на частокол. Точное место города не установлено.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Порт и его государь",
+   "text": "Малайская традиция ведёт здешнюю державу от Мерах Силу, который назвал своё место Самудрой, по-санскритски «океан», а приняв ислам, стал Малик ас-Салихом. Основание относят к 1267 году. Марко имени царя не называет, говорит только, что тот силён, богат и числит себя подданным великого хана. Купцов сюда гнала география: держава Шривиджаи распалась, а северные гавани лежали в стороне от пиратских гнёзд на юге пролива. За берегом были золото и лесные товары.",
+   "src": [
+    4,
+    5,
+    6,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Идолопоклонники или мусульмане",
+   "text": "У Марко жители Самары — идолопоклонники, а мусульман он замечает в соседнем Ферлеке, где горожан обратили заезжие купцы. Камни говорят осторожнее, чем предание: древнейший след самудрского ислама — царская могила 1297 года с арабской надписью. Юл делает вывод, что в 1292 году царь уже был богат и силён, но, возможно, ещё не обратился. По преданию, он взял в жёны царевну из Перлака, то есть того самого мусульманского Ферлека.",
+   "src": [
+    7,
+    8,
+    9,
+    16
+   ]
+  },
+  {
+   "title": "Пять месяцев за частоколом",
+   "text": "Ждать пришлось из-за ветров. Марко пишет, что путешественники вышли на берег, построили деревянные укрепления и жили в них, опасаясь людоедов. Издание Рамузио добавляет подробности: людей было около двух тысяч, со стороны суши вырыли рвы, концы которых упирались в гавань. Та же версия сообщает, что островитяне всё-таки доверяли пришельцам и носили им еду. Страх и торговля уживались у одного забора.",
+   "src": [
+    12,
+    13
+   ]
+  },
+  {
+   "title": "Что ели и пили",
+   "text": "Пшеницы нет, зато есть рис, отличная рыба и много крупных орехов. Больше всего Марко занимает вино из дерева: надрезал ветку, подставил горшок — и за сутки он полон; если течь перестало, поливают корни. Это, по-видимому, сок пальмы, и приём жив до сих пор: сок сахарной пальмы пьют свежим, дают ему перебродить или уваривают в сахар. Людоедство, которого так боялись в лагере, — его слова о соседях, и подтверждения ему здесь источники не дают.",
+   "src": [
+    14,
+    15
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Стоянка",
+   "value": "пять месяцев (по книге)",
+   "src": [
+    2
+   ]
+  },
+  {
+   "label": "Людей на берегу",
+   "value": "около 2000 (только у Рамузио)",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1267",
+   "text": "По традиции, основано государство Самудра.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1297",
+   "text": "Смерть Малик ас-Салиха, арабская надпись на могиле.",
+   "src": [
+    7,
+    8
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Юл не сомневается, что Марко диктовал «Саматра», то есть Самудра.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "I have little doubt that in Marco’s dictation the name was really _Samatra_"
+  },
+  {
+   "n": 2,
+   "text_ru": "Юл искал бы город Самудру у вершины залива Пасей: удобное укрытие для ханского флота в юго-западный муссон.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "I should seek Samudra near the head of the estuary-like Gulf of Pasei"
+  },
+  {
+   "n": 3,
+   "text_ru": "Крупный строевой лес растёт у самого берега этого залива и годился бы для частокола Марко.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "Fine timber, of great size, grows close to the shore of this bay,[1] and would furnish material for Marco’s stockades."
+  },
+  {
+   "n": 4,
+   "text_ru": "Самудра-Пасай — мусульманское государство на северном берегу Суматры, существовавшее с XIII по XVI век.",
+   "source_url": "https://en.wikipedia.org/wiki/Samudera_Pasai_Sultanate",
+   "source_title": "Samudera Pasai Sultanate — Wikipedia",
+   "quote": "was a Muslim kingdom on the north coast of Sumatra from the 13th to the 16th centuries."
+  },
+  {
+   "n": 5,
+   "text_ru": "Считается, что государство основал в 1267 году Мерах Силу, принявший ислам и имя Малик ас-Салих.",
+   "source_url": "https://en.wikipedia.org/wiki/Samudera_Pasai_Sultanate",
+   "source_title": "Samudera Pasai Sultanate — Wikipedia",
+   "quote": "The kingdom was believed to have been founded by Merah Silu, who later converted to Islam and adopted the name Malik ul Salih, in the year 1267 CE."
+  },
+  {
+   "n": 6,
+   "text_ru": "Мара Силу, найдя это место, назвал его Самудрой — по-санскритски «океан».",
+   "source_url": "https://en.wikipedia.org/wiki/Malikussaleh",
+   "source_title": "Malikussaleh — Wikipedia",
+   "quote": "When he first discovered the place that he would later rule, he named it Samudera, meaning ocean in Sanskrit (samudra)."
+  },
+  {
+   "n": 7,
+   "text_ru": "Гробница Малик ас-Салиха — древнейшее свидетельство об этом государстве; она говорит о его смерти в 1297 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Malikussaleh",
+   "source_title": "Malikussaleh — Wikipedia",
+   "quote": "Malik's tomb is the oldest evidence known of the establishment in Southeast Asia, indicating his death in 1297."
+  },
+  {
+   "n": 8,
+   "text_ru": "Надёжные следы ислама в Индонезии начинаются на севере Суматры лишь в конце XIII века; царская могила 1297 года в Самудре надписана по-арабски.",
+   "source_url": "https://en.wikipedia.org/wiki/Samudera_Pasai_Sultanate",
+   "source_title": "Samudera Pasai Sultanate — Wikipedia",
+   "quote": "A 1297 royal tomb at Samudra is inscribed entirely in Arabic."
+  },
+  {
+   "n": 9,
+   "text_ru": "Юл замечает, что в 1292 году Марко ничего не говорит о здешнем исламе; возможно, Малик ас-Салих ещё не обратился.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "We find in 1292 that Marco says nothing of Mahomedanism"
+  },
+  {
+   "n": 10,
+   "text_ru": "После распада власти Шривиджаи чужеземных купцов тянуло в гавани северной Суматры, подальше от пиратских гнёзд юга пролива.",
+   "source_url": "https://en.wikipedia.org/wiki/Samudera_Pasai_Sultanate",
+   "source_title": "Samudera Pasai Sultanate — Wikipedia",
+   "quote": "drew foreign traders to harbours on the northern Sumatran shores of the Bay of Bengal, safe from the pirate lairs at the southern end of the Strait of Malacca."
+  },
+  {
+   "n": 11,
+   "text_ru": "За побережьем лежали земли, богатые золотом и лесными товарами.",
+   "source_url": "https://en.wikipedia.org/wiki/Samudera_Pasai_Sultanate",
+   "source_title": "Samudera Pasai Sultanate — Wikipedia",
+   "quote": "Northern Sumatra had a hinterland rich in gold and forest produce"
+  },
+  {
+   "n": 12,
+   "text_ru": "По версии Рамузио, Марко высадился с двумя тысячами людей, и они окопались от суши, упираясь рвами в гавань.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "he landed with about 2000 men in his company; they dug large ditches on the landward side to encompass the party, resting at either end on the sea-haven"
+  },
+  {
+   "n": 13,
+   "text_ru": "Там же сказано, что островитяне, доверяя пришельцам, снабжали их едой и всем нужным.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "the Islanders having confidence in the party supplied them with victuals and other things needful."
+  },
+  {
+   "n": 14,
+   "text_ru": "Сок сахарной пальмы пьют свежим или дают ему перебродить в пальмовое вино.",
+   "source_url": "https://en.wikipedia.org/wiki/Arenga_pinnata",
+   "source_title": "Arenga pinnata — Wikipedia",
+   "quote": "The sap is collected and made as lahang, a traditional cold sweet drink, and is also fermented into vinegar (Filipino sukang kaong), palm wine"
+  },
+  {
+   "n": 15,
+   "text_ru": "Из того же сока в Индонезии варят пальмовый сахар.",
+   "source_url": "https://en.wikipedia.org/wiki/Arenga_pinnata",
+   "source_title": "Arenga pinnata — Wikipedia",
+   "quote": "Sugar (jaggery) is also commonly derived from the fresh sap in Indonesia and the Philippines."
+  },
+  {
+   "n": 16,
+   "text_ru": "Малайское предание рассказывает, что Малик ас-Салих женился на дочери царя соседнего Перлака.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "He married the daughter of the King of _Parlák_"
+  },
+  {
+   "n": 101,
+   "text_ru": "В XIV веке имя города Самудра, вероятно, распространилось на весь остров.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "probably led in the course of the 14th century to the extension of the name of Sumatra to the whole island."
+  },
+  {
+   "n": 102,
+   "text_ru": "Самудра к концу XIII века — одно из двух малых мусульманских торговых царств севера Суматры, рядом с Перлаком.",
+   "source_url": "https://en.wikipedia.org/wiki/Samudera_Pasai_Sultanate",
+   "source_title": "Samudera Pasai Sultanate — Wikipedia",
+   "quote": "Two small Muslim trading kingdoms existed by that time at Pasai and Peureulak or Perlak."
+  },
+  {
+   "n": 103,
+   "text_ru": "Гавани северной Суматры были доступны купцам архипелага, искавшим корабли из Индийского океана.",
+   "source_url": "https://en.wikipedia.org/wiki/Samudera_Pasai_Sultanate",
+   "source_title": "Samudera Pasai Sultanate — Wikipedia",
+   "quote": "It was accessible to all the merchants of the archipelago who wanted to meet ships from the Indian Ocean."
+  },
+  {
+   "n": 104,
+   "text_ru": "По версии Рамузио, путешественники окопались из страха перед людоедами.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "for fear of those brutes of man-eaters"
+  },
+  {
+   "n": 105,
+   "text_ru": "Рыбы здесь вдоволь, лучшей на свете; пшеницы нет, едят рис.",
+   "source_url": "https://www.gutenberg.org/ebooks/12410",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. II",
+   "quote": "There is abundance of fish to be had, the best in the world. The people have no wheat, but live on rice."
+  },
+  {
+   "n": 106,
+   "text_ru": "Мавзолей в Пасее датируется 1297 годом и украшен арабскими надписями.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%D0%B5%D0%B9",
+   "source_title": "Пасей — Википедия",
+   "quote": "Королевский мавзолей в Пасае датируется 1297 годом и украшен надписями на арабском языке."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Пасей",
+ "why": "Даты основания и обращения царя — из позднего предания. Две тысячи человек и доверие островитян есть только у Рамузио. Место города Самудра точно не установлено. Что пальма Марко — именно сахарная, не доказано. | Лицо места: Что именно осталось от самого города, по источникам неясно.",
+ "status": "proposal",
+ "famous": {
+  "text": "Самудра — небольшое торговое царство, где купцы архипелага встречали корабли из Индийского океана. Имя оказалось долговечнее самого города: в XIV веке «Суматрой», по-видимому, стали называть весь огромный остров.",
+  "src": [
+   101,
+   102,
+   103
+  ]
+ },
+ "danger": {
+  "text": "Марко и его спутники боялись местных людоедов и отгородились от суши укреплениями. Это его рассказ о чужом народе; подтверждения для Самудры нет. Настоящей бедой была погода, запершая флот на пять месяцев.",
+  "src": [
+   104
+  ]
+ },
+ "interest": {
+  "text": "Рыбу Марко хвалит как лучшую на свете, ели здесь рис, а пили пальмовое вино — и белое, и красное.",
+  "src": [
+   105
+  ]
+ },
+ "today": {
+  "text": "Здесь стоит мавзолей самудрских государей с арабскими надписями 1297 года — самый ясный след того времени.",
+  "src": [
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Флот шёл в Персию с монгольской невестой и застрял: ветер не пускал через Бенгальский залив. Марко провёл здесь пять месяцев — в деревянных укреплениях на берегу, среди рыбы, риса и пальмового вина.",
+  "para": "§ 167.1",
+  "quote": "где я, Марко Поло, прожил пять месяцев за непогодою; мешала она нам плыть дальше"
+ },
+ "tagline": "Гавань, давшая имя всей Суматре"
+}

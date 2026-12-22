@@ -1,0 +1,313 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "ayas",
+ "year": 1271,
+ "lead": "Главный порт Киликийской Армении, где товары из глубины Азии грузились на итальянские корабли. Отсюда Поло дважды трогаются на восток; один раз их возвращает весть об избрании папы.",
+ "ident": {
+  "text": "«Лаяс» книги — это Аяс, в древности Эги, на берегу Искендерунского залива; сегодня город Юмурталык. Юл перечисляет множество написаний — Аяццо, Джацца, Лайяс — и совпадения полные: порт Малой Армении, где скупали пряности и ткани с востока, как и пишет Марко.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Порт, где сходятся пути",
+   "text": "В XIII веке Аяс вырос в крупный порт Киликийского армянского королевства. Юл называет его одним из главных мест отправки азиатских товаров, приходивших через Тебриз; итальянские республики ходили сюда часто, а у венецианцев был здесь свой управляющий — байло. Марко пишет о том же: сюда свозят всё дорогое из глубины страны и из Венеции с Генуей.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Царь между двух огней",
+   "text": "Киликийская Армения покорилась монголам ещё при царе Хетуме I, и книга это помнит: царь «подвластен татарам». В 1269 году Хетум передал престол сыну Левону II. Левону пришлось жить на два фронта: быть подданным монголов и одновременно платить большую дань мамлюкам. Дань не спасала: мамлюки нападали на Киликию раз в несколько лет.",
+   "src": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Что случилось в 1271 году",
+   "text": "По книге, султан «Бандокдер», то есть Бейбарс, напал на Армению, и двое монахов испугались и повернули назад. Юл считает это место трудным: большие вторжения Бейбарса в Киликию случились в 1266 и в 1275 году, а в 1271-м подтверждений нет. Он находит лишь косвенное: осенью были набег татар на северную Сирию и поход султана на Алеппо. Как было на самом деле, установить нельзя.",
+   "src": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "title": "Гавань",
+   "text": "Венецианский писатель Марино Санудо описал её так: у Аяса есть гавань, а перед ней отмель, похожая на риф, — к ней крепят канаты судов, а якоря кладут в сторону берега. Беда пришла ещё в 1269 году: сильное землетрясение в Киликии унесло, по большинству источников, около восьми тысяч жизней.",
+   "src": [
+    13,
+    14
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Погибшие в землетрясении 1269 года",
+   "value": "около 8000",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1266",
+   "text": "Бейбарс вторгается в Киликию.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1269",
+   "text": "Хетум I передаёт власть Левону II; в мае сильное землетрясение.",
+   "src": [
+    7,
+    14
+   ]
+  },
+  {
+   "date": "1271, 1 сентября",
+   "text": "Теобальд избран папой; весть догоняет Поло в Лаясе.",
+   "src": [
+    15
+   ]
+  },
+  {
+   "date": "1271, осень",
+   "text": "Набег татар на северную Сирию и поход султана.",
+   "src": [
+    11
+   ]
+  },
+  {
+   "date": "1275",
+   "text": "Мамлюки сжигают Лаяс и Сис.",
+   "src": [
+    12
+   ]
+  },
+  {
+   "date": "1294",
+   "text": "Генуэзцы разбивают венецианский флот у Аяса.",
+   "src": [
+    16
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Аяс (в древности Эги) — порт на Искендерунском заливе.",
+   "source_url": "https://en.wikipedia.org/wiki/Yumurtal%C4%B1k",
+   "source_title": "Yumurtalık — Wikipedia",
+   "quote": "This Cilician port city is located on the Gulf of Issus, the modern Gulf of İskenderun."
+  },
+  {
+   "n": 2,
+   "text_ru": "По-армянски город звался Аяс, венецианцы называли его Айяццо и Лайяццо.",
+   "source_url": "https://en.wikipedia.org/wiki/Yumurtal%C4%B1k",
+   "source_title": "Yumurtalık — Wikipedia",
+   "quote": "It was known locally as Ayas (Այաս), which became Aiazzo or (incorporating the definite article) Laiazzo in Venetian"
+  },
+  {
+   "n": 3,
+   "text_ru": "Юл: Аяс стоял на месте древних Эг и был главным портом Киликийской Армении.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "occupied the site of ancient Aegae, and was the chief"
+  },
+  {
+   "n": 4,
+   "text_ru": "В XIII веке город вырос в крупный порт Киликийского армянского королевства.",
+   "source_url": "https://en.wikipedia.org/wiki/Yumurtal%C4%B1k",
+   "source_title": "Yumurtalık — Wikipedia",
+   "quote": "grew to become an important Mediterranean port of the Armenian Kingdom of Cilicia."
+  },
+  {
+   "n": 5,
+   "text_ru": "Юл: во второй половине XIII века одно из главных мест отправки азиатских товаров из Тебриза; итальянские суда ходили туда часто.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "chief places for the shipment of Asiatic wares arriving through Tabriz"
+  },
+  {
+   "n": 6,
+   "text_ru": "Юл: у венецианцев там был байло.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The Venetians had a Bailo resident there."
+  },
+  {
+   "n": 7,
+   "text_ru": "Хетум I в 1269 году передал власть сыну Левону II, платившему мамлюкам большую дань.",
+   "source_url": "https://en.wikipedia.org/wiki/Armenian_Kingdom_of_Cilicia",
+   "source_title": "Armenian Kingdom of Cilicia — Wikipedia",
+   "quote": "In 1269, Het'um I abdicated in favour of his son Levon II, who paid large annual tributes to the Mamluks."
+  },
+  {
+   "n": 8,
+   "text_ru": "Левон оказался подданным монголов и одновременно данником мамлюков.",
+   "source_url": "https://en.wikipedia.org/wiki/Baybars",
+   "source_title": "Baybars — Wikipedia",
+   "quote": "Leo was left in the awkward situation of keeping Cilicia as a subject of the Mongol Empire, while at the same time paying tribute to the Mamluks."
+  },
+  {
+   "n": 9,
+   "text_ru": "Даже при дани мамлюки нападали на Киликию каждые несколько лет.",
+   "source_url": "https://en.wikipedia.org/wiki/Armenian_Kingdom_of_Cilicia",
+   "source_title": "Armenian Kingdom of Cilicia — Wikipedia",
+   "quote": "Even with the tributes, the Mamluks continued to attack Cilicia every few years."
+  },
+  {
+   "n": 10,
+   "text_ru": "Юл: Бейбарс вторгался в Киликию в 1266 году.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "He had invaded it in 1266"
+  },
+  {
+   "n": 11,
+   "text_ru": "Юл: в 1271 году есть лишь косвенное подтверждение: набег татар на северную Сирию в октябре и поход султана.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the Tartars made an incursion in northern Syria"
+  },
+  {
+   "n": 12,
+   "text_ru": "Юл: второе вторжение, когда сожгли Лаяс и Сис, было в 1275 году.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "his second devastating invasion, during which he burnt both Layas and Sis, the king’s residence, took place in 1275"
+  },
+  {
+   "n": 13,
+   "text_ru": "Юл по Марино Санудо: гавань с отмелью-рифом перед ней, к которой крепили канаты судов.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Laiacio has a haven, and a shoal in front of it that we might rather call a reef"
+  },
+  {
+   "n": 14,
+   "text_ru": "Землетрясение 14 мая 1269 года в Киликии: по большинству источников около 8000 погибших.",
+   "source_url": "https://en.wikipedia.org/wiki/1269_Cilicia_earthquake",
+   "source_title": "1269 Cilicia earthquake — Wikipedia",
+   "quote": "Most sources give a death toll of 8,000 in the Armenian Kingdom of Cilicia"
+  },
+  {
+   "n": 15,
+   "text_ru": "Юл: папу выбрали 1 сентября 1271 года.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "did not take place till 1st September, 1271"
+  },
+  {
+   "n": 16,
+   "text_ru": "В 1294 году у Лайяццо генуэзский флот победил венецианский.",
+   "source_url": "https://en.wikipedia.org/wiki/Yumurtal%C4%B1k",
+   "source_title": "Yumurtalık — Wikipedia",
+   "quote": "The Battle of Laiazzo in 1294, in which the navy of the Republic of Genoa overcame that of the Republic of Venice"
+  },
+  {
+   "n": 101,
+   "text_ru": "Торговлю с европейцами обеспечивали гавани, одна из главных — Аяс.",
+   "source_url": "https://en.wikipedia.org/wiki/Armenian_Kingdom_of_Cilicia",
+   "source_title": "Armenian Kingdom of Cilicia — Wikipedia",
+   "quote": "The three primary harbours of the Armenian Kingdom, which were vital to its economy and defense, were the fortified coastal sites at Ayas and Korikos"
+  },
+  {
+   "n": 102,
+   "text_ru": "Киликийская Армения процветала, Аяс был центром торговли Восток–Запад.",
+   "source_url": "https://en.wikipedia.org/wiki/Armenian_Kingdom_of_Cilicia",
+   "source_title": "Armenian Kingdom of Cilicia — Wikipedia",
+   "quote": "Cilician Armenia thrived economically, with the port of Ayas serving as a center for East–West trade."
+  },
+  {
+   "n": 103,
+   "text_ru": "Мамлюки нападали на Киликию каждые несколько лет, несмотря на дань.",
+   "source_url": "https://en.wikipedia.org/wiki/Armenian_Kingdom_of_Cilicia",
+   "source_title": "Armenian Kingdom of Cilicia — Wikipedia",
+   "quote": "Even with the tributes, the Mamluks continued to attack Cilicia every few years."
+  },
+  {
+   "n": 104,
+   "text_ru": "Юл: утверждение о вторжении Бейбарса в 1271 году — трудность.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "is a difficulty."
+  },
+  {
+   "n": 105,
+   "text_ru": "Юл: итальянское spezerie включало много больше пряностей.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "included a vast deal more than ginger"
+  },
+  {
+   "n": 106,
+   "text_ru": "Юл: в списках пряностей Пеголотти — лекарства, краски, металлы, воск, хлопок.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "we find drugs, dye-stuffs, metals, wax, cotton,"
+  },
+  {
+   "n": 107,
+   "text_ru": "Юмурталык — средиземноморский порт и курорт примерно в 40 км от Аданы.",
+   "source_url": "https://en.wikipedia.org/wiki/Yumurtal%C4%B1k",
+   "source_title": "Yumurtalık — Wikipedia",
+   "quote": "It is a Mediterranean port and resort town at a distance of about 40 km from Adana city."
+  },
+  {
+   "n": 108,
+   "text_ru": "Сохранились три круглые башни и многогранный бастион.",
+   "source_url": "https://en.wikipedia.org/wiki/Yumurtal%C4%B1k",
+   "source_title": "Yumurtalık — Wikipedia",
+   "quote": "Three round towers and a polygonal bastion survive"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%AE%D0%BC%D1%83%D1%80%D1%82%D0%B0%D0%BB%D1%8B%D0%BA",
+ "status": "proposal",
+ "why": "Землетрясение произошло северо-восточнее Аданы; насколько пострадал Аяс, не установлено. Дата нашествия Бейбарса в тексте книги спорна. Русская Википедия датирует землетрясение 1268 годом и называет более 60 000 погибших; взяты дата и число из английской статьи. | Лицо места: Что именно сохранилось из крепости времён Поло, неясно: морской замок датируется армянским временем, а крепость перестроена османами.",
+ "famous": {
+  "text": "Аяс был воротами караванной торговли: сюда приходили дорогие товары из глубины Азии, здесь их покупали венецианцы и генуэзцы. Расцвет пришёлся на XIII век.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Царство платило дань мамлюкам, и всё равно они нападали. В книге поход Бейбарса заставляет монахов повернуть назад, хотя историки не подтверждают вторжения именно в 1271 году.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "interest": {
+  "text": "Здесь торговали пряностями, тканями и прочим дорогим товаром; Юл напоминает, что итальянское «spezerie» значило гораздо больше, чем пряности: лекарства, краски, металлы, воск, хлопок.",
+  "src": [
+   105,
+   106
+  ]
+ },
+ "today": {
+  "text": "На месте Аяса — город Юмурталык, средиземноморский порт и курорт в провинции Адана; сохранились башни и бастион крепости.",
+  "src": [
+   107,
+   108
+  ]
+ },
+ "why_here": {
+  "text": "По книге, Поло выходят из Акры на восток и добираются до Лаяса, где их догоняет гонец: легата выбрали папой. Армянский царь даёт им галеру назад в Акру. Потом они снова идут в Лаяс уже с двумя монахами.",
+  "para": "§ 12.1",
+  "quote": "Армянский царь снарядил для братьев галеру и с почетом отослал их к легату."
+ },
+ "tagline": "Армянский порт, где пряности Востока садились на корабли"
+}

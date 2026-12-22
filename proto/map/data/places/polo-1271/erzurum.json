@@ -1,0 +1,205 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "erzurum",
+ "year": 1272,
+ "lead": "Большой город на армянском нагорье, высоко и холодно. За тридцать лет до рассказа Марко его взяли штурмом монголы.",
+ "ident": {
+  "text": "«Аргирон» — Эрзурум: Юл прямо пишет, что Арзирон есть Эрзрум, и что европейцы долго звали город «Эрзерон». Название, по статье, пошло от соседнего разорённого города: «Арзен ромеев». Что Марко тут был, книга не говорит; через город шла дорога из Аяса в Тебриз.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "После штурма",
+   "text": "До монголов город был в руках сельджуков, а большинство жителей составляли армяне. В 1242 году монгольский военачальник Байджу осадил Эрзурум и велел снести стены; город разграбили и опустошили. Годом позже монголы разбили султана при Кёсе-даге, и сельджуки стали их вассалами. Так что в пору Поло это город под чужой верховной властью, ещё не забывший разгром.",
+   "src": [
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Холодный город",
+   "text": "Эрзурум лежит на высоте около 1900 метров. Зима здесь очень холодная и снежная; даже путешественник Одорик, побывавший тут позже Поло, отметил, что город «сильно холодный». Марко об этом не пишет — он говорит лишь о том, что татары летом приходят пасти скот на богатые пастбища Великой Армении, а зимой уходят в тепло.",
+   "src": [
+    8,
+    9,
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Высота над морем",
+   "value": "1900 м",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1242",
+   "text": "Монголы берут Эрзурум и разоряют его.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1243",
+   "text": "Поражение сельджуков при Кёсе-даге.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Юл: Арзирон — это Эрзрум, франки ещё при Турнефоре звали его Эрзероном.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Arziron is ERZRUM, which, even in Tournefort’s time, the Franks called Erzeron"
+  },
+  {
+   "n": 2,
+   "text_ru": "Название, по одной версии, от разрушенного соседнего Арцна: «Арзен ромеев».",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B7%D1%83%D1%80%D1%83%D0%BC",
+   "source_title": "Эрзурум — Википедия",
+   "quote": "который с этого времени стал называться Ардзн-Рум, что означает «Римский Ардзн»"
+  },
+  {
+   "n": 3,
+   "text_ru": "Юл: главная торговля Аяса шла с Тебризом через Сивас, Эрзинджан и Эрзурум.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The great trade of Ayas was with Tabriz, viâ Sivas, Erzingan, and Erzrum"
+  },
+  {
+   "n": 4,
+   "text_ru": "В 1242 году Эрзурум пал после монгольской осады, его разграбили.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzurum",
+   "source_title": "Erzurum — Wikipedia",
+   "quote": "Erzen-Erzurum fell to the Mongol siege in 1242, and the city was looted and devastated."
+  },
+  {
+   "n": 5,
+   "text_ru": "Байджу в 1242 году приказал снести городские стены.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B7%D1%83%D1%80%D1%83%D0%BC",
+   "source_title": "Эрзурум — Википедия",
+   "quote": "В 1242 году Байджу осадил Эрзурум и приказал снести городские стены."
+  },
+  {
+   "n": 6,
+   "text_ru": "После 1243 года и до конца XIII века сельджукские султаны были вассалами ильханов.",
+   "source_url": "https://en.wikipedia.org/wiki/Sultanate_of_Rum",
+   "source_title": "Sultanate of Rum — Wikipedia",
+   "quote": "For the remainder of the 13th century, the Seljuks acted as vassals of the Ilkhanate."
+  },
+  {
+   "n": 7,
+   "text_ru": "В сельджукскую пору большинство горожан были армянами.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B7%D1%83%D1%80%D1%83%D0%BC",
+   "source_title": "Эрзурум — Википедия",
+   "quote": "В сельджукский период большую часть населения города продолжали составлять армяне."
+  },
+  {
+   "n": 8,
+   "text_ru": "Город лежит на высоте 1900 м.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzurum",
+   "source_title": "Erzurum — Wikipedia",
+   "quote": "is 1,900 meters (6,233 feet) above sea level."
+  },
+  {
+   "n": 9,
+   "text_ru": "Зимы очень холодные и снежные.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzurum",
+   "source_title": "Erzurum — Wikipedia",
+   "quote": "with very cold, snowy winters and warm, dry summers."
+  },
+  {
+   "n": 10,
+   "text_ru": "Юл: Одорик назвал город очень холодным.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "says it “is mighty cold.”"
+  },
+  {
+   "n": 101,
+   "text_ru": "Эрзурум стоит на месте древней Феодосиополя.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzurum",
+   "source_title": "Erzurum — Wikipedia",
+   "quote": "It is the site of ancient Theodosiopolis."
+  },
+  {
+   "n": 102,
+   "text_ru": "Нынешнее имя город получил после завоевания сельджуками (1071).",
+   "source_url": "https://en.wikipedia.org/wiki/Erzurum",
+   "source_title": "Erzurum — Wikipedia",
+   "quote": "It received its present name after its conquest by the Seljuk Turks following the Battle of Manzikert in 1071."
+  },
+  {
+   "n": 103,
+   "text_ru": "В 1242 году город разграблен монголами.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzurum",
+   "source_title": "Erzurum — Wikipedia",
+   "quote": "the city was looted and devastated."
+  },
+  {
+   "n": 104,
+   "text_ru": "Средний минимум января около −16 °C.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzurum",
+   "source_title": "Erzurum — Wikipedia",
+   "quote": "January is the coldest month, with an average minimum daily temperature around -16 C."
+  },
+  {
+   "n": 105,
+   "text_ru": "Эрзурум — крупнейший город и столица провинции на востоке Турции.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzurum",
+   "source_title": "Erzurum — Wikipedia",
+   "quote": "is a city in eastern Turkey. It is the largest city and capital of Erzurum Province"
+  },
+  {
+   "n": 106,
+   "text_ru": "В городе есть зимние спортивные объекты; он принимал Универсиаду 2011 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Erzurum",
+   "source_title": "Erzurum — Wikipedia",
+   "quote": "Erzurum has winter sports facilities, hosted the 2011 Winter Universiade"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B7%D1%83%D1%80%D1%83%D0%BC",
+ "status": "proposal",
+ "why": "Дата Одорика не взята из источника. Был ли Марко в Эрзуруме, не установлено. | Лицо места: Для «чем торговали и что смотрели» источника нет.",
+ "famous": {
+  "text": "Эрзурум — древняя Феодосиополь, город на востоке Анатолии. Сельджуки дали ему нынешнее имя.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Недавняя война: в 1242 году город взяли и разорили монголы. Зимой к этому добавлялись морозы.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "today": {
+  "text": "Эрзурум — крупнейший город и центр провинции на востоке Турции, известный зимними видами спорта.",
+  "src": [
+   105,
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Марко упоминает Аргирон одной строкой, после Арзинги, среди других городов Великой Армении.",
+  "para": "§ 22.2",
+  "quote": "Есть еще города Аргирон и Дарзизи."
+ },
+ "tagline": "Холодный город на армянском нагорье, взятый монголами"
+}

@@ -1,0 +1,360 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "venice",
+ "year": 1271,
+ "lead": "Отсюда семнадцатилетний Марко уходит на восток. Венеция 1271 года — город на островах лагуны, живущий морем: её купеческие конвои ходят к восточным рынкам, а правит ею дож рядом со знатными семьями. Только что кончилась долгая война с Генуей.",
+ "ident": {
+  "text": "Здесь отождествлять почти нечего: книга называет город прямо и зовёт Марко «гражданином Венеции». Оговорка одна: архивы не знают ни точной даты, ни точного места его рождения, и версии о Корчуле или Константинополе большинство учёных не приняло.",
+  "src": [
+   12,
+   13
+  ]
+ },
+ "sections": [
+  {
+   "title": "Кто правит",
+   "text": "С 1268 года дожем был Лоренцо Тьеполо — человек моря и войны: в 1258 году он разбил генуэзцев у Акры. Дож считался главой исполнительной власти, но правил не один: городом распоряжался Большой совет из членов знатных семей. Народное собрание в XIII веке шаг за шагом лишали полномочий, и власть стягивалась в руки немногих фамилий. Именно из этого мира деловых домов и вышли Поло.",
+   "src": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Рынок на Риальто",
+   "text": "Торговля шла главным образом морем. Купеческие галеры ходили караванами под охраной вооружённых судов — такой конвой называли «муда», и направлялись они к восточным рынкам, прежде всего в Константинополь. На рынке Риальто сходились хлопок, ткани, железо, лес, квасцы, соль и пряности. Соль была отдельной статьёй богатства: солеварни Кьоджи в XIII веке достигли расцвета и стали крупнейшими в Средиземноморье. Пеньку для корабельных канатов с XIII века везли из Руси через Чёрное море.",
+   "src": [
+    7,
+    8,
+    9,
+    11
+   ]
+  },
+  {
+   "title": "Верфь и война",
+   "text": "Государственный Арсенал уже в начале XIII века строил и чинил корабли. Мир, в котором рос Марко, не был мирным: с 1255 года Венеция воевала с Генуей из-за восточных путей, и в 1270 году в Кремоне заключили мир. В том же году вспыхнула новая ссора — с союзом итальянских городов, среди которых были Болонья, Верона, Мантуя и Анкона. В 1271-м венецианцам пришлось сперва туго, потом они взяли верх.",
+   "src": [
+    10,
+    3,
+    4,
+    14
+   ]
+  },
+  {
+   "title": "Город, который уже видел чужие сокровища",
+   "text": "За два поколения до Марко, в 1204 году, венецианцы с крестоносцами взяли и разграбили Константинополь. Среди добычи были позолоченные бронзовые кони с константинопольского ипподрома — их подняли над входом в собор Святого Марка. Мальчик Марко ходил под ними. Отца он увидел уже подростком: когда братья вернулись в 1269 году, жены Николая не было в живых, а сыну, по рукописям, которым следует Юл, было пятнадцать (в переводе Минаева — двенадцать).",
+   "src": [
+    15,
+    16,
+    12
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей около 1300 года",
+   "value": "110–180 тысяч",
+   "src": [
+    17
+   ]
+  },
+  {
+   "label": "Возраст Марко при выходе",
+   "value": "около 17 лет",
+   "src": [
+    18
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1258",
+   "text": "Лоренцо Тьеполо разбивает генуэзцев у Акры.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1268",
+   "text": "Тьеполо избран дожем.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "1269",
+   "text": "Николай и Матвей Поло возвращаются в Венецию.",
+   "src": [
+    16
+   ]
+  },
+  {
+   "date": "1270",
+   "text": "Мир с Генуей в Кремоне; начинается ссора с союзом итальянских городов.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1271",
+   "text": "Поло отправляются на восток.",
+   "src": [
+    18
+   ]
+  },
+  {
+   "date": "1275",
+   "text": "Умирает дож Тьеполо.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Лоренцо Тьеполо был дожем с 1268 года до смерти в 1275 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Lorenzo_Tiepolo",
+   "source_title": "Lorenzo Tiepolo — Wikipedia",
+   "quote": "Lorenzo Tiepolo (died 15 August 1275) was doge of the Republic of Venice from 1268 until his death."
+  },
+  {
+   "n": 2,
+   "text_ru": "В войне святого Саввы Тьеполо разбил генуэзцев у Акры в 1258 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Lorenzo_Tiepolo",
+   "source_title": "Lorenzo Tiepolo — Wikipedia",
+   "quote": "during the War of Saint Sabas with Genoa, he defeated the Genoese at the Battle of Acre in 1258."
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1270 году подписан мир с Генуей в Кремоне, и тогда же началась война с союзом итальянских городов.",
+   "source_url": "https://en.wikipedia.org/wiki/Lorenzo_Tiepolo",
+   "source_title": "Lorenzo Tiepolo — Wikipedia",
+   "quote": "however, in that same year a war broke out between Venice and a league of Italian cities including Bologna, Treviso, Verona, Mantua, Ferrara, Cremona, Recanati, and Ancona"
+  },
+  {
+   "n": 4,
+   "text_ru": "После неудачи в 1271 году венецианцы взяли верх.",
+   "source_url": "https://en.wikipedia.org/wiki/Lorenzo_Tiepolo",
+   "source_title": "Lorenzo Tiepolo — Wikipedia",
+   "quote": "After an initial setback in 1271, the Venetians were able to regain the upper hand"
+  },
+  {
+   "n": 5,
+   "text_ru": "В XIII веке народное собрание лишали полномочий, власть сосредоточивалась в руках немногих семей.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+   "source_title": "Republic of Venice — Wikipedia",
+   "quote": "In the 13th century the popular assembly of the concio was progressively stripped of all its powers"
+  },
+  {
+   "n": 6,
+   "text_ru": "Городом правил Большой совет из членов знатных семей.",
+   "source_url": "https://en.wikipedia.org/wiki/Venice",
+   "source_title": "Venice — Wikipedia",
+   "quote": "The city was governed by the Great Council, which was made up of members of the noble families of Venice."
+  },
+  {
+   "n": 7,
+   "text_ru": "С XII века существовали «муды» — караваны купеческих галер под охраной вооружённых судов.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+   "source_title": "Republic of Venice — Wikipedia",
+   "quote": "the creation of the mude, caravans of merchant galleys which, escorted by armed ships, headed towards the eastern markets, starting with that of Constantinople."
+  },
+  {
+   "n": 8,
+   "text_ru": "На рынке Риальто торговали хлопком, тканями, железом, лесом, квасцами, солью и пряностями.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+   "source_title": "Republic of Venice — Wikipedia",
+   "quote": "crowded the central Rialto market were: cotton, fabrics, iron, wood, alum, salt and spices"
+  },
+  {
+   "n": 9,
+   "text_ru": "Солеварни Кьоджи достигли расцвета в XIII веке и стали крупнейшими в Средиземноморье.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+   "source_title": "Republic of Venice — Wikipedia",
+   "quote": "the district of Chioggia which over the centuries became the greatest salt producer in the Mediterranean, reaching its peak in the 13th century."
+  },
+  {
+   "n": 10,
+   "text_ru": "Венецианский Арсенал уже существовал в начале XIII века.",
+   "source_url": "https://en.wikipedia.org/wiki/Venetian_Arsenal",
+   "source_title": "Venetian Arsenal — Wikipedia",
+   "quote": "It definitely existed by the early 13th century."
+  },
+  {
+   "n": 11,
+   "text_ru": "С XIII века пеньку для канатов ввозили из Руси через Чёрное море.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+   "source_title": "Republic of Venice — Wikipedia",
+   "quote": "starting from the 13th century imported hemp from Russia via the Black Sea."
+  },
+  {
+   "n": 12,
+   "text_ru": "Точные дата и место рождения Марко по архивам неизвестны.",
+   "source_url": "https://en.wikipedia.org/wiki/Marco_Polo",
+   "source_title": "Marco Polo — Wikipedia",
+   "quote": "Marco Polo was born around 1254 in Venice, but the exact date and place of birth are archivally unknown."
+  },
+  {
+   "n": 13,
+   "text_ru": "Версии о рождении на Корчуле или в Константинополе не получили признания большинства учёных.",
+   "source_url": "https://en.wikipedia.org/wiki/Marco_Polo",
+   "source_title": "Marco Polo — Wikipedia",
+   "quote": "such hypotheses failed to gain acceptance among most scholars"
+  },
+  {
+   "n": 14,
+   "text_ru": "Из-за восточных торговых путей в 1255 году разразилась война святого Саввы с Генуей.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+   "source_title": "Republic of Venice — Wikipedia",
+   "quote": "Venice's control over the eastern trade routes became pressing and this caused an increase in conflicts with Genoa which in 1255 exploded into the War of Saint Sabas"
+  },
+  {
+   "n": 15,
+   "text_ru": "Добычей 1204 года были позолоченные бронзовые кони с ипподрома Константинополя, поставленные над входом в собор.",
+   "source_url": "https://en.wikipedia.org/wiki/Venice",
+   "source_title": "Venice — Wikipedia",
+   "quote": "This plunder included the gilt bronze horses from the Hippodrome of Constantinople, which were originally placed above the entrance to the cathedral of Venice"
+  },
+  {
+   "n": 16,
+   "text_ru": "Юл: в 1269 году Николай не застал жену в живых и нашёл сына пятнадцатилетним.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The wife of Nicolo was no longer among the living, but he found his son Marco a fine lad of fifteen."
+  },
+  {
+   "n": 17,
+   "text_ru": "Около 1300 года в Венеции жили 110–180 тысяч человек.",
+   "source_url": "https://en.wikipedia.org/wiki/Venice",
+   "source_title": "Venice — Wikipedia",
+   "quote": "rising up to 110,000–180,000 in 1300."
+  },
+  {
+   "n": 18,
+   "text_ru": "В 1271 году семнадцатилетний Марко с отцом и дядей отправился в Азию.",
+   "source_url": "https://en.wikipedia.org/wiki/Marco_Polo",
+   "source_title": "Marco Polo — Wikipedia",
+   "quote": "In 1271, during the rule of Doge Lorenzo Tiepolo, Marco Polo (at seventeen years of age), his father, and his uncle set off for Asia"
+  },
+  {
+   "n": 101,
+   "text_ru": "Город построен на островах лагуны, разделённых водой и каналами.",
+   "source_url": "https://en.wikipedia.org/wiki/Venice",
+   "source_title": "Venice — Wikipedia",
+   "quote": "It is built on a group of 126 islands that are separated by expanses of open water and by canals"
+  },
+  {
+   "n": 102,
+   "text_ru": "К концу XIII века Венеция была самым процветающим городом Европы.",
+   "source_url": "https://en.wikipedia.org/wiki/Venice",
+   "source_title": "Venice — Wikipedia",
+   "quote": "By the late 13th century, Venice was the most prosperous city in all of Europe."
+  },
+  {
+   "n": 103,
+   "text_ru": "Венеция господствовала в торговле солью и стала крупным посредником на Ближнем Востоке.",
+   "source_url": "https://en.wikipedia.org/wiki/Venice",
+   "source_title": "Venice — Wikipedia",
+   "quote": "Venice dominated the trade in salt"
+  },
+  {
+   "n": 104,
+   "text_ru": "Война святого Саввы шла в 1256–1270 годах.",
+   "source_url": "https://en.wikipedia.org/wiki/War_of_Saint_Sabas",
+   "source_title": "War of Saint Sabas — Wikipedia",
+   "quote": "The War of Saint Sabas (1256–1270"
+  },
+  {
+   "n": 105,
+   "text_ru": "В 1270 году вспыхнула война с лигой итальянских городов.",
+   "source_url": "https://en.wikipedia.org/wiki/Lorenzo_Tiepolo",
+   "source_title": "Lorenzo Tiepolo — Wikipedia",
+   "quote": "in that same year a war broke out between Venice and a league of Italian cities"
+  },
+  {
+   "n": 106,
+   "text_ru": "Купеческие галеры ходили караванами под вооружённой охраной.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+   "source_title": "Republic of Venice — Wikipedia",
+   "quote": "caravans of merchant galleys which, escorted by armed ships, headed towards the eastern markets"
+  },
+  {
+   "n": 107,
+   "text_ru": "На Риальто торговали хлопком, тканями, железом, лесом, квасцами, солью и пряностями.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+   "source_title": "Republic of Venice — Wikipedia",
+   "quote": "crowded the central Rialto market were: cotton, fabrics, iron, wood, alum, salt and spices"
+  },
+  {
+   "n": 108,
+   "text_ru": "Перец упомянут в завещании епископа Орсо Партечипацио в 853 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+   "source_title": "Republic of Venice — Wikipedia",
+   "quote": "the testament of Bishop Orso Participazio, in which pepper is mentioned, dates back to 853."
+  },
+  {
+   "n": 109,
+   "text_ru": "Кони из Константинополя стояли над входом в собор.",
+   "source_url": "https://en.wikipedia.org/wiki/Venice",
+   "source_title": "Venice — Wikipedia",
+   "quote": "the gilt bronze horses from the Hippodrome of Constantinople, which were originally placed above the entrance to the cathedral"
+  },
+  {
+   "n": 110,
+   "text_ru": "Венеция — прибрежный город на северо-востоке Италии, столица области Венето.",
+   "source_url": "https://en.wikipedia.org/wiki/Venice",
+   "source_title": "Venice — Wikipedia",
+   "quote": "Venice is a coastal city in northeastern Italy and the capital of the region of Veneto"
+  },
+  {
+   "n": 111,
+   "text_ru": "Части города связаны 472 мостами.",
+   "source_url": "https://en.wikipedia.org/wiki/Venice",
+   "source_title": "Venice — Wikipedia",
+   "quote": "portions of the city are linked by 472 bridges."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BD%D0%B5%D1%86%D0%B8%D1%8F",
+ "status": "proposal",
+ "why": "Численность жителей дана для 1300 года. Книга в переводе Минаева говорит о двенадцатилетнем Марко, рукописи по Юлу — о пятнадцатилетнем. Что братья ушли именно из города в 1271 году, а не позже, расходится с ru/en статьёй о Тьеполо, где назван 1273 год. | Лицо места: Выражение «самый процветающий» — оценка английской статьи без года.",
+ "famous": {
+  "text": "Город стоит на островах мелкой лагуны в северной Адриатике. К концу XIII века это был, по оценке, самый процветающий город Европы. Богатство ему давали море, соль и посредничество между Востоком и Западом.",
+  "src": [
+   101,
+   102,
+   103
+  ]
+ },
+ "danger": {
+  "text": "Море кормило и убивало: пятнадцать лет, с 1255 по 1270 год, шла война с Генуей, а в 1270 году началась новая — с союзом городов материка. Купеческие суда поэтому ходили караванами под вооружённой охраной.",
+  "src": [
+   104,
+   105,
+   106
+  ]
+ },
+ "interest": {
+  "text": "На Риальто покупали хлопок, ткани, железо, лес, квасцы, соль и пряности. Пряности здесь знали давно: перец упомянут в завещании венецианского епископа ещё в 853 году. А над входом в собор Святого Марка стояли бронзовые кони, вывезенные из Константинополя.",
+  "src": [
+   107,
+   108,
+   109
+  ]
+ },
+ "today": {
+  "text": "Венеция — столица области Венето на северо-востоке Италии. Исторический город по-прежнему стоит на островах, связанных сотнями мостов.",
+  "src": [
+   110,
+   111
+  ]
+ },
+ "why_here": {
+  "text": "По книге, отец нашёл Марко, когда вернулся от великого хана и узнал, что жена умерла. Братья два года ждали в Венеции нового папу, не дождались и пошли на восток, взяв мальчика с собой.",
+  "para": "§ 10.4",
+  "quote": "Дома узнал Николай, что жена его умерла и оставила ему двенадцатилетнего сына Марко"
+ },
+ "tagline": "Купеческая республика на лагуне и родной город Марко Поло"
+}

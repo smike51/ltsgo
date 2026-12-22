@@ -1,0 +1,235 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "kuhbanan",
+ "year": 1272,
+ "lead": "Горный городок на краю пустыни, где получают тутию — средство для глаз — и делают стальные зеркала. Отсюда начинаются самые тяжёлые переходы.",
+ "ident": {
+  "text": "«Кобинан» — нынешний Кухбенан в провинции Керман: имя совпадает, а тутию здесь добывали и до Марко, и после. Нашлись здесь и железо с медью. Юл сомневается, что город был большим, Сайкс искал старый Кобинан в развалинах неподалёку, а Хутум-Шиндлер замечает, что Марко говорит о Кухбенане лишь на обратной дороге из Кермана, хотя, вероятно, проходил здесь и по пути туда.",
+  "src": [
+   1,
+   6,
+   10,
+   2,
+   3,
+   9,
+   7
+  ]
+ },
+ "sections": [
+  {
+   "title": "Тутия и зеркала",
+   "text": "Марко подробно описывает, как землю кладут в печь, а дым оседает на железной решётке: сверху получается тутия, в огне остаётся шлак, сподий. Это похоже на настоящее получение окиси цинка. Город славился этим задолго до него: о тутии из Кухбенана пишут арабские географы X и XIII веков. Делают здесь и большие зеркала из стали.",
+   "src": [
+    8,
+    2,
+    5,
+    14
+   ]
+  },
+  {
+   "title": "Пустыня по обе стороны",
+   "text": "До Кухбенана семь дней пустоши с горькой солёной водой, после него ещё восемь дней пустыни. Соседняя Деште-Лут считается одним из самых раскалённых мест на Земле. Сам городок стоит у гор, среди садов, и имя его значит «гора диких фисташек».",
+   "src": [
+    11,
+    4,
+    5
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Пустыня от Кермана",
+   "value": "семь дней",
+   "src": [
+    12
+   ]
+  },
+  {
+   "label": "Пустыня после города",
+   "value": "восемь дней",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "X век",
+   "text": "Мукаддаси описывает городок с двумя воротами.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "начало XIII века",
+   "text": "Якут называет Кухбенан крупным вывозчиком тутии.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В Средние века Кухбенан славился тутией — нечистой окисью цинка, которой лечили глаза.",
+   "source_url": "https://en.wikipedia.org/wiki/Kuhbanan",
+   "source_title": "Kuhbanan — Wikipedia",
+   "quote": "Medieval Kuhbanan was renowned for its production of tutty, an impure oxide of zinc used as a salve for the eyes."
+  },
+  {
+   "n": 2,
+   "text_ru": "В начале XIII века Якут называл Кухбенан и соседний Бехабад крупными вывозчиками тутии.",
+   "source_url": "https://en.wikipedia.org/wiki/Kuhbanan",
+   "source_title": "Kuhbanan — Wikipedia",
+   "quote": "In the early 1200s, Yaqut al-Hamawi similarly described Kuhbanan, along with the nearby town of Behabad, as a major exporter of tutty."
+  },
+  {
+   "n": 3,
+   "text_ru": "Перси Сайкс около 1900 года видел здесь выработку тутии, по сути такую же, как сотни лет назад.",
+   "source_url": "https://en.wikipedia.org/wiki/Kuhbanan",
+   "source_title": "Kuhbanan — Wikipedia",
+   "quote": "the process he described was essentially the same as that used hundreds of years earlier."
+  },
+  {
+   "n": 4,
+   "text_ru": "Название значит «гора фисташковых деревьев» — от персидских слов «гора» и «дикая фисташка».",
+   "source_url": "https://en.wikipedia.org/wiki/Kuhbanan",
+   "source_title": "Kuhbanan — Wikipedia",
+   "quote": "The name Kūhbanān means \"pistachio-tree mountain\""
+  },
+  {
+   "n": 5,
+   "text_ru": "Ещё в X веке Мукаддаси описывал здесь маленький город с двумя воротами, садами и пригородом с банями и караван-сараями.",
+   "source_url": "https://en.wikipedia.org/wiki/Kuhbanan",
+   "source_title": "Kuhbanan — Wikipedia",
+   "quote": "Kuhbanan was described by the 10th-century writer al-Muqaddasi as a small town with two gates."
+  },
+  {
+   "n": 6,
+   "text_ru": "Юл сомневается, что город когда-нибудь заслуживал названия большого: Марко щедр на такие слова.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "he applies such terms too profusely."
+  },
+  {
+   "n": 7,
+   "text_ru": "Хутум-Шиндлер: странно, что Марко говорит о Кухбенане лишь на пути из Кермана; вероятно, он проходил здесь и по дороге туда.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "It is strange that Marco Polo speaks of Kúbenán only on his return journey from Kermán; on the down journey he must have been told that Kúbenán was in close proximity; it is even probable that he passed there"
+  },
+  {
+   "n": 8,
+   "text_ru": "Способ, описанный Марко, — это, по Юлу, получение цинковой окиси из дыма печей; такая мазь и в новое время считалась хорошим средством для глаз.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "this appears to be precisely what Polo describes"
+  },
+  {
+   "n": 9,
+   "text_ru": "Эбботт нашёл, что округ Кух-Бенан производит железо, медь и тутию и богат плодами.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "still said to produce iron, copper, and tootea."
+  },
+  {
+   "n": 10,
+   "text_ru": "Сайкс считал развалины по дороге к Дарбанду тем самым Кобинаном Марко: нынешний городок под описание не подходит.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "we passed ruins that I believe to be those of Marco Polo’s ‘Cobinan’"
+  },
+  {
+   "n": 11,
+   "text_ru": "Пустыня Деште-Лут — песчано-солончаковая, в восточной части Ирана; в ней спутники зафиксировали самую высокую температуру поверхности Земли.",
+   "source_url": "https://en.wikipedia.org/wiki/Lut_Desert",
+   "source_title": "Lut Desert — Wikipedia",
+   "quote": "The surface of its sand has been measured at temperatures as high as 70.7 °C"
+  },
+  {
+   "n": 12,
+   "text_ru": "Из Кермана семь дней едут по безрадостной дороге, где три дня воды почти нет, а та, что есть, горька.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "On departing from the city of Kerman you find the road for seven days\nmost wearisome"
+  },
+  {
+   "n": 13,
+   "text_ru": "От Кобинана начинается пустыня на восемь дней пути без плодов и деревьев.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "you find yourself again in a Desert of surpassing aridity, which lasts for some eight days"
+  },
+  {
+   "n": 14,
+   "text_ru": "Уже в X веке Мукаддаси называл тутию из Кухбенана среди главных вывозных товаров Кермана.",
+   "source_url": "https://en.wikipedia.org/wiki/Kuhbanan",
+   "source_title": "Wikipedia: Kuhbanan",
+   "quote": "al-Muqaddasi listed tutty from Kuhbanan as one of the major exports of Kerman province"
+  },
+  {
+   "n": 101,
+   "text_ru": "Жители изготовляют и тутию, очень полезную для глаз, и сподий.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "They also prepare both _Tutia_ (a thing very good for the eyes) and _Spodium_"
+  },
+  {
+   "n": 102,
+   "text_ru": "Здесь много железа, стали и «онданика», делают большие и красивые стальные зеркала.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "they make steel mirrors of great size and beauty."
+  },
+  {
+   "n": 103,
+   "text_ru": "За городом восемь дней пустыни без плодов и деревьев, а вода горька и скверна, так что всё надо везти с собой.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "what water there is is bitter and bad, so that you have to carry both food and water."
+  },
+  {
+   "n": 104,
+   "text_ru": "Кухбенан сегодня — город, центр уезда в провинции Керман; по переписи 2016 года в нём около 10 800 жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/Kuhbanan",
+   "source_title": "Kuhbanan — Wikipedia",
+   "quote": "The 2016 census measured the population of the city as 10,761 people in 3,296 households."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Kuhbanan",
+ "status": "proposal",
+ "why": "Проезжал ли Марко сам город, спорят; год проезда Википедия даёт ошибочно («1300-е»). | Лицо места: Других сведений о жизни города в 1270-х нет.",
+ "famous": {
+  "text": "Кухбенан знают по тутии, которой лечили глаза, и по большим стальным зеркалам.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Дальше лежит пустыня на восемь дней пути, где еду и воду надо везти с собой.",
+  "src": [
+   103
+  ]
+ },
+ "interest": {
+  "text": "Покупали тутию и зеркала; смотрели, как из дыма печи получают лекарство.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "today": {
+  "text": "Кухбенан — небольшой город, центр одноимённого уезда провинции Керман, около 10 800 жителей в 2016 году.",
+  "src": [
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Последний город перед большой пустыней на пути к Хорасану. Марко задерживается на технологии: ему интересно, как делают лекарство.",
+  "para": "§ 39.1",
+  "quote": "Выделываются здесь из стали большие и очень хорошие зеркала. Изготовляют здесь туцию, очень полезную для глаз."
+ },
+ "tagline": "Глазная мазь из печи и стальные зеркала"
+}

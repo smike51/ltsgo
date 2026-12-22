@@ -1,18 +1,20 @@
 # Place pages (crawl/out/place-pages/*.jsonl, see crawl/TASK-place-page.md) -> proto/map/data/places/<journey>/<key>.json
 # and an index proto/map/data/places/<journey>.json (list of keys). Proposals of agents, not checked by a person.
 # A section or number whose sources are not in `facts` is dropped; a fact without a quote or url is dropped.
-# Usage: py -3 -I -X utf8 tools/build_places.py
-import glob, json, os
+# Usage: py -3 -I -X utf8 tools/build_places.py [journey]   (one book only; files of the other books stay as they are)
+import glob, json, os, sys
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 out = os.path.join(root, 'proto', 'map', 'data', 'places')
 pages, drop = {}, []
+only = sys.argv[1] if len(sys.argv) > 1 else None
 os.makedirs(out, exist_ok=True)
 for f in sorted(glob.glob(os.path.join(root, 'crawl', 'out', 'place-pages', '*.jsonl'))):
     for line in open(f, encoding='utf-8'):
         if not line.strip(): continue
         try: p = json.loads(line)
         except ValueError: drop.append((os.path.basename(f), 'bad json')); continue
+        if only and p.get('journey') != only: continue
         facts = [x for x in p.get('facts') or [] if x.get('quote') and x.get('source_url', '').startswith('http')]
         ns = {x['n'] for x in facts}
         ok = lambda src: bool(src) and all(n in ns for n in src)
@@ -20,6 +22,7 @@ for f in sorted(glob.glob(os.path.join(root, 'crawl', 'out', 'place-pages', '*.j
         p['sections'] = [s for s in p.get('sections') or [] if s.get('text') and ok(s.get('src'))]
         p['numbers'] = [x for x in p.get('numbers') or [] if ok(x.get('src'))]
         p['timeline'] = [x for x in p.get('timeline') or [] if ok(x.get('src'))]
+        if p.get('ident') and not ok(p['ident'].get('src')): del p['ident']  # why the place of the book is this point
         if not p['sections']:
             drop.append((p.get('key'), 'no sourced sections')); continue
         pages[(p['journey'], p['key'])] = p
@@ -37,6 +40,7 @@ for f in sorted(glob.glob(os.path.join(root, 'crawl', 'out', 'place-profiles', '
         if not line.strip(): continue
         try: x = json.loads(line)
         except ValueError: drop.append((os.path.basename(f), 'bad profile json')); continue
+        if only and x.get('journey') != only: continue
         p = pages.get((x.get('journey'), x.get('key')))
         if not p: drop.append((x.get('key'), 'profile without page')); continue
         new = [y for y in x.get('facts') or [] if y.get('quote') and (str(y.get('source_url', '')).startswith('http')
@@ -62,6 +66,7 @@ for (jk, key), p in pages.items():
         json.dump(p, fh, ensure_ascii=False, indent=1)
     idx.setdefault(jk, []).append(key)
 for jk, keys in idx.items():
+    if only and jk != only: continue
     with open(os.path.join(out, f'{jk}.json'), 'w', encoding='utf-8', newline='\n') as fh:
         json.dump(sorted(keys), fh, ensure_ascii=False)
     print(jk, len(keys), 'places,', len(tags.get(jk, {})), 'with a face')

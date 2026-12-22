@@ -1,0 +1,238 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "cherchen",
+ "year": 1274,
+ "lead": "Оазис посреди песков на реке того же имени: мусульманский город, реки с цветным камнем и горькая вода в колодцах. Жители умеют исчезать от чужого войска так, что не найти следа.",
+ "ident": {
+  "text": "Чиарчиан Марко — это Черчен (по-уйгурски Чарчан): имя сохранилось, и пять дней песков отсюда до Лоба сходятся с расспросами путешественников XIX века, у которых выходило шесть переходов. Город времён Поло стоял, по-видимому, западнее нынешнего: там в песках нашли развалины домов и старый канал.",
+  "src": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город в песках",
+   "text": "Марко пишет, что по всей области и по дороге от Пеина лежит песок, а вода часто горькая и дурная. Городов и городков, по его словам, много, главный носит имя области, народ — мусульмане. Оазис и правда из самых сухих мест: нынешняя статистика даёт меньше 25 мм осадков в год. Нынешний Черчен стоит на одноимённой реке.",
+   "src": [
+    5,
+    6,
+    14
+   ]
+  },
+  {
+   "title": "Камень на вывоз",
+   "text": "Реки несут яшму и халцедон, и их везут продавать в Китай за большие деньги. За этими словами Юл видит нефрит. Один из путешественников XIX века слышал от местного жителя, что здешняя река и в его время давала нефрит.",
+   "src": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Как спасаются от войска",
+   "text": "Когда приближается враг, народ с жёнами, детьми и скотом уходит в пески на два-три дня пути, к известным одним своим водопоям, а ветер тут же заметает следы. Даже от своего войска скот угоняют подальше: солдаты забирают всё. Это рассказ Марко, и он хорошо передаёт, что значило для маленького оазиса соседство больших армий: за эти края спорили Хайду и Хубилай.",
+   "src": [
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Дорога от Черчена до Лоба, по Марко",
+   "value": "пять дней песками",
+   "src": [
+    12
+   ]
+  },
+  {
+   "label": "Та же дорога по расспросам XIX века",
+   "value": "шесть переходов",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "442",
+   "text": "царь Шаньшани с половиной подданных бежит в Цемо (Черчен)",
+   "src": [
+    13
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Черчен — по-уйгурски Чарчан; это нынешний уезд Цемо.",
+   "source_url": "https://en.wikipedia.org/wiki/Qiemo_County",
+   "source_title": "Qiemo County — Wikipedia",
+   "quote": "\"Qiemo (W-G: Ch'ieh-mo) 且末 = modern Cherchen or Charchan"
+  },
+  {
+   "n": 2,
+   "text_ru": "Шоу и Джонсон получили по 6 переходов от Черчена до Лоба, что близко к пяти дням Поло.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Both give 6 marches from Charchand to Lob, which is in fair accordance with Polo’s 5"
+  },
+  {
+   "n": 3,
+   "text_ru": "Город времён Поло, видимо, стоял западнее нынешнего оазиса.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The Charchan of Marco Polo seems to have been built to the west of the present oasis"
+  },
+  {
+   "n": 4,
+   "text_ru": "Грено осмотрел старый Черчен: следы канала и развалины домов в песке.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "traces of the ancient canal, ruins of dwellings deep into the sand"
+  },
+  {
+   "n": 5,
+   "text_ru": "Вся область песчаная, вода часто горькая и дурная.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The whole of the Province is sandy, and so is the road all the way from Pein, and much of the water that you find is bitter and bad."
+  },
+  {
+   "n": 6,
+   "text_ru": "Это одно из самых сухих мест: меньше 25 мм осадков в год.",
+   "source_url": "https://en.wikipedia.org/wiki/Qiemo_County",
+   "source_title": "Qiemo County — Wikipedia",
+   "quote": "receiving an average of less than 25 mm of rainfall equivalent every year"
+  },
+  {
+   "n": 7,
+   "text_ru": "Яшму и халцедон везут в Катай, где они дорого стоят.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "these are carried for sale into Cathay, where they fetch great prices."
+  },
+  {
+   "n": 8,
+   "text_ru": "Юл: яшма и халцедон — вероятно, нефрит.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The Jasper and Chalcedony of our author are probably only varieties of the semi-precious mineral called by us popularly _Jade_"
+  },
+  {
+   "n": 9,
+   "text_ru": "Осведомитель Шоу: речка Черчена даёт нефрит.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "extending on both sides of a stream which flows to Lob, _and which affords Jade_"
+  },
+  {
+   "n": 10,
+   "text_ru": "От войска жители уходят в пески на два-три дня, ветер заметает следы.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the people escape with their wives, children, and cattle a distance of two or three days’ journey into the sandy waste"
+  },
+  {
+   "n": 11,
+   "text_ru": "Хайду воевал с Хубилаем за эти края.",
+   "source_url": "https://en.wikipedia.org/wiki/Kaidu",
+   "source_title": "Kaidu — Wikipedia",
+   "quote": "He ruled parts of modern-day Xinjiang and Central Asia during the 13th century, and actively opposed his cousin, Kublai"
+  },
+  {
+   "n": 12,
+   "text_ru": "От Черчена пять дней песками до Лоба.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Quitting Charchan, you ride some five days through the sands"
+  },
+  {
+   "n": 13,
+   "text_ru": "В 442 году царь Шаньшани бежал в Цемо с половиной земляков.",
+   "source_url": "https://en.wikipedia.org/wiki/Qiemo_County",
+   "source_title": "Qiemo County — Wikipedia",
+   "quote": "King Bilong of Shanshan fled to Qiemo together with half of his countrymen"
+  },
+  {
+   "n": 14,
+   "text_ru": "Черчен стоит на реке Черчен (Чарчан).",
+   "source_url": "https://en.wikipedia.org/wiki/Qiemo_County",
+   "source_title": "Qiemo County — Wikipedia",
+   "quote": "on the east of the Cherchen (Charchan / Qarqan) river"
+  },
+  {
+   "n": 101,
+   "text_ru": "Яшму и халцедон везут в Катай за большие деньги.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "these are carried for sale into Cathay, where they fetch great prices."
+  },
+  {
+   "n": 102,
+   "text_ru": "Черченский человек — в тёмно-пурпурной шерстяной одежде и белых сапогах из оленьей кожи, найден у Цемо.",
+   "source_url": "https://en.wikipedia.org/wiki/Tarim_mummies",
+   "source_title": "Tarim mummies — Wikipedia",
+   "quote": "wore dark purple woollen clothing, felt socks and white deerskin boots"
+  },
+  {
+   "n": 103,
+   "text_ru": "Песок по всей области, вода горькая и плохая.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "much of the water that you find is bitter and bad"
+  },
+  {
+   "n": 104,
+   "text_ru": "Камень уходит на продажу в Катай.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "carried for sale into Cathay"
+  },
+  {
+   "n": 105,
+   "text_ru": "В уезде добывают уголь, нефрит и асбест.",
+   "source_url": "https://en.wikipedia.org/wiki/Qiemo_County",
+   "source_title": "Qiemo County — Wikipedia",
+   "quote": "Mining in the county includes coal, jade and asbestos."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/Черчен_(уезд)",
+ "status": "proposal",
+ "why": "О правителях и хозяйстве Черчена 1270-х вне книги сведений нет; рассказ о бегстве в пески не проверяется. | Лицо места: Мумии намного старше времени Марко и к его рассказу не относятся.",
+ "famous": {
+  "text": "Область известна камнем из рек, который уходил в Китай. А для науки Черчен прославился иначе: на кладбище рядом с ним нашли древние мумии, в том числе «черченского человека» в пурпурной шерстяной одежде и сапогах из оленьей кожи. Марко об этих древних покойниках, конечно, не знал.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Пески и горькая вода по всей дороге; от армий, по словам Марко, приходилось спасаться бегством в пустыню.",
+  "src": [
+   103
+  ]
+ },
+ "interest": {
+  "text": "Камень: яшма и халцедон, которые в Китае шли по высокой цене.",
+  "src": [
+   104
+  ]
+ },
+ "today": {
+  "text": "Уезд Цемо; здесь добывают уголь, нефрит и асбест.",
+  "src": [
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Черчен — ступенька между Керией и Лобом. Марко описывает реку с камнями, пески и обычай прятаться; за Черченом предупреждает о пяти днях пути с горькой водой до города, где запасаются на пустыню.",
+  "para": "§ 56.3",
+  "quote": "Из Чиарчиана песками идешь пять дней, вода тут горькая, дурная"
+ },
+ "tagline": "Яшма из реки и народ, умеющий пропадать в песках"
+}

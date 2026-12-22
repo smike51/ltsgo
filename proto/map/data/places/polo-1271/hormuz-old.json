@@ -1,0 +1,290 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "hormuz-old",
+ "year": 1272,
+ "lead": "Морские ворота Персии: сюда идут корабли из Индии с пряностями и камнями, отсюда везут коней. Город ещё на материке, но через три десятилетия переедет на остров.",
+ "ident": {
+  "text": "«Кормоз» и «Курмоз» книги — старый Ормуз, стоявший не на знаменитом острове, а на берегу в районе Минаба. Там нашли развалины и следы причала у протоки; расстояние до острова совпадает с тем, что называли ещё в XIV веке. Переезд на остров случился позже, около 1300 года, так что Марко видел материковый город. Точное место указано приблизительно.",
+  "src": [
+   1,
+   2,
+   6,
+   13
+  ]
+ },
+ "sections": [
+  {
+   "title": "Порт и царство",
+   "text": "Ормуз подчиняется Керману, но сам держит в руках торговлю залива. При эмире Рукн ад-Дине Махмуде Калхати, правившем с 1249 года, для него началась новая пора, а правители закрепились и на оманском берегу, в Кальхате. Царя Марко зовёт Руомедан Акомат. Ставить знак равенства между ним и Рукн ад-Дином Юл отказывается: по его мнению, эти строки относятся к обратному пути, когда тот уже умер.",
+   "src": [
+    4,
+    5,
+    7,
+    11
+   ]
+  },
+  {
+   "title": "Гавань и корабли",
+   "text": "Сюда приходят индийские купцы с пряностями, жемчугом, камнями, тканями и слоновой костью. Обратно везут лошадей: их грузят на кожаный настил поверх товара. Сами суда поразили итальянца: доски не сбиты гвоздями, а сшиты верёвками из кокосового волокна, палубы нет, мачта и парус одни. Марко считает такое плавание опасным. Между тем сшитые суда ходили по этим водам с античности.",
+   "src": [
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Жара",
+   "text": "Летом горожане уходят в сады у воды. Страшнее всего горячий ветер с песков: от него спасаются, забравшись в воду по шею. В других редакциях книги Марко рассказывает, как войско, посланное на Ормуз за данью, задохнулось в таком ветре целиком, а тела рассыпались, когда их пытались поднять. Похожие рассказы о смертоносном самуме есть и у других путешественников.",
+   "src": [
+    10,
+    14
+   ]
+  },
+  {
+   "title": "Конец старого города",
+   "text": "Город на материке доживал последние десятилетия. Арабский географ Абульфеда слышал, что его разорили татарские набеги и народ перебрался на остров. В 1301 году туда переехали царь Баха ад-Дин Айяз с женой Биби Марьям и жители. На новом, островном Ормузе купцы позже накопили богатство, о котором ходили легенды.",
+   "src": [
+    3,
+    6,
+    15
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Правление Рукн ад-Дина",
+   "value": "с 1249 года",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Переезд на остров",
+   "value": "1301",
+   "src": [
+    6
+   ]
+  },
+  {
+   "label": "Дорога из Кермана к морю",
+   "value": "около 17 переходов, по подсчёту Юла",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1249",
+   "text": "Начинается правление эмира Рукн ад-Дина Махмуда Калхати.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1277",
+   "text": "Год смерти Рукн ад-Дина, по данным Юла.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1301",
+   "text": "Жители переселяются на остров Джерун.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Порт Ормуз стоял на материке; через несколько лет его перенесли на остров.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "stood upon the mainland. A few years later it was transferred to the island which became so famous"
+  },
+  {
+   "n": 2,
+   "text_ru": "Развалины старого Ормуза лежат в нескольких милях вверх по протоке, посреди округа Минао; видны следы длинного причала.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The ruins of Old Hormuz, well known as such, stand several miles up a creek, and in the centre of the present district of Minao."
+  },
+  {
+   "n": 3,
+   "text_ru": "Абульфеда писал, что старый Ормуз опустошили набеги татар и жители перебрались на остров Зарун, западнее старого города.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the ancient Hormuz was devastated by the incursions of the Tartars, and that its people transferred their abode to an island in the sea called Zarun"
+  },
+  {
+   "n": 4,
+   "text_ru": "С правления эмира Рукн ад-Дина Махмуда Калхати (1249–1286) в истории Ормуза начался новый период.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Hormuz",
+   "source_title": "Kingdom of Hormuz — Wikipedia",
+   "quote": "The start of the reign of Emir Rukn Al-Din Mahmud Qalhati (r. 1249–1286) saw the beginning of a new period in the history of Hormuz."
+  },
+  {
+   "n": 5,
+   "text_ru": "Правители Ормуза обустроили Кальхат на оманском берегу, чтобы держать оба берега входа в Персидский залив.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Hormuz",
+   "source_title": "Kingdom of Hormuz — Wikipedia",
+   "quote": "The Hurmuzî rulers developed Qalhat on the Omani coast in order to control both sides of the entrance to the Persian Gulf."
+  },
+  {
+   "n": 6,
+   "text_ru": "В 1301 году жители во главе с царём Баха ад-Дином Айязом и его женой Биби Марьям переселились на соседний остров Джерун.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Hormuz",
+   "source_title": "Kingdom of Hormuz — Wikipedia",
+   "quote": "in 1301, the inhabitants, led by the king Baha ud-Din Ayaz and his wife Bibi Maryam, moved to the neighbouring island of Jerun."
+  },
+  {
+   "n": 7,
+   "text_ru": "Марсден и Потье отождествили царя Марко Руомедана Акомата с Рукн ад-Дином Махмудом, но Юл это отвергает: тот умер в 1277 году, а рассказ Марко, по Юлу, относится к 1293 году.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "This, however, is out of the question, for the death of Ruknuddin is assigned to A.H. 675 (A.D. 1277)"
+  },
+  {
+   "n": 8,
+   "text_ru": "Сшитые суда Персидского залива упоминает ещё античный «Перипл»; о них писали и другие путешественники того времени.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The stitched vessels of Kermán (πλοιάρια ῥαπτὰ) are noticed in the _Periplus_."
+  },
+  {
+   "n": 9,
+   "text_ru": "Кокосовое волокно — обычный материал для сшивания досок в Индийском океане.",
+   "source_url": "https://en.wikipedia.org/wiki/Sewn_boat",
+   "source_title": "Sewn boat — Wikipedia",
+   "quote": "has its planks sewn, stitched, tied, or bound together with natural fibre rope (e.g., coir in the Indian Ocean)"
+  },
+  {
+   "n": 10,
+   "text_ru": "О действии горячего ветра на тела погибших сходно писали Ибн Баттута, Шарден и другие путешественники.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "A like description of the effect of the _Simúm_ on the human body is given by Ibn Batuta, Chardin, A. Hamilton"
+  },
+  {
+   "n": 11,
+   "text_ru": "По мнению Юла, эти сведения о царе Ормуза относятся ко времени возвращения Марко из Китая, около 1293 года.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Marco’s account refers to the period of his return from China, viz. 1293 or thereabouts."
+  },
+  {
+   "n": 12,
+   "text_ru": "Маршрут из Кермана в Ормуз у Марко, по подсчёту Юла, занимает семнадцать переходов.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "A well-watered fruitful plain, which is crossed to _Hormuz_, on the shores of the Gulf . . . . 2 —— Total 17"
+  },
+  {
+   "n": 13,
+   "text_ru": "Ибн Баттута называл ширину моря между старым и новым Ормузом в три фарсаха, и это совпало с позднейшими наблюдениями.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "breadth of sea between Old and New Hormuz as"
+  },
+  {
+   "n": 14,
+   "text_ru": "В части редакций Марко рассказывает: войско керманского царя, посланное за данью, всё задохнулось в горячем ветре, а у тел отрывались руки, когда их тащили.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "they were caught by that wind, and every man of them was suffocated, so that not one survived to carry the tidings to their Lord"
+  },
+  {
+   "n": 15,
+   "text_ru": "На островном Ормузе купцы накопили легендарное богатство.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Hormuz",
+   "source_title": "Wikipedia: Kingdom of Hormuz",
+   "quote": "reorganized their entrepot on the island also called Hurmuz and there amassed legendary wealth"
+  },
+  {
+   "n": 101,
+   "text_ru": "Купцы из Индии приходят сюда с пряностями, драгоценными камнями, жемчугом, шёлковыми и золотыми тканями и слоновой костью.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Merchants come thither from India, with ships loaded with spicery and precious stones, pearls, cloths of silk and gold, elephants’ teeth"
+  },
+  {
+   "n": 102,
+   "text_ru": "Суда здесь плохие и часто гибнут: железных скреп нет, доски сшиты бечевой из кокосовой скорлупы.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "for they have no iron fastenings, and are only stitched together with twine made from the husk of the Indian nut."
+  },
+  {
+   "n": 103,
+   "text_ru": "Летом через пески часто дует ветер такой горячий, что убил бы всех, если бы люди не погружались в воду.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "in summer a wind often blows across the sands which encompass the plain, so intolerably hot that it would kill everybody"
+  },
+  {
+   "n": 104,
+   "text_ru": "Здесь делают вино из фиников с пряностями; едят финики, солёного тунца и лук.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Their food when in health consists of dates and salt-fish (tunny, to wit) and onions"
+  },
+  {
+   "n": 105,
+   "text_ru": "Нынешний Минаб стоит у того округа, где лежат развалины старого Ормуза; округ и теперь на редкость плодороден.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The district of Minao is still for those regions singularly fertile."
+  },
+  {
+   "n": 106,
+   "text_ru": "Если умрёт чужеземный купец, царь забирает всё его имущество.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "If any foreign merchant dies there, the King takes all his property."
+  },
+  {
+   "n": 107,
+   "text_ru": "Юл: вероятно, Поло шли к Ормузу, чтобы плыть дальше морем, но помеха заставила повернуть на север.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "with the view of going on by sea, but that some obstacle arose which compelled them to abandon this project and turn north again from Hormuz"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Kingdom_of_Hormuz",
+ "status": "proposal",
+ "why": "Годы Рукн ад-Дина расходятся: у Википедии 1249–1286, у Юла по Тейшейре смерть в 1277. Место старого города приблизительно. Рассказ о войске известен из книги (в части редакций). | Лицо места: Замысел плыть морем — предположение Юла, в книге его нет.",
+ "famous": {
+  "text": "Ормуз знаменит как рынок, куда Индия везёт пряности, камни и жемчуг. Отсюда же отправляют лошадей в Индию на сшитых верёвками судах.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Жара губительна: горячий ветер из песков может убить. Для купца есть и другая беда: имущество умершего чужеземца достаётся царю.",
+  "src": [
+   103,
+   106
+  ]
+ },
+ "interest": {
+  "text": "Пили финиковое вино с пряностями, ели финики, солёного тунца и лук.",
+  "src": [
+   104
+  ]
+ },
+ "today": {
+  "text": "Развалины старого порта лежат близ нынешнего Минаба, среди садов; поздний Ормуз остался на острове.",
+  "src": [
+   105
+  ]
+ },
+ "why_here": {
+  "text": "Юл считает вероятным, что Поло собирались отсюда плыть дальше морем, но что-то помешало, и они повернули на север. Книга о причине молчит, а о кораблях говорит жёстко.",
+  "para": "§ 37.5",
+  "quote": "Суда у них плохие, и немало их погибает, потому что сколочены они не железными гвоздями, а сшиты веревками из коры индийских орехов."
+ },
+ "tagline": "Порт индийских товаров, сшитые корабли и убийственный ветер"
+}

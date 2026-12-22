@@ -1,0 +1,280 @@
+{
+ "book": "marco-polo",
+ "journey": "polo-1271",
+ "key": "tabriz",
+ "year": 1272,
+ "lead": "Столица монгольского Ирана и большой рынок на пути между Индией, Багдадом и Чёрным морем. Правит ильхан Абага, и сюда уже добираются итальянские купцы.",
+ "ident": {
+  "text": "Марко пишет «Торис»: так и звучал город в устах франков, а арабский географ Абульфеда слышал народное «Тауриз». Расхождений о том, что это Тебриз, нет. Страну Марко называет Ираком, хотя город принадлежит Азербайджану: ошибка понятна, ведь ильхана звали «владетелем Ирака».",
+  "src": [
+   13,
+   14,
+   9,
+   10
+  ]
+ },
+ "sections": [
+  {
+   "title": "Столица степных государей",
+   "text": "В 1272 году Тебриз уже семь лет стольный город ильханов. Выбрал его хан Абага: монголам нравились просторные пастбища на северо-западе страны. Сам Абага — буддист, а на части монет его времени стоит крест с христианской надписью по-арабски. Мира на границах нет: с монголами Золотой Орды ильханы воюют ещё со времён Хулагу.",
+   "src": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ]
+  },
+  {
+   "title": "Торговля",
+   "text": "Взятие Багдада изменило дороги Азии. Товары из Индии пошли к Чёрному морю, а Тебриз оказался на этом пути большим торговым и политическим городом. Венецианцы сюда уже добрались: сохранилось завещание купца Пьетро Вильони, составленное в Тебризе в декабре 1264 года. Западные путешественники того века дивились богатству города и его зданиям.",
+   "src": [
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "title": "Что видел Марко и когда",
+   "text": "Марко расхваливает драгоценные камни, ткани и прибыли приезжих купцов, особенно латинян. Есть оговорка: издатели Юла считают, что главным рынком для генуэзцев Тебриз стал только при хане Аргуне, после 1284 года. Значит, эта картина, вероятно, снята на обратном пути, а не в первый проезд. А здешних мусульман Марко бранит как народ «нехороший, злой» — это его мнение, и проверить его нечем.",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Столица ильханов с",
+   "value": "1265 года",
+   "src": [
+    1
+   ]
+  },
+  {
+   "label": "Правление Абаги",
+   "value": "1265–1282",
+   "src": [
+    11
+   ]
+  },
+  {
+   "label": "Старейшее известное завещание итальянца в Тебризе",
+   "value": "10 декабря 1264",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1264",
+   "text": "В Тебризе составлено завещание венецианца Пьетро Вильони.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1265",
+   "text": "Абага наследует Хулагу; Тебриз становится столицей.",
+   "src": [
+    11,
+    1,
+    2
+   ]
+  },
+  {
+   "date": "1284–1291",
+   "text": "При Аргуне город делается главным рынком для генуэзцев.",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Тебриз был столицей монгольской династии ильханов с 1265 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Tabriz — Wikipedia",
+   "quote": "It was the capital of the Ilkhanate (Mongol) dynasty since 1265."
+  },
+  {
+   "n": 2,
+   "text_ru": "Именно Абага решил, что постоянной столицей Ильханата будет Тебриз, стоявший в северо-западных степях, которые монголы предпочитали.",
+   "source_url": "https://en.wikipedia.org/wiki/Abaqa_Khan",
+   "source_title": "Abaqa Khan — Wikipedia",
+   "quote": "It was Abaqa who decided that the permanent location for the Ilkhanate capital would be Tabriz, which was in the northwestern grasslands that the Mongols preferred."
+  },
+  {
+   "n": 3,
+   "text_ru": "Абага был буддистом.",
+   "source_url": "https://en.wikipedia.org/wiki/Abaqa_Khan",
+   "source_title": "Abaqa Khan — Wikipedia",
+   "quote": "Abaqa was a Buddhist."
+  },
+  {
+   "n": 4,
+   "text_ru": "Часть монет времени Абаги несёт христианский крест и арабскую надпись с именем Отца, Сына и Святого Духа.",
+   "source_url": "https://en.wikipedia.org/wiki/Abaqa_Khan",
+   "source_title": "Abaqa Khan — Wikipedia",
+   "quote": "Some of the coins from Abaqa's era display the Christian cross, and bear in Arabic the Christian inscription"
+  },
+  {
+   "n": 5,
+   "text_ru": "Разрушение Багдада Хулагу сделало Тебриз большим торговым и политическим городом Азии и повернуло путь индийских товаров от Средиземного моря к Чёрному.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "The destruction of Baghdad by Hulaku made Tabriz the great commercial and political city of Asia, and diverted the route of Indian products from the Mediterranean to the Euxine."
+  },
+  {
+   "n": 6,
+   "text_ru": "Первым из обосновавшихся в Тебризе итальянцев известен венецианец Пьетро Вильони: сохранилось его завещание от 10 декабря 1264 года.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "the first whose name is mentioned is the Venetian Pietro Viglioni (Vioni); his will, dated 10th December, 1264, is still in existence."
+  },
+  {
+   "n": 7,
+   "text_ru": "По мнению издателей Юла, главным рынком для чужеземных, особенно генуэзских, купцов Тебриз стал лишь при хане Аргуне (1284–1291), и Марко пишет об этом по обратному пути.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "It was only under Arghún Khan (1284–1291) that Tauris became the great market for foreign, especially Genoese, merchants, as Marco Polo remarks on his return journey"
+  },
+  {
+   "n": 8,
+   "text_ru": "Западные путешественники XIII века по дороге на восток поражались богатству Тебриза и его зданиям.",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Tabriz — Wikipedia",
+   "quote": "many western expediters who visited Tabriz in the 13th century on their way to the east were amazed by the richness of the city, its magnificent buildings and its institutions"
+  },
+  {
+   "n": 9,
+   "text_ru": "Тебриз по-монгольски правильнее считать главным городом Азербайджана, который в «Ирак» никогда не входил.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Properly it is the chief city of _Azerbaiján_, which never was included in ’IRÁK."
+  },
+  {
+   "n": 10,
+   "text_ru": "Юл объясняет ошибку Марко так: правителя-ильхана называли «владетелем Ирака», а Тебриз был его столицей.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "as Tabriz was the capital of that sovereign, we can account for the mistake, whilst admitting it to be one."
+  },
+  {
+   "n": 11,
+   "text_ru": "Хулагу умер в 1265 году, и власть перешла к его сыну Абаге, правившему до 1282 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Abaqa_Khan",
+   "source_title": "Abaqa Khan — Wikipedia",
+   "quote": "he reigned from 1265 to 1282"
+  },
+  {
+   "n": 12,
+   "text_ru": "Ильханы воевали с монголами Золотой Орды; война тянулась и при Абаге.",
+   "source_url": "https://en.wikipedia.org/wiki/Abaqa_Khan",
+   "source_title": "Abaqa Khan — Wikipedia",
+   "quote": "Since Hulagu's reign, the Mongols of the Ilkhanate had been at war with the Mongols of the Golden Horde."
+  },
+  {
+   "n": 13,
+   "text_ru": "Франки в Тебризе звали город на свой лад: у итальянского торгового писателя Пеголотти он всегда Торисси.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "In Pegolotti the name is always _Torissi_."
+  },
+  {
+   "n": 14,
+   "text_ru": "Абульфеда отмечал, что в народе Тебриз произносили «Тауриз».",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "Abulfeda notices that TABRÍZ was vulgarly pronounced _Tauriz_"
+  },
+  {
+   "n": 101,
+   "text_ru": "Марко описывает Тебриз как большой город среди прекрасных садов.",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Tabriz — Wikipedia",
+   "quote": "a great city surrounded by beautiful and pleasant gardens."
+  },
+  {
+   "n": 102,
+   "text_ru": "Хамдаллах Мустауфи, писавший немного позже Марко, тоже отмечает обширные сады вокруг города и обилие дешёвых плодов.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "This also notices the extensive gardens round the city, the great abundance and cheapness of fruits"
+  },
+  {
+   "n": 103,
+   "text_ru": "Пути индийских товаров после падения Багдада повернули через Тебриз к Чёрному морю.",
+   "source_url": "https://www.gutenberg.org/ebooks/10636",
+   "source_title": "Yule, Cordier. The Book of Ser Marco Polo, т. I",
+   "quote": "diverted the route of Indian products from the Mediterranean to the Euxine."
+  },
+  {
+   "n": 104,
+   "text_ru": "Ильханы с монголами Золотой Орды воевали и при Абаге: весной после его воцарения Орда вторглась в Ильханат.",
+   "source_url": "https://en.wikipedia.org/wiki/Abaqa_Khan",
+   "source_title": "Abaqa Khan — Wikipedia",
+   "quote": "the Golden Horde invaded the Ilkhanate in the spring after his accession."
+  },
+  {
+   "n": 105,
+   "text_ru": "Нынешний Тебриз лежит между вулканическим массивом Сехенд и горой Эйнали, у озера Урмия.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B1%D1%80%D0%B8%D0%B7",
+   "source_title": "Тебриз — Википедия",
+   "quote": "Расположен между вулканическими массивами Сехенд и горой Эйнали, у озера Урмия."
+  },
+  {
+   "n": 106,
+   "text_ru": "Знаменитый Тебризский базар сегодня — большой комплекс из нескольких специализированных базаров в центре города.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B1%D1%80%D0%B8%D0%B7%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B0%D0%B7%D0%B0%D1%80",
+   "source_title": "Тебризский базар — Википедия",
+   "quote": "Расположенный в центре Тебриза, этот внушительный комплекс представляет собой совокупность нескольких специализированных базаров."
+  },
+  {
+   "n": 107,
+   "text_ru": "Тебризский базар — старинный крытый базар.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B1%D1%80%D0%B8%D0%B7%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B0%D0%B7%D0%B0%D1%80",
+   "source_title": "Википедия: Тебризский базар",
+   "quote": "Тебризский базар — старинный крытый базар в Тебризе"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B1%D1%80%D0%B8%D0%B7",
+ "status": "proposal",
+ "why": "Дата проезда спорна: статьи называют и 1275, и 1293–1294 годы. Наблюдения Марко о латинских купцах, вероятно, относятся к обратному пути. Википедия не описывает облик города 1270-х годов. | Лицо места: Сведения о ценах и еде путешественника не найдены.",
+ "famous": {
+  "text": "Тебриз славится золотыми и шёлковыми тканями, торгом драгоценными камнями и садами вокруг стен. Сады и обилие плодов хвалят не только Марко, но и местный географ следующего поколения. После падения Багдада через город пошли товары из Индии.",
+  "src": [
+   101,
+   102,
+   103
+  ]
+ },
+ "danger": {
+  "text": "Государство ильханов живёт в войне: вскоре после воцарения Абаги на него напала Золотая Орда, и вражда с ней продолжалась.",
+  "src": [
+   104
+  ]
+ },
+ "interest": {
+  "text": "Покупали здесь то, что везли из Индии, Багдада и Мосула: ткани, драгоценные камни и прочие заморские товары. Из своего — плоды пригородных садов.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "today": {
+  "text": "Тебриз стоит между горами Сехенд и Эйнали близ озера Урмия; в центре по-прежнему огромный крытый базар из многих рядов.",
+  "src": [
+   105,
+   106,
+   107
+  ]
+ },
+ "why_here": {
+  "text": "Тебриз для купеческой семьи — место, где делают деньги: Марко пишет о товарах, камнях и барышах приезжих.",
+  "para": "§ 26.2",
+  "quote": "Вот где большую прибыль наживают купцы, что приходят сюда."
+ },
+ "tagline": "Столица ильханов, рынок камней и тканей в кольце садов"
+}
