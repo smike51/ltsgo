@@ -247,8 +247,7 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   80 заведений (Карамзин 57 на 43 стоянках, Гончаров 23 на 17): цитата с §, адрес тогда, судьба дома (8 стоят, 5 работают, 6 нет,
   остальное не установлено), источники. `crawl/inns-seed.json` + `crawl/out/inns/_web/*.jsonl` -> `tools/build_inns.py` ->
   `crawl/out/inns/<book>.jsonl` -> `enrich_stops.py` (`stop.inns`) -> `innsHtml`. Предложения, не проверены; отчёт `research/inns.md`.
-- **«Одиссея» (21–22.12, на сайте с 22.12, `/odyssey/`, четвёртая карточка на лендинге; выложено из ветки `claude/upbeat-lalande-045e95`, в `main` ещё не влито —
-  до слияния не выкладывать из `main`: «Одиссея» пропадёт):** журнал `homer-odyssey` (`/odyssey/`), текст —
+- **«Одиссея» (21–22.12, на сайте с 22.12, `/odyssey/`, четвёртая карточка на лендинге; в `main` с 22.12):** журнал `homer-odyssey` (`/odyssey/`), текст —
   греческий оригинал (Murray 1919, Perseus), § = песнь.стих; параллельно Жуковский `passages.ru.jsonl` (стих в стих). 20 стоянок по
   античной традиции (`approx`, «вероятно»), путь морем, 11 страниц героев. Что движку не подходит (порядок рассказа ≠ порядок пути,
   нет дат до н. э., города 1850 г., один язык текста) — `research/odyssey-check.md`. Сборка одной книги: `build_proto_data.py --only <journey>`.
@@ -286,6 +285,8 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
    Геоданные Natural Earth сами качаются в `kb/staging/_shared/geo/` (gitignore).
 2. Локально: `preview_start` по `.claude/launch.json` (ltsgo-map / ltsgo-landing / ltsgo-manila / ltsgo-people) и смотреть
    страницу в браузере, а не только JSON. Без окна — `tools/map_probe/` (headless Edge, печатает подписи).
+   Перед выкладкой: `git rev-list --count HEAD..main` = 0 и на сервере нет файлов, которых нет в сборке (22.12 две сессии выложили сайт
+   с разницей в минуту, и вторая стёрла книгу первой).
 3. Выкладка истории: `deploy/history/DEPLOY.md` — `tools/build_site.py` -> tar -> `site.new` -> swap -> `docker compose up -d` и обязательно
    `docker compose restart` (контейнер держит старую папку). Проверка: https://history.ltsgo.ru/pallada/#goncharov-1852/20,
    остановка «Аньер (Анжер)», блок «Сегодня»; в панели браузера после перезагрузки `map.resize()`, данные грузятся с
