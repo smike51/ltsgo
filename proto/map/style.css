@@ -497,3 +497,4 @@ a.home{color:var(--ink);font-weight:600}
 .wp-pop.isle{max-height:62vh;overflow:auto}
 .vers{margin:0 0 1em;padding-left:1.1em}.vers li{margin:.25em 0}
 @media (max-width:759px){.wp-pop.isle{max-height:33vh}.wp-pop.isle img{max-height:110px}}
+@media (max-width:759px){.wp-pop.ev{max-height:29vh;overflow-y:auto}.wp-pop.ev img{max-height:84px}.wp-pop.ev .nav{position:sticky;bottom:0;margin:0;padding-top:6px;background:#fff}}
