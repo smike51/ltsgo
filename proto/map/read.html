@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LTSGO · читать книгу</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="read.css?v=1">
+</head>
+<body>
+<header class="rbar">
+  <button class="rb back" id="back" type="button" title="Назад (Esc)"><span aria-hidden="true">←</span><span class="lbl"> К карте</span></button>
+  <div class="ttl"><b id="r-title">—</b><span id="r-ch"></span></div>
+  <button class="rb" id="toc-b" type="button" aria-expanded="false" aria-controls="toc" title="Оглавление"><span aria-hidden="true">☰</span><span class="lbl"> Оглавление</span></button>
+  <button class="rb" id="orig" type="button" aria-pressed="false" hidden title="Показать оригинал рядом с переводом">Αα<span class="lbl"> Оригинал</span></button>
+  <button class="rb" id="fs-" type="button" title="Мельче">A−</button>
+  <button class="rb" id="fs+" type="button" title="Крупнее">A+</button>
+  <button class="rb" id="theme" type="button" title="Цвет страницы">◐</button>
+  <div class="prog" id="prog"></div>
+</header>
+<nav class="toc" id="toc" hidden aria-label="Оглавление">
+  <input id="toc-q" type="search" placeholder="Найти главу" aria-label="Найти главу">
+  <ol id="toc-l"></ol>
+</nav>
+<main class="page" id="page" tabindex="-1">
+  <p class="loading">Загружаю текст…</p>
+</main>
+<script src="read.js?v=1"></script>
+</body>
+</html>

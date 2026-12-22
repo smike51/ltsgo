@@ -1,0 +1,8 @@
+/* Links to the full text (reader-links.js) and the reader over the map */
+.rd-link{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;cursor:pointer;white-space:nowrap}
+.rd-link:hover{color:var(--route);text-decoration-style:solid}
+#rd-ov{position:fixed;inset:0;z-index:50;background:#F8F9F5}
+#rd-ov iframe{width:100%;height:100%;border:0;display:block}
+.rd-here{margin:2px 0 0;font:500 .82rem var(--f-body)}
+.rd-here a.rd-go{color:var(--route);text-decoration:none;white-space:normal}
+.rd-here a.rd-go:hover{text-decoration:underline}
