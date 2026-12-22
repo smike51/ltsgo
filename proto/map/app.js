@@ -349,7 +349,7 @@ function setT(t, fromPlay) {
   const n = st.j.stops.length - 1;
   st.t = Math.max(0, Math.min(n, t));
   const i = Math.floor(st.t + 1e-6), f = st.t - i;
-  $('pos').value = Math.round(st.t * 100);
+  $('pos').value = Math.round(st.t * 100); keepPos();
 
   let me = [st.j.stops[i].lon, st.j.stops[i].lat], partial = [], west = st.west, ns = null;
   if (f > 0.001 && i < n) {
@@ -1631,8 +1631,17 @@ $('share').onclick = async () => {
 $('play').onclick = () => st.playing || st.autoT ? stopPlay() : startPlay();
 $('prev').onclick = () => { stopPlay(); setT(Math.ceil(st.t - 1e-6) - 1, false); };
 $('next').onclick = () => { stopPlay(); setT(Math.floor(st.t + 1e-6) + 1, false); };
+// on a phone the route bar is wider than the screen (16 px a stop) and scrolls sideways; the slider follows the traveller
+function keepPos() {
+  const b = document.querySelector('.trk-box');
+  if (!b || b.scrollWidth <= b.clientWidth + 2) return;
+  const p = $('pos'), x = 8 + ((p.value - p.min) / ((p.max - p.min) || 1)) * (b.scrollWidth - 16);
+  if (x < b.scrollLeft + 40 || x > b.scrollLeft + b.clientWidth - 40) b.scrollTo({left: x - b.clientWidth / 2, behavior: st.playing ? 'smooth' : 'auto'});
+}
+addEventListener('resize', keepPos);
 function drawTicks(j) {  // a mark per stop under the slider: big for a stay, small for a waypoint; hover — name and date, click — go there
   const box = $('ticks'), tip = $('tick-tip'), n = j.stops.length - 1;
+  box.parentElement.style.setProperty('--n', j.stops.length); requestAnimationFrame(keepPos);
   box.replaceChildren();
   j.stops.forEach((s, i) => {
     const t = el('span', {class: 'tick' + (s.kind === 'stay' || i === 0 || i === n ? ' big' : '')});

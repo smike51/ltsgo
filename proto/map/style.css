@@ -497,3 +497,18 @@ a.home{color:var(--ink);font-weight:600}
 .wp-pop.isle{max-height:62vh;overflow:auto}
 .vers{margin:0 0 1em;padding-left:1.1em}.vers li{margin:.25em 0}
 @media (max-width:759px){.wp-pop.isle{max-height:33vh}.wp-pop.isle img{max-height:110px}}
+
+/* route bar: on a phone wider than the screen, scrolled sideways (swipe the bar, drag the knob, tap a mark) */
+.scrub .trk-box{flex:1;min-width:0;display:flex}
+@media (max-width:760px){
+  .scrub .trk-box{order:-1;flex-basis:100%;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;
+    padding:0 0 6px;scrollbar-width:thin}
+  .scrub .trk{flex:none;width:max(100%, calc(var(--n, 50) * 16px));height:34px;order:0;flex-basis:auto}
+  .scrub .trk input{pointer-events:none;height:34px;margin:0}
+  .scrub .trk input::-webkit-slider-thumb{pointer-events:auto;width:24px;height:24px}
+  .scrub .trk input::-moz-range-thumb{pointer-events:auto;width:24px;height:24px}
+  #ticks .tick{top:7px;height:8px}
+  #ticks .tick.big{top:6px;width:8px;height:12px;margin-left:-4px}
+  #ticks .tick::after{content:'';position:absolute;left:-6px;right:-6px;top:-14px;bottom:-8px}
+  #tick-tip{display:none}
+}
