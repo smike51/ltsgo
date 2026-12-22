@@ -1,7 +1,7 @@
 {
  "key": "benedict-xiii",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q310371",
  "name": "Бенедикт XIII (Педро де Луна), авиньонский папа",
  "also": [
   "антипапа Бенедикт XIII",
@@ -27,7 +27,13 @@
    4
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Portrait_du_Antipape_Benoît_XIII_par_Joan_Reixach_XV.jpg",
+  "author": "Жоан Решак, XV век: папа в образе святого Петра",
+  "year": 1450,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_du_Antipape_Benoît_XIII_par_Joan_Reixach_XV.jpg"
+ },
  "lead": "Арагонец Педро де Луна, папа авиньонской линии с 1394 года, которого Кастилия признавала, а Рим считает антипапой. Возвращаясь из Самарканда, посланники заехали к нему в Савону.",
  "role_title": "Встреча в пути",
  "role_text": {

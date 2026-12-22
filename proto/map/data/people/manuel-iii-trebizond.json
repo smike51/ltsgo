@@ -1,7 +1,7 @@
 {
  "key": "manuel-iii-trebizond",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q682194",
  "name": "Мануил III Великий Комнин, император Трапезунда (в книге — Германоли)",
  "also": [
   "Manuel III Megas Komnenos",
@@ -28,7 +28,13 @@
    3
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:ManuelIIIcropped.png",
+  "author": "копия Григория Гагарина с росписи в Трапезунде, XIX век",
+  "year": 1850,
+  "license": "CC0 (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:ManuelIIIcropped.png"
+ },
  "lead": "Мануил III (1364–1417) — император небольшой греческой державы на южном берегу Чёрного моря. Он платил дань Тимуру и тем уберёг страну; в апреле 1404 года принял в Трапезунде кастильских послов.",
  "role_title": "Хозяин в Трапезунде",
  "role_text": {

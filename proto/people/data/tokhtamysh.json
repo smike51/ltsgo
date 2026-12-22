@@ -1,7 +1,7 @@
 {
  "key": "tokhtamysh",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q309585",
  "name": "Тохтамыш (Тотамиш в книге)",
  "also": [
   "Тотамиш",
@@ -21,7 +21,13 @@
   "year": "1406",
   "julian": null
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Battle_between_Timur_and_Toqtamish_Khan_in_1391._Zafarnama_of_1436_(Toqtamish_detail).jpg",
+  "author": "миниатюра из «Книги побед» Тимура, 1436: битва Тимура с Тохтамышем в 1391 году",
+  "year": 1436,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Battle_between_Timur_and_Toqtamish_Khan_in_1391._Zafarnama_of_1436_(Toqtamish_detail).jpg"
+ },
  "lead": "Тохтамыш (около 1342–1406) — хан Золотой Орды, в 1382 году взявший Москву. Начинал он под покровительством Тимура, потом стал его врагом и потерял всё. Клавихо проезжал по городам, разорённым его войском, а в Самарканде застал рядом с Тимуром уже его сыновей.",
  "role_title": "Хан из рассказов",
  "role_text": {

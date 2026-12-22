@@ -204,7 +204,7 @@ const trText = s => s.transport_text && !/^[a-z _-]+$/i.test(s.transport_text) ?
 const VESSEL_RU = {boat: 'лодка', ship: 'парусное судно', frigate: 'фрегат', greek: 'корабль Одиссея', 'greek-storm': 'корабль Одиссея в бурю',
   'greek-sirens': 'Одиссей привязан к мачте', 'greek-sleep': 'корабль феаков, Одиссей спит', raft: 'плот Одиссея', wreck: 'Одиссей на обломках корабля',
   nave: 'корабль XIII века', galley: 'галера', junk: 'джонка великого хана'};
-const MARK_NS = new Set(['frigate', 'carriage', 'sledge', 'rider', 'walker']);
+const MARK_NS = new Set(['frigate', 'carriage', 'sledge', 'rider', 'walker', 'walker-old']);
 const MARK_SVG = {};
 const markLoad = f => MARK_SVG[f] ??= fetch('img/markers/' + f + '.svg?v=1').then(r => r.ok ? r.text() : '').catch(() => '');
 Object.values(MARK).forEach(markLoad);
@@ -212,7 +212,8 @@ const meEl = document.createElement('div'); meEl.className = 'me';
 const meMk = new maplibregl.Marker({element: meEl, anchor: 'bottom', offset: [0, 4]}).setLngLat([0, 0]).addTo(map);
 function setMe(pos, tr, west, ns, vessel) {  // vessel: boat (river, lake), ship (merchant, packet), frigate
   meMk.setLngLat(pos);
-  const f = (tr === 'water' && vessel) || MARK[tr] || 'carriage', key = (ns && MARK_NS.has(f) ? f + '-' + ns : f);
+  let f = (tr === 'water' && vessel) || MARK[tr] || 'carriage'; if (f === 'walker' && !(parseInt(st.j?.years) > 1700)) f = 'walker-old';  // no top hats before 1700
+  const key = (ns && MARK_NS.has(f) ? f + '-' + ns : f);
   if (meEl.dataset.key !== key) {
     meEl.dataset.key = key; meEl.dataset.tr = tr; meEl.title = (tr === 'water' && VESSEL_RU[vessel]) || TR_RU[tr] || '';
     if (!meEl.firstChild || meEl.dataset.tr0 !== tr) { meEl.dataset.tr0 = tr; meEl.classList.remove('anim'); meEl.innerHTML = ICON[tr] || ICON.carriage; }

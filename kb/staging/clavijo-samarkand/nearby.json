@@ -10,7 +10,14 @@
    "lat": 36.0,
    "lon": -5.55,
    "leg": "malaga",
-   "rel": "passed"
+   "rel": "passed",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Gibraltar_aerial_view_looking_northwest.jpg",
+    "title": "Гибралтар с воздуха",
+    "author": "Steve",
+    "year": 2011,
+    "licence": "CC BY-SA 2.0"
+   }
   },
   {
    "key": "mallorca",
@@ -20,7 +27,14 @@
    "lat": 39.35,
    "lon": 2.95,
    "leg": "bonifacio",
-   "rel": "passed"
+   "rel": "passed",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Imagen_satelital_de_Mallorca_(Islas_Baleares,_España).jpg",
+    "title": "Мальорка из космоса",
+    "author": "Pierre Markuse from Hamm, Germany",
+    "year": 2022,
+    "licence": "CC BY 2.0"
+   }
   },
   {
    "key": "ponza",
@@ -30,7 +44,14 @@
    "lat": 40.9,
    "lon": 12.96,
    "leg": "gaeta",
-   "rel": "passed"
+   "rel": "passed",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Pontinian_islands_(LT).png",
+    "title": "Понцианские острова из космоса",
+    "author": "Gilberto Gaudio from Rome, Italy",
+    "year": 2008,
+    "licence": "CC BY 2.0"
+   }
   },
   {
    "key": "amalfi",
@@ -40,7 +61,14 @@
    "lat": 40.634,
    "lon": 14.602,
    "leg": "lipari",
-   "rel": "passed"
+   "rel": "passed",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Carl_Wagner_(German_-_View_of_Amalfi_-_Google_Art_Project.jpg",
+    "title": "Вид Амальфи, рисунок 1823 года",
+    "author": "Карл Вагнер",
+    "year": 1823,
+    "licence": "Public domain"
+   }
   },
   {
    "key": "etna",
@@ -50,7 +78,14 @@
    "lat": 37.75,
    "lon": 15.0,
    "leg": "modon",
-   "rel": "passed"
+   "rel": "passed",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Mount_Aetna_engraving_by_William_Miller_after_R_P_Bonington.jpg",
+    "title": "Этна, гравюра 1832 года",
+    "author": "Уильям Миллер",
+    "year": 1832,
+    "licence": "Public domain"
+   }
   },
   {
    "key": "milos",
@@ -60,7 +95,14 @@
    "lat": 36.7,
    "lon": 24.42,
    "leg": "rhodes",
-   "rel": "passed"
+   "rel": "passed",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:I_Milos_-_Buondelmonti_Cristoforo_-_1420.jpg",
+    "title": "Остров Милос на карте Буондельмонти, 1420",
+    "author": "Кристофоро Буондельмонти",
+    "year": 1420,
+    "licence": "Public domain"
+   }
   },
   {
    "key": "naxos",
@@ -70,7 +112,14 @@
    "lat": 37.05,
    "lon": 25.5,
    "leg": "rhodes",
-   "rel": "passed"
+   "rel": "passed",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Naxos-port.JPG",
+    "title": "Гавань Наксоса",
+    "author": "Rol1000",
+    "year": null,
+    "licence": "CC BY-SA 3.0"
+   }
   },
   {
    "key": "samos",
@@ -80,7 +129,14 @@
    "lat": 37.73,
    "lon": 26.8,
    "leg": "chios",
-   "rel": "passed"
+   "rel": "passed",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Samos_049_2009.JPG",
+    "title": "Город Самос",
+    "author": "Pe-sa",
+    "year": 2009,
+    "licence": "CC BY-SA 3.0"
+   }
   },
   {
    "key": "troy",
@@ -90,7 +146,14 @@
    "lat": 39.957,
    "lon": 26.239,
    "leg": "tenedos",
-   "rel": "passed"
+   "rel": "passed",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Troy1.jpg",
+    "title": "Стены Трои",
+    "author": "автор не указан",
+    "year": null,
+    "licence": "CC BY-SA 3.0"
+   }
   },
   {
    "key": "athos",
@@ -100,7 +163,14 @@
    "lat": 40.158,
    "lon": 24.327,
    "leg": "gallipoli",
-   "rel": "passed"
+   "rel": "passed",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Mt._Athos_(3939757657).jpg",
+    "title": "Гора Афон",
+    "author": "Dave Proffer",
+    "year": 2005,
+    "licence": "CC BY 2.0"
+   }
   },
   {
    "key": "thessaloniki",
@@ -110,7 +180,14 @@
    "lat": 40.64,
    "lon": 22.944,
    "leg": "mytilene",
-   "rel": "told"
+   "rel": "told",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Salonica,_from_my_Room_Window,_11_Sept._1848,_after_Sunset_-_Google_Art_Project.jpg",
+    "title": "Салоники из окна, 11 сентября 1848 года",
+    "author": "Эдвард Лир",
+    "year": 1848,
+    "licence": "Public domain"
+   }
   },
   {
    "key": "ararat",
@@ -120,7 +197,14 @@
    "lat": 39.7,
    "lon": 44.3,
    "leg": "surmari",
-   "rel": "passed"
+   "rel": "passed",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_Ark_on_Ararat.jpg",
+    "title": "Арарат с Ноевым ковчегом в Каталонском атласе, 1375",
+    "author": "Авраам Крескес",
+    "year": 1375,
+    "licence": "Public domain"
+   }
   },
   {
    "key": "alinja",
@@ -130,7 +214,14 @@
    "lat": 39.2,
    "lon": 45.69,
    "leg": "khoy",
-   "rel": "told"
+   "rel": "told",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Əlincə_qalasının_giriş_hissəsi.jpg",
+    "title": "Крепость Алинджа зимой",
+    "author": "Azerbaijaniboy",
+    "year": 2017,
+    "licence": "CC BY-SA 4.0"
+   }
   },
   {
    "key": "ankara",
@@ -140,7 +231,14 @@
    "lat": 39.95,
    "lon": 32.88,
    "leg": "erzincan",
-   "rel": "told"
+   "rel": "told",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Timur_Review_His_Troops_Before_the_Battle_of_Ankara,_Zafarnama_1436.jpg",
+    "title": "Тимур осматривает войско перед битвой при Анкаре. «Книга побед», 1436",
+    "author": "мастер «Книги побед» 1436 года",
+    "year": 1436,
+    "licence": "Public domain"
+   }
   },
   {
    "key": "damascus",
@@ -150,7 +248,14 @@
    "lat": 33.51,
    "lon": 36.29,
    "leg": "erzincan",
-   "rel": "told"
+   "rel": "told",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Folio_358r._Siege_of_Damascus_in_1400_(detail)._Timur_watches_the_flames_as_the_city_burns._Ẓafarnāmah,_16th_century,_Shiraz_(British_Library,_IO_Islamic_137).jpg",
+    "title": "Осада Дамаска в 1400 году: Тимур смотрит на пожар. Миниатюра 1533 года",
+    "author": "художник из Шираза",
+    "year": 1533,
+    "licence": "Public domain"
+   }
   },
   {
    "key": "hormuz",
@@ -160,7 +265,14 @@
    "lat": 27.06,
    "lon": 56.46,
    "leg": "soltaniyeh",
-   "rel": "told"
+   "rel": "told",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Hormuz_Island_20180920_09.jpg",
+    "title": "Берег острова Ормуз",
+    "author": "Alireza Bahari",
+    "year": 2018,
+    "licence": "CC BY 4.0"
+   }
   },
   {
    "key": "gilan",
@@ -170,7 +282,14 @@
    "lat": 37.3,
    "lon": 49.6,
    "leg": "soltaniyeh",
-   "rel": "told"
+   "rel": "told",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:قلعه_رودخان1.jpg",
+    "title": "Крепость Рудхан в лесах Гиляна",
+    "author": "Salehyar",
+    "year": 2009,
+    "licence": "CC BY-SA 4.0"
+   }
   },
   {
    "key": "baghdad",
@@ -180,7 +299,14 @@
    "lat": 33.33,
    "lon": 44.4,
    "leg": "soltaniyeh",
-   "rel": "told"
+   "rel": "told",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Baghdad_Wikivoyage_banner.jpg",
+    "title": "Багдад и Тигр",
+    "author": "Haifa street, as seen from the medical city hospital across the tigres",
+    "year": 2013,
+    "licence": "Public domain"
+   }
   },
   {
    "key": "derbent",
@@ -190,7 +316,14 @@
    "lat": 42.057,
    "lon": 48.289,
    "leg": "irongates",
-   "rel": "told"
+   "rel": "told",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Derbent._Dagestan.jpg",
+    "title": "Дербент и Каспий",
+    "author": "Аль-Гимравий",
+    "year": 2015,
+    "licence": "CC BY-SA 3.0"
+   }
   },
   {
    "key": "badakhshan",
@@ -200,7 +333,14 @@
    "lat": 37.1,
    "lon": 70.6,
    "leg": "kanigil",
-   "rel": "told"
+   "rel": "told",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Khwahan&shurobod.jpg",
+    "title": "Горы Бадахшана у Хвахана",
+    "author": "Khwahan",
+    "year": null,
+    "licence": "CC BY-SA 3.0"
+   }
   },
   {
    "key": "china",
@@ -210,7 +350,14 @@
    "lat": 39.9,
    "lon": 116.4,
    "leg": "samarkand",
-   "rel": "told"
+   "rel": "told",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ming_Empire_cca_1580_(en).svg",
+    "title": "Империя Мин, современная карта (границы около 1580 года)",
+    "author": "Říše Ming.png : Michal Klajban derivative work: Jann translator: Manll",
+    "year": null,
+    "licence": "CC BY-SA 3.0 cz"
+   }
   },
   {
    "key": "caffa",
@@ -220,7 +367,14 @@
    "lat": 45.03,
    "lon": 35.38,
    "leg": "samarkand#2",
-   "rel": "told"
+   "rel": "told",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Россия._Крым._Феодосия_с_подножия_башни_Папы_Климента_V_рис.1830е_1253592.jpg",
+    "title": "Феодосия, бывшая Кафа, рисунок 1830-х годов: на переднем плане генуэзская башня",
+    "author": "Фредерик Дюбуа де Монперё",
+    "year": 1835,
+    "licence": "Public domain"
+   }
   }
  ]
 }

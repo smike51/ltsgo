@@ -1,7 +1,7 @@
 {
  "key": "john-vii",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q37074",
  "name": "Иоанн VII Палеолог, «молодой император» (в книге иногда Димитрий)",
  "also": [
   "John VII Palaiologos",
@@ -29,7 +29,13 @@
    3
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:John_VII_Palaiologos.gif",
+  "author": "миниатюра XV века",
+  "year": 1450,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:John_VII_Palaiologos.gif"
+ },
  "lead": "Иоанн VII (1370–1408) — племянник императора Мануила II, пять месяцев правивший Константинополем в 1390 году и так и не отказавшийся от титула. Пока дядя искал помощи на Западе, он оборонял город от турок, а к приезду кастильцев снова был в немилости.",
  "role_title": "Встреча в пути: изгнанный император",
  "role_text": {

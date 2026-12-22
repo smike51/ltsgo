@@ -27,7 +27,13 @@
    3
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Enrique_III_de_Castilla_(Museo_del_Prado).jpg",
+  "author": "Каликсто Ортега, 1848 (музей Прадо): воображаемый портрет",
+  "year": 1848,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Enrique_III_de_Castilla_(Museo_del_Prado).jpg"
+ },
  "lead": "Король Кастилии и Леона с 1390 по 1406 год, прозванный Болезненным. Это он дважды посылал людей к Тимуру, и второму посольству мы обязаны книгой Клавихо.",
  "role_title": "Государь, пославший посольство",
  "role_text": {

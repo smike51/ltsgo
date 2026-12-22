@@ -833,6 +833,23 @@ MARKERS = {'greek': greek,
            'sledge-s': sledge_s, 'sledge-n': sledge_n, 'rider-s': rider_s, 'rider-n': rider_n,
            'walker-s': lambda: walker_fb(False), 'walker-n': lambda: walker_fb(True)}
 
+# before 1700 the walker wears a long gown and a hood instead of the tail coat and the top hat (Polo, Clavijo)
+def walker_old(fn, fb):
+    s = fn()
+    hats = ([f'<path d="M40.5 20.5 h15" stroke-width="2.6"/><path d="M42.5 20 L43.2 7 H52.8 L53.5 20Z" fill="{INK}"/>', f'<path d="M43 17.5 h10" stroke="{RED}" stroke-width="1.2"/>'] if fb else
+            [f'<path d="M40.5 20.5 h16" stroke-width="2.6"/><path d="M42.5 20 L43.4 7 H53.6 L54.5 20Z" fill="{INK}"/>', f'<path d="M43 17.5 h11" stroke="{RED}" stroke-width="1.2"/>'])
+    coat = f'<path d="M40.5 33 C40.5 30.5 55.5 30.5 55.5 33 L58 61 L38 61Z" fill="{NAVY}"' if fb else f'<path d="M41.5 33 C41.5 30.5 54.5 30.5 54.5 33 L56.5 58 L39.5 58Z" fill="{NAVY}"'
+    gown = f'<path d="M40.5 33 C40.5 30.5 55.5 30.5 55.5 33 L60 76 L36 76Z" fill="{NAVY}"'
+    for x in hats + [coat]:
+        assert s.count(x) == 1, x
+    hood = (f'<path d="M41.8 23.5 C40.5 13.5 56 13 55 23 C51 20.6 46 20.6 41.8 23.5Z" fill="{RED}" stroke-width="1.2"/>'
+            f'<path d="M43 17 C39 17 37.5 22 38.5 28" fill="none" stroke="{RED}" stroke-width="3"/>')
+    return s.replace(hats[0], hood).replace(hats[1], '').replace(coat, gown)
+
+
+MARKERS.update({'walker-old': lambda: walker_old(walker, False), 'walker-old-s': lambda: walker_old(lambda: walker_fb(False), True),
+                'walker-old-n': lambda: walker_old(lambda: walker_fb(True), True)})
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     for name, fn in MARKERS.items():

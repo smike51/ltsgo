@@ -1,7 +1,7 @@
 {
  "key": "muhammad-sultan",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q12827827",
  "name": "Мухаммад-Султан (Махомад Султан Мирасса)",
  "also": [
   "Махомад Султан",
@@ -17,7 +17,13 @@
   "year": "1403",
   "julian": "март 1403, близ Афьонкарахисара"
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Wedding_of_Timurid_Princes.png",
+  "author": "миниатюра начала XVI века: свадьбы внуков Тимура, среди женихов — Мухаммад-Султан",
+  "year": 1501,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Wedding_of_Timurid_Princes.png"
+ },
  "lead": "Мухаммад-Султан (1375–1403) — старший сын Джахангира и Ханзаде, любимый внук и назначенный наследник Тимура. Он умер после Анкарского похода, за год до приезда посольства. Кастильцы видели, как дед строит и переделывает его усыпальницу, известную теперь как Гур-Эмир.",
  "role_title": "Покойный наследник, в память которого шли поминки",
  "role_text": {

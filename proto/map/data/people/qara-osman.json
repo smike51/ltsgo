@@ -1,7 +1,7 @@
 {
  "key": "qara-osman",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q600829",
  "name": "Кара Юлук Осман (Караотоман в книге)",
  "also": [
   "Караотоман",
@@ -19,7 +19,13 @@
   "year": "1435",
   "julian": null
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Aq_Qoyunlu._Qara_Yülük_'Uthman._AH_805-839_1403-1435_CE.jpg",
+  "author": "монета Кара Юлука Османа, 1403–1435",
+  "year": 1435,
+  "license": "CC BY-SA 2.5 (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Aq_Qoyunlu._Qara_Yülük_'Uthman._AH_805-839_1403-1435_CE.jpg"
+ },
  "lead": "«Караотоман» — туркменский предводитель, из-за которого на обратном пути посольство несколько раз меняло дорогу в Армении. Буквально это Кара-Осман, основатель державы Ак-Коюнлу (около 1356–1435), хотя переводчик Ле Стрейндж считает, что речь о его сопернике Кара-Юсуфе.",
  "role_title": "Опасность на дороге",
  "role_text": {

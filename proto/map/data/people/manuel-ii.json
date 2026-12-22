@@ -1,7 +1,7 @@
 {
  "key": "manuel-ii",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q37097",
  "name": "Мануил II Палеолог, император Константинопольский (в книге — Кирманоли)",
  "also": [
   "Manuel II Palaiologos",
@@ -26,7 +26,13 @@
    2
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Manuel_II_Paleologus.jpg",
+  "author": "миниатюра начала XV века",
+  "year": 1425,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Manuel_II_Paleologus.jpg"
+ },
  "lead": "Мануил II (1350–1425) — византийский император, объехавший Италию, Францию и Англию в поисках помощи против турок. Летом 1403 года, после разгрома Баязида, он вернулся домой и уже осенью принимал кастильских послов.",
  "role_title": "Хозяин в Константинополе",
  "role_text": {

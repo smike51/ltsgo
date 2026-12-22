@@ -1,7 +1,7 @@
 {
  "key": "abu-bakr-mirza",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q16159189",
  "name": "Абу-Бакр-мирза (Абобакер Мирасса в книге)",
  "also": [
   "Абобакер",
@@ -20,7 +20,13 @@
   "year": "1408",
   "julian": null
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Abu_Bakr,_in_The_Princes_of_the_House_of_Timur,_1550-1555_(British_Museum,_1913,0208,0.1).jpg",
+  "author": "фигура с картины «Князья дома Тимура», Индия, около 1550–1555 (Британский музей): через полтора века после его смерти",
+  "year": 1555,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Abu_Bakr,_in_The_Princes_of_the_House_of_Timur,_1550-1555_(British_Museum,_1913,0208,0.1).jpg"
+ },
  "lead": "Абу-Бакр (1382–1408) — внук Тимура, сын Миран-шаха и брат Омара. Клавихо его не видел, но пересказал историю, похожую на роман: брат заманил его в шатёр и заковал, а он с мечом в руках вырвался из темницы и увёз на верблюдах казну.",
  "role_title": "Царевич из рассказов",
  "role_text": {

@@ -1,7 +1,7 @@
 {
  "key": "pir-muhammad",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q3389106",
  "name": "Пир-Мухаммад (Пир Магомад)",
  "also": [
   "Пир-Мухаммед",
@@ -18,7 +18,13 @@
   "year": "1407",
   "julian": "22 февраля 1407"
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Pir_Muhammad_b._Jahangir,_in_Timur_Feasts_at_the_Occasion_of_the_Marriage_of_His_Grandsons._Habib_al-siyar,_1579-1580_(Arthur_M._Sackler_Gallery,_S86.0047).jpg",
+  "author": "фигура с миниатюры «Пир Тимура на свадьбе внуков», 1579–1580",
+  "year": 1580,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Pir_Muhammad_b._Jahangir,_in_Timur_Feasts_at_the_Occasion_of_the_Marriage_of_His_Grandsons._Habib_al-siyar,_1579-1580_(Arthur_M._Sackler_Gallery,_S86.0047).jpg"
+ },
  "lead": "Пир-Мухаммад (около 1376–1407) — внук Тимура, сын его старшего сына Джахангира, правитель Кандагара и индийских границ. Кастильцы представились ему в октябре 1404 года. Тимур назначил его наследником, но престола он так и не получил.",
  "role_title": "Царевич, приехавший из Индии",
  "role_text": {

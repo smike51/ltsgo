@@ -1,7 +1,7 @@
 {
  "key": "timur",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q8462",
  "name": "Тимур (Тамурбек)",
  "also": [
   "Тамерлан",
@@ -23,7 +23,13 @@
   "year": "1405",
   "julian": "18 февраля 1405, Отрар"
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Timur_seated_(earliest_known_portrait),_Timurid_genealogy,_1405-1409,_Samarkand_(TSMK,_H2152).jpg",
+  "author": "рисунок из родословия Тимуридов, 1405–1409, Самарканд (дворец Топкапы): самый ранний известный портрет",
+  "year": 1409,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Timur_seated_(earliest_known_portrait),_Timurid_genealogy,_1405-1409,_Samarkand_(TSMK,_H2152).jpg"
+ },
  "lead": "Тимур (1336–1405), эмир из тюркизированного монгольского рода барласов, за тридцать лет завоевал Мавераннахр, Персию, Северную Индию и разгромил османского султана Баязида. К нему кастильский король Энрике III и отправил посольство Клавихо. Осенью 1404 года посланники увидели в Самарканде старого, почти ослепшего и больного государя, который всё ещё сам подгонял строителей, пировал и казнил.",
  "role_title": "Государь, к которому шло посольство",
  "role_text": {

@@ -1,7 +1,7 @@
 {
  "key": "francesco-gattilusio",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q1441077",
  "name": "Франческо II Гаттилузио, государь Метеллина (в книге — мессер Хуан)",
  "also": [
   "Francesco II Gattilusio",
@@ -28,7 +28,13 @@
    3
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Denaro_of_Francesco_II_Gattilusio.jpg",
+  "author": "монета с гербом Гаттилузио, Митилини, 1384–1403",
+  "year": 1403,
+  "license": "CC BY-SA 2.5 (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denaro_of_Francesco_II_Gattilusio.jpg"
+ },
  "lead": "Франческо II Гаттилузио (около 1365 — 1403 или 1404) — генуэзец на престоле греческого Лесбоса, племянник по матери византийского императора Иоанна V и тесть Иоанна VII. Кастильские послы застали его остров осенью 1403 года, когда здесь жил изгнанный зять.",
  "role_title": "Хозяин Лесбоса",
  "role_text": {

@@ -1,7 +1,7 @@
 {
  "key": "mutahharten",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q97192514",
  "name": "Мутаххартен, эмир Эрзинджана (в книге — Заратан), и его преемник Питалибет",
  "also": [
   "Mutahharten",
@@ -20,7 +20,13 @@
    2
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Taharten,_the_Prince_of_Arzinjan.png",
+  "author": "миниатюра Туласи и Мадху, Индия, около 1595–1600",
+  "year": 1600,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Taharten,_the_Prince_of_Arzinjan.png"
+ },
  "lead": "Мутаххартен, эмир Эрзинджана с 1379 года, умер в конце 1403-го — за несколько месяцев до приезда кастильцев. Они застали в городе преемника, Питалибета, а от него и горожан услышали, что именно из-за этой земли поссорились Тимур и Баязид.",
  "role_title": "Человек, из-за которого поссорились завоеватели (и хозяин в Эрзинджане)",
  "role_text": {

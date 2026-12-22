@@ -16,7 +16,13 @@
   "year": "1341",
   "julian": "1341"
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Timur's_Empress,_Saray_Mulk_Khanum_in_1387,_visiting_Timur_in_camp._Zafarnama_of_1435-36.jpg",
+  "author": "миниатюра из «Книги побед» Тимура, 1435–1436: Сарай-мульк ханым едет в лагерь к Тимуру",
+  "year": 1436,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Timur's_Empress,_Saray_Mulk_Khanum_in_1387,_visiting_Timur_in_camp._Zafarnama_of_1435-36.jpg"
+ },
  "lead": "Сарай-мульк ханым (родилась в 1341 году) — старшая жена Тимура, дочь чагатайского Казан-хана из дома Чингисхана. Брак с ней дал Тимуру звание ханского зятя и законность в глазах монгольской знати. Клавихо зовёт её Каньо, то есть «ханым», и оставил подробное описание её выхода на пир.",
  "role_title": "Старшая жена Тимура, хозяйка пира",
  "role_text": {

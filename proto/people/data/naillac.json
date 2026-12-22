@@ -1,7 +1,7 @@
 {
  "key": "naillac",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q1585024",
  "name": "Филибер де Найяк, великий магистр родосских рыцарей",
  "also": [
   "великий магистр",
@@ -27,7 +27,13 @@
    4
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Rhodos440.JPG",
+  "author": "портрет во дворце великих магистров на Родосе, снимок Piotrus; написан через века после его смерти",
+  "year": null,
+  "license": "CC BY-SA 3.0 (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Rhodos440.JPG"
+ },
  "lead": "Француз из Берри, глава ордена госпитальеров на Родосе с 1396 по 1421 год. Посланники хотели расспросить его о Тимуре, но не застали: магистр ушёл с флотом воевать.",
  "role_title": "Хозяин Родоса, которого не застали",
  "role_text": {

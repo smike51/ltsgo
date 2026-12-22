@@ -19,7 +19,13 @@
    3
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Ruy_González_de_Clavijo.jpg",
+  "author": "литография Руфино Касадо, 1860: воображаемый портрет, прижизненного нет",
+  "year": 1860,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Retrato_de_Ruy_González_de_Clavijo.jpg"
+ },
  "lead": "Мадридский дворянин и камергер короля Энрике III, посол Кастилии к Тимуру в 1403–1406 годах. Дорога из Кадиса в Самарканд и обратно заняла без малого три года, а дневник этой поездки стал одним из самых подробных европейских рассказов о державе Тимура.",
  "role_title": "Участник посольства, автор книги",
  "role_text": {

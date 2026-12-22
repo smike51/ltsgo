@@ -29,7 +29,13 @@
    3
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Suleyman_Celebi_(166345075).jpg",
+  "author": "Жан-Жак Буассар, 1596: воображаемый портрет",
+  "year": 1596,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Suleyman_Celebi_(166345075).jpg"
+ },
  "lead": "Сулейман Челеби (1375 или 1377 — 1411) — старший из уцелевших сыновей Баязида, после Анкары правивший европейскими владениями османов. Кастильцы не раз проходили мимо городов, которые числились за ним.",
  "role_title": "Правитель турецких городов на пути посольства",
  "role_text": {

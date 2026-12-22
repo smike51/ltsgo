@@ -22,7 +22,13 @@
   "year": "1424",
   "julian": null
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l'empereur_Ming_Chengzu.jpg",
+  "author": "придворный портрет эпохи Мин",
+  "year": 1424,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l'empereur_Ming_Chengzu.jpg"
+ },
  "lead": "Юнлэ (Чжу Ди, 1360–1424) — третий император династии Мин, только что отнявший престол у племянника. Его посланник требовал у Тимура дань, и кастильцы оказались участниками дипломатической пощёчины: их посадили выше китайцев.",
  "role_title": "Государь, чьё посольство встретили",
  "role_text": {

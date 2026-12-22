@@ -13,7 +13,13 @@
   "year": "1410",
   "julian": null
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sultan_Ahmad_Jalayir_on_horse._Khamsah_by_Khvaju_Kirmani_-_BL_Add_MS_18113.jpg",
+  "author": "миниатюра из рукописи Хаджу Кермани, 1396: лицо султана Ахмеда придано герою поэмы",
+  "year": 1396,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sultan_Ahmad_Jalayir_on_horse._Khamsah_by_Khvaju_Kirmani_-_BL_Add_MS_18113.jpg"
+ },
  "lead": "Султан Ахмед Джалаир (правил в 1382–1410 годах) — государь Багдада и Тебриза, которого Тимур дважды выгонял из его владений, а он всякий раз возвращался. Когда посольство шло мимо крепости Алинджа, султан был в изгнании в Египте.",
  "role_title": "Изгнанный султан",
  "role_text": {

@@ -28,7 +28,13 @@
    3
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Alexios_IV_of_Trebizond,_Asper.png",
+  "author": "монета: император на коне, 1417–1429",
+  "year": 1429,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Alexios_IV_of_Trebizond,_Asper.png"
+ },
  "lead": "Алексей IV (около 1379 или 1382 — 1429) — сын Мануила III, носивший титул наследника при жизни отца и ставший императором в 1417 году. Кастильцы увидели его молодым человеком лет двадцати пяти, уже успевшим повоевать с отцом.",
  "role_title": "Встреча в Трапезунде",
  "role_text": {

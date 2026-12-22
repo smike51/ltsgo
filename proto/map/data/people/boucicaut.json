@@ -1,7 +1,7 @@
 {
  "key": "boucicaut",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q930796",
  "name": "Маршал Бусико, Жан II Ле Менгр (в книге: Мозен Бучикате)",
  "also": [
   "Бучикате",
@@ -29,7 +29,13 @@
    4
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Jean_Le_Maingre_-_dit_Boucicault_(larousse).jpg",
+  "author": "гравюра из словаря Ларусса, около 1870",
+  "year": 1870,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Jean_Le_Maingre_-_dit_Boucicault_(larousse).jpg"
+ },
  "lead": "Маршал Франции, прославленный рыцарь и в 1403 году французский наместник Генуи. Клавихо его не видел, но весь путь по Средиземному морю шёл по следам его флота.",
  "role_title": "О ком слышали в пути",
  "role_text": {

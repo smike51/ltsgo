@@ -16,7 +16,13 @@
   "year": "1419",
   "julian": null
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Facial_Chronicle_-_b.12,_p.177_-_Edigu's_invasion.jpg",
+  "author": "Лицевой летописный свод, XVI век: нашествие Едигея на Москву в 1408 году. Прижизненного портрета нет",
+  "year": 1570,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Facial_Chronicle_-_b.12,_p.177_-_Edigu's_invasion.jpg"
+ },
  "lead": "Едигей (умер в 1419 году) — ордынский эмир из мангытов, начинавший у Тохтамыша и Тимура, а потом много лет правивший Золотой Ордой через подставных ханов. Клавихо называет его самым большим врагом, какой остался у Тимура.",
  "role_title": "Правитель Орды из рассказов",
  "role_text": {

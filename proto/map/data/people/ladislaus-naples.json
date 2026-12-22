@@ -1,7 +1,7 @@
 {
  "key": "ladislaus-naples",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q317593",
  "name": "Ладислав (в книге: Ланселот), король Неаполитанский, и Констанция ди Кьярамонте",
  "also": [
   "Лансалого",
@@ -28,7 +28,13 @@
    4
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Ladislao_d'Angiò_re_di_Napoli.jpg",
+  "author": "литография Форино, 1840",
+  "year": 1840,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Ladislao_d'Angiò_re_di_Napoli.jpg"
+ },
  "lead": "Неаполитанский король из Анжуйского дома, начинавший изгнанником в Гаэте. Здесь же он женился на Констанции ди Кьярамонте, а потом расстался с ней и сам выдал её за своего вассала: эту историю посланники услышали в порту летом 1403 года.",
  "role_title": "О ком рассказывали в пути",
  "role_text": {

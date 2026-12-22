@@ -339,6 +339,12 @@
  ],
  "status": "proposal",
  "why": "Предложение редактору (22.12.2026): ход пути — по самой книге, сведения о посольстве и авторе — по Википедии и введению Ле Стрейнджа (1928). Человеком не проверено.",
+ "image": {
+  "url": "https://commons.wikimedia.org/wiki/File:The_Ambassadors_of_the_Egyptian_Sultan_al-Nasir_Faraj_ibn_Barquq_Present_their_Gifts_of_Tribute,_Including_a_Giraffe,_to_Timur_in_October_1405._Zafarnama_of_Ibrahim_Sultan_(1436)._Facing_folios_400r,_399v.jpg",
+  "title": "Послы египетского султана подносят Тимуру дары и жирафа, 1404. С этими послами ехал Клавихо. «Книга побед» Ибрахим-султана, 1436",
+  "author": "мастер «Книги побед» 1436 года",
+  "license": "Public domain (Commons)"
+ },
  "talks": [
   {
    "id": "keys",

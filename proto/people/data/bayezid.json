@@ -1,7 +1,7 @@
 {
  "key": "bayezid",
  "book": "clavijo-samarkand",
- "wikidata": null,
+ "wikidata": "Q128358",
  "name": "Баязид I Молниеносный, турецкий султан (в книге — Турок, Альдайре Баязет)",
  "also": [
   "Bayezid I",
@@ -29,7 +29,13 @@
    3
   ]
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:The_accession_of_Sultan_Bayezid_I_(enthroned)._Ahmedî,_Iskendername,_VBNM,_circa_1460.,_Cod._Or._XC_(57),_y._240b.jpg",
+  "author": "миниатюра из «Искендер-наме» Ахмеди, около 1460: Баязид на троне",
+  "year": 1460,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:The_accession_of_Sultan_Bayezid_I_(enthroned)._Ahmedî,_Iskendername,_VBNM,_circa_1460.,_Cod._Or._XC_(57),_y._240b.jpg"
+ },
  "lead": "Баязид I (около 1354 или 1360 — 1403) — османский султан, покоривший Болгарию и почти всю Анатолию и разбитый Тимуром под Анкарой в 1402 году. Клавихо ехал, когда Баязида уже не было в живых, и повсюду слышал о нём.",
  "role_title": "Побеждённый противник Тимура",
  "role_text": {

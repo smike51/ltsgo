@@ -19,7 +19,13 @@
   "year": "1411",
   "julian": "4 ноября 1411, Рей"
  },
- "portrait": null,
+ "portrait": {
+  "url": "https://commons.wikimedia.org/wiki/File:Khalil_Sultan_enthroned,_in_Timurid_genealogy_1405-1409_(Topkapi_Sarayi_Müzesi,_H2152)_f.32a.jpg",
+  "author": "рисунок из родословия Тимуридов, 1405–1409 (дворец Топкапы): прижизненный",
+  "year": 1409,
+  "license": "Public domain (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Khalil_Sultan_enthroned,_in_Timurid_genealogy_1405-1409_(Topkapi_Sarayi_Müzesi,_H2152)_f.32a.jpg"
+ },
  "lead": "Халиль-Султан (1384–1411) — внук Тимура, сын Миран-шаха и Ханзаде. Кастильцы знали его в Самарканде как внимательного к ним молодого царевича. Через несколько месяцев после их отъезда он захватил столицу и казну деда и четыре года правил Мавераннахром.",
  "role_title": "Царевич при самаркандском дворе",
  "role_text": {
