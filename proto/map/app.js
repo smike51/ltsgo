@@ -533,11 +533,18 @@ function backEl(s) {
   if (!s.back) return null;
   const p = el('p', {class: 'back'}); p.append(el('b', {}, '↩ Возвращение. '), s.back.text, ' ', el('cite', {}, s.back.para || '')); return p;
 }
+// today's name of the place and its country: «Сегодня: Клайпеда, Литва»; the Odyssey's places only «вероятно»
+function modernText(m) {
+  const c = m.country || [], nm = m.name || '';
+  const where = !c.length || (c.length === 1 && c[0] === nm) ? nm : c.length === 1 ? `${nm}, ${c[0]}` : `${nm} (${c.join(', ')})`;
+  return (m.approx ? 'Сегодня, вероятно: ' : 'Сегодня: ') + where;
+}
 function renderStop(i) {
   const s = st.j.stops[i], n = st.j.stops.length;
   $('s-n').textContent = `Остановка ${i + 1} из ${n}`;
   $('s-name').textContent = s.name_then && !s.name.includes(s.name_then) ? `${s.name_then} (${s.name})` : s.name;
   $('pos-lbl').textContent = `${i + 1} / ${n}`;
+  const mo = $('s-modern'); mo.hidden = !s.modern; if (s.modern) mo.textContent = modernText(s.modern);
 
   const p = parseDate(s.arrived);
   if (p) {

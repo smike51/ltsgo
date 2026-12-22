@@ -1,0 +1,1457 @@
+{
+ "places": {
+  "Q158101": {
+   "name": "Мамоново",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Мамоново"
+  },
+  "Q3751": {
+   "name": "Прая",
+   "country": [
+    "Кабо-Верде"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Прая"
+  },
+  "Q155863": {
+   "name": "Кронштадт",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Кронштадт"
+  },
+  "Q48923": {
+   "name": "Жентод",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Жанто_(Швейцария)"
+  },
+  "Q226748": {
+   "name": "Зоркуль",
+   "country": [
+    "Афганистан",
+    "Таджикистан"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Зоркуль"
+  },
+  "Q1209102": {
+   "name": "Керия",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Керия_(уезд)"
+  },
+  "Q988593": {
+   "name": "Карлино",
+   "country": [
+    "Польша"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Карлино_(Польша)"
+  },
+  "Q2288": {
+   "name": "Тверь",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Тверь"
+  },
+  "Q211243": {
+   "name": "Иньчуань",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Иньчуань"
+  },
+  "Q831383": {
+   "name": "Мая",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Мая_(приток_Алдана)"
+  },
+  "Q2416601": {
+   "name": "Кухбонан",
+   "country": [
+    "Иран"
+   ],
+   "wiki": null
+  },
+  "Q170521": {
+   "name": "Кашгар",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Кашгар"
+  },
+  "Q334": {
+   "name": "Сингапур",
+   "country": [
+    "Сингапур"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Сингапур"
+  },
+  "Q1025649": {
+   "name": "Вустер",
+   "country": [
+    "ЮАР"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Вустер_(ЮАР)"
+  },
+  "Q5465": {
+   "name": "Кейптаун",
+   "country": [
+    "ЮАР"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Кейптаун"
+  },
+  "Q490697": {
+   "name": "Порт Гамильтон",
+   "country": [
+    "Республика Корея"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Комундо"
+  },
+  "Q62868": {
+   "name": "Кошалин",
+   "country": [
+    "Польша"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Кошалин"
+  },
+  "Q6610": {
+   "name": "Якутск",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Якутск"
+  },
+  "Q1437219": {
+   "name": "Батан",
+   "country": [
+    "Филиппины"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Батан_(остров)"
+  },
+  "Q1461": {
+   "name": "Манила",
+   "country": [
+    "Филиппины"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Манила"
+  },
+  "Q465816": {
+   "name": "Доггер-банка",
+   "country": [
+    "Великобритания",
+    "Нидерланды",
+    "Дания",
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Доггер-банка"
+  },
+  "Q69401": {
+   "name": "Морж",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Морж_(город)"
+  },
+  "Q1434689": {
+   "name": "Land of Gex",
+   "country": [
+    "Франция"
+   ],
+   "wiki": null
+  },
+  "Q146820": {
+   "name": "Мальборк",
+   "country": [
+    "Польша"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Мальборк"
+  },
+  "Q1018144": {
+   "name": "Паарл",
+   "country": [
+    "ЮАР"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Парл"
+  },
+  "Q126675": {
+   "name": "Шантийи",
+   "country": [
+    "Франция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Шантийи_(город)"
+  },
+  "Q181966": {
+   "name": "Наха",
+   "country": [
+    "Япония"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Наха"
+  },
+  "Q1731": {
+   "name": "Дрезден",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Дрезден"
+  },
+  "Q838954": {
+   "name": "Шибирган",
+   "country": [
+    "Афганистан"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Шибарган"
+  },
+  "Q2973": {
+   "name": "Дармштадт",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Дармштадт"
+  },
+  "Q80053": {
+   "name": "Тебриз",
+   "country": [
+    "Иран"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Тебриз"
+  },
+  "Q807": {
+   "name": "Лозанна",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Лозанна"
+  },
+  "Q603704": {
+   "name": "Kayalpattinam",
+   "country": [
+    "Индия"
+   ],
+   "wiki": null
+  },
+  "Q106268": {
+   "name": "Старгард",
+   "country": [
+    "Польша"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Старгард"
+  },
+  "Q464955": {
+   "name": "Виндзор",
+   "country": [
+    "Великобритания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Виндзор"
+  },
+  "Q5647": {
+   "name": "Советск",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Советск_(Калининградская_область)"
+  },
+  "Q246909": {
+   "name": "Wengernalp",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": null
+  },
+  "Q31063": {
+   "name": "Остров Рождества",
+   "country": [
+    "Австралия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Остров_Рождества_(Австралия)"
+  },
+  "Q2230524": {
+   "name": "Амурский лиман",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Амурский_лиман"
+  },
+  "Q178508": {
+   "name": "Кларан",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Кларан"
+  },
+  "Q7070": {
+   "name": "Эйзенах",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Айзенах"
+  },
+  "Q2307132": {
+   "name": "Витим",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Витим_(Якутия)"
+  },
+  "Q854": {
+   "name": "Шри-Ланка",
+   "country": [
+    "Шри-Ланка"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Шри-Ланка"
+  },
+  "Q104662": {
+   "name": "Эресунн",
+   "country": [
+    "Швеция",
+    "Дания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Эресунн"
+  },
+  "Q1783560": {
+   "name": "Спитхед",
+   "country": [
+    "Великобритания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Спитхед"
+  },
+  "Q1773": {
+   "name": "Рига",
+   "country": [
+    "Латвия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Рига"
+  },
+  "Q105048": {
+   "name": "Слупск",
+   "country": [
+    "Польша"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Слупск"
+  },
+  "Q720007": {
+   "name": "Джирофт",
+   "country": [
+    "Иран"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Джирофт"
+  },
+  "Q391953": {
+   "name": "Эрменонвиль",
+   "country": [
+    "Франция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Эрменонвиль"
+  },
+  "Q507517": {
+   "name": "Рочестер",
+   "country": [
+    "Великобритания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Рочестер_(Кент)"
+  },
+  "Q776965": {
+   "name": "Клайпеда",
+   "country": [
+    "Литва"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Клайпеда"
+  },
+  "Q69364": {
+   "name": "Каруж",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Каруж"
+  },
+  "Q214924": {
+   "name": "Райнфалль",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Райнфалль"
+  },
+  "Q939243": {
+   "name": "Юмурталык",
+   "country": [
+    "Турция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Юмурталык"
+  },
+  "Q643714": {
+   "name": "Черчен",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Черчен_(уезд)"
+  },
+  "Q249007": {
+   "name": "Увэй",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Увэй_(Ганьсу)"
+  },
+  "Q1794": {
+   "name": "Франкфурт-на-Майне",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Франкфурт-на-Майне"
+  },
+  "Q665185": {
+   "name": "Гроссе-Шайдег",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Гросе-Шайдегг"
+  },
+  "Q63939": {
+   "name": "Баден",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Баден_(Швейцария)"
+  },
+  "Q1023120": {
+   "name": "Чарклык",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Чарклык_(уезд)"
+  },
+  "Q4970": {
+   "name": "Ханчжоу",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Ханчжоу"
+  },
+  "Q110802": {
+   "name": "Татарский пролив",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Татарский_пролив"
+  },
+  "Q68481": {
+   "name": "Фучжоу",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Фучжоу"
+  },
+  "Q84": {
+   "name": "Лондон",
+   "country": [
+    "Великобритания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Лондон"
+  },
+  "Q69345": {
+   "name": "Невшатель",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Невшатель"
+  },
+  "Q1792": {
+   "name": "Гданьск",
+   "country": [
+    "Польша"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Гданьск"
+  },
+  "Q86682781": {
+   "name": "Петровское зимовье",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Петровское_зимовье"
+  },
+  "Q171714": {
+   "name": "Керман",
+   "country": [
+    "Иран"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Керман"
+  },
+  "Q72259": {
+   "name": "Портсмут",
+   "country": [
+    "Великобритания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Портсмут"
+  },
+  "Q235389": {
+   "name": "Хотан",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Хотан"
+  },
+  "Q1829": {
+   "name": "Калининград",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Калининград"
+  },
+  "Q656": {
+   "name": "Санкт-Петербург",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Санкт-Петербург"
+  },
+  "Q203645": {
+   "name": "Шалон-сюр-Сон",
+   "country": [
+    "Франция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Шалон-сюр-Сон"
+  },
+  "Q774859": {
+   "name": "Бинтан",
+   "country": [
+    "Индонезия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Бинтан"
+  },
+  "Q72": {
+   "name": "Цюрих",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Цюрих"
+  },
+  "Q8738": {
+   "name": "Майсен",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Майсен"
+  },
+  "Q78": {
+   "name": "Базель",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Базель"
+  },
+  "Q69175": {
+   "name": "Эглизау",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Эглизау"
+  },
+  "Q15270": {
+   "name": "Кингисеппское городское поселение",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Кингисепп"
+  },
+  "Q497115": {
+   "name": "Фромборк",
+   "country": [
+    "Польша"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Фромборк"
+  },
+  "Q765518": {
+   "name": "Саве",
+   "country": [
+    "Иран"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Саве_(город)"
+  },
+  "Q6454": {
+   "name": "Кале",
+   "country": [
+    "Франция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Кале"
+  },
+  "Q1729": {
+   "name": "Эрфурт",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Эрфурт"
+  },
+  "Q1693": {
+   "name": "Северное море",
+   "country": [
+    "Норвегия",
+    "Дания",
+    "Германия",
+    "Нидерланды",
+    "Бельгия",
+    "Франция",
+    "Великобритания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Северное_море"
+  },
+  "Q182159": {
+   "name": "Балх",
+   "country": [
+    "Афганистан"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Балх_(город)"
+  },
+  "Q3284315": {
+   "name": "Пасей",
+   "country": [],
+   "wiki": "https://ru.wikipedia.org/wiki/Пасей"
+  },
+  "Q321475": {
+   "name": "Коллам",
+   "country": [
+    "Индия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Коллам"
+  },
+  "Q661113": {
+   "name": "Тогто",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Тогтох_(уезд)"
+  },
+  "Q64004": {
+   "name": "Гриндельвальд",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Гриндельвальд"
+  },
+  "Q1072125": {
+   "name": "Титидзима",
+   "country": [
+    "Япония"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Титидзима_(остров)"
+  },
+  "Q126084": {
+   "name": "Акко",
+   "country": [
+    "Израиль"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Акко"
+  },
+  "Q913106": {
+   "name": "Джугджур",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Джугджур"
+  },
+  "Q471765": {
+   "name": "Шанду",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Шанду"
+  },
+  "Q13972": {
+   "name": "Тарту",
+   "country": [
+    "Эстония"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Тарту"
+  },
+  "Q2047414": {
+   "name": "Паланга",
+   "country": [
+    "Литва"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Паланга"
+  },
+  "Q539158": {
+   "name": "Буттельштедт",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Буттельштедт"
+  },
+  "Q314066": {
+   "name": "Frankfurt-Bergen-Enkheim",
+   "country": [
+    "Германия"
+   ],
+   "wiki": null
+  },
+  "Q6986": {
+   "name": "Гота",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Гота"
+  },
+  "Q1534385": {
+   "name": "Веллингтон",
+   "country": [
+    "ЮАР"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Веллингтон_(ЮАР)"
+  },
+  "Q907052": {
+   "name": "Замок Сюри",
+   "country": [
+    "Япония"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Замок_Сюри"
+  },
+  "Q104712": {
+   "name": "Эльблонг",
+   "country": [
+    "Польша"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Эльблонг"
+  },
+  "Q269667": {
+   "name": "Райнфельден",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Райнфельден_(Швейцария)"
+  },
+  "Q179830": {
+   "name": "Елгава",
+   "country": [
+    "Латвия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Елгава"
+  },
+  "Q43236": {
+   "name": "Аванш",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Аванш"
+  },
+  "Q68283": {
+   "name": "Муртен",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Муртен"
+  },
+  "Q16869": {
+   "name": "Константинополь",
+   "country": [
+    "Турция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Константинополь"
+  },
+  "Q29303": {
+   "name": "Кентербери",
+   "country": [
+    "Великобритания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Кентербери"
+  },
+  "Q3955": {
+   "name": "Веймар",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Веймар"
+  },
+  "Q67097": {
+   "name": "Унтерзен",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Унтерзен"
+  },
+  "Q8646": {
+   "name": "Гонконг",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Гонконг"
+  },
+  "Q2422542": {
+   "name": "Bain's Kloof Pass",
+   "country": [
+    "ЮАР"
+   ],
+   "wiki": null
+  },
+  "Q319114": {
+   "name": "Дуньхуан",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Дуньхуан"
+  },
+  "Q63946": {
+   "name": "Ивердон-ле-Бен",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Ивердон-ле-Бен"
+  },
+  "Q1218": {
+   "name": "Иерусалим",
+   "country": [
+    "Израиль",
+    "Государство Палестина"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Иерусалим"
+  },
+  "Q518690": {
+   "name": "Оппенхайм",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Оппенхайм"
+  },
+  "Q156558": {
+   "name": "Файзабад",
+   "country": [
+    "Афганистан"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Файзабад_(Афганистан)"
+  },
+  "Q1720": {
+   "name": "Майнц",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Майнц"
+  },
+  "Q384198": {
+   "name": "Łupawa",
+   "country": [
+    "Польша"
+   ],
+   "wiki": null
+  },
+  "Q470509": {
+   "name": "Амга",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Амга_(Якутия)"
+  },
+  "Q179224": {
+   "name": "Дувр",
+   "country": [
+    "Великобритания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Дувр"
+  },
+  "Q174247": {
+   "name": "Макон",
+   "country": [
+    "Франция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Макон"
+  },
+  "Q1748": {
+   "name": "Копенгаген",
+   "country": [
+    "Дания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Копенгаген"
+  },
+  "Q3852": {
+   "name": "Вормс",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Вормс"
+  },
+  "Q15986": {
+   "name": "Наумбург",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Наумбург_(Зале)"
+  },
+  "Q182394": {
+   "name": "Йезд",
+   "country": [
+    "Иран"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Йезд"
+  },
+  "Q456": {
+   "name": "Лион",
+   "country": [
+    "Франция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Лион"
+  },
+  "Q1808092": {
+   "name": "Лизард",
+   "country": [
+    "Великобритания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Лизард_(мыс)"
+  },
+  "Q317096": {
+   "name": "Замок Габсбург",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Габсбург_(замок)"
+  },
+  "Q244565": {
+   "name": "Треву",
+   "country": [
+    "Франция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Треву"
+  },
+  "Q2476679": {
+   "name": "Усть-Мая",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Усть-Мая"
+  },
+  "Q477238": {
+   "name": "Талукан",
+   "country": [
+    "Афганистан"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Талукан"
+  },
+  "Q5460": {
+   "name": "Стелленбос",
+   "country": [
+    "ЮАР"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Стелленбос"
+  },
+  "Q64": {
+   "name": "Берлин",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Берлин"
+  },
+  "Q216786": {
+   "name": "Тямпа",
+   "country": [
+    "Тямпа"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Тямпа"
+  },
+  "Q8686": {
+   "name": "Шанхай",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Шанхай"
+  },
+  "Q233733": {
+   "name": "Ферней-Вольтер",
+   "country": [
+    "Франция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Ферне-Вольтер"
+  },
+  "Q11652608": {
+   "name": "Port of Nagasaki",
+   "country": [
+    "Япония"
+   ],
+   "wiki": null
+  },
+  "Q16145": {
+   "name": "Бад-Херсфельд",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Бад-Херсфельд"
+  },
+  "Q581647": {
+   "name": "Арлесхайм",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Арлесхайм"
+  },
+  "Q68978": {
+   "name": "Тун",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Тун"
+  },
+  "Q90": {
+   "name": "Париж",
+   "country": [
+    "Франция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Париж"
+  },
+  "Q45301": {
+   "name": "Трабзон",
+   "country": [
+    "Турция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Трабзон"
+  },
+  "Q68160": {
+   "name": "Веве",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Веве"
+  },
+  "Q4426327": {
+   "name": "Советская Гавань",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Советская_Гавань_(залив)"
+  },
+  "Q720397": {
+   "name": "Фердоус",
+   "country": [
+    "Иран"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Фердоус_(город)"
+  },
+  "Q200133": {
+   "name": "Халкида",
+   "country": [
+    "Греция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Халкида"
+  },
+  "Q176348": {
+   "name": "Олёкминск",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Олёкминск"
+  },
+  "Q2119": {
+   "name": "Мангейм",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Мангейм"
+  },
+  "Q122803": {
+   "name": "Эрзурум",
+   "country": [
+    "Турция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Эрзурум"
+  },
+  "Q9009": {
+   "name": "Шаффхаузен",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Шаффхаузен"
+  },
+  "Q101186473": {
+   "name": "Ханбалык",
+   "country": [
+    "империя Юань"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Ханбалык"
+  },
+  "Q6602": {
+   "name": "Страсбург",
+   "country": [
+    "Франция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Страсбург"
+  },
+  "Q1027830": {
+   "name": "Готланд",
+   "country": [
+    "Швеция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Готланд"
+  },
+  "Q14274": {
+   "name": "Арау",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Арау"
+  },
+  "Q25444": {
+   "name": "Фуншал",
+   "country": [
+    "Португалия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Фуншал"
+  },
+  "Q857618": {
+   "name": "Яркенд",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Яркенд"
+  },
+  "Q1695": {
+   "name": "Скагеррак",
+   "country": [
+    "Норвегия",
+    "Дания",
+    "Швеция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Скагеррак"
+  },
+  "Q102158": {
+   "name": "Нарва",
+   "country": [
+    "Эстония"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Нарва"
+  },
+  "Q160814": {
+   "name": "Бранево",
+   "country": [
+    "Польша"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Бранево"
+  },
+  "Q197402": {
+   "name": "Чжанъе",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Чжанъе"
+  },
+  "Q107401": {
+   "name": "Сивас",
+   "country": [
+    "Турция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Сивас"
+  },
+  "Q136217": {
+   "name": "Эрзинджан",
+   "country": [
+    "Турция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Эрзинджан"
+  },
+  "Q649": {
+   "name": "Москва",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Москва"
+  },
+  "Q613898": {
+   "name": "Аньер (Индонезия)",
+   "country": [
+    "Индонезия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Аньер_(Индонезия)"
+  },
+  "Q960113": {
+   "name": "Ваханский хребет",
+   "country": [
+    "Афганистан",
+    "Таджикистан"
+   ],
+   "wiki": null
+  },
+  "Q43232": {
+   "name": "Обон",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": null
+  },
+  "Q3376149": {
+   "name": "Perte du Rhône",
+   "country": [
+    "Франция"
+   ],
+   "wiki": null
+  },
+  "Q64011": {
+   "name": "Лаутербруннен",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Лаутербруннен"
+  },
+  "Q412044": {
+   "name": "Аян",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Аян_(Хабаровский_край)"
+  },
+  "Q68695": {
+   "name": "Цюаньчжоу",
+   "country": [
+    "Китай"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Цюаньчжоу"
+  },
+  "Q2360795": {
+   "name": "Штёттериц",
+   "country": [
+    "Германия"
+   ],
+   "wiki": null
+  },
+  "Q1013370": {
+   "name": "Саймонстаун",
+   "country": [
+    "ЮАР"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Саймонстаун"
+  },
+  "Q2079": {
+   "name": "Лейпциг",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Лейпциг"
+  },
+  "Q153412": {
+   "name": "Киренск",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Киренск"
+  },
+  "Q55499": {
+   "name": "Туманная",
+   "country": [
+    "Китай",
+    "КНДР",
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Туманная"
+  },
+  "Q182872": {
+   "name": "Фонтенбло",
+   "country": [
+    "Франция"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Фонтенбло"
+  },
+  "Q71": {
+   "name": "Женева",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Женева"
+  },
+  "Q70": {
+   "name": "Берн",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Берн"
+  },
+  "Q6576": {
+   "name": "Иркутск",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Иркутск"
+  },
+  "Q641": {
+   "name": "Венеция",
+   "country": [
+    "Италия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Венеция"
+  },
+  "Q4316787": {
+   "name": "Нелькан",
+   "country": [
+    "Россия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Нелькан_(Хабаровский_край)"
+  },
+  "Q157286": {
+   "name": "Никобарские острова",
+   "country": [
+    "Индия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Никобарские_острова"
+  },
+  "Q2478280": {
+   "name": "Ормуз",
+   "country": [
+    "Объединённые Арабские Эмираты"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Ормуз_(государство)"
+  },
+  "Q64123": {
+   "name": "Майринген",
+   "country": [
+    "Швейцария"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Майринген"
+  },
+  "Q1711": {
+   "name": "Потсдам",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Потсдам"
+  },
+  "Q162049": {
+   "name": "Шарлоттенбург",
+   "country": [
+    "Германия"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Шарлоттенбург_(район_Берлина)"
+  },
+  "Q131716": {
+   "name": "Каттегат",
+   "country": [
+    "Швеция",
+    "Дания"
+   ],
+   "wiki": "https://ru.wikipedia.org/wiki/Каттегат"
+  },
+  "Q3078389": {
+   "name": "Форт Леклюз",
+   "country": [
+    "Франция"
+   ],
+   "wiki": null
+  }
+ },
+ "odyssey": {
+  "troy": {
+   "name": "холм Гиссарлык",
+   "country": [
+    "Турция"
+   ],
+   "approx": true
+  },
+  "ismaros": {
+   "name": "Марония, Фракия",
+   "country": [
+    "Греция"
+   ],
+   "approx": true
+  },
+  "lotophagi": {
+   "name": "остров Джерба",
+   "country": [
+    "Тунис"
+   ],
+   "approx": true
+  },
+  "cyclopes": {
+   "name": "Ачи-Трецца у Этны, Сицилия",
+   "country": [
+    "Италия"
+   ],
+   "approx": true
+  },
+  "aeolia": {
+   "name": "остров Липари",
+   "country": [
+    "Италия"
+   ],
+   "approx": true
+  },
+  "ithaca-coast": {
+   "name": "море у Итаки",
+   "country": [
+    "Греция"
+   ],
+   "approx": true
+  },
+  "laestrygonians": {
+   "name": "Леонтини, Сицилия",
+   "country": [
+    "Италия"
+   ],
+   "approx": true
+  },
+  "aeaea": {
+   "name": "мыс Монте-Чирчео, Лацио",
+   "country": [
+    "Италия"
+   ],
+   "approx": true
+  },
+  "hades": {
+   "name": "Авернское озеро, Кампания",
+   "country": [
+    "Италия"
+   ],
+   "approx": true
+  },
+  "sirens": {
+   "name": "острова Ли-Галли у Позитано",
+   "country": [
+    "Италия"
+   ],
+   "approx": true
+  },
+  "scylla-charybdis": {
+   "name": "Мессинский пролив",
+   "country": [
+    "Италия"
+   ],
+   "approx": true
+  },
+  "thrinacia": {
+   "name": "восточный берег Сицилии",
+   "country": [
+    "Италия"
+   ],
+   "approx": true
+  },
+  "ogygia": {
+   "name": "остров Гоцо",
+   "country": [
+    "Мальта"
+   ],
+   "approx": true
+  },
+  "scheria": {
+   "name": "остров Корфу (Керкира)",
+   "country": [
+    "Греция"
+   ],
+   "approx": true
+  },
+  "ithaca-phorcys": {
+   "name": "бухта Дексия у Вати, Итака",
+   "country": [
+    "Греция"
+   ],
+   "approx": true
+  },
+  "eumaeus": {
+   "name": "плато Марафия, Итака",
+   "country": [
+    "Греция"
+   ],
+   "approx": true
+  },
+  "ithaca-palace": {
+   "name": "Ставрос, север Итаки",
+   "country": [
+    "Греция"
+   ],
+   "approx": true
+  }
+ }
+}

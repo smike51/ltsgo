@@ -12,7 +12,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOURNEYS = {"karamzin-1789": ("karamzin-letters", "karamzin"), "goncharov-1852": ("goncharov-pallada", "goncharov"),
             "polo-1271": ("marco-polo", "polo"),
             "homer-odyssey": ("homer-odyssey", "homer")}
-ONLY = [x for x in os.environ.get("LTSGO_ONLY", "").split(",") if x]  # LTSGO_ONLY=polo-1271: only these journeys
+ONLY = [x for x in os.environ.get("LTSGO_ONLY", "").split(",") if x]
+_mp = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "kb", "staging", "_shared", "modern-names.json")
+MODERN = json.load(open(_mp, encoding="utf-8")) if os.path.exists(_mp) else {"places": {}, "odyssey": {}}  # LTSGO_ONLY=polo-1271: only these journeys
 norm = lambda s: " ".join((s or "").split())
 
 
@@ -185,6 +187,14 @@ def enrich(root=ROOT, only=None):
             ml = media.get(s.get("wikidata") or "name:" + s["name"], [])
             # up to 6 pictures of the time, then up to 3 photos of today (crawl/out/city-media/now-*.jsonl, era "now")
             s["media"] = [m for m in ml if m.get("era") != "now"][:6] + [m for m in ml if m.get("era") == "now"][:3]
+            # today: the name of the place now and its country (kb/staging/_shared/modern-names.json, tools/modern_names.py)
+            mn = MODERN["places"].get(s.get("wikidata")) if s.get("wikidata") else MODERN["odyssey"].get(s["key"])
+            if mn and mn.get("country"):
+                # the stop's own name is already today's Russian name (Wikidata labels can be a municipality); Wikidata gives the country
+                tn = mn["name"] if mn.get("approx") else re.sub(r"\s*\([^)]*\)", "", s["name"]).strip()
+                s["modern"] = {"name": tn, "country": mn["country"], "approx": bool(mn.get("approx")), "wiki": mn.get("wiki")}
+            else:
+                s.pop("modern", None)
             nm += bool(s["media"])
         # 4. a stop with no quotes of its own got the first quotes of its chapter (the schooner "Vostok" at Amga):
         #    take instead the sentences of that chapter which name the place, nearest after its date line

@@ -513,3 +513,6 @@ a.home{color:var(--ink);font-weight:600}
   #ticks .tick::after{content:'';position:absolute;left:-6px;right:-6px;top:-14px;bottom:-8px}
   #tick-tip{display:none}
 }
+
+/* today's name and country under the stop name */
+.stop .modern{font:500 .8rem var(--f-body);color:var(--muted);margin:2px 0 4px}
