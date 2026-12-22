@@ -1,0 +1,137 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "ismaros",
+ "year": null,
+ "myth": true,
+ "lead": "Исмар — первая остановка после Трои и последняя, где живут обычные люди. Киконы — не чудовища, а фракийский народ, союзники троянцев; о них помнил ещё Геродот. Отсюда же вино, которое потом спасёт Одиссея в пещере циклопа.",
+ "sections": [
+  {
+   "title": "Кто такие киконы",
+   "text": "Киконы — фракийское племя с южного берега нынешней греческой Фракии. В «Илиаде» они сражаются за Трою, поэтому для Одиссея это вражеский город, а не случайный. Народ был настоящим: Геродот пишет об их земле, через которую прошло войско Ксеркса. Потом киконы исчезают из истории.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Вино Марона",
+   "text": "Одного человека греки пощадили — Марона, жреца Аполлона. В благодарность он подарил Одиссею мех драгоценного вина. Этим вином Одиссей напоит Полифема. Окрестности славились вином и в исторические времена: о маронийском вине говорили, что в него можно подлить в двадцать раз больше воды.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Почему Исмар ищут здесь",
+   "text": "Гора Исмарос на фракийском берегу сохранила имя, а рядом стояла Марония, город, который Геродот относил к киконам. Некоторые учёные считают Маронию гомеровским Исмаром. Точное место самого города не найдено, поэтому точка на карте — «вероятно».",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "озеро Исмарида / Митрикон (Фракия)",
+   "who": "Википедия",
+   "url": "https://en.wikipedia.org/wiki/Ismaros",
+   "quote": "Although Lake Ismaris is identified with the modern Lake Mitrikon; Ismarus' site is unlocated."
+  },
+  {
+   "place": "Исмара у подножия горы Исмара, Фракия",
+   "who": "Википедия",
+   "url": "https://ru.wikipedia.org/wiki/Киконы",
+   "quote": "город киконов Исмара, расположенный у подножия горы Исмара, на южном побережье Фракии (современная Греция)"
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Киконы — фракийское племя у Гомера, их город Исмар стоял у горы Исмара на юге Фракии.",
+   "source_url": "https://en.wikipedia.org/wiki/Cicones",
+   "source_title": "Википедия (en): Cicones",
+   "quote": "a Homeric Thracian tribe, whose stronghold in the time of Odysseus was the town of Ismara"
+  },
+  {
+   "n": 2,
+   "text_ru": "Геродот упоминает землю киконов на пути войска Ксеркса.",
+   "source_url": "https://en.wikipedia.org/wiki/Cicones",
+   "source_title": "Википедия (en): Cicones",
+   "quote": "Non mythical instances of them occur in Herodotus (5th century BC) as he writes of their land that Xerxes's army passed by."
+  },
+  {
+   "n": 3,
+   "text_ru": "Марон, жрец Аполлона из Исмара, дал Одиссею вино.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 9.196, перевод Жуковского",
+   "quote": "вина драгоценного полным Мехом: Марон, Аполлона великого жрец, Еванфеев Сын, обитавший в разрушенном Исмаре, им наделил нас"
+  },
+  {
+   "n": 4,
+   "text_ru": "Маронийское вино ценили повсюду и разбавляли в двадцать и более раз.",
+   "source_url": "https://en.wikipedia.org/wiki/Maroneia",
+   "source_title": "Википедия (en): Maroneia",
+   "quote": "it was said to possess the odor of nectar, and to be capable of mixture with twenty or more times its quantity with water."
+  },
+  {
+   "n": 5,
+   "text_ru": "Некоторые учёные отождествляют Маронию с гомеровским Исмаром.",
+   "source_url": "https://en.wikipedia.org/wiki/Maroneia",
+   "source_title": "Википедия (en): Maroneia",
+   "quote": "Some scholars identify Maroneia with his Ismaros."
+  },
+  {
+   "n": 6,
+   "text_ru": "Точное место Исмара не установлено.",
+   "source_url": "https://en.wikipedia.org/wiki/Ismarus_(Thrace)",
+   "source_title": "Википедия (en): Ismarus (Thrace)",
+   "quote": "Ismarus' site is unlocated."
+  },
+  {
+   "n": 7,
+   "text_ru": "Киконы из глубины страны умели биться и с колесниц, и пешими.",
+   "source_url": "https://en.wikipedia.org/wiki/Cicones",
+   "source_title": "Википедия (en): Cicones",
+   "quote": "These were more in number, and stronger, and they were more skilled in the art of war"
+  },
+  {
+   "n": 8,
+   "text_ru": "Селение перенесли на склон в XVII веке из-за пиратов.",
+   "source_url": "https://en.wikipedia.org/wiki/Maroneia",
+   "source_title": "Википедия (en): Maroneia",
+   "quote": "It was transferred there in the 17th century CE due to the threat of piracy."
+  },
+  {
+   "n": 9,
+   "text_ru": "Основание святилища Диониса сохранилось.",
+   "source_url": "https://en.wikipedia.org/wiki/Maroneia",
+   "source_title": "Википедия (en): Maroneia",
+   "quote": "its famous Dionysian Sanctuary, the foundations of which can still be seen today"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%BA%D0%BE%D0%BD%D1%8B",
+ "status": "proposal",
+ "why": "",
+ "danger": {
+  "text": "У Гомера опасность здесь — жадность: победители остаются пировать, и на рассвете их застаёт войско с колесницами. «Другие киконы», жившие дальше от моря, были многочисленнее и лучшими воинами.",
+  "src": [
+   7
+  ]
+ },
+ "today": {
+  "text": "На склоне горы Исмарос стоит деревня Марония; прежде селение было у моря, его перенесли из-за пиратов. От древнего города осталось святилище Диониса, его основание видно до сих пор.",
+  "src": [
+   8,
+   9
+  ]
+ },
+ "why_here": {
+  "text": "Ветер от Трои приносит корабли к Исмару. Греки грабят город, убивают мужчин, уводят женщин. Одиссей зовёт уходить сразу, но спутники пьют и режут чужой скот. Наутро к киконам приходит подмога, и к вечеру греки бегут, потеряв по шесть человек с каждого корабля.",
+  "para": "§ 9.40",
+  "quote": "Исмару: град мы разрушили, жителей всех истребили."
+ },
+ "tagline": "город киконов: первая победа, которая обернулась первым поражением"
+}

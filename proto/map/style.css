@@ -487,3 +487,13 @@ a.home{color:var(--ink);font-weight:600}
 .back{margin:8px 0;padding:7px 10px;border-left:3px solid #1F6577;background:rgba(31,101,119,.08);font-size:.88rem;line-height:1.45}
 .back cite{font:400 .68rem var(--f-mono);font-style:normal;color:var(--muted)}
 #arrive q,.people q{white-space:pre-line}
+
+/* islands and coasts the route goes by; other places a myth was looked for */
+.way button span{color:var(--ink)}
+.wp-pop.isle img{width:100%;height:auto;max-height:190px;object-fit:contain;display:block;margin:0 0 6px;background:#EFE9DC}
+.wp-pop.isle p,.wp-pop.ev p{margin:4px 0;font-size:.84rem;line-height:1.42}
+.wp-pop.isle p i{color:#2F7385}
+.wp-pop.isle cite{font-style:normal;font-size:.74rem;color:#5A6670}
+.wp-pop.isle{max-height:62vh;overflow:auto}
+.vers{margin:0 0 1em;padding-left:1.1em}.vers li{margin:.25em 0}
+@media (max-width:759px){.wp-pop.isle{max-height:33vh}.wp-pop.isle img{max-height:110px}}

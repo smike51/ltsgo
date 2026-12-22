@@ -1,0 +1,160 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "sirens",
+ "year": null,
+ "myth": true,
+ "lead": "Две певицы на цветущем лугу среди костей. Сирены не нападают: они зовут по имени и обещают рассказать всё, что было под Троей и что бывает на земле. Одиссей — единственный, кто слышал их и остался жив.",
+ "sections": [
+  {
+   "title": "Кто такие сирены",
+   "text": "Гомер не говорит, как они выглядят, и называет их в двойственном числе: сирен две. Имён, крыльев и рыбьих хвостов в поэме нет. Птицами с женскими головами их стали рисовать греческие художники, а русалками они сделались уже в Средние века.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Чем они опасны",
+   "text": "Не красотой, а знанием. Они поют Одиссею о нём самом и о его войне. Кто остановится слушать, не вернётся к жене и детям; на лугу вокруг белеют кости.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "title": "Почему Ли-Галли",
+   "text": "Гомер не называет места, только порядок: после Ээи и перед Сциллой. На этом пути, у Амальфитанского берега, лежат три скалистых островка. Страбон называл их Сиренузами, жилищем сирен. Течения у этих скал и правда били корабли. Нынешнее имя «Галли», «петухи», связывают с сиренами-птицами.",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "мыс Фаро / Пелор, Мессинский пролив",
+   "who": "Страбон",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "Sirens: either Cape Faro, by the Strait of Messina"
+  },
+  {
+   "place": "Неаполь",
+   "who": "Страбон",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "or Naples itself (1.2.12"
+  },
+  {
+   "place": "Капри",
+   "who": "Джозеф Аддисон",
+   "url": "https://en.wikipedia.org/wiki/Sirenum_scopuli",
+   "quote": "of Capri, was Joseph Addison's confident identification."
+  },
+  {
+   "place": "Капри / Искья (Антемоэсса)",
+   "who": "разные авторы",
+   "url": "https://en.wikipedia.org/wiki/Sirenum_scopuli",
+   "quote": "varying accounts attribute Anthemoessa to the island of Ischia or Capri, in the Gulf of Naples."
+  },
+  {
+   "place": "близ Пестума / между Сорренто и Капри",
+   "who": "разные авторы",
+   "url": "https://en.wikipedia.org/wiki/Sirenum_scopuli",
+   "quote": "Often they have been placed in the Tyrrhenian Sea, off the coast of south-western Italy near Paestum or between Sorrento and Capri"
+  },
+  {
+   "place": "берег Лукании",
+   "who": "Виктор Берар",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the Sirens were on the coast of Lucania"
+  },
+  {
+   "place": "мыс Пелор, Капрея или Сиренусские острова",
+   "who": "Википедия",
+   "url": "https://ru.wikipedia.org/wiki/Сирены",
+   "quote": "или сицилийский мыс Пелор, или Капрею, или Сиренузские острова (близ Кампанского берега)"
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Гомер не описывает сирен и не называет имён, но даёт их число — две.",
+   "source_url": "https://en.wikipedia.org/wiki/Siren_(mythology)",
+   "source_title": "Википедия (en): Siren (mythology)",
+   "quote": "In the Odyssey, Homer says nothing of their origin or names, but gives the number of the sirens as two."
+  },
+  {
+   "n": 2,
+   "text_ru": "К VII веку до н. э. сирен изображали птицами с человеческой головой.",
+   "source_url": "https://en.wikipedia.org/wiki/Siren_(mythology)",
+   "source_title": "Википедия (en): Siren (mythology)",
+   "quote": "By the 7th century BC, sirens were regularly depicted in art as human-headed birds."
+  },
+  {
+   "n": 3,
+   "text_ru": "В бернском «Физиологе» IX века сирена — уже полуженщина-полурыба.",
+   "source_url": "https://en.wikipedia.org/wiki/Siren_(mythology)",
+   "source_title": "Википедия (en): Siren (mythology)",
+   "quote": "The siren was depicted as a half-woman and half-fish mermaid in the 9th century Berne Physiologus"
+  },
+  {
+   "n": 4,
+   "text_ru": "На лугу сирен белеют человеческие кости.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 12.44, перевод Жуковского",
+   "quote": "Пением сладким сирены его очаруют, на светлом Сидя лугу; а на этом лугу человечьих белеет Много костей,"
+  },
+  {
+   "n": 5,
+   "text_ru": "Страбон описал три острова и назвал их жилищем сирен.",
+   "source_url": "https://it.wikipedia.org/wiki/Li_Galli",
+   "source_title": "Википедия (it): Li Galli",
+   "quote": "identificandole come sedi delle sirene e dando loro il nome di Sirenai o Sirenussai."
+  },
+  {
+   "n": 6,
+   "text_ru": "Течения часто выносили суда на эти скалы.",
+   "source_url": "https://it.wikipedia.org/wiki/Li_Galli",
+   "source_title": "Википедия (it): Li Galli",
+   "quote": "le correnti portavano spesso le imbarcazioni a schiantarsi contro gli scogli"
+  },
+  {
+   "n": 7,
+   "text_ru": "Имя островов выводят из облика сирен — полуженщин-полуптиц.",
+   "source_url": "https://it.wikipedia.org/wiki/Li_Galli",
+   "source_title": "Википедия (it): Li Galli",
+   "quote": "Si vuole che il nome Li Galli derivi dalla iconografia delle sirene nell'arte figurata greca arcaica"
+  },
+  {
+   "n": 8,
+   "text_ru": "В 1924 году острова купил Леонид Мясин, в 1989 году — Рудольф Нуреев.",
+   "source_url": "https://it.wikipedia.org/wiki/Li_Galli",
+   "source_title": "Википедия (it): Li Galli",
+   "quote": "Nel 1924 il coreografo e ballerino russo Léonide Massine acquistò l'arcipelago"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%B5%D0%BD%D1%8B",
+ "status": "proposal",
+ "why": "",
+ "danger": {
+  "text": "Кто услышит сирен и пристанет, останется на лугу навсегда.",
+  "src": [
+   4
+  ]
+ },
+ "today": {
+  "text": "Острова частные, но их хорошо видно с берега у Позитано и с лодок. В XX веке ими владели танцовщики: Леонид Мясин, а с 1989 года Рудольф Нуреев.",
+  "src": [
+   8
+  ]
+ },
+ "why_here": {
+  "text": "По совету Цирцеи Одиссей залепляет спутникам уши воском, а себя велит привязать к мачте. У острова стихает ветер, гребцы идут на вёслах. Одиссей рвётся к сиренам и просит развязать его, но узлы затягивают крепче.",
+  "para": "§ 12.184",
+  "quote": "«К нам, Одиссей богоравный, великая слава ахеян,"
+ },
+ "tagline": "остров, где поют так, что забывают плыть дальше"
+}

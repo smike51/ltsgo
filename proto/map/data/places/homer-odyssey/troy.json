@@ -1,0 +1,199 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "troy",
+ "year": null,
+ "myth": true,
+ "lead": "Илион, он же Троя, — отсюда начинается дорога домой. В «Одиссее» город уже разрушен, и о его гибели поют при Одиссее чужие певцы. Это единственное место его пути, о котором почти не спорят: холм Гиссарлык у входа в Дарданеллы. Спорят о другом — какой из девяти городов, лежащих там друг на друге, был Троей Гомера.",
+ "sections": [
+  {
+   "title": "Троя в «Одиссее»",
+   "text": "Осады в поэме нет, она вся в воспоминаниях. Демодок поёт у феаков, как данаи сожгли свой лагерь и отплыли, а лучшие из них с Одиссеем спрятались в коне. Нестор рассказывает Телемаху, как войско, покинув Трою, раскололось и первым делом причалило к Тенедосу.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Как нашли холм",
+   "text": "Первым холм Гиссарлык исследовал Фрэнк Калверт: он жил рядом и правильно узнал в развалинах Илион античных времён. Калверт убедил Генриха Шлимана искать гомеровскую Трою под ними. С 1871 года Шлиман прорезал холм огромной траншеей и объявил городом Приама второй слой снизу, Трою II, где нашёл золото. Позже выяснилось, что этот слой на тысячу лет старше микенской Греции, а раскопки разрушили многое из того, что лежало выше.",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Троя VI или Троя VIIa",
+   "text": "Кандидатов в Трою Гомера два. Троя VI — богатая крепость с высокими стенами и башнями; её помощник Шлимана Вильгельм Дёрпфельд и считал гомеровской. Она погибла около 1300 года до н. э., скорее всего от землетрясения. Троя VIIa, построенная на её месте, теснее и беднее; она разрушена около 1180 года до н. э., и в этом слое есть следы огня и нападения. Доказательств, что нападали именно греки, нет.",
+   "src": [
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Вилуса хеттских табличек",
+   "text": "Город знали и соседи. Хеттские тексты упоминают на северо-западе Анатолии Вилусу; сегодня её обычно отождествляют с Гиссарлыком, а греческое имя Илион когда-то звучало как «Вилиос». Но о нападении греков на Вилусу хеттские документы не говорят.",
+   "src": [
+    12,
+    13
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "юг Англии (атлантическая теория)",
+   "who": "авторы «атлантической» теории",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "According to this, Troy is in southern England, Telemachus's journey is in southern Spain, and Odysseus was wandering the Atlantic coast."
+  },
+  {
+   "place": "Балтика (Винчи)",
+   "who": "Феличе Винчи",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "Felice Vinci has suggested that many Homeric places can be identified in the geographic landscape of the Baltic."
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Троя известна прежде всего как место Троянской войны; с 1998 года — в списке ЮНЕСКО.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "It is best known as the setting for the Greek myth of the Trojan War."
+  },
+  {
+   "n": 2,
+   "text_ru": "Александр Македонский посетил Илион в 334 году до н. э. и принёс жертвы у могил Ахилла и Патрокла.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "Alexander the Great, for example, visited Ilion in 334 BC and there made sacrifices at tombs associated with the Homeric heroes Achilles and Patroclus."
+  },
+  {
+   "n": 3,
+   "text_ru": "Демодок поёт у феаков о деревянном коне.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 8.500, перевод Жуковского",
+   "quote": "Начал с того он, как все на своих кораблях крепкозданных В море отплыли данаи, предавши на жертву пожару"
+  },
+  {
+   "n": 4,
+   "text_ru": "По рассказу Нестора, войско после Трои причалило к Тенедосу.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 3.159, перевод Жуковского",
+   "quote": "Скоро пришед в Тенедос, принесли мы там жертву бессмертным,"
+  },
+  {
+   "n": 5,
+   "text_ru": "Фрэнк Калверт исследовал холм в 1865 году и верно определил в нём античный Илион.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "Calvert made extensive surveys of the site and correctly identified it with classical-era Ilion."
+  },
+  {
+   "n": 6,
+   "text_ru": "Шлиман начал с траншеи через весь холм, теперь её называют «траншеей Шлимана».",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "in April 1870 Schliemann began by excavating a trench across the mound of Hisarlık to the depth of the settlements, today called \"Schliemann's Trench\"."
+  },
+  {
+   "n": 7,
+   "text_ru": "Троя II оказалась на тысячу лет старше микенской Греции.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "later excavations demonstrated that the site was a thousand years too old to have coexisted with Mycenaean Greece."
+  },
+  {
+   "n": 8,
+   "text_ru": "Дёрпфельд считал гомеровской Трою VI: у её стены, как в мифе, был слабый участок.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "Dörpfeld became convinced that this layer corresponded to Homeric Troy."
+  },
+  {
+   "n": 9,
+   "text_ru": "Троя VI разрушена около 1300 года до н. э.; повреждения указывают на землетрясение.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "Damage in the Troy VIh layer includes extensive collapsed masonry and subsidence in the southeast of the citadel, indicative of an earthquake."
+  },
+  {
+   "n": 10,
+   "text_ru": "Слой гибели Трои VIIa (около 1180 года до н. э.) несёт следы нападения и огня.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "The destruction layer shows evidence of enemy attack, including scorch marks."
+  },
+  {
+   "n": 11,
+   "text_ru": "Твёрдых доказательств греческого нападения на город нет.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "there is no definitive evidence for a Greek attack on the city."
+  },
+  {
+   "n": 12,
+   "text_ru": "Имена Троя и Илион, по-видимому, восходят к бронзовому веку: хетты знали город Вилусу.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "These names seem to date back to the Bronze Age, as suggested by Hittite records which refer to a city in northwest Anatolia called Wilusa"
+  },
+  {
+   "n": 13,
+   "text_ru": "Хеттские документы не говорят о нападении греков на Вилусу.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "the Hittite documents do not suggest that Wilusa-Troy was ever attacked by Greeks-Ahhiyawa themselves."
+  },
+  {
+   "n": 14,
+   "text_ru": "Каменное основание стены Трои VI видно и сегодня.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "The citadel was enclosed by a massive wall whose limestone base is visible to modern day visitors."
+  },
+  {
+   "n": 15,
+   "text_ru": "Музей Трои открыт в 2018 году рядом с раскопками.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy_Museum",
+   "source_title": "Википедия (en): Troy Museum",
+   "quote": "Opened in 2018, it exhibits in seven sections of a contemporary architectural building the historical artefacts from Troy"
+  },
+  {
+   "n": 16,
+   "text_ru": "Берлинскую часть «клада Приама» вывезли в 1945 году; она в Пушкинском музее.",
+   "source_url": "https://en.wikipedia.org/wiki/Troy",
+   "source_title": "Википедия (en): Troy",
+   "quote": "They are now located in Pushkin Museum"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%BE%D1%8F",
+ "status": "proposal",
+ "why": "",
+ "famous": {
+  "text": "Троя — место Троянской войны, о которой рассказывает «Илиада». Древние греки и римляне считали войну настоящей историей: Александр Македонский в 334 году до н. э. приносил здесь жертвы у курганов Ахилла и Патрокла. С 1998 года Троя входит в список Всемирного наследия ЮНЕСКО.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "today": {
+  "text": "Развалины открыты для посетителей: видны каменное основание стен Трои VI, ворота и траншея Шлимана. Рядом с 2018 года работает Музей Трои. «Клад Приама» разделён: часть в Стамбуле, большая часть — в Пушкинском музее в Москве.",
+  "src": [
+   14,
+   15,
+   16
+  ]
+ },
+ "why_here": {
+  "text": "Поэма открывается тем, что Одиссей странствует со дня, когда разрушен Илион. Он отплывает с двенадцатью кораблями и военной добычей, и ветер от стен Илиона несёт его к киконам. Сам Одиссей вспоминает взятие города у феаков, когда слепой Демодок поёт о деревянном коне.",
+  "para": "§ 9.39",
+  "quote": "Ветер от стен Илиона привел нас ко граду киконов,"
+ },
+ "tagline": "город, который десять лет не могли взять и взяли обманом; его холм раскопал Шлиман"
+}

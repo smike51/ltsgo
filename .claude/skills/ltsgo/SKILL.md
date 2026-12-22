@@ -260,7 +260,16 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   LibriVox (Элени Кемикци, PD, новогреческое произношение), поток с archive.org, начало каждого стиха — `tools/audio/` (выравнивание без моделей)
   -> `texts/<book>/audio/times/<песнь>.json`. Картины — отбор руками `tools/odyssey_pictures.py` -> `city-media/odyssey-paintings.jsonl` (62)
   и `portraits.json` (11). Возврат на уже пройденное место — `back: {text, para}` у ноги в `leg_fix.json` (ключ `key#2`): читатель видит
-  «↩ Возвращение…» с причиной и §; без этого обратный путь выглядит ошибкой карты (замечание владельца 22.12). Порядок: `odyssey_stage.py` -> `odyssey_pictures.py` -> `odyssey_people.py` -> `build_people.py` -> `build_proto_data.py --only`.
+  «↩ Возвращение…» с причиной и §; без этого обратный путь выглядит ошибкой карты (замечание владельца 22.12). Порядок: `odyssey_stage.py` -> `odyssey_pictures.py` -> `odyssey_people.py` -> `build_people.py` -> `odyssey_places.py` -> `build_places.py` -> `build_proto_data.py --only`.
+- **Места «Одиссеи» и острова по дороге (22.12, на сайте, app.js v83, style v61):** 17 страниц мест на все 20 стоянок (`myth: true`: «Что здесь случилось»,
+  кто здесь жил, почему место ищут именно тут, «Где искали это место» — 107 версий, «Картины и рисунки», «Сегодня» с 44 снимками) и 31 карточка островов и
+  мысов по дороге (у 17 — стих Гомера, у 26 — снимок, «Почему путь здесь»). Тексты руками — `kb/staging/homer-odyssey/places.hand.json` ->
+  `py -3 -X utf8 tools/odyssey_places.py [--check <папки с сохранёнными статьями>]` -> `crawl/out/place-pages|place-profiles/odyssey.jsonl` и
+  `route/passes.jsonl` -> `build_places.py` -> `build_proto_data.py --only homer-odyssey`. Снимки (отобраны глазами) — `tools/odyssey_photos.py`.
+  `route/passes.jsonl` работает для любой книги (`after`, `name`, `lat`, `lon`, `text`, `why`, `line`+`para`, `image`, `wiki_url`): точки добавляются
+  ПОСЛЕ прокладки пути и его не гнут (`pass: true`, `fix_legs.py` их пропускает); `wp: N` дополняет уже имеющуюся точку текста. При «Вперёд»
+  карточка острова уходит сама после времени на чтение. Раздел с `ours: true` — замечание о нашей карте, источник не нужен.
+  `build_places.py` принимает цитаты из текста книги (`source_url: texts/...`) и из `passages.ru.jsonl`. У Марко Поло страниц мест нет.
 - **Значок по книге и событию (22.12, на сайте, app.js v81):** поле `mark` у ноги в `leg_fix.json` — файл
   `img/markers/<mark>.svg` вместо общего корабля, `mark_stop` — другой значок на самой стоянке. «Одиссея» (`MARK` в `odyssey_stage.py`):
   `greek`, в бурю `greek-storm`, у сирен `greek-sirens`, на обломках `wreck`, плот `raft`, корабль феаков `greek-sleep`. Марко Поло: `nave`,
@@ -319,6 +328,8 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - `vostlit_to_text.py` запускать только на одну папку документа: циклом по `related/*` он затирает `text.txt` чужих папок
   (чинится `git checkout`). Хвост страницы vostlit бывает чужой заметкой — убран руками, записано в `SOURCE.md` документа.
 - Даты в профилях бывают без календаря: `as_given`, `text` или `year` вместо `gregorian` — сборщик и страница это читают, не требовать `gregorian`.
+- Панель браузера скрыта — `requestAnimationFrame` не идёт, «Вперёд» стоит на месте: для проверки подменить его на `setTimeout` в консоли.
+- Сравнивать сервер со сборкой без `\r` (`tr -d '\r' | md5sum`): из-за CRLF отличаются почти все файлы.
 - После `location.reload()` карта грузится 10–15 с: `st.j` пуст, проверки в браузере запускать после ожидания.
 - На машине Mike команда `python` не работает — запускать `py -3` (так и в `.claude/launch.json`).
 - Адрес книги — `slug` в `JOURNEYS` (`build_proto_data.py`) и `data/index.json`; страница `/<slug>/` грузит карту через `<base href="../map/">`,

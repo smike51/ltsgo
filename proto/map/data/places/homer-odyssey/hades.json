@@ -1,0 +1,188 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "hades",
+ "year": null,
+ "myth": true,
+ "lead": "Дальше этого места не плавает никто. За Океаном, в земле киммерийцев, куда не заглядывает солнце, Одиссей выкапывает яму, льёт кровь жертв — и к нему слетаются тени. Он ищет пророка Тиресия, а встречает мать, о смерти которой не знал.",
+ "sections": [
+  {
+   "title": "Кто такие киммерийцы",
+   "text": "У Гомера это народ на краю света, вечно укрытый туманом и ночью. Имя настоящее: киммерийцы жили у северных берегов Чёрного моря и за Кавказом. Поэт, видимо, взял далёкое имя из рассказов об аргонавтах и поставил его у ворот Аида.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Как выглядит вход",
+   "text": "Никакой пещеры у Гомера нет. Есть низкий берег, роща Персефоны из ракит и чёрных тополей, скала и место, где сливаются реки мёртвых: Пирифлегетон и Коцит впадают в Ахерон. Одиссей не спускается под землю, мёртвые сами выходят к нему.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Почему Авернское озеро",
+   "text": "Когда греки поселились в Кумах под Неаполем, они нашли рядом то, что подходило к мифу: круглое озеро в кратере, серные испарения, пещеры. Название Аверн толковали как «без птиц». У римлян озеро и стало входом в преисподнюю: здесь спускается под землю Эней у Вергилия. Гомер об этих местах ничего не говорит.",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Соперник в Греции",
+   "text": "Реки с теми же именами есть в Эпире, на северо-западе Греции: там течёт настоящий Ахерон, и там, по преданию, был Некромантион, где вызывали мёртвых.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "озеро Аверн",
+   "who": "римские авторы, Гигин",
+   "url": "https://en.wikipedia.org/wiki/Lake_Avernus",
+   "quote": "Avernus was of major importance to the Romans, who considered it to be the entrance to Hades."
+  },
+  {
+   "place": "озеро Аверн (Гигин)",
+   "who": "Гигин",
+   "url": "https://en.wikipedia.org/wiki/Lake_Avernus",
+   "quote": "In Hyginus' Fabulae, Odysseus also goes to the lower world from this spot, where he meets Elpenor"
+  },
+  {
+   "place": "Ахерон / Некромантейон, Эпир",
+   "who": "Павсаний, Сотириос Дакарис, Тим Северин",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "suggested that the nekyia took place at the river Acheron in north west Greece, where the Necromanteion was subsequently built."
+  },
+  {
+   "place": "Некромантейон Эфиры",
+   "who": "Википедия",
+   "url": "https://en.wikipedia.org/wiki/Nekromanteion",
+   "quote": "In Homer's Odyssey, the Necromanteion was also described as the entrance by which Odysseus made his katabasis or journey to the underworld."
+  },
+  {
+   "place": "Боспор (земля киммерийцев)",
+   "who": "Страбон",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "land of the Cimmerians: the Bosporus (1.2.9)"
+  },
+  {
+   "place": "Океан = Чёрное море",
+   "who": "Страбон",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the Ocean: the Black Sea (ancient Pontus; 1.2.10)"
+  },
+  {
+   "place": "острова в устье Рейна",
+   "who": "Шарль-Жозеф де Граве",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "Charles-Joseph de Grave argued that the Underworld visited by Odysseus was the islands at the mouth of the river Rhine."
+  },
+  {
+   "place": "слияние рио-Сантьяго и Мараньон (Перу)",
+   "who": "Энрико Маттиевич",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "after a long voyage upstream Odysseus meets the spirits of the dead at the confluence of the rio Santiago and rio Mara"
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "В земле киммерийцев никогда не видно солнца.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 11.15, перевод Жуковского",
+   "quote": "Влажным туманом и мглой облаков; никогда не являет Оку людей там лица лучезарного Гелиос,"
+  },
+  {
+   "n": 2,
+   "text_ru": "Источником Гомера о киммерийцах был миф об аргонавтах, связанный с Чёрным морем.",
+   "source_url": "https://en.wikipedia.org/wiki/Cimmerians",
+   "source_title": "Википедия (en): Cimmerians",
+   "quote": "used as its source the Argonautic myth, which dealt with the region of the Black Sea and the country of Colchis"
+  },
+  {
+   "n": 3,
+   "text_ru": "На берегу за Океаном растёт роща Персефоны.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 10.509, перевод Жуковского",
+   "quote": "Низкого брега, где дико растет Персефонин широкий Лес из ракит, свой теряющих плод, и из тополей черных,"
+  },
+  {
+   "n": 4,
+   "text_ru": "Там сходятся реки мёртвых.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 10.513, перевод Жуковского",
+   "quote": "Быстро бежит там Пирифлегетон в Ахероново лоно Вместе с Коцитом, великою ветвию Стикса;"
+  },
+  {
+   "n": 5,
+   "text_ru": "Римляне считали Аверн входом в Аид.",
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Avernus",
+   "source_title": "Википедия (en): Lake Avernus",
+   "quote": "Avernus was of major importance to the Romans, who considered it to be the entrance to Hades."
+  },
+  {
+   "n": 6,
+   "text_ru": "Имя озера толковали как «без птиц», но это лишь одна из гипотез.",
+   "source_url": "https://it.wikipedia.org/wiki/Lago_d%27Averno",
+   "source_title": "Википедия (it): Lago d'Averno",
+   "quote": "il nome Avernus deriverebbe dal greco ἄορνος, ossia \"senza uccelli\""
+  },
+  {
+   "n": 7,
+   "text_ru": "Кумы — первая греческая колония на материковой Италии, VIII век до н. э.",
+   "source_url": "https://en.wikipedia.org/wiki/Cumae",
+   "source_title": "Википедия (en): Cumae",
+   "quote": "was the first ancient Greek colony of Magna Graecia on the mainland of Italy"
+  },
+  {
+   "n": 8,
+   "text_ru": "Некромантион на Ахероне в Эпире считали дверью в Аид.",
+   "source_url": "https://en.wikipedia.org/wiki/Necromanteion_of_Acheron",
+   "source_title": "Википедия (en): Necromanteion of Acheron",
+   "quote": "This site was believed by devotees to be the door to Hades, the realm of the dead."
+  },
+  {
+   "n": 9,
+   "text_ru": "Озеро почти круглое, в кратере вулкана, около 2 км в окружности.",
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Avernus",
+   "source_title": "Википедия (en): Lake Avernus",
+   "quote": "The lake is roughly circular, measuring 2 km in circumference and 60 m deep."
+  },
+  {
+   "n": 10,
+   "text_ru": "Храм Юпитера и «пещеру Сивиллы» в Кумах раскопали в 1924–1934 годах.",
+   "source_url": "https://en.wikipedia.org/wiki/Cumae",
+   "source_title": "Википедия (en): Cumae",
+   "quote": "Between 1924 and 1934 Amedeo Maiuri and Vittorio Spinazzola investigated the Temple of Jupiter, the Cave of the Sibyl and the Crypta Romana"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D0%B5%D1%80%D0%BD%D0%BE",
+ "status": "proposal",
+ "why": "",
+ "danger": {
+  "text": "Живым здесь быть не положено. Одиссей мечом отгоняет тени от крови, а уходит, испугавшись, что Персефона вышлет ему навстречу голову Горгоны.",
+  "src": [
+   4
+  ]
+ },
+ "today": {
+  "text": "Авернское озеро — тихое, с тропой вокруг и виноградниками. Рядом — раскопки Кум с храмом Аполлона и «пещерой Сивиллы».",
+  "src": [
+   9,
+   10
+  ]
+ },
+ "why_here": {
+  "text": "Цирцея посылает Одиссея спросить дорогу домой у мёртвого прорицателя Тиресия. Тиресий предупреждает: не трогайте быков Гелиоса. Одиссей говорит с матерью Антиклеей, с Агамемноном, Ахиллом, Аяксом и уходит, когда теней становится слишком много.",
+  "para": "§ 11.14",
+  "quote": "Там киммериян печальная область, покрытая вечно"
+ },
+ "tagline": "страна без солнца, где Одиссей говорит с мёртвыми"
+}

@@ -1,0 +1,203 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "ogygia",
+ "year": null,
+ "myth": true,
+ "lead": "На Огигии Одиссей провёл больше времени, чем где бы то ни было: семь лет из десяти. Нимфа Калипсо спасла его, полюбила и предлагала вечную молодость. Он сидел на берегу и смотрел в сторону дома. Отсюда и начинается сама поэма.",
+ "sections": [
+  {
+   "title": "Кто такая Калипсо",
+   "text": "Дочь титана Атланта, который держит небесные столбы. Имя её значит «та, что скрывает». Живёт в гроте, вокруг — лес, виноград и четыре источника; гостей не бывает ни из богов, ни из людей.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Где лежит остров",
+   "text": "Гомер называет Огигию пупом моря: она посреди воды, далеко от всякой земли. Даже Гермес недоволен, что пришлось лететь через столько пустого моря. На карту такое место не ложится, и Страбон с Плутархом помещали Огигию в Атлантике.",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Почему Гоцо",
+   "text": "Греческие учёные Эвгемер и Каллимах в IV–III веках до н. э. назвали островом Калипсо Гавлос — нынешний Гоцо у Мальты. На острове это помнят: над заливом Рамла показывают пещеру Калипсо.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Гоцо до Гомера",
+   "text": "Остров был обитаем задолго до греков. Храмы Джгантия построены больше 5500 лет назад, раньше египетских пирамид. По местному преданию, их сложили великаны.",
+   "src": [
+    10,
+    11
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "Гоцо",
+   "who": "Евгемер, Каллимах",
+   "url": "https://en.wikipedia.org/wiki/Ogygia",
+   "quote": "identifies Ogygia with the island of Gozo, the second-largest island in the Maltese archipelago."
+  },
+  {
+   "place": "Перехиль (Гибралтарский пролив)",
+   "who": "Виктор Берар",
+   "url": "https://en.wikipedia.org/wiki/Ogygia",
+   "quote": "Victor Bérard identified Perejil as the location of the mythical island of Ogygia."
+  },
+  {
+   "place": "Мальта",
+   "who": "Эрнл Брэдфорд",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "Calypso was on Malta"
+  },
+  {
+   "place": "Гавдос (южнее Крита)",
+   "who": "Википедия",
+   "url": "https://en.wikipedia.org/wiki/Gavdos",
+   "quote": "Gavdos has been identified as a possible site of the mythical Ogygia where Kalypso held Odysseus prisoner."
+  },
+  {
+   "place": "Атлантика, к западу от Британии",
+   "who": "Страбон, Плутарх",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "Plutarch agrees with Strabo on the location of Calypso's island of Ogygia in the Atlantic, and specifically west of Britain."
+  },
+  {
+   "place": "Отони (Ионические острова)",
+   "who": "новогреческая традиция, старые карты",
+   "url": "https://en.wikipedia.org/wiki/Ogygia",
+   "quote": "which adds fuel to modern Greek tradition that Ogygia is, indeed, the same island as the island of Othonoi."
+  },
+  {
+   "place": "один из Азорских островов",
+   "who": "Генриетта Мерц",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "Calypso's island one of the Azores"
+  },
+  {
+   "place": "Нимфея / Сазани (Адриатика)",
+   "who": "Аполлоний Родосский",
+   "url": "https://ru.wikipedia.org/wiki/Огигия",
+   "quote": "По описанию Аполлония Родосского, нимфа жила на острове Нимфея в Адриатике (ныне это остров Сазани)."
+  },
+  {
+   "place": "Ирландия",
+   "who": "Плутарх, О’Флаэрти",
+   "url": "https://ru.wikipedia.org/wiki/Огигия",
+   "quote": "Согласно мнению, приводимому Плутархом, остров Огигия лежал на западе от Британии (то есть отождествлялся с Ирландией)."
+  },
+  {
+   "place": "Млет, пещера Одиссея",
+   "who": "местная традиция",
+   "url": "https://ru.wikipedia.org/wiki/Огигия",
+   "quote": "Вблизи села Бабино-Поле на острове Млет у побережья Хорватии находится пещера Одиссея, где по преданию жила Калипсо."
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Калипсо — дочь Атланта, который подпирает небо.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 1.51, перевод Жуковского",
+   "quote": "Дочь кознодея Атланта, которому ведомы моря Все глубины и который один подпирает громаду"
+  },
+  {
+   "n": 2,
+   "text_ru": "Имя Калипсо — «та, что скрывает».",
+   "source_url": "https://en.wikipedia.org/wiki/Calypso_(mythology)",
+   "source_title": "Википедия (en): Calypso (mythology)",
+   "quote": "derives from the Greek καλύπτω (kalyptō), meaning 'to cover', 'to conceal', or 'to hide'"
+  },
+  {
+   "n": 3,
+   "text_ru": "С ней не общаются ни боги, ни люди.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 7.246, перевод Жуковского",
+   "quote": "И не водят Общества с нею ни вечные боги, ни смертные люди."
+  },
+  {
+   "n": 4,
+   "text_ru": "Огигия — «пуп широкого моря».",
+   "source_url": "",
+   "source_title": "«Одиссея», § 1.50, перевод Жуковского",
+   "quote": "Пупе широкого моря, лесистом, где властвует нимфа,"
+  },
+  {
+   "n": 5,
+   "text_ru": "Страбон помещал Схерию и Огигию посреди Атлантики.",
+   "source_url": "https://en.wikipedia.org/wiki/Ogygia",
+   "source_title": "Википедия (en): Ogygia",
+   "quote": "Strabo proposed that Scheria and Ogygia were located in the middle of the Atlantic Ocean."
+  },
+  {
+   "n": 6,
+   "text_ru": "Традиция, начатая Эвгемером и поддержанная Каллимахом, считает Огигией Гоцо.",
+   "source_url": "https://en.wikipedia.org/wiki/Ogygia",
+   "source_title": "Википедия (en): Ogygia",
+   "quote": "A long-standing tradition begun by Euhemerus in the late 4th century BC and supported by Callimachus, endorsed by modern Maltese tradition, identifies Ogygia with the island of Gozo"
+  },
+  {
+   "n": 7,
+   "text_ru": "Пещера Калипсо — у залива Рамла близ Шары.",
+   "source_url": "https://en.wikipedia.org/wiki/Calypso%27s_Cave",
+   "source_title": "Википедия (en): Calypso's Cave",
+   "quote": "is a natural cave, located on the western side of the Ramla bay, near the town of Xagħra, on the island of Gozo."
+  },
+  {
+   "n": 8,
+   "text_ru": "На Гоцо мало песчаных пляжей, один из них — Рамла.",
+   "source_url": "https://en.wikipedia.org/wiki/Gozo",
+   "source_title": "Википедия (en): Gozo",
+   "quote": "There are a few sandy beaches on the island, namely Ramla Bay in Xagħra and Nadur"
+  },
+  {
+   "n": 9,
+   "text_ru": "Пещеру закрывали из-за угрозы обвала, теперь она открыта.",
+   "source_url": "https://en.wikipedia.org/wiki/Calypso%27s_Cave",
+   "source_title": "Википедия (en): Calypso's Cave",
+   "quote": "The cave was closed to the public for fear of collapse, but has reopened."
+  },
+  {
+   "n": 10,
+   "text_ru": "Храмам Джгантия больше 5500 лет.",
+   "source_url": "https://en.wikipedia.org/wiki/%C4%A0gantija",
+   "source_title": "Википедия (en): Ġgantija",
+   "quote": "which makes these temples more than 5,500 years old"
+  },
+  {
+   "n": 11,
+   "text_ru": "По преданию, храмы построили великаны.",
+   "source_url": "https://en.wikipedia.org/wiki/Gozo",
+   "source_title": "Википедия (en): Gozo",
+   "quote": "legend in Maltese and Gozitan folklore says the temples were built by giants."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B3%D0%B8%D0%B3%D0%B8%D1%8F",
+ "status": "proposal",
+ "why": "",
+ "today": {
+  "text": "Залив Рамла — один из немногих песчаных пляжей Гоцо. Пещеру над ним закрывали из-за угрозы обвала, теперь она снова открыта; главное здесь — вид. Рядом, в Шаре, стоят храмы Джгантия.",
+  "src": [
+   8,
+   9,
+   10
+  ]
+ },
+ "why_here": {
+  "text": "Девять дней Одиссея носит на обломке мачты, на десятый выбрасывает на Огигию. Через семь лет Гермес приносит приказ богов отпустить его. Калипсо даёт топор и парус, и Одиссей сам строит плот.",
+  "para": "§ 12.448",
+  "quote": "Ночью на остров Огигию выброшен был, где Калипсо"
+ },
+ "tagline": "остров нимфы Калипсо: семь лет плена и отказ от бессмертия"
+}

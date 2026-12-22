@@ -1,0 +1,192 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "scylla-charybdis",
+ "year": null,
+ "myth": true,
+ "lead": "С одной стороны шестиглавая Сцилла хватает людей с палубы, с другой Харибда трижды в день всасывает море вместе с кораблями. Между ними — полёт стрелы. Одиссей проходит здесь дважды: на корабле и потом один, на обломке мачты.",
+ "sections": [
+  {
+   "title": "Кто они",
+   "text": "Сцилла сидит в пещере высокой скалы: двенадцать лап, шесть длинных шей, в каждой пасти три ряда зубов, а голос — как у щенка. Харибду не видно, только воду: три раза в день она втягивает её и три раза извергает. История о красивой нимфе, которую превратила в чудовище ревнивая Цирцея, появилась позже Гомера.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Почему Мессинский пролив",
+   "text": "С ним миф связывали уже древнегреческие историки. Полибий первым прямо назвал пролив местом Сциллы и Харибды. Здесь и сейчас встречаются два моря, течения меняются с приливом, а в северной части возникает водоворот.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Насколько это опасно на самом деле",
+   "text": "Водоворот есть, но опасен он только маленьким лодкам и в сильную непогоду. И пролив шире гомеровского: в самом узком месте 3,1 километра, на такое расстояние стрелу не пустить.",
+   "src": [
+    8,
+    9
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "Мессинский пролив (Полибий)",
+   "who": "Полибий",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "is the earliest source to identify Scylla and Charybdis explicitly with the Strait of Messina"
+  },
+  {
+   "place": "Сцилла в Калабрии",
+   "who": "Вергилий, «Энеида», III",
+   "url": "https://en.wikipedia.org/wiki/Scylla",
+   "quote": "The coastal town of Scilla in Calabria takes its name from the mythological figure of Scylla"
+  },
+  {
+   "place": "мыс Скилла, Амбракийский залив",
+   "who": "Тим Северин",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "Along the way he found on the map Cape Skilla (at the entrance to the Ambracian Gulf)"
+  },
+  {
+   "place": "залив Фанди",
+   "who": "Генриетта Мерц",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "Scylla and Charybdis are in the Bay of Fundy"
+  },
+  {
+   "place": "Мессинский пролив (ru)",
+   "who": "античные авторы",
+   "url": "https://ru.wikipedia.org/wiki/Харибда",
+   "quote": "Харибда помещалась в сицилийской части пролива под Пелорским мысом, а Сцилла на противоположном мысе (в Бруттии, близ Регия)"
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Выражение значит выбор между двумя одинаково опасными положениями.",
+   "source_url": "https://en.wikipedia.org/wiki/Charybdis",
+   "source_title": "Википедия (en): Charybdis",
+   "quote": "has come to mean being forced to choose between two similarly dangerous situations."
+  },
+  {
+   "n": 2,
+   "text_ru": "Шилла — традиционное место Сциллы.",
+   "source_url": "https://en.wikipedia.org/wiki/Scilla,_Calabria",
+   "source_title": "Википедия (en): Scilla, Calabria",
+   "quote": "It is the traditional site of the sea monster Scylla of Greek mythology."
+  },
+  {
+   "n": 3,
+   "text_ru": "У Сциллы шесть шей, на каждой голова с тремя рядами зубов.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 12.89, перевод Жуковского",
+   "quote": "на плечах же косматых Шесть подымается длинных, изгибистых шей;"
+  },
+  {
+   "n": 4,
+   "text_ru": "Харибда трижды в день поглощает и извергает воду.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 12.105, перевод Жуковского",
+   "quote": "Три раза в день поглощая и три раза в день извергая"
+  },
+  {
+   "n": 5,
+   "text_ru": "Рассказ о превращении нимфы в чудовище — позднейший миф.",
+   "source_url": "https://en.wikipedia.org/wiki/Scylla",
+   "source_title": "Википедия (en): Scylla",
+   "quote": "Later myth provides an origin story as a beautiful nymph who is transformed into a monster."
+  },
+  {
+   "n": 6,
+   "text_ru": "Полибий первым прямо отождествил Сциллу и Харибду с Мессинским проливом.",
+   "source_url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "source_title": "Википедия (en): Geography of the Odyssey",
+   "quote": "is the earliest source to identify Scylla and Charybdis explicitly with the Strait of Messina."
+  },
+  {
+   "n": 7,
+   "text_ru": "В проливе сильные приливные течения; природный водоворот связывают с мифом.",
+   "source_url": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+   "source_title": "Википедия (en): Strait of Messina",
+   "quote": "The strait has strong tidal currents that create a unique marine ecosystem."
+  },
+  {
+   "n": 8,
+   "text_ru": "Водоворот опасен лишь для малых судов в крайних условиях.",
+   "source_url": "https://en.wikipedia.org/wiki/Charybdis",
+   "source_title": "Википедия (en): Charybdis",
+   "quote": "it is dangerous only to small craft in extreme conditions."
+  },
+  {
+   "n": 9,
+   "text_ru": "Наименьшая ширина пролива — 3,1 км.",
+   "source_url": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+   "source_title": "Википедия (en): Strait of Messina",
+   "quote": "At its narrowest point, between Torre Faro and Villa San Giovanni, it is 3.1 km"
+  },
+  {
+   "n": 10,
+   "text_ru": "Одна скала от другой — на выстрел из лука.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 12.102, перевод Жуковского",
+   "quote": "Ниже она; отстоит же от первой на выстрел из лука."
+  },
+  {
+   "n": 11,
+   "text_ru": "Паромы Мессина — Вилла-Сан-Джованни везут и вагоны поездов.",
+   "source_url": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+   "source_title": "Википедия (en): Strait of Messina",
+   "quote": "the ferries hold the cars (carriages) of the mainline train service between Palermo and Naples."
+  },
+  {
+   "n": 12,
+   "text_ru": "Замок Руффо стоит над пляжем Шиллы.",
+   "source_url": "https://en.wikipedia.org/wiki/Scilla,_Calabria",
+   "source_title": "Википедия (en): Scilla, Calabria",
+   "quote": "The Ruffo Castle, a fortress built by the Dukes of Calabria, overlooks the beach."
+  },
+  {
+   "n": 13,
+   "text_ru": "Проект моста окончательно одобрен в августе 2025 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+   "source_title": "Википедия (en): Strait of Messina",
+   "quote": "The government gave it final approval in August of 2025."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%81%D1%81%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D0%BB%D0%B8%D0%B2",
+ "status": "proposal",
+ "why": "",
+ "famous": {
+  "text": "Выражение «между Сциллой и Харибдой» означает выбор между двумя опасностями. По имени чудовища назван калабрийский городок Шилла: его скала с замком — традиционное жилище Сциллы.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "danger": {
+  "text": "Идти прямо посередине нельзя: берега слишком близко. Цирцея предупреждает, что от Сциллы не защитит и сам Посейдон, а биться с ней бесполезно.",
+  "src": [
+   10
+  ]
+ },
+ "today": {
+  "text": "Через пролив ходят паромы, которые перевозят и поезда. В Шилле можно подняться в замок Руффо на скале и пройти по рыбацкому кварталу Кьяналеа. В 2025 году власти окончательно одобрили проект моста.",
+  "src": [
+   11,
+   12,
+   13
+  ]
+ },
+ "why_here": {
+  "text": "Цирцея советует держаться ближе к Сцилле: лучше потерять шестерых, чем всех. Так и выходит. После крушения у Тринакии ветер за ночь приносит Одиссея обратно, к Харибде. Он висит на ветвях смоковницы, пока водоворот не возвращает его мачту.",
+  "para": "§ 12.104",
+  "quote": "Страшно все море под тою скалою тревожит Харибда,"
+ },
+ "tagline": "пролив, где из двух бед надо выбрать меньшую"
+}

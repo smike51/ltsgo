@@ -1,0 +1,173 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "laestrygonians",
+ "year": null,
+ "myth": true,
+ "lead": "Телепил, город лестригонов, — самая страшная потеря пути. Гавань кажется идеальной: тихая вода, высокие скалы, узкий вход. Она и оказывается ловушкой. После неё у Одиссея остаётся один корабль.",
+ "sections": [
+  {
+   "title": "Кто такие лестригоны",
+   "text": "Великаны-людоеды, но, в отличие от циклопов, живут городом: у них есть царь Антифат, площадь, дорога и источник Артакия. От этого только страшнее — внешне всё похоже на обычный греческий город. Живут они в стране, где пастух, не нуждайся он в сне, заработал бы двойную плату: «паства дневная с ночною сближается».",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Гавань-ловушка",
+   "text": "Гомер описывает её с точностью лоции: крутые скалы с обеих сторон, два мыса друг против друга, внутри никогда не поднимается волна. Из-за этого описания гавань искали по всему свету — от полуострова Мани в Греции до далёкого севера.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Почему Сицилия",
+   "text": "Фукидид называл лестригонов и циклопов древнейшими жителями Сицилии, хотя признавался, что не знает, кто они и откуда. Позже их поселили на равнине у Леонтин, нынешнего Лентини. С описанием Гомера это место не сходится: равнина плоская, а город стоит в десяти километрах от моря. Точка на карте передаёт античную традицию, а не похожий пейзаж.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "Сицилия",
+   "who": "Фукидид и античная традиция",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "land of the Laestrygonians = Sicily"
+  },
+  {
+   "place": "северная Сардиния",
+   "who": "Виктор Берар",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the Laestrygonians were in northern Sardinia"
+  },
+  {
+   "place": "юг Корсики",
+   "who": "Мишель Галль",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "Michel Gall, for example, followed Bérard throughout except that he placed the Laestrygonians in southern Corsica."
+  },
+  {
+   "place": "Италия и Сицилия",
+   "who": "Плиний Старший",
+   "url": "https://en.wikipedia.org/wiki/Laestrygonians",
+   "quote": "places them \"in the very centre of the Earth, in Italy and Sicily\""
+  },
+  {
+   "place": "Монте-Прама, Сардиния",
+   "who": "историк Анджело Паратико",
+   "url": "https://en.wikipedia.org/wiki/Laestrygonians",
+   "quote": "According to historian Angelo Paratico, the Laestrygonians were the result of a legend originated by the sighting by Greek sailors of the Giants of Mont'e Prama, recently excavated in Sardinia."
+  },
+  {
+   "place": "Кизик (источник Артакия)",
+   "who": "географы",
+   "url": "https://ru.wikipedia.org/wiki/Лестригоны",
+   "quote": "Гомер упоминает, что они живут у вод источника Артакии, а географы указывают, что Артакия находилась у Кизика."
+  },
+  {
+   "place": "Леонтинская равнина, Сицилия (Феопомп)",
+   "who": "Феопомп",
+   "url": "https://ru.wikipedia.org/wiki/Лестригоны",
+   "quote": "По Феопомпу, жили на Леонтинской равнине (Сицилия)."
+  },
+  {
+   "place": "далёкий север, краткие ночи (Кратет)",
+   "who": "Кратет",
+   "url": "https://ru.wikipedia.org/wiki/Лестригоны",
+   "quote": "По Кратету, живут на севере, где краткие ночи."
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Лестригоны — племя великанов-людоедов.",
+   "source_url": "https://en.wikipedia.org/wiki/Laestrygonians",
+   "source_title": "Википедия (en): Laestrygonians",
+   "quote": "were a tribe of man-eating giants."
+  },
+  {
+   "n": 2,
+   "text_ru": "В их стране день и ночь близко сходятся.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 10.86, перевод Жуковского",
+   "quote": "Ибо там паства дневная с ночною сближается паствой."
+  },
+  {
+   "n": 3,
+   "text_ru": "Вход в гавань сжат скалами.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 10.89, перевод Жуковского",
+   "quote": "Устья великими, друг против друга из темныя бездны Моря торчащими камнями, вход и исход заграждая."
+  },
+  {
+   "n": 4,
+   "text_ru": "Телепил искали и в Мезапо на полуострове Мани.",
+   "source_url": "https://en.wikipedia.org/wiki/Telepylos",
+   "source_title": "Википедия (en): Telepylos",
+   "quote": "It has been identified with Mezapo, located on the Mani Peninsula."
+  },
+  {
+   "n": 5,
+   "text_ru": "Фукидид называет лестригонов вместе с циклопами древнейшими жителями Сицилии.",
+   "source_url": "https://en.wikipedia.org/wiki/Laestrygonians",
+   "source_title": "Википедия (en): Laestrygonians",
+   "quote": "names the Laestrygones, together with the Cyclopes, as the oldest inhabitants said to have lived in a part of Sicily"
+  },
+  {
+   "n": 6,
+   "text_ru": "Леонтины — почти единственный греческий город Сицилии не на берегу, в 10 км от моря.",
+   "source_url": "https://en.wikipedia.org/wiki/Lentini",
+   "source_title": "Википедия (en): Lentini",
+   "quote": "It is virtually the only Greek settlement in Sicily that is not located on the coast, founded around 10 km inland."
+  },
+  {
+   "n": 7,
+   "text_ru": "Уничтожено одиннадцать кораблей из двенадцати.",
+   "source_url": "https://en.wikipedia.org/wiki/Laestrygonians",
+   "source_title": "Википедия (en): Laestrygonians",
+   "quote": "destroyed eleven of his twelve ships by launching rocks from high cliffs."
+  },
+  {
+   "n": 8,
+   "text_ru": "Город основали в 729 году до н. э. колонисты из Наксоса.",
+   "source_url": "https://en.wikipedia.org/wiki/Lentini",
+   "source_title": "Википедия (en): Lentini",
+   "quote": "The city was founded by colonists from Naxos as Leontini in 729 BC"
+  },
+  {
+   "n": 9,
+   "text_ru": "Леонтины — одна из первых греческих колоний на Сицилии, с большими раскопками.",
+   "source_url": "https://en.wikipedia.org/wiki/Lentini",
+   "source_title": "Википедия (en): Lentini",
+   "quote": "one of the first Greek colonies in Sicily, and has significant archaeological remains."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%81%D1%82%D1%80%D0%B8%D0%B3%D0%BE%D0%BD%D1%8B",
+ "status": "proposal",
+ "why": "",
+ "danger": {
+  "text": "Узкий вход, из которого не выйти под обстрелом. Уцелел только тот корабль, что остался снаружи.",
+  "src": [
+   7
+  ]
+ },
+ "today": {
+  "text": "Лентини — сицилийский город на месте Леонтин, одной из первых греческих колоний острова, основанной в 729 году до н. э. От древнего города осталось большое поле раскопок.",
+  "src": [
+   8,
+   9
+  ]
+ },
+ "why_here": {
+  "text": "Одиннадцать кораблей входят в гавань, Одиссей один привязывает свой снаружи, у скалы. Посланные встречают у источника царскую дочь, а в доме их ждёт людоед Антифат. Сбежавшиеся лестригоны разбивают корабли камнями с утёсов.",
+  "para": "§ 10.120",
+  "quote": "Много сбежалося их, великанам, не людям подобных."
+ },
+ "tagline": "великаны-людоеды: за один час Одиссей потерял одиннадцать кораблей из двенадцати"
+}

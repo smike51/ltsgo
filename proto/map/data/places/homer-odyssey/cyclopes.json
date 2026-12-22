@@ -1,0 +1,210 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "cyclopes",
+ "year": null,
+ "myth": true,
+ "lead": "Самая известная остановка пути. Здесь Одиссей назвался «Никем», ослепил циклопа Полифема и уже с корабля выкрикнул своё настоящее имя. За эту гордость он заплатил годами: Полифем — сын Посейдона, и бог моря услышал его проклятие.",
+ "sections": [
+  {
+   "title": "Кто такие циклопы",
+   "text": "«Циклоп» значит «круглоглазый». У Гомера это пастухи-великаны без законов, собраний и пашни: земля сама родит им хлеб и виноград, каждый живёт в своей пещере и до соседа ему дела нет. Греки описали так мир наоборот — без города, корабля и гостеприимства. Были у мифов и другие циклопы: три кузнеца, выковавшие молнии Зевса, и строители «циклопических» стен Микен и Тиринфа.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Полифем",
+   "text": "Живёт одиноко, пасёт овец и коз и «был нелюдим». Гомер сравнивает его с поросшей лесом вершиной — неудивительно, что позже его поселили у вулкана. Поздние поэты пожалели великана: у Феокрита и Овидия он безнадёжно влюблён в нимфу Галатею и убивает камнем её возлюбленного Акида.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Почему Сицилия",
+   "text": "Гомер не называет страну циклопов. Уже к V веку до н. э. греки поселили их на Сицилии: у Еврипида Полифем живёт прямо под Этной, а Страбон помещал циклопов на юго-востоке острова, между Этной и Леонтинами. Помог и пейзаж: дымящаяся гора и острые скалы, торчащие из моря.",
+   "src": [
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Откуда скалы на самом деле",
+   "text": "Острова циклопов — вулканические, им около полумиллиона лет. Они сложены из базальтовых столбов, как Мостовая гигантов в Северной Ирландии.",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "Сицилия",
+   "who": "Фукидид и античная традиция",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "land of the Cyclopes = Sicily"
+  },
+  {
+   "place": "Позиллипо (Неаполь)",
+   "who": "Виктор Берар",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the land of the Cyclopes was at Posillipo in Italy"
+  },
+  {
+   "place": "Марсала (западная Сицилия)",
+   "who": "Эрнл Брэдфорд",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the land of the Cyclopes was around Marsala in western Sicily"
+  },
+  {
+   "place": "район Трапани (Сицилия)",
+   "who": "Сэмюэл Батлер",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the scenes of the poem reflected the coast of Sicily, especially the territory of Trapani and its nearby islands."
+  },
+  {
+   "place": "Балеарские острова",
+   "who": "супруги Обрегон",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the Cyclops and Aeolus are both to be found in the Balearic Isles"
+  },
+  {
+   "place": "Этна и Эолийские острова (кузница циклопов)",
+   "who": "Каллимах, Вергилий",
+   "url": "https://en.wikipedia.org/wiki/Cyclopes",
+   "quote": "From at least the fifth century BC, Cyclopes have been associated with the Italian island of Sicily and the volcanic Aeolian Islands."
+  },
+  {
+   "place": "Сицилия (Овидий)",
+   "who": "Овидий",
+   "url": "https://ru.wikipedia.org/wiki/Циклопы",
+   "quote": "Согласно Овидию, они (Бронт, Акмонид и Стероп) живут на Сицилии."
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "«Циклоп» Еврипида: действие происходит на Сицилии у Этны.",
+   "source_url": "https://en.wikipedia.org/wiki/Cyclopes",
+   "source_title": "Википедия (en): Cyclopes",
+   "quote": "It takes place on the island of Sicily near the volcano Mount Etna"
+  },
+  {
+   "n": 2,
+   "text_ru": "По местному преданию, скалы у Ачи-Треццы — камни, брошенные в Одиссея.",
+   "source_url": "https://en.wikipedia.org/wiki/Aci_Trezza",
+   "source_title": "Википедия (en): Aci Trezza",
+   "quote": "According to local legend, these were the great stones thrown at Odysseus in the Odyssey by the monster Cyclops."
+  },
+  {
+   "n": 3,
+   "text_ru": "У циклопов нет ни собраний, ни законов.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 9.112, перевод Жуковского",
+   "quote": "Нет между ними ни сходбищ народных, ни общих советов;"
+  },
+  {
+   "n": 4,
+   "text_ru": "Мифы различают три рода циклопов: кузнецов, гомеровских пастухов и строителей стен.",
+   "source_url": "https://en.wikipedia.org/wiki/Cyclopes",
+   "source_title": "Википедия (en): Cyclopes",
+   "quote": "Three groups of Cyclopes were distinguished by ancient mythographers: the Hesiodic, the Homeric and the wall-builders."
+  },
+  {
+   "n": 5,
+   "text_ru": "Циклопам приписывали стены Микен, Тиринфа и Аргоса.",
+   "source_url": "https://en.wikipedia.org/wiki/Cyclopes",
+   "source_title": "Википедия (en): Cyclopes",
+   "quote": "Cyclopes were also said to have been the builders of the so-called 'Cyclopean' walls of Mycenae, Tiryns, and Argos."
+  },
+  {
+   "n": 6,
+   "text_ru": "Полифем похож на лесистую вершину горы.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 9.190, перевод Жуковского",
+   "quote": "он несходен Был с человеком, вкушающим хлеб, и казался лесистой, Дикой вершиной горы, над другими воздвигшейся грозно."
+  },
+  {
+   "n": 7,
+   "text_ru": "У Овидия Полифем убивает обломком горы Акида, возлюбленного Галатеи.",
+   "source_url": "https://en.wikipedia.org/wiki/Polyphemus",
+   "source_title": "Википедия (en): Polyphemus",
+   "quote": "the Cyclops wrenches off a piece of the mountain and crushes Acis with it."
+  },
+  {
+   "n": 8,
+   "text_ru": "С V века до н. э. циклопов связывали с Сицилией и Эоловыми островами.",
+   "source_url": "https://en.wikipedia.org/wiki/Cyclopes",
+   "source_title": "Википедия (en): Cyclopes",
+   "quote": "From at least the fifth century BC, Cyclopes have been associated with the Italian island of Sicily and the volcanic Aeolian Islands."
+  },
+  {
+   "n": 9,
+   "text_ru": "Страбон помещал циклопов на юго-востоке Сицилии, у Этны и Леонтин.",
+   "source_url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "source_title": "Википедия (en): Geography of the Odyssey",
+   "quote": "south-east Sicily, near Etna and Lentini (1.2.9)"
+  },
+  {
+   "n": 10,
+   "text_ru": "Острова циклопов образовались около 500 000 лет назад.",
+   "source_url": "https://en.wikipedia.org/wiki/Cyclopean_Isles",
+   "source_title": "Википедия (en): Cyclopean Isles",
+   "quote": "Formed about 500,000 years ago, the Cyclopean Isles are of volcanic origin and may at one time have been attached to Sicily."
+  },
+  {
+   "n": 11,
+   "text_ru": "Полифем бросает утёс на голос Одиссея.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 9.481, перевод Жуковского",
+   "quote": "Тяжкий утес от вершины горы отломил и с размаха На голос кинул;"
+  },
+  {
+   "n": 12,
+   "text_ru": "Ачи-Трецца — городок в 10 км к северу от Катании.",
+   "source_url": "https://en.wikipedia.org/wiki/Aci_Trezza",
+   "source_title": "Википедия (en): Aci Trezza",
+   "quote": "c. 10 km north of Catania, with a population of around 5,000 people."
+  },
+  {
+   "n": 13,
+   "text_ru": "Остров Лачеа у берега отождествляют с гомеровским Козьим островом.",
+   "source_url": "https://it.wikipedia.org/wiki/Aci_Trezza",
+   "source_title": "Википедия (it): Aci Trezza",
+   "quote": "si trova l'Isola Lachea, identificata come l'omerica Isola delle capre"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D1%8B",
+ "status": "proposal",
+ "why": "",
+ "famous": {
+  "text": "История Полифема стала одним из самых любимых мифов древности: Еврипид написал о ней комическую драму, Вергилий отправил к циклопам своего Энея. Берег у Ачи-Треццы так и называют Ривьерой циклопов, а базальтовые скалы в море — камнями, которые ослеплённый великан бросал вслед кораблю.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "danger": {
+  "text": "Циклопы не чтят закона гостеприимства, на котором держался греческий мир: Полифем не угощает чужеземцев, а ест их. Второй удар — уже в море: скалы, брошенные вслед кораблю на голос.",
+  "src": [
+   11
+  ]
+ },
+ "today": {
+  "text": "Ачи-Трецца — рыбацкий городок и летний курорт к северу от Катании. Скалы-фаральони стоят прямо против набережной, рядом — остров Лачеа с маленьким музеем.",
+  "src": [
+   12,
+   13
+  ]
+ },
+ "why_here": {
+  "text": "Корабли стоят у пустого Козьего острова, а Одиссей с двенадцатью спутниками плывёт посмотреть, что за люди живут напротив. Циклоп запирает их в пещере и съедает шестерых. Остальные спасаются под брюхом баранов.",
+  "para": "§ 9.106",
+  "quote": "Прибыли сильных, свирепых, не знающих правды циклопов."
+ },
+ "tagline": "пещера одноглазого Полифема: «Никто» против великана"
+}

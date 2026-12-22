@@ -158,6 +158,9 @@ const map = new maplibregl.Map({
                'circle-color': ['case', ['==', ['get', 'state'], 2], '#B07D12', ['==', ['get', 'state'], 1], '#22476E', '#F8F9F5'],
                'circle-stroke-color': '#22476E', 'circle-stroke-width': ['case', ['==', ['get', 'state'], 2], 2.5, 1.2],
                'circle-stroke-opacity': ['case', ['==', ['get', 'state'], 0], 0.5, 1]}},
+      {id: 'wp-label', type: 'symbol', source: 'wps', minzoom: 4.6, filter: ['!=', ['get', 'name'], ''],
+       layout: {'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 11, 'text-offset': [0, 0.7], 'text-anchor': 'top', 'text-optional': true},
+       paint: {'text-color': '#2F7385', 'text-halo-color': '#F8F9F5', 'text-halo-width': 1.4}},
       {id: 'stop-label', type: 'symbol', source: 'stops', minzoom: 3.5,
        layout: {'text-field': ['case', ['has', 'now'], ['format', ['get', 'name'], {}, '\n', {}, ['get', 'now'], {'font-scale': 0.78}], ['get', 'name']],
                 'text-font': ['Noto Sans Regular'], 'text-size': 12,
@@ -376,7 +379,7 @@ function setT(t, fromPlay) {
       type: 'Feature', properties: {idx: k, name: s.name_then || s.name, ...(s.name_then && s.name_then !== s.name ? {now: s.name} : {}), state: k === i ? 2 : k < i ? 1 : 0},
       geometry: {type: 'Point', coordinates: [s.lon, s.lat]}}))});
     map.getSource('wps').setData({type: 'FeatureCollection', features: (st.j.waypoints || []).map((w, k) => ({
-      type: 'Feature', properties: {k, past: w.after < i, interp: !!w.interp},
+      type: 'Feature', properties: {k, past: w.after < i, interp: !!w.interp, name: w.name || ''},
       geometry: {type: 'Point', coordinates: [w.lon, w.lat]}}))});
     renderStop(i);
     markList(i);
@@ -516,8 +519,8 @@ function renderLeg(k) {  // k = index of the stop the leg arrives at; null = bac
   } else box.append(el('p', {class: 'note'}, 'В книге этот переход отдельно не описан или отрывки ещё не подобраны.'));
   const wps = (st.j.waypoints || []).map((w, n) => ({...w, k: n})).filter(w => w.after === k - 1);
   if (wps.length) {
-    const wy = el('div', {class: 'way'}); wy.append(el('span', {class: 'eyebrow'}, `Точки пути по тексту (${wps.length})`));
-    wps.forEach(w => { const x = el('button', {type: 'button'}); x.append(el('b', {}, wpHead(w)), el('q', {}, w.quote_tr || w.quote)); x.onclick = () => showWp(w.k, true); wy.append(x); });
+    const wy = el('div', {class: 'way'}); wy.append(el('span', {class: 'eyebrow'}, wps.some(w => w.name) ? `Мимо чего идёт путь (${wps.length})` : `Точки пути по тексту (${wps.length})`));
+    wps.forEach(w => { const x = el('button', {type: 'button'}); x.append(el('b', {}, w.name || wpHead(w)), w.name ? el('span', {}, firstSentence(w.text)) : el('q', {}, w.quote_tr || w.quote)); x.onclick = () => showWp(w.k, true); wy.append(x); });
     box.append(wy);
   }
   const nav = el('div', {class: 'legnav'}), go = (t, f) => { const x = el('button', {type: 'button'}, t); x.onclick = f; nav.append(x); };
@@ -637,10 +640,10 @@ function renderStop(i) {
   const wy = $('s-way'), next = (st.j.waypoints || []).map((w, k) => ({...w, k})).filter(w => w.after === i);
   wy.replaceChildren(); wy.hidden = !next.length;
   if (next.length) {
-    wy.append(el('span', {class: 'eyebrow'}, `В пути — по тексту (${next.length})`));
+    wy.append(el('span', {class: 'eyebrow'}, next.some(w => w.name) ? `По дороге дальше: острова и берега (${next.length})` : `В пути — по тексту (${next.length})`));
     next.forEach(w => {
       const b = el('button', {type: 'button'});
-      b.append(el('b', {}, wpHead(w)), el('q', {}, w.quote_tr || w.quote));
+      b.append(el('b', {}, w.name || wpHead(w)), w.name ? el('span', {}, firstSentence(w.text)) : el('q', {}, w.quote_tr || w.quote));
       b.onclick = () => showWp(w.k, true);
       wy.append(b);
     });
@@ -664,7 +667,7 @@ function renderStop(i) {
   const ph = s.media.find(m => m.era !== 'now') || s.media[0], txt = el('div', {class: 'tx'});
   txt.append(el('span', {class: 'eyebrow'}, 'Место'), el('b', {}, `${s.name_then || s.name}${yr ? ` в ${yr} году` : ''}`),
     el('small', {}, st.placeTags?.[s.key] || s.city?.kind_then || s.city?.summary_ru?.split('. ')[0] || 'факты, изображения, люди'),
-    el('span', {class: 'go'}, 'Чем знаменито, чем опасно, что смотреть →'));
+    el('span', {class: 'go'}, st.places?.has(s.key) && !yr ? 'Кто здесь живёт, где это на самом деле, что смотреть →' : 'Чем знаменито, чем опасно, что смотреть →'));
   if (ph) { const g = el('img', {class: 'ph', src: ph.src, alt: '', loading: 'lazy'}); g.onerror = () => g.remove(); pb.append(g); }
   pb.append(txt);
   pb.onclick = () => showPlace(i);
@@ -931,22 +934,23 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
   const talks = (st.about?.talks || []).map((t, k) => [t, k]).filter(([t]) => t.stop_i === i);
   box.innerHTML = `<div class="hero">
       ${hm ? `<figure><img src="${esc(hm.src)}" alt="${esc(hm.title || s.name)}"><figcaption>${esc([hm.title, hm.author, hm.year].filter(Boolean).join(' · '))}</figcaption></figure>` : '<span></span>'}
-      <div><h1>${esc(s.name_then || s.name)}${year ? ` в ${esc(year)} году` : ''}</h1>
+      <div><h1>${esc(s.name_then || s.name)}${year && !p?.myth ? ` в ${esc(year)} году` : ''}</h1>
         <p class="sub">${esc([s.name_then && s.name_then !== s.name ? `сегодня ${s.name}` : '', s.date_in_text ? `в книге: ${s.date_in_text_tr || s.date_in_text}` : ''].filter(Boolean).join(' · '))}</p>
         ${p?.lead || c?.summary_ru ? `<p class="lead">${esc(p?.lead || c.summary_ru)}</p>` : ''}
         ${nums.length ? `<dl>${nums.map(([v, k, raw]) => `<dt>${esc(k)}</dt><dd>${raw ? v : esc(v)}</dd>`).join('')}</dl>` : ''}</div></div>
-    ${p?.why_here ? `<h3>Зачем путешественник здесь</h3>${paras(p.why_here.text).join('')}${p.why_here.quote ? `<blockquote>«${esc(dash(p.why_here.quote).replace(/^«|»$/g, ''))}»<cite>${esc(p.why_here.para || '')}</cite></blockquote>` : ''}` : ''}
+    ${p?.why_here ? `<h3>${p.myth ? 'Что здесь случилось' : 'Зачем путешественник здесь'}</h3>${paras(p.why_here.text).join('')}${p.why_here.quote ? `<blockquote>«${esc(dash(p.why_here.quote).replace(/^«|»$/g, ''))}»<cite>${esc(p.why_here.para || '')}</cite></blockquote>` : ''}` : ''}
     ${p?.ident ? `<h3>Почему это место</h3>${withRefs(p.ident.text, p.ident.src)}` : ''}
     ${p?.famous ? `<h3>Чем знаменито</h3>${withRefs(p.famous.text, p.famous.src)}` : ''}
-    ${p?.danger ? `<h3 class="warnh">Чем было опасно</h3>${withRefs(p.danger.text, p.danger.src)}` : ''}
+    ${p?.danger ? `<h3 class="warnh">${p.myth ? 'Чем опасно' : 'Чем было опасно'}</h3>${withRefs(p.danger.text, p.danger.src)}` : ''}
     ${p?.interest ? `<h3>Что было интересно путешественнику</h3>${withRefs(p.interest.text, p.interest.src)}` : ''}
     ${innsHtml(s)}
-    ${(p?.sections || []).length && (p.famous || p.why_here) ? '<h3 class="part">История места</h3>' : ''}
+    ${(p?.sections || []).length && !p.myth && (p.famous || p.why_here) ? '<h3 class="part">История места</h3>' : ''}
     ${(p?.sections || []).map(x => `<h3>${esc(x.title)}</h3>${withRefs(x.text, x.src)}`).join('')}
+    ${(p?.versions || []).length ? `<h3>Где искали это место (${p.versions.length})</h3><ul class="vers">${p.versions.map(v => `<li><b>${esc(v.place)}</b> — ${esc(v.who)} <a href="${esc(v.url)}" target="_blank" rel="noopener" title="${esc(v.quote)}">Википедия</a></li>`).join('')}</ul>` : ''}
     ${!p && c ? `<p class="sub">Подробная страница этого места ещё собирается; ниже — короткая карточка и всё, что у нас есть.</p>` : ''}
     ${(p?.timeline || []).length ? `<h3>Годы вокруг визита</h3><ul class="tl">${p.timeline.map(x => `<li><b>${esc(x.date)}</b> ${esc(x.text)}${refs(x.src)}</li>`).join('')}</ul>` : ''}
-    ${s.media.length > nowPics.length ? `<h3>Изображения того времени (${s.media.length - nowPics.length})</h3><div class="gal">${s.media.map((m, k) => m.era === 'now' ? '' : `<figure data-k="${k}"><img src="${esc(m.src)}" alt="${esc(m.title || '')}" loading="lazy"><figcaption><i>${esc(m.title || '')}</i> ${esc([m.author, m.year].filter(Boolean).join(', '))}</figcaption></figure>`).join('')}</div>` : ''}
-    ${s.passages ? '<h3>В книге</h3><div class="psgs"></div>' : (s.quotes || []).length ? `<h3>Что написал путешественник</h3>${s.quotes.slice(0, 6).map(q => `<blockquote>«${esc(dash(q))}»</blockquote>`).join('')}` : ''}
+    ${s.media.length > nowPics.length ? `<h3>${p?.myth ? 'Картины и рисунки' : 'Изображения того времени'} (${s.media.length - nowPics.length})</h3><div class="gal">${s.media.map((m, k) => m.era === 'now' ? '' : `<figure data-k="${k}"><img src="${esc(m.src)}" alt="${esc(m.title || '')}" loading="lazy"><figcaption><i>${esc(m.title || '')}</i> ${esc([m.author, m.year].filter(Boolean).join(', '))}</figcaption></figure>`).join('')}</div>` : ''}
+    ${s.passages ? `<h3>${p?.myth ? 'Как об этом поёт Гомер' : 'В книге'}</h3><div class="psgs"></div>` : (s.quotes || []).length ? `<h3>Что написал путешественник</h3>${s.quotes.slice(0, 6).map(q => `<blockquote>«${esc(dash(q))}»</blockquote>`).join('')}` : ''}
     ${talks.length ? `<h3>Разговор здесь</h3><div class="scenes docs talks">${talks.map(([t, k]) => `<button type="button" data-talk="${k}"><b>${esc(t.title || t.name)}</b><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
     ${ppl.length ? `<h3>Кто здесь</h3><div class="people crew">${ppl.map(x => { const pr = st.people?.[x.key]; return `<button type="button" class="${pr ? 'has' : ''}" data-key="${esc(x.key)}">${pr?.portrait ? `<img class="ph" src="${esc(commonsImg(pr.portrait, 120))}" alt="" loading="lazy">` : `<span class="ph">${esc((x.name || '?').split(' ').pop()[0] || '?')}</span>`}<b>${esc(x.name)}</b></button>`; }).join('')}</div>` : ''}
     ${p?.today || nowPics.length ? '<h3>Сегодня</h3>' : ''}${nowPics.length ? `<div class="gal now">${nowPics.map(([m, k]) => `<figure data-k="${k}"><img src="${esc(m.src)}" alt="${esc(m.title || '')}" loading="lazy"><figcaption><i>${esc(m.title || '')}</i> ${esc([m.author, m.year].filter(Boolean).join(', '))}</figcaption></figure>`).join('')}</div>` : ''}
@@ -1284,8 +1288,28 @@ function wpHead(w) {
           w.winds?.length ? 'ветер ' + w.winds.join(', ') : ''].filter(Boolean).join(' · ');
 }
 let wpPopup = null;
+const firstSentence = t => (/^.+?[.!?…](?=\s|$)/.exec(t || '') || [t || ''])[0];
+function passBody(w) {  // an island or coast the route goes by: what it is, does the book name it, why the route goes here
+  const f = document.createDocumentFragment(), p = (h, ...x) => { const e = el('p'); if (h) e.append(el('i', {}, h + ' ')); e.append(...x); f.append(e); };
+  p('', w.text);
+  if (w.line) { const q = el('p'); q.append(el('i', {}, 'В поэме: '), el('q', {}, dash(w.line).replace(/[,;:]$/, '')), ' ', el('cite', {}, w.para)); f.append(q); }
+  else p('В поэме', 'это место не названо.');
+  p('Почему путь здесь:', w.why);
+  const s = el('small'); const u = [w.wiki_url && ['Википедия', w.wiki_url], w.source && w.source.url !== w.wiki_url && [w.source.title, w.source.url, w.source.quote]].filter(Boolean);
+  u.forEach(([n, h, q], k) => { if (k) s.append(' · '); s.append(el('a', {href: h, target: '_blank', rel: 'noopener', ...(q ? {title: q} : {})}, n)); });
+  if (w.image) { if (u.length) s.append(' · '); s.append('фото: ', el('a', {href: w.image.page_url, target: '_blank', rel: 'noopener'}, `${w.image.author}, ${w.image.licence}`)); }
+  s.append(s.childNodes.length ? ' · ' : '', 'предложение редактору'); f.append(s); return f;
+}
 function showWp(k, fly) {
-  const w = st.j.waypoints[k], d = el('div', {class: 'wp-pop'});
+  const w = st.j.waypoints[k], d = el('div', {class: 'wp-pop' + (w.name ? ' isle' : '')});
+  if (w.name) {
+    if (w.image) { const g = el('img', {src: commonsImg(w.image.page_url, 480), alt: w.image.title, title: [w.image.title, w.image.author, w.image.licence].filter(Boolean).join(' · ')}); g.onerror = () => g.remove(); d.append(g); }
+    d.append(el('b', {}, 'По дороге'), el('strong', {}, w.name), passBody(w));
+    wpPopup?.remove();
+    wpPopup = new maplibregl.Popup({closeButton: true, maxWidth: '320px', offset: 8, focusAfterOpen: false, ...(fly ? {anchor: 'bottom'} : {})}).setLngLat([w.lon, w.lat]).setDOMContent(d).addTo(map);
+    if (fly) map.easeTo({center: [w.lon, w.lat], zoom: Math.max(map.getZoom(), 6), padding: {...padding(), top: 0}, offset: [0, innerHeight * (innerWidth < 760 ? 0.12 : 0.3)], duration: reduceMotion ? 0 : 900});
+    return;
+  }
   d.append(el('b', {}, wpHead(w)), el('q', {}, w.quote_tr || w.quote));
   if (w.quote_tr) d.append(el('small', {}, `${w.quote} · перевод наш`));
   if (w.interp) d.append(el('small', {}, (w.interp === 'lon' ? 'Долгота' : 'Широта') + ' в тексте не названа — точка поставлена между соседними.'));
@@ -1296,9 +1320,9 @@ function showWp(k, fly) {
   wpPopup = new maplibregl.Popup({closeButton: true, maxWidth: '280px', offset: 8}).setLngLat([w.lon, w.lat]).setDOMContent(d).addTo(map);
   if (fly) map.easeTo({center: [w.lon, w.lat], zoom: Math.max(map.getZoom(), 4), padding: padding(), duration: reduceMotion ? 0 : 900});
 }
-map.on('click', 'wp-dot', e => showWp(e.features[0].properties.k, false));
-map.on('mouseenter', 'wp-dot', () => { map.getCanvas().style.cursor = 'pointer'; });
-map.on('mouseleave', 'wp-dot', () => { map.getCanvas().style.cursor = ''; });
+for (const l of ['wp-dot', 'wp-label']) map.on('click', l, e => showWp(e.features[0].properties.k, false));
+for (const l of ['wp-dot', 'wp-label']) map.on('mouseenter', l, () => { map.getCanvas().style.cursor = 'pointer'; });
+for (const l of ['wp-dot', 'wp-label']) map.on('mouseleave', l, () => { map.getCanvas().style.cursor = ''; });
 
 /* ---------- a leg of the route: click the line between two stops ---------- */
 const HOW = {searoute: 'морской путь в обход суши', sea: 'морской путь', road: 'по дорогам', river: 'по реке', gc: 'по прямой', straight: 'по прямой'};
@@ -1309,7 +1333,7 @@ function showLeg(i, at) {  // i = index of the stop the leg arrives at
   d.append(el('b', {}, `Переход ${i} из ${st.j.stops.length - 1}`), el('strong', {}, `${a.name_then || a.name} → ${b.name_then || b.name}`));
   d.append(el('small', {}, [trText(b), `около ${Math.round(seg.km / (seg.km > 300 ? 10 : 1)) * (seg.km > 300 ? 10 : 1)} км`, HOW[b.leg_how]].filter(Boolean).join(' · ')));
   if (pa || pb) d.append(el('small', {}, [pa && `из: ${fmt(pa)}`, pb && `прибытие: ${fmt(pb)}`].filter(Boolean).join(' · ')));
-  if (wps) d.append(el('small', {}, `Точек по тексту книги в пути: ${wps} — они в панели остановки «${a.name}»`));
+  if (wps) d.append(el('small', {}, (st.j.waypoints || []).some(w => w.name) ? `Острова и берега по дороге: ${wps} — они в панели слева` : `Точек по тексту книги в пути: ${wps} — они в панели остановки «${a.name}»`));
   const nav = el('div', {class: 'nav'}), go = (t, f) => { const x = el('button', {type: 'button'}, t); x.onclick = () => { legPopup?.remove(); f(); }; nav.append(x); };
   go(`← ${a.name}`, () => { stopPlay(); setT(i - 1, false); });
   go('▶ Проехать', () => { stopPlay(); setT(i - 1, false); st.until = i; startPlay(); });
@@ -1321,7 +1345,7 @@ function showLeg(i, at) {  // i = index of the stop the leg arrives at
   legPopup.on('close', () => { if (!st.playing && st.way != null && Number.isInteger(st.t)) renderLeg(null); });
 }
 map.on('click', 'route-hit', e => {
-  if (map.queryRenderedFeatures(e.point, {layers: ['stop-dot', 'wp-dot', 'near-dot'].filter(x => map.getLayer(x))}).length) return;
+  if (map.queryRenderedFeatures(e.point, {layers: ['stop-dot', 'wp-dot', 'wp-label', 'near-dot'].filter(x => map.getLayer(x))}).length) return;
   showLeg(e.features[0].properties.idx, e.lngLat);
 });
 map.on('mouseenter', 'route-hit', () => { map.getCanvas().style.cursor = 'pointer'; });
@@ -1337,7 +1361,7 @@ function legEvents(k) {  // k = index of the stop the leg arrives at
     if (w.after !== k - 1) return;
     let best = 0, bd = 1e9;  // nearest vertex of the leg gives the place of a text point on it
     seg.coords.forEach((c, m) => { const d = (c[0] - w.lon) ** 2 + (c[1] - w.lat) ** 2; if (d < bd) { bd = d; best = m; } });
-    out.push({f: seg.cum[best] / (seg.km || 1), title: wpHead(w), text: w.quote_tr || w.quote, para: `глава ${w.passage}`, wp: n});
+    out.push({f: seg.cum[best] / (seg.km || 1), title: w.name || wpHead(w), text: w.name ? w.text : w.quote_tr || w.quote, para: `глава ${w.passage}`, wp: n, isle: w.name ? w : null});
   });
   // passages of one kind on the same leg (two about the same hurricane) make one event with several passages
   // a term or theme with a box (verst post: Russian roads; photos of the Oberland) fits only the legs ending inside it
@@ -1366,24 +1390,32 @@ function legEvents(k) {  // k = index of the stop the leg arrives at
     const seen = new Set(), ph = hit.filter(t => t.place).flatMap(t => t.images),
           sc = hit.filter(t => t.scene && !t.place).flatMap(t => t.images), rot = sc.length ? (k * 7 + n) % sc.length : 0;
     e.imgs = [...ph, ...sc.slice(rot), ...sc.slice(0, rot), ...e.terms.flatMap(t => t.images)].filter(m => !seen.has(m.page) && seen.add(m.page));
+    if (e.isle) { const m = e.isle.image; e.terms = []; e.imgs = m ? [{...m, page: m.page_url, src: commonsImg(m.page_url, 640)}] : []; }
   });
   return st.ev[k] = out;
 }
 let evPopup = null;
 function showEvent(e, paused) {
   const evs = legEvents(e.k), d = el('div', {class: 'wp-pop ev'}), im = e.imgs[0];
-  d.append(el('b', {}, `Событие в пути · ${e.n + 1} из ${evs.length}`));
+  d.append(el('b', {}, `${e.isle ? 'По дороге' : 'Событие в пути'} · ${e.n + 1} из ${evs.length}`));
   if (im) { const g = el('img', {src: im.src, alt: im.title || ''}); g.onerror = () => g.remove(); d.append(g); }
-  d.append(el('strong', {}, e.title), el('q', {}, e.text.length > 190 ? e.text.slice(0, e.text.lastIndexOf(' ', 180)) + '…' : e.text));
+  d.append(el('strong', {}, e.title), e.isle ? el('p', {}, e.text) : el('q', {}, e.text.length > 190 ? e.text.slice(0, e.text.lastIndexOf(' ', 180)) + '…' : e.text));
   if (e.parts?.length > 1) d.append(el('small', {}, `Отрывков книги об этом: ${e.parts.length}`));
   if (e.terms.length) d.append(el('small', {}, 'Что это: ' + e.terms.map(t => t.title.toLowerCase()).join(', ')));
-  const nav = el('div', {class: 'nav'}), more = el('button', {type: 'button'}, 'Что произошло'), go = el('button', {type: 'button'}, 'Дальше →');
+  const nav = el('div', {class: 'nav'}), more = el('button', {type: 'button'}, e.isle ? 'Подробнее' : 'Что произошло'), go = el('button', {type: 'button'}, 'Дальше →');
   more.onclick = () => showEventPage(e); go.onclick = () => { closeStage(); startPlay(); };
   nav.append(more, go); d.append(nav);
   d.onclick = ev => { if (!ev.target.closest('button')) showEventPage(e); };
   evPopup?.remove();
   evPopup = new maplibregl.Popup({closeButton: true, closeOnClick: false, maxWidth: '280px', offset: 26, className: 'ev-pop'}).setLngLat(st.me).setDOMContent(d).addTo(map);
   if (paused) { $('play').textContent = '▶ Дальше'; }
+  if (paused && e.isle) {  // an island is only passed by: the card leaves by itself after the time of reading, unless it is opened, closed or stopped
+    const pop = evPopup, at = st.t; let gone = false; pop.on('close', () => { gone = true; });
+    clearTimeout(st.autoT);
+    st.autoT = setTimeout(() => { st.autoT = null; if (!gone && !st.playing && st.t === at && $('stage').hidden) startPlay(); else if (!st.playing) $('play').textContent = '▶ Дальше'; },
+      Math.min(16000, 3500 + e.text.length * 38) / Math.sqrt(st.speed));
+    $('play').textContent = '❚❚ Стоп';
+  }
 }
 function inlinePic(list, k, back, cls) {  // a small picture set into the text; the text flows around it, a click enlarges
   const m = list[k], f = el('figure', {class: 'inpic ' + (cls || '')}), b = el('button', {type: 'button', title: 'Увеличить'});
@@ -1409,7 +1441,8 @@ function showPics(list, k, back) {
 function showEventPage(e) {
   const a = st.j.stops[e.k - 1], b = st.j.stops[e.k], box = el('div', {class: 'pg evpg'}), until = st.until, back = () => showEventPage(e);
   box.append(el('h1', {}, e.title), el('p', {class: 'sub'}, `В пути: ${a.name_then || a.name} → ${b.name_then || b.name}` + (e.approx ? ' · место на линии условное' : '')));
-  const parts = e.parts || [e]; let used = 0;
+  if (e.isle) { if (e.imgs.length) box.append(inlinePic(e.imgs, 0, back, '')); box.append(passBody(e.isle)); }
+  const parts = e.isle ? [] : e.parts || [e]; let used = e.isle ? e.imgs.length : 0;
   parts.forEach((x, n) => {  // each passage gets its own picture set into the text while there are pictures
     if (parts.length > 1 && x.title) box.append(el('h4', {class: 'evh'}, x.title[0].toUpperCase() + x.title.slice(1)));
     const q = el('blockquote');
@@ -1429,10 +1462,10 @@ function showEventPage(e) {
     const s = el('p', {class: 'sub'}); s.append('Источник: ', el('a', {href: t.source_url, target: '_blank', rel: 'noopener'}, t.source_title || 'ссылка'), ` — «${t.quote}»`); sec.append(s);
     box.append(sec);
   });
-  if (e.terms.length || e.imgs.length) box.append(el('p', {class: 'sub clr'}, 'Картинки и объяснения подобраны по открытым источникам к теме события; это не изображения самого плавания. Редактор ещё не утвердил.'));
+  if (!e.isle && (e.terms.length || e.imgs.length)) box.append(el('p', {class: 'sub clr'}, 'Картинки и объяснения подобраны по открытым источникам к теме события; это не изображения самого плавания. Редактор ещё не утвердил.'));
   if (e.wp != null) { const w = el('button', {type: 'button', class: 'where'}, 'Показать точку на карте'); w.onclick = () => showWp(e.wp, true); box.append(w); }
   const go = el('button', {type: 'button', class: 'where'}, 'Дальше по маршруту →'); go.onclick = () => { closeStage(); startPlay(); }; box.append(go);
-  openStage('Событие в пути', box); st.until = until;
+  openStage(e.isle ? 'По дороге' : 'Событие в пути', box); st.until = until;
 }
 
 /* ---------- playback ---------- */
@@ -1491,6 +1524,7 @@ function showArrive(j, e) {  // a card over the map, as tall as its text, unfold
     const bk = backEl(s); if (bk) { box.append(bk); text += s.back.text.length; }
     if (hm) { const g = el('img', {src: hm.src, alt: hm.title || ''}); g.onerror = () => g.remove(); g.onclick = () => { closeArrive(); showPlace(j); }; box.append(g, el('small', {class: 'cap'}, [hm.title, hm.year].filter(Boolean).join(', '))); }
     if (c?.summary_ru) { box.append(el('p', {}, c.summary_ru)); text += c.summary_ru.length; }
+    else if (st.placeTags?.[s.key]) { const g = st.placeTags[s.key]; box.append(el('p', {}, g[0].toUpperCase() + g.slice(1) + '.')); text += g.length; }
     if (s.quotes?.[0]) { box.append(el('q', {}, cut(s.quotes[0], 260))); text += 200; }
     (st.about?.talks || []).forEach((t, k) => { if (t.stop_i !== j) return; const b = el('button', {type: 'button', class: 'talk'}, `${t.title} →`); b.onclick = () => { closeArrive(); showTalk(k, () => showPlace(j)); }; box.append(b); });
     oldMapsAt(j).filter(m => m.intro_stop === s.key || m.intro_stop === j).forEach(m => {  // before a long land road: the old map of it

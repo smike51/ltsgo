@@ -1,0 +1,128 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "thrinacia",
+ "year": null,
+ "myth": true,
+ "lead": "Тринакия — пастбище Гелиоса. Об этом острове Одиссея предупредили дважды, Тиресий и Цирцея: не трогайте быков, и вернётесь все. Месяц встречного ветра и голод решают дело. После Тринакии Одиссей остаётся один.",
+ "sections": [
+  {
+   "title": "Кто здесь живёт",
+   "text": "Людей на острове нет. Семь стад быков и семь стад баранов, по пятьдесят голов в каждом, пасут две дочери Солнца, Фаэтуса и Лампетия. Число их вечно одно: стада не растут и не убывают.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Знамения",
+   "text": "Убитые быки не умирают до конца: содранные шкуры ползут, мясо на вертелах мычит. Шесть дней спутники всё равно пируют.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "title": "Почему Сицилия",
+   "text": "Тринакией остров зовётся у Гомера, и это имя, похоже, от «трезубца». Позже греки прочли его как «Тринакрия», «с тремя мысами», и узнали в нём треугольную Сицилию. Стоянка на карте поставлена на восточном берегу сразу за проливом: в поэме остров показывается тотчас после Сциллы и Харибды.",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Первые греки на этом берегу",
+   "text": "Именно здесь, у нынешних Джардини-Наксос под Таорминой, высадились первые греческие поселенцы Сицилии и основали город Наксос.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "Сицилия (Берар)",
+   "who": "Виктор Берар",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the Island of the Sun was Sicily"
+  },
+  {
+   "place": "Мальта",
+   "who": "Википедия",
+   "url": "https://ru.wikipedia.org/wiki/Тринакия",
+   "quote": "Однако она также ассоциируется и с Мальтой."
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Семь стад быков и столько же баранов, по пятьдесят голов.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 12.129, перевод Жуковского",
+   "quote": "семь стад составляют быки; и бараны Столько ж; и в каждом их стаде числом пятьдесят;"
+  },
+  {
+   "n": 2,
+   "text_ru": "Стада стерегут дочери Гелиоса Фаэтуса и Лампетия.",
+   "source_url": "https://en.wikipedia.org/wiki/Cattle_of_Helios",
+   "source_title": "Википедия (en): Cattle of Helios",
+   "quote": "The cattle were guarded by Helios's daughters, Phaëthusa and Lampetië"
+  },
+  {
+   "n": 3,
+   "text_ru": "Шкуры ползли, мясо мычало на вертелах.",
+   "source_url": "https://en.wikipedia.org/wiki/Cattle_of_Helios",
+   "source_title": "Википедия (en): Cattle of Helios",
+   "quote": "The skins begin creeping and the flesh bellowing upon the spits"
+  },
+  {
+   "n": 4,
+   "text_ru": "Тринакию позже отождествили с Сицилией, а имя переосмыслили как «Тринакрия».",
+   "source_url": "https://en.wikipedia.org/wiki/Cattle_of_Helios",
+   "source_title": "Википедия (en): Cattle of Helios",
+   "quote": "Homeric Thrinacia was later identified with Sicily, and its name re-interpreted as Trinakria"
+  },
+  {
+   "n": 5,
+   "text_ru": "Остров показывается сразу после Сциллы и Харибды.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 12.260, перевод Жуковского",
+   "quote": "Скиллин утес миновав и избегнув свирепой Харибды, Прибыли к острову мы наконец светоносного бога."
+  },
+  {
+   "n": 6,
+   "text_ru": "Наксос — греческий город у нынешних Джардини-Наксос.",
+   "source_url": "https://en.wikipedia.org/wiki/Naxos_(Sicily)",
+   "source_title": "Википедия (en): Naxos (Sicily)",
+   "quote": "was an ancient Greek city of Magna Graecia, presently situated in modern Giardini Naxos near Taormina on the east coast of Sicily."
+  },
+  {
+   "n": 7,
+   "text_ru": "Раскопки Наксоса — рядом с Таорминой, на восточном берегу.",
+   "source_url": "https://en.wikipedia.org/wiki/Naxos_(Sicily)",
+   "source_title": "Википедия (en): Naxos (Sicily)",
+   "quote": "presently situated in modern Giardini Naxos near Taormina"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%91%D1%8B%D0%BA%D0%B8_%D0%93%D0%B5%D0%BB%D0%B8%D0%BE%D1%81%D0%B0",
+ "status": "proposal",
+ "why": "",
+ "danger": {
+  "text": "Голод и клятва. Сам остров ничем не грозит, смертельно только нарушить запрет.",
+  "src": [
+   3
+  ]
+ },
+ "today": {
+  "text": "Над берегом стоит Таормина с греческим театром и видом на Этну, внизу — раскопки Наксоса.",
+  "src": [
+   7
+  ]
+ },
+ "why_here": {
+  "text": "Одиссей хочет плыть мимо, но усталые спутники требуют ночлега и клянутся не трогать стадо. Целый месяц дует южный ветер, еда кончается. Пока Одиссей молится, Еврилох уговаривает остальных зарезать быков. Едва корабль выходит в море, Зевс разбивает его молнией.",
+  "para": "§ 12.325",
+  "quote": "Но беспрестанно весь месяц свирепствовал Нот; все другие"
+ },
+ "tagline": "зелёный остров со священными быками Солнца, которых нельзя трогать"
+}
