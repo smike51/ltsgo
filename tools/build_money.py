@@ -146,6 +146,34 @@ def wiki_url(u):
     return urllib.parse.urlunsplit((p.scheme, p.netloc, urllib.parse.quote(urllib.parse.unquote(p.path)), p.query, p.fragment))
 
 
+def compare(texts, prices):
+    """Like expenses of the two books side by side (crawl/prices-compare.json); every amount comes from the prices, every quote is checked."""
+    cfg = json.load(open(f"{ROOT}/crawl/prices-compare.json", encoding="utf-8"))
+    book_of = {j: b for b, j in BOOKS.items()}
+    bad = 0
+    for row in cfg["rows"]:
+        if (row.get("today") or {}).get("src") == "mrot":
+            row["today"].update(TODAY["mrot_src"]); del row["today"]["src"]
+        for jk, cells in row["cells"].items():
+            val, good = RUBLE[jk]["basket"]["value"], []
+            for c in cells:
+                if c.pop("wage", None):
+                    span = [k / 100 for k in RUBLE[jk]["wage_kop"]]
+                    c["src"] = RUBLE[jk]["wage_src"]
+                else:
+                    p = next((p for p in prices[jk] if p["para"] == c["para"]), None)
+                    am = {a["phrase"]: a["rub"] for a in p["amounts"]} if p else {}
+                    if norm(c["q"]) not in texts[(book_of[jk], c["para"])][0] or any(f not in am for f in c["phrases"]):
+                        print("!! compare: quote or amount not found", jk, c["para"]); bad += 1; continue
+                    span = c.pop("span", None) or [sum(am[f] for f in c["phrases"])] * 2
+                    c["stop_i"], c["phrase"] = p["stop_i"], c.pop("phrases")[0]
+                c["rub"] = [round(x, 4) for x in span]
+                c["lo"], c["hi"] = (round(x * val) for x in span)
+                good.append(c)
+            row["cells"][jk] = good
+    return {"rows": cfg["rows"], "notes": cfg["notes"]}, bad
+
+
 def main():
     cfg = json.load(open(f"{ROOT}/crawl/coins.json", encoding="utf-8"))["coins"]
     fixes = json.load(open(f"{ROOT}/crawl/prices-fix.json", encoding="utf-8"))
@@ -255,8 +283,10 @@ def main():
                         "what": f.get("what"), "kind": kind, "text": " ".join(sents), "amounts": ok})
         prices[jk] = out
         print(book, "prices", len(out), "| daily", sum(p["kind"] == "daily" for p in out), "| at a stop", sum(p["stop_i"] is not None for p in out))
+    cmp, n = compare(texts, prices)
+    bad += n
     os.makedirs(f"{ROOT}/proto/map/data", exist_ok=True)
-    json.dump({"today": TODAY, "ruble": RUBLE, "units": units, "coins": coins, "prices": prices, "status": "proposal"},
+    json.dump({"today": TODAY, "ruble": RUBLE, "units": units, "coins": coins, "prices": prices, "compare": cmp, "status": "proposal"},
               open(f"{ROOT}/proto/map/data/money.json", "w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
     with open(f"{ROOT}/crawl/out/coins-glossary.jsonl", "w", encoding="utf-8", newline="\n") as o:
         for g in gl:

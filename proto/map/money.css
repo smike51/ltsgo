@@ -21,4 +21,13 @@
 .pg.money .pr td:nth-child(2){color:var(--muted);font-family:var(--f-mono)}
 .pg.money .hit{background:rgba(196,140,40,.12);outline:2px solid rgba(196,140,40,.5);outline-offset:4px}
 .pg.money .pr .pr-now{display:none}
+.pg.money .cmp{border-collapse:collapse;width:100%;font-size:.86rem;margin:10px 0}
+.pg.money .cmp th,.pg.money .cmp td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}
+.pg.money .cmp tbody th{width:24%}
+.pg.money .cmp th small{display:block;font-weight:400;color:var(--muted);margin-top:3px}
+.pg.money .cmp td div+div{margin-top:5px}
+.pg.money .cmp td b,.pg.money .cmp td small{white-space:nowrap}
+@media (max-width:700px){.pg.money .cmp thead{display:none}.pg.money .cmp tr,.pg.money .cmp th,.pg.money .cmp td,.pg.money .cmp tbody th{display:block;width:auto}
+.pg.money .cmp tr{border-bottom:1px solid var(--line);padding:8px 0}.pg.money .cmp th,.pg.money .cmp td{border:0;padding:3px 0}
+.pg.money .cmp td::before{content:attr(data-b);display:block;font-size:.74rem;color:var(--muted)}}
 @media (max-width:700px){.pg.money .coin{grid-template-columns:1fr}}

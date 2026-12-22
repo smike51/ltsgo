@@ -147,6 +147,24 @@
       <table class="money-skip">${p.amounts.map(a => `<tr><td>${esc(a.phrase)}</td><td>${esc(then(a.rub))}</td><td><b>${esc(range(a.lo, a.hi))}</b></td></tr>`).join('')}</table></div>`;
   }
 
+  // like expenses of the two books side by side
+  const BOOK = {'karamzin-1789': ['Карамзин', '1789–1790', 'pisma'], 'goncharov-1852': ['Гончаров', '1852–1854', 'pallada']};
+  function compareHtml() {
+    const rows = M.compare?.rows; if (!rows?.length) return '';
+    const js = Object.keys(BOOK), sum = c => `${c.more ? 'больше ' : ''}${range(c.lo, c.hi).replace('≈ ', '')}`;
+    const where = (c, j) => !c.para ? link(c.src.url, 'источник', c.src.quote)
+      : j === jk() ? `<a href="#" data-para="${esc(c.para)}">${esc(c.para)}</a>`
+      : c.stop_i != null ? `<a href="../${BOOK[j][2]}/#${j}/${c.stop_i}" target="_blank" rel="noopener">${esc(c.para)}</a>` : esc(c.para);
+    const cell = (r, j) => `<td data-b="${esc(BOOK[j][0])}">${(r.cells[j] || []).map(c => `<div><b>${esc(sum(c))}</b> ${esc(c.label)} <small>${where(c, j)}</small></div>`).join('')}</td>`;
+    const said = j => rows.flatMap(r => r.cells[j] || []).filter(c => c.q).map(c => `<li>${esc(c.label)}: «${esc(dash(c.q))}» <small>${esc(c.para)}</small></li>`).join('');
+    return `<h3 id="money-cmp">Две книги рядом: похожие траты</h3>
+      <p class="sub">В сегодняшних рублях, оценка: рубль Карамзина ${esc(range(M.ruble[js[0]].lo, M.ruble[js[0]].hi))}, рубль Гончарова ${esc(range(M.ruble[js[1]].lo, M.ruble[js[1]].hi))}.</p>
+      <table class="cmp money-skip"><thead><tr><th>Трата</th>${js.map(j => `<th>${BOOK[j][0]}, ${BOOK[j][1]}</th>`).join('')}</tr></thead><tbody>
+      ${rows.map(r => `<tr><th scope="row">${esc(r.what)}${r.today ? `<small>Сегодня: ${link(r.today.url, r.today.text, r.today.quote)}</small>` : ''}</th>${js.map(j => cell(r, j)).join('')}</tr>`).join('')}</tbody></table>
+      <ul>${M.compare.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>
+      <details><summary>Слова книг, из которых взяты цены</summary>${js.map(j => `<p><b>${BOOK[j][0]}</b></p><ul>${said(j)}</ul>`).join('')}</details>`;
+  }
+
   function showMoney(phrase, coin) {
     if (!M) return;
     const r = R(), t = M.today, box = el('div', {class: 'pg money'});
@@ -167,6 +185,7 @@
         Сегодня МРОТ — ${sp(t.mrot)} ₽ в месяц, около ${sp(t.day_wage)} ₽ за рабочий день (${t.work_days} день в месяце), значит рубль — ${esc(rubs(r.by_wage[0]))}${r.by_wage[1] !== r.by_wage[0] ? `–${esc(rubs(r.by_wage[1]))}` : ''}.</p>
       <p>Чужие деньги переводятся в рубли ${esc(whose())}: ${esc(r.abroad)}</p>
       <p class="sub">Источники: ${[...r.basket.src, ...r.silver_src, r.wage_src, t.metal_src, t.mrot_src].map(s => link(s.url, s.title, s.quote)).join(' · ')}</p>
+      ${compareHtml()}
       <h3>Монеты книги (${coins().length})</h3>${coins().map(coinHtml).join('')}
       ${group('daily', `Цены в пути: что ${esc(who())} платил и что видел`)}
       ${group('big', 'Крупные суммы', 'Цены зданий, сокровищ, состояния, торговля — для масштаба.')}
@@ -177,6 +196,11 @@
       d.querySelectorAll('figure').forEach(f => { f.onclick = ev => { if (ev.target.closest('a')) return; showPics(list, +f.dataset.k, () => showMoney(null, c.id)); }; });
     });
     box.querySelectorAll('a[data-stop]').forEach(x => { x.onclick = ev => { ev.preventDefault(); closeStage(); stopPlay(); setT(+x.dataset.stop, false); }; });
+    box.querySelectorAll('.cmp a[data-para]').forEach(x => { x.onclick = ev => {
+      ev.preventDefault();
+      const n = ps.findIndex(([p]) => p.para === x.dataset.para), d = box.querySelector(`#pr-${n}`); if (!d) return;
+      box.querySelectorAll('.hit').forEach(h => h.classList.remove('hit')); d.classList.add('hit'); d.scrollIntoView({block: 'center'});
+    }; });
     openStage('Деньги', box); st.stageStop = null;
     const k = phrase != null ? ps.findIndex(([p]) => p.amounts.some(a => a.phrase === phrase)) : -1;
     const target = k >= 0 ? box.querySelector(`#pr-${k}`) : coin ? box.querySelector(`#coin-${CSS.escape(coin)}`) : null;
