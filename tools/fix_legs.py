@@ -184,7 +184,7 @@ def apply(D, book):
     fx_path = os.path.join(ROOT, "kb", "staging", book, "route", "leg_fix.json")
     FX = json.load(open(fx_path, encoding="utf-8")).get("legs", {}) if os.path.exists(fx_path) else {}
     roads = rl.Roads(os.path.join(ROOT, "kb", "staging", book, "route", "road_legs.json"), full=True)
-    after = {w.get("after") for w in D.get("waypoints") or []}
+    after = {w.get("after") for w in D.get("waypoints") or [] if not w.get("pass")}  # a pass is only a card
     seen, n_road, n_fix = {}, 0, 0
     for i in range(1, len(S)):
         a, b = S[i - 1], S[i]

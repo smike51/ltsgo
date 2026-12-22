@@ -256,6 +256,15 @@ def main():
         roads = rl.Roads(os.path.join(ST, j["book"], "route", "road_legs.json"))
         wps = route(jkey, j, stops, nb, mentions, ents, land, roads, rivers)
         roads.save()
+        # islands and coasts passed on the way (route/passes.jsonl): cards only, added after the route is laid, so they never bend it
+        ps = [w for w in rd(os.path.join(ST, j["book"], "route", "passes.jsonl")) if w.get("journey_key") in (None, jkey)]
+        ps = [{**{k: v for k, v in w.items() if k != "journey_key"}, "pass": True, "people": [], "winds": []} for w in ps if w["after"] < len(stops) - 1]
+        for w in [w for w in ps if "wp" in w]:  # more about a point that the text itself puts on the route: it stays a waypoint
+            wps[w["wp"]].update({k: v for k, v in w.items() if k not in ("wp", "after", "lat", "lon", "pass", "people", "winds", "status")})
+        if ps:
+            wps += [w for w in ps if "wp" not in w]
+            at = lambda w: min(range(len(L := stops[w["after"] + 1].get("leg") or [[0, 0]])), key=lambda n: (L[n][0] - w["lon"]) ** 2 + (L[n][1] - w["lat"]) ** 2)
+            wps.sort(key=lambda w: (w["after"], at(w)))
         data = {"journey": jkey, **{k: v for k, v in j.items() if k not in ("book", "short")},
                 "stops": stops, "waypoints": wps, "skipped": sorted(set(skipped))}
         with open(os.path.join(out_dir, f"{jkey}.json"), "w", encoding="utf-8", newline="\n") as f:

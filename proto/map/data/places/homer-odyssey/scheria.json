@@ -1,0 +1,192 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "scheria",
+ "year": null,
+ "myth": true,
+ "lead": "Схерия — граница между сказкой и домом. Здесь Одиссея, голого и без сил, находит царевна Навсикая, здесь он впервые называет себя и рассказывает всё, что мы знаем о циклопах, Цирцее и сиренах. Отсюда его привезут домой за одну ночь.",
+ "sections": [
+  {
+   "title": "Кто такие феаки",
+   "text": "Народ мореходов под властью Алкиноя. Прежде они жили рядом с циклопами и натерпелись от них, потом царь Навсифой увёл их на Схерию, «далеко от людей». Луки и стрелы им не нужны, вся забота о мачтах и вёслах. Их корабли не знают кормчих: сами угадывают мысли и несутся быстро, как мысль. Во дворце — бронзовые стены, золотые собаки у дверей и сад, где плоды зреют круглый год.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Почему Корфу",
+   "text": "Гомер говорит лишь, что Схерия близко к Итаке — один ночной переход. Фукидид пишет, что жители Керкиры гордились славой своих предшественников-феаков. Каллимах и Аполлоний Родосский тоже считали Схерией Керкиру, нынешний Корфу; до Итаки оттуда около 110 километров.",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Что против",
+   "text": "Навсикая говорит, что феаки живут «на последних пределах шумного моря» и чужих почти не видят. На Корфу, у оживлённого пути вдоль берега, так сказать трудно. Страбон считал Схерию вымыслом и помещал её в Атлантику.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Окаменевший корабль",
+   "text": "За помощь Одиссею Посейдон превратил корабль феаков в скалу у входа в гавань. На Корфу таких скал показывают несколько.",
+   "src": [
+    8,
+    9
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "Корфу (Фукидид)",
+   "who": "Фукидид",
+   "url": "https://en.wikipedia.org/wiki/Scheria",
+   "quote": "Thucydides, in his Peloponnesian War, identifies Scheria as Corfu or, with its ancient name, Corcyra."
+  },
+  {
+   "place": "Керкира (Корфу)",
+   "who": "Википедия",
+   "url": "https://ru.wikipedia.org/wiki/Схерия",
+   "quote": "Толкователи Гомера отождествляли Схерию с островом Керкира (Корфу) в 110 км от Итаки."
+  },
+  {
+   "place": "Атлантический океан",
+   "who": "Страбон, Плутарх",
+   "url": "https://en.wikipedia.org/wiki/Scheria",
+   "quote": "Since ancient times, some scholars who examined the work and geography of Homer, have suggested that Scheria was located in the Atlantic Ocean, among them were Strabo and Plutarch."
+  },
+  {
+   "place": "Кипр",
+   "who": "супруги Обрегон",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "most unexpectedly, Scheria is Cyprus"
+  },
+  {
+   "place": "Карибское море",
+   "who": "Генриетта Мерц",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "Scheria in the Caribbean"
+  },
+  {
+   "place": "Минойский Крит (по сходству)",
+   "who": "неназванные исследователи",
+   "url": "https://en.wikipedia.org/wiki/Scheria",
+   "quote": "Some suggest that many characteristics of the Phaeacians, including their seafaring and relaxed lifestyle, are suggestive of Minoan Crete."
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Раньше феаки жили по соседству с циклопами.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 6.5, перевод Жуковского",
+   "quote": "В близком соседстве с циклопами, диким и буйным народом,"
+  },
+  {
+   "n": 2,
+   "text_ru": "Феаков занимают только корабли.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 6.270, перевод Жуковского",
+   "quote": "Нам, феакийцам, не нужно ни луков, ни стрел; вся забота Наша о мачтах, и веслах, и прочных судах мореходных;"
+  },
+  {
+   "n": 3,
+   "text_ru": "Их корабли быстры, как крыло или мысль.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 7.36, перевод Жуковского",
+   "quote": "Их корабли скоротечны, как легкие крылья иль мысли»."
+  },
+  {
+   "n": 4,
+   "text_ru": "Фукидид: керкиряне гордились морской славой со времён прежних жителей, феаков.",
+   "source_url": "https://en.wikipedia.org/wiki/Scheria",
+   "source_title": "Википедия (en): Scheria",
+   "quote": "whose nautical renown dated from the days of its old inhabitants, the Phaeacians."
+  },
+  {
+   "n": 5,
+   "text_ru": "Многие древние и новые толкователи видят в Схерии Корфу, до Итаки — около 110 км.",
+   "source_url": "https://en.wikipedia.org/wiki/Scheria",
+   "source_title": "Википедия (en): Scheria",
+   "quote": "Many ancient and modern interpreters favor identification of Scheria with the island of Corfu, which is within 110 km"
+  },
+  {
+   "n": 6,
+   "text_ru": "Феаки живут на краю моря, гости у них редки.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 6.204, перевод Жуковского",
+   "quote": "Здесь, от народов других в стороне, на последних пределах Шумного моря, и редко нас кто из людей посещает."
+  },
+  {
+   "n": 7,
+   "text_ru": "Страбон поместил Схерию в Атлантику.",
+   "source_url": "https://en.wikipedia.org/wiki/Scheria",
+   "source_title": "Википедия (en): Scheria",
+   "quote": "Strabo proposed that Scheria and Ogygia were located in the middle of the Atlantic Ocean."
+  },
+  {
+   "n": 8,
+   "text_ru": "Посейдон обращает корабль в камень.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 13.163, перевод Жуковского",
+   "quote": "В камень его обратил и ударом ладони к морскому Дну основанием крепко притиснул:"
+  },
+  {
+   "n": 9,
+   "text_ru": "Жители Корфу считают окаменевшим кораблём скалу у западного берега.",
+   "source_url": "https://en.wikipedia.org/wiki/Scheria",
+   "source_title": "Википедия (en): Scheria",
+   "quote": "based on the rock off the west coast of the island, which is supposedly the ship that carried Odysseus back to Ithaca"
+  },
+  {
+   "n": 10,
+   "text_ru": "Бухту Палеокастрица называют местом встречи с Навсикаей.",
+   "source_url": "https://en.wikipedia.org/wiki/Palaiokastritsa",
+   "source_title": "Википедия (en): Palaiokastritsa",
+   "quote": "the bay of Palaiokastritsa to be the place where Odysseus disembarked and met Nausicaa for the first time."
+  },
+  {
+   "n": 11,
+   "text_ru": "На Понтикониси — византийская часовня XI или XII века.",
+   "source_url": "https://en.wikipedia.org/wiki/Pontikonisi",
+   "source_title": "Википедия (en): Pontikonisi",
+   "quote": "Its prominent feature is a Byzantine chapel of Christ Pantokrator, dating from the 11th or 12th century."
+  },
+  {
+   "n": 12,
+   "text_ru": "Ахиллион построен на Корфу для императрицы Елизаветы Австрийской.",
+   "source_url": "https://en.wikipedia.org/wiki/Achilleion_(Corfu)",
+   "source_title": "Википедия (en): Achilleion (Corfu)",
+   "quote": "is a palace built on Corfu for Empress Elisabeth of Austria"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%85%D0%B5%D1%80%D0%B8%D1%8F",
+ "status": "proposal",
+ "why": "",
+ "danger": {
+  "text": "Скалы и прибой: Одиссея едва не разбивает о берег, пока он не находит устье реки. Люди же здесь безопаснее, чем где-либо.",
+  "src": [
+   6
+  ]
+ },
+ "today": {
+  "text": "Встречу с Навсикаей местная традиция помещает в бухту Палеокастрица на западе острова. Самый известный вид Корфу — островок Понтикониси с византийской часовней. Есть и дворец Ахиллион, построенный для императрицы Елизаветы Австрийской.",
+  "src": [
+   10,
+   11,
+   12
+  ]
+ },
+ "why_here": {
+  "text": "Посейдон разбивает плот, и два дня Одиссей плывёт. Навсикая ведёт его в город отца, царя Алкиноя. На пиру он плачет от песен о Трое, и его просят рассказать о себе. Так появляются четыре песни его странствий.",
+  "para": "§ 5.281",
+  "quote": "Черным щитом на туманистом море она простиралась."
+ },
+ "tagline": "земля феаков: лучшие моряки мира и последний чудесный остров"
+}

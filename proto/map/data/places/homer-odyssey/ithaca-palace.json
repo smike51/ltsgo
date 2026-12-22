@@ -1,0 +1,201 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "ithaca-palace",
+ "year": null,
+ "myth": true,
+ "lead": "Конец пути. Дворец полон чужих людей, которые проедают хозяйство и делят жену хозяина. Одиссей входит нищим, и его узнаёт старый пёс Аргус. Через день он натянет свой лук.",
+ "sections": [
+  {
+   "title": "Как выглядит дом",
+   "text": "Одиссей сам описывает его, стоя у ворот: длинный ряд комнат, широкий мощёный двор, зубчатая стена, двойные ворота с крепким замком. Внутри — большой зал с очагом, где пируют женихи, а наверху покои Пенелопы.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "title": "Кто здесь живёт",
+   "text": "Пенелопа, которая три года ткёт и распускает саван; взрослый сын Телемах; старая няня Евриклея. И женихи: только с Дулихия их пятьдесят два, с Закинфа двадцать, есть с Зама и с самой Итаки.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "title": "Где его искали",
+   "text": "Уильям Гелл в 1807 году искал Итаку Гомера в середине острова, у перешейка Аэтос. Уильям Лик думал о севере, у бухты Полис. Там же, у Ставроса, находится место, прозванное «Школой Гомера». В 2010 году греческие археологи объявили, что нашли там, в Агиос-Афанасиосе, остатки дворца. Постройку относят к VIII веку до н. э., ко времени Гомера, а не Троянской войны, и доказать, что это дом Одиссея, невозможно.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Одиссею здесь поклонялись",
+   "text": "Одиссей на острове был не только литературой. Надпись III века до н. э. называет его святилище и игры «Одиссея». В пещере Полис под Ставросом веками приносили дары нимфам.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "полуостров Палики, Кефалиния",
+   "who": "Роберт Биттлстоун; раньше — Вольтерас, 1903",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "Lately, Robert Bittlestone, in his book Odysseus Unbound, has identified the Paliki peninsula on Cephalonia with Homeric Ithaca."
+  },
+  {
+   "place": "Палики (Биттлстоун)",
+   "who": "Биттлстоун, Диггл, Андерхилл",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "Robert Bittlestone, James Diggle, and John Underhill—first working in 2003—believe that Paliki is the location of Ithaca"
+  },
+  {
+   "place": "Лефкада, к западу от Нидри (дворец)",
+   "who": "Вильгельм Дёрпфельд, 1927",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "proposed, after performing extensive excavations at various locations of Ithaca and Lefkada, that the palace of Odysseus was located west of Nidri on the south coast of Lefkada."
+  },
+  {
+   "place": "Лефкада (Страбон)",
+   "who": "Страбон, неоднозначно",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "but in 10.2.12, he seems rather to identify it with Lefkada."
+  },
+  {
+   "place": "перешеек Аэтос, Итака (дворец)",
+   "who": "Уильям Гелл, 1807",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "believed that Homer's Ithaca was on the Aetos isthmus of Ithaki island, facing east, in or near the bay of Vathy."
+  },
+  {
+   "place": "бухта Полис, северо-запад Итаки (дворец)",
+   "who": "Уильям Лик, 1835",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "thought that Ithaca was on the northwestern coast of Ithaki island, near Polis Bay."
+  },
+  {
+   "place": "Агиос-Атанасиос, «Школа Гомера», север Итаки (дворец)",
+   "who": "Танасис Пападопулос и Лица Конторли-Пападопулу",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "The site is now referred to as the \"Palace of Odysseus\""
+  },
+  {
+   "place": "юго-восток Кефалинии",
+   "who": "Путман Крамер и Метаксас",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "have proposed that the center of Homeric Ithaca was in south-east Kefalonia"
+  },
+  {
+   "place": "Эриссос, Фискардо, север Кефалинии",
+   "who": "К. Х. Гукоп, 1990",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "thought that Ithaca was on Kefalonia, but in the northern Erissos region, near the town of Fiscardo."
+  },
+  {
+   "place": "Паксос",
+   "who": "Афинагор Элефтериу",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "Athenagoras Eleutheriuo argued that Paxos was Homeric Ithaca."
+  },
+  {
+   "place": "юго-запад Испании, дельта Гуадалете у Кадиса",
+   "who": "Теофиль Кайё, 1878",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "located Ithaca in south-west Spain, in the delta of the Guadalete, near Cádiz."
+  },
+  {
+   "place": "Балтика",
+   "who": "Феличе Винчи",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "Felice Vinci has suggested that many Homeric places can be identified in the geographic landscape of the Baltic."
+  },
+  {
+   "place": "Фаял, Азорские острова",
+   "who": "Манолис Кутлис",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "Manolis Koutlis placed Ithaca on Faial, in the Azores."
+  },
+  {
+   "place": "Итаки не было (вымысел)",
+   "who": "Эратосфен, по Страбону",
+   "url": "https://en.wikipedia.org/wiki/Homeric_Ithaca",
+   "quote": "believed that there was no Ithaca—i.e., that it was entirely an imaginary invention of Homer's."
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Двор обнесён зубчатой стеной, ворота двойные.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 17.266, перевод Жуковского",
+   "quote": "Длинный ряд горниц просторных, широкий и чисто мощенный Двор, обведенный зубчатой стеною, двойные ворота"
+  },
+  {
+   "n": 2,
+   "text_ru": "Женихов с Дулихия пятьдесят два, с Закинфа двадцать.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 16.247, перевод Жуковского",
+   "quote": "Слушай: пришло их с Дулихия острова к нам пятьдесят два, Знатны все родом они, шесть служителей с ними; с Закинфа Острова прибыло двадцать;"
+  },
+  {
+   "n": 3,
+   "text_ru": "Уильям Гелл (1807) помещал Итаку Гомера у перешейка Аэтос.",
+   "source_url": "https://en.wikipedia.org/wiki/Homer%27s_Ithaca",
+   "source_title": "Википедия (en): Homer's Ithaca",
+   "quote": "believed that Homer's Ithaca was on the Aetos isthmus of Ithaki island"
+  },
+  {
+   "n": 4,
+   "text_ru": "Уильям Лик (1835) — на северо-западе, у бухты Полис.",
+   "source_url": "https://en.wikipedia.org/wiki/Homer%27s_Ithaca",
+   "source_title": "Википедия (en): Homer's Ithaca",
+   "quote": "thought that Ithaca was on the northwestern coast of Ithaki island, near Polis Bay."
+  },
+  {
+   "n": 5,
+   "text_ru": "В 2010 году объявлено о находке дворца в Агиос-Афанасиосе.",
+   "source_url": "https://en.wikipedia.org/wiki/Ithaca_(island)",
+   "source_title": "Википедия (en): Ithaca (island)",
+   "quote": "leading to reports that this might have been the site of Odysseus's palace."
+  },
+  {
+   "n": 6,
+   "text_ru": "Надпись III века до н. э. упоминает святилище Одиссея и игры в его честь.",
+   "source_url": "https://en.wikipedia.org/wiki/Ithaca_(island)",
+   "source_title": "Википедия (en): Ithaca (island)",
+   "quote": "an inscription from the 3rd century BC refers to a local hero-shrine of Odysseus and games called the Odysseia."
+  },
+  {
+   "n": 7,
+   "text_ru": "Пещера Полис была местом поклонения от раннего бронзового века до римлян, прежде всего нимфам.",
+   "source_url": "https://en.wikipedia.org/wiki/Ithaca_(island)",
+   "source_title": "Википедия (en): Ithaca (island)",
+   "quote": "Numerous votive offerings indicate that the nymphs in particular were the target of the ritual acts in the Polis cave."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Homer%27s_Ithaca",
+ "status": "proposal",
+ "why": "",
+ "danger": {
+  "text": "Женихи вооружены и многочисленны, поэтому Одиссей до последнего остаётся нищим и терпит побои в собственном доме.",
+  "src": [
+   2
+  ]
+ },
+ "today": {
+  "text": "Место раскопок «Школа Гомера» — рядом с деревней Ставрос на севере Итаки. Внизу лежит бухта Полис.",
+  "src": [
+   5
+  ]
+ },
+ "why_here": {
+  "text": "Пенелопа обещает выйти за того, кто натянет лук Одиссея и пустит стрелу сквозь двенадцать колец. Не может никто, кроме нищего. Женихи перебиты, но жена верит не сразу: сначала она проверяет его тайной их кровати, которую нельзя сдвинуть с места.",
+  "para": "§ 17.264",
+  "quote": "«Друг, мы, конечно, пришли к Одиссееву славному дому."
+ },
+ "tagline": "дом Одиссея: пир женихов, лук и кровать, вырезанная из живой маслины"
+}

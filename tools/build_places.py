@@ -5,6 +5,19 @@
 import glob, json, os
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+books = {'goncharov-1852': 'goncharov-pallada', 'karamzin-1789': 'karamzin-letters', 'polo-1271': 'marco-polo', 'homer-odyssey': 'homer-odyssey'}
+texts = {}
+def book_has(jk, q):
+    if jk not in texts:
+        d = os.path.join(root, 'texts', books[jk])
+        # a book in a foreign language: the parallel translation counts as its text too
+        fs = [f for f in ('passages.jsonl', 'passages.ru.jsonl') if os.path.exists(os.path.join(d, f))]
+        texts[jk] = ' '.join(' '.join(json.loads(l)['body'].split()) for f in fs for l in open(os.path.join(d, f), encoding='utf-8'))
+    return bool(q) and ' '.join(q.split()).strip('«»"')[:80] in texts[jk]
+def keep(jk, y):  # a fact needs a quote and an address; from the book itself - only if the quote stands in the text (shown without a link)
+    u = str(y.get('source_url') or '')
+    return bool(y.get('quote')) and (u.startswith('http') or (u.startswith('texts/') and book_has(jk, y['quote'])))
+def bare(y): return {**y, 'source_url': ''} if y['source_url'].startswith('texts/') else y
 out = os.path.join(root, 'proto', 'map', 'data', 'places')
 pages, drop = {}, []
 os.makedirs(out, exist_ok=True)
@@ -13,11 +26,11 @@ for f in sorted(glob.glob(os.path.join(root, 'crawl', 'out', 'place-pages', '*.j
         if not line.strip(): continue
         try: p = json.loads(line)
         except ValueError: drop.append((os.path.basename(f), 'bad json')); continue
-        facts = [x for x in p.get('facts') or [] if x.get('quote') and x.get('source_url', '').startswith('http')]
+        facts = [bare(x) for x in p.get('facts') or [] if keep(p['journey'], x)]
         ns = {x['n'] for x in facts}
         ok = lambda src: bool(src) and all(n in ns for n in src)
         p['facts'] = facts
-        p['sections'] = [s for s in p.get('sections') or [] if s.get('text') and ok(s.get('src'))]
+        p['sections'] = [s for s in p.get('sections') or [] if s.get('text') and (ok(s.get('src')) or s.get('ours'))]  # ours: a remark about our own map
         p['numbers'] = [x for x in p.get('numbers') or [] if ok(x.get('src'))]
         p['timeline'] = [x for x in p.get('timeline') or [] if ok(x.get('src'))]
         if not p['sections']:
@@ -25,12 +38,6 @@ for f in sorted(glob.glob(os.path.join(root, 'crawl', 'out', 'place-pages', '*.j
         pages[(p['journey'], p['key'])] = p
 # the face of a place (crawl/TASK-place-profile.md): famous / danger / interest / why here / today, merged into the page;
 # new facts are numbered from 101; a block whose sources are missing is dropped, the book quote must stand in the text
-books = {'goncharov-1852': 'goncharov-pallada', 'karamzin-1789': 'karamzin-letters', 'polo-1271': 'marco-polo'}
-texts = {}
-def book_has(jk, q):
-    if jk not in texts:
-        texts[jk] = ' '.join(' '.join(json.loads(l)['body'].split()) for l in open(os.path.join(root, 'texts', books[jk], 'passages.jsonl'), encoding='utf-8'))
-    return bool(q) and ' '.join(q.split()).strip('«»"')[:80] in texts[jk]
 tags = {}
 for f in sorted(glob.glob(os.path.join(root, 'crawl', 'out', 'place-profiles', '*.jsonl'))):
     for line in open(f, encoding='utf-8'):
@@ -39,11 +46,7 @@ for f in sorted(glob.glob(os.path.join(root, 'crawl', 'out', 'place-profiles', '
         except ValueError: drop.append((os.path.basename(f), 'bad profile json')); continue
         p = pages.get((x.get('journey'), x.get('key')))
         if not p: drop.append((x.get('key'), 'profile without page')); continue
-        new = [y for y in x.get('facts') or [] if y.get('quote') and (str(y.get('source_url', '')).startswith('http')
-               # a fact from the book itself: kept only if its quote stands in the text; shown without a link
-               or (str(y.get('source_url', '')).startswith('texts/') and book_has(x.get('journey'), y['quote'])))]
-        for y in new:
-            if y['source_url'].startswith('texts/'): y['source_url'] = ''
+        new = [bare(y) for y in x.get('facts') or [] if keep(p['journey'], y)]
         p['facts'] = [y for y in p['facts'] if y['n'] not in {z['n'] for z in new}] + new
         ns = {y['n'] for y in p['facts']}
         for k in ('famous', 'danger', 'interest', 'today'):
@@ -55,7 +58,7 @@ for f in sorted(glob.glob(os.path.join(root, 'crawl', 'out', 'place-profiles', '
             p['why_here'] = w
         if x.get('tagline'): p['tagline'] = x['tagline']; tags.setdefault(p['journey'], {})[p['key']] = x['tagline']
         if x.get('why'): p['why'] = (p.get('why', '') + ' | Лицо места: ' + x['why']).strip(' |')
-idx = {'karamzin-1789': [], 'goncharov-1852': [], 'polo-1271': []}  # an index for every book, even empty: the map asks for it
+idx = {'karamzin-1789': [], 'goncharov-1852': [], 'polo-1271': [], 'homer-odyssey': []}  # an index for every book, even empty: the map asks for it
 for (jk, key), p in pages.items():
     os.makedirs(os.path.join(out, jk), exist_ok=True)
     with open(os.path.join(out, jk, f'{key}.json'), 'w', encoding='utf-8', newline='\n') as fh:

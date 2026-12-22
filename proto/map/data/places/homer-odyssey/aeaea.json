@@ -1,0 +1,202 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "aeaea",
+ "year": null,
+ "myth": true,
+ "lead": "Ээя — остров Цирцеи, дочери Солнца. Сначала она превращает спутников Одиссея в свиней, потом год кормит всех и в конце концов становится лучшим проводником: это она объясняет дорогу в царство мёртвых и мимо сирен, Сциллы и Тринакии.",
+ "sections": [
+  {
+   "title": "Кто здесь живёт",
+   "text": "Цирцея, по-гречески Кирка, — богиня и колдунья, дочь Гелиоса, сестра царя Ээта, хранителя золотого руна. Живёт в каменном доме посреди леса, ткёт и поёт; у порога ходят ручные львы и волки, укрощённые её питьём. Кроме неё и служанок-нимф на острове никого нет.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Каким остров описан",
+   "text": "Одиссей поднимается на скалу и видит низкую землю, со всех сторон окружённую морем, и дым над лесом. А в другой песни Гомер говорит, что на Ээе живёт Заря и всходит солнце, — то есть остров на востоке, а не у Италии. Уже поэтому многие считают Ээю местом чисто сказочным.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Почему Монте-Чирчео",
+   "text": "Римские авторы отождествили Ээю с горой Чирчео к югу от Рима. Одинокая гора у плоского болотистого берега издали и правда похожа на остров; имя её — имя Цирцеи. Страбон писал, что в городке у горы было святилище Цирцеи и там показывали чашу Одиссея.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Гора старше мифа",
+   "text": "В пещере Гваттари на Чирчео нашли останки одиннадцати неандертальцев. Одна из пещер мыса называется гротом волшебницы Цирцеи.",
+   "src": [
+    8,
+    9
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "Понца",
+   "who": "традиция",
+   "url": "https://en.wikipedia.org/wiki/Aeaea",
+   "quote": "which possibly was the island Homer called Aeaea"
+  },
+  {
+   "place": "Искья (Неаполитанский залив)",
+   "who": "супруги Обрегон",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the island of Circe is Ischia in the Bay of Naples"
+  },
+  {
+   "place": "Энария у Кум (Искья)",
+   "who": "античная традиция",
+   "url": "https://ru.wikipedia.org/wiki/Ээя",
+   "quote": "Ээя отождествлялась с островом Энария у Кум."
+  },
+  {
+   "place": "Лошинь, северная Адриатика",
+   "who": "Роберт Грейвс",
+   "url": "https://en.wikipedia.org/wiki/Aeaea",
+   "quote": "Robert Graves (The Greek Myths) points out Aeaea as the island of Lošinj, near the Istrian Peninsula in the north Adriatic Sea."
+  },
+  {
+   "place": "Салина (Дидима), Эолийские острова",
+   "who": "Фернандо Хауме",
+   "url": "https://en.wikipedia.org/wiki/Aeaea",
+   "quote": "Fernando Jaume identifies the \"Island of Circe\" with Didyme aka Salina"
+  },
+  {
+   "place": "Паксос (Ионическое море)",
+   "who": "Тим Северин",
+   "url": "https://en.wikipedia.org/wiki/Aeaea",
+   "quote": "Tim Severin names in The Ulysses Voyage the island of Paxos near the Greek coast of the Ionian Sea."
+  },
+  {
+   "place": "восток мира, у Колхиды",
+   "who": "Иоаннис Какридис",
+   "url": "https://en.wikipedia.org/wiki/Aeaea",
+   "quote": "Homer vaguely located Aeaea somewhere in the eastern part of his world, perhaps near Colchis"
+  },
+  {
+   "place": "к югу от Эльбы, берег Тирренского моря",
+   "who": "Аполлоний Родосский",
+   "url": "https://en.wikipedia.org/wiki/Aeaea",
+   "quote": "he locates the island somewhere south of Aethalia (Elba), within view of the Tyrrhenian shore (western coast of Italy)"
+  },
+  {
+   "place": "Мадейра",
+   "who": "Генриетта Мерц",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "Circe's island is Madeira"
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Дом Цирцеи сложен из тёсаного камня.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 10.211, перевод Жуковского",
+   "quote": "Дом, сгроможденный из тесаных камней на месте открытом."
+  },
+  {
+   "n": 2,
+   "text_ru": "Около дома — львы и волки, укрощённые питьём.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 10.212, перевод Жуковского",
+   "quote": "Около дома толпилися горные львы и лесные Волки: питьем очарованным их укротила Цирцея."
+  },
+  {
+   "n": 3,
+   "text_ru": "Остров лежит в море плоско, посреди него дым над лесом.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 10.195, перевод Жуковского",
+   "quote": "Остров, безбрежною бездной морской, как венцом, окруженный, Плоско на влаге лежащий, увидел я;"
+  },
+  {
+   "n": 4,
+   "text_ru": "На Ээе — жилище Эос и место, где восходит Гелиос.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 12.3, перевод Жуковского",
+   "quote": "Эю, туда, где в жилище туманнорожденныя Эос Легкие Оры ведут хороводы, где Гелиос всходит;"
+  },
+  {
+   "n": 5,
+   "text_ru": "Филолог Яннис Какридис считал любые поиски Ээи напрасными.",
+   "source_url": "https://en.wikipedia.org/wiki/Aeaea",
+   "source_title": "Википедия (en): Aeaea",
+   "quote": "insists that any attempt at realistic identification is in vain"
+  },
+  {
+   "n": 6,
+   "text_ru": "Римские авторы отождествили Ээю с горой Чирчео.",
+   "source_url": "https://en.wikipedia.org/wiki/Aeaea",
+   "source_title": "Википедия (en): Aeaea",
+   "quote": "Aeaea was later identified by classical Roman writers with Mount Circeo on Cape Circeo"
+  },
+  {
+   "n": 7,
+   "text_ru": "По Страбону, у горы было святилище Цирцеи и хранилась чаша Одиссея.",
+   "source_url": "https://en.wikipedia.org/wiki/Circe",
+   "source_title": "Википедия (en): Circe",
+   "quote": "Strabo says that Circe had a shrine in the small town, and that the people there kept a bowl they claimed belonged to Odysseus."
+  },
+  {
+   "n": 8,
+   "text_ru": "В гроте Гваттари найдены останки одиннадцати неандертальцев.",
+   "source_url": "https://it.wikipedia.org/wiki/Monte_Circeo",
+   "source_title": "Википедия (it): Monte Circeo",
+   "quote": "la grotta Guattari ha restituito resti di ben undici individui neanderthaliani"
+  },
+  {
+   "n": 9,
+   "text_ru": "Одну из пещер мыса археологи называют гротом Цирцеи.",
+   "source_url": "https://en.wikipedia.org/wiki/Aeaea",
+   "source_title": "Википедия (en): Aeaea",
+   "quote": "Archeologists have identified one cave or grotto on the cape as Grotta della Maga Circe"
+  },
+  {
+   "n": 10,
+   "text_ru": "Национальный парк Чирчео основан в 1934 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Circeo_National_Park",
+   "source_title": "Википедия (en): Circeo National Park",
+   "quote": "is an Italian national park founded in 1934."
+  },
+  {
+   "n": 11,
+   "text_ru": "Высшая точка — Пик Цирцеи, 541 м.",
+   "source_url": "https://it.wikipedia.org/wiki/Monte_Circeo",
+   "source_title": "Википедия (it): Monte Circeo",
+   "quote": "la più alta è il Picco di Circe (541 m s.l.m.)"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%8D%D1%8F",
+ "status": "proposal",
+ "why": "",
+ "danger": {
+  "text": "Угощение хозяйки: сыр, мёд и вино с зельем, после которого гость оказывается в хлеву. Спасает только знание — трава моли, которую принёс Гермес.",
+  "src": [
+   2
+  ]
+ },
+ "today": {
+  "text": "Гора входит в национальный парк Чирчео, созданный в 1934 году. На главную вершину, Пик Цирцеи (541 м), ведёт тропа; внизу — городок Сан-Феличе-Чирчео и длинные пляжи Сабаудии.",
+  "src": [
+   10,
+   11
+  ]
+ },
+ "why_here": {
+  "text": "С единственным уцелевшим кораблём Одиссей приходит к неизвестному острову. Гермес даёт ему траву моли против чар, и Цирцея расколдовывает спутников. Они остаются на год. После царства мёртвых корабль возвращается сюда ещё раз: похоронить Ельпенора и выслушать последние советы.",
+  "para": "§ 10.210",
+  "quote": "Скоро они за горами увидели крепкий Цирцеин"
+ },
+ "tagline": "остров волшебницы Цирцеи, которая превращала гостей в свиней"
+}

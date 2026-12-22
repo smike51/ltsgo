@@ -1,0 +1,169 @@
+{
+ "book": "homer-odyssey",
+ "journey": "homer-odyssey",
+ "key": "aeolia",
+ "year": null,
+ "myth": true,
+ "lead": "Эолия — остров Эола, которому боги доверили ветры. Это самое гостеприимное место пути: месяц пиров, а на прощание мех, где заперты все ветры, кроме попутного. Второй раз Одиссея отсюда выгонят.",
+ "sections": [
+  {
+   "title": "Кто живёт на острове",
+   "text": "Эол, сын Гиппота, «богами любимый», — у Гомера ещё не бог, а царь, распорядитель ветров. С ним жена и двенадцать детей: шесть сыновей женаты на шести сёстрах. Семья целыми днями пирует под звуки флейт. Больше на острове нет никого.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Почему Липари",
+   "text": "Гомер описывает плавучий остров с гладкими скалами — такой нельзя нанести на карту. Но к северу от Сицилии есть семь вулканических островов, и древние назвали их Эоловыми. Страбон отождествлял остров ветров с Липари. Полибий искал и разумное объяснение: Эол, мол, учил моряков, как проходить трудные воды у Мессинского пролива.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Настоящий Липари",
+   "text": "Остров был известен задолго до Гомера: в каменном веке отсюда по морю развозили обсидиан, чёрное вулканическое стекло для острых лезвий. Вулканы здесь живы: на архипелаге действуют Стромболи и Вулькано.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "place": "Липари",
+   "who": "Страбон",
+   "url": "https://en.wikipedia.org/wiki/Aeolia_(mythical_island)",
+   "quote": "Others associated the island of Lipara (modern Lipari) with Aeolia."
+  },
+  {
+   "place": "Стромболи (Стронгила)",
+   "who": "Страбон, Виктор Берар",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the island of Aeolus was Stromboli"
+  },
+  {
+   "place": "Устика",
+   "who": "Эрнл Брэдфорд",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the island of Aeolus was Ustica off Sicily"
+  },
+  {
+   "place": "Балеарские острова",
+   "who": "супруги Обрегон",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "the Cyclops and Aeolus are both to be found in the Balearic Isles"
+  },
+  {
+   "place": "Мессинский пролив (рационализация Полибия)",
+   "who": "Полибий",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "quote": "taught navigators how to steer a course in the regions of the Strait of Messina"
+  },
+  {
+   "place": "Липарские острова (в древности Эолийские)",
+   "who": "Википедия",
+   "url": "https://ru.wikipedia.org/wiki/Эолийские_острова",
+   "quote": "В древности Липарские острова также назывались Эоловыми (Эолийскими) по имени Эола."
+  }
+ ],
+ "numbers": [],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Эол — любимец богов, живёт на острове Эолия.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 10.2, перевод Жуковского",
+   "quote": "Гиппотов сын там, Эол благородный, богами любимый."
+  },
+  {
+   "n": 2,
+   "text_ru": "У Эола шесть дочерей и шесть сыновей.",
+   "source_url": "",
+   "source_title": "«Одиссея», § 10.6, перевод Жуковского",
+   "quote": "Шесть дочерей светлоликих и шесть сыновей многосильных."
+  },
+  {
+   "n": 3,
+   "text_ru": "Страбон отождествил Липари с Эолией.",
+   "source_url": "https://en.wikipedia.org/wiki/Lipari",
+   "source_title": "Википедия (en): Lipari",
+   "quote": "Ancient Greek geographer Strabo identified Lipari with Aeolia, the island of the winds in Homer's Odyssey."
+  },
+  {
+   "n": 4,
+   "text_ru": "Полибий: Эол учил мореходов держать курс у Мессинского пролива.",
+   "source_url": "https://en.wikipedia.org/wiki/Geography_of_the_Odyssey",
+   "source_title": "Википедия (en): Geography of the Odyssey",
+   "quote": "taught navigators how to steer a course in the regions of the Strait of Messina"
+  },
+  {
+   "n": 5,
+   "text_ru": "В неолите Липари был одним из немногих центров торговли обсидианом.",
+   "source_url": "https://en.wikipedia.org/wiki/Lipari",
+   "source_title": "Википедия (en): Lipari",
+   "quote": "one of the few centres of trading in obsidian, a hard black volcanic glass prized by Neolithic peoples"
+  },
+  {
+   "n": 6,
+   "text_ru": "На архипелаге два действующих вулкана — Стромболи и Вулькано.",
+   "source_url": "https://en.wikipedia.org/wiki/Aeolian_Islands",
+   "source_title": "Википедия (en): Aeolian Islands",
+   "quote": "There are two active volcanoes – Stromboli and Vulcano."
+  },
+  {
+   "n": 7,
+   "text_ru": "Эол дал Одиссею мех со всеми ветрами, кроме западного; спутники его развязали.",
+   "source_url": "https://en.wikipedia.org/wiki/Aeolus_(son_of_Hippotes)",
+   "source_title": "Википедия (en): Aeolus (son of Hippotes)",
+   "quote": "opened the bag letting loose all the unruly winds which drove their ship all the way back to Aeolus' floating island."
+  },
+  {
+   "n": 8,
+   "text_ru": "Острова внесены в список ЮНЕСКО в 2000 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Aeolian_Islands",
+   "source_title": "Википедия (en): Aeolian Islands",
+   "quote": "The Aeolian Islands were listed by UNESCO in 2000 as a World Heritage Site"
+  },
+  {
+   "n": 9,
+   "text_ru": "Археологический музей Липари рассказывает об островах с доисторических времён.",
+   "source_url": "https://en.wikipedia.org/wiki/Lipari",
+   "source_title": "Википедия (en): Lipari",
+   "quote": "Lipari's large archaeological museum extensively covers history of the Aeolian Islands from prehistoric to classical times"
+  },
+  {
+   "n": 10,
+   "text_ru": "Кристофер Нолан снимал «Одиссею» (2026) на Эоловых островах.",
+   "source_url": "https://en.wikipedia.org/wiki/Lipari",
+   "source_title": "Википедия (en): Lipari",
+   "quote": "Christopher Nolan shot his 2026 film The Odyssey throughout the Aeolian Islands"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BE%D0%BB",
+ "status": "proposal",
+ "why": "",
+ "danger": {
+  "text": "Сам остров безопасен. Опасен подарок: в мехе заперты бури, и одно любопытство команды стоит целого пути домой.",
+  "src": [
+   7
+  ]
+ },
+ "today": {
+  "text": "Эоловы острова — объект Всемирного наследия ЮНЕСКО. На Липари — старый город у крепости и большой археологический музей. В 2026 году вышла «Одиссея» Кристофера Нолана, часть которой снимали здесь.",
+  "src": [
+   8,
+   9,
+   10
+  ]
+ },
+ "why_here": {
+  "text": "Первый раз Эол месяц угощает Одиссея и расспрашивает о Трое. На десятый день плавания Итака уже видна, но спутники развязывают мех, думая, что там серебро, и буря возвращает корабли к Эолии. Теперь хозяин отказывает: человеку, которого ненавидят боги, помогать нельзя.",
+  "para": "§ 10.3",
+  "quote": "Остров плавучий его неприступною медной стеною"
+ },
+ "tagline": "плавучий остров хозяина ветров с медной стеной вокруг"
+}
