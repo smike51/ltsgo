@@ -1210,14 +1210,14 @@ function showAbout() {  // title page of the book: the book, the journey, the au
       ${x.quote ? `<blockquote>«${esc(x.quote.text.replace(/^«|»$/g, ''))}»<cite>${esc(x.quote.from || '')}</cite></blockquote>` : ''}
       ${x.stops ? `<p class="route">${stops}</p>` : ''}`).join('')}
     ${evList().length ? '<h3>События эпохи</h3><p>Что происходило вокруг путешествия: большие события, без которых книгу не понять.</p><div class="scenes docs evs"></div>' : ''}
-    ${(a.talks || []).length ? `<h3>Беседы</h3><p>О чём путешественник говорил с людьми в пути — со знаменитыми и с простыми: их слова дословно из книги и что эти разговоры значат сегодня.</p>
+    ${(a.talks || []).length ? `<h3>Беседы</h3><p>${esc(a.talks_lead || 'О чём путешественник говорил с людьми в пути — со знаменитыми и с простыми: их слова дословно из книги и что эти разговоры значат сегодня.')}</p>
       <div class="scenes docs talks">${a.talks.map((t, k) => `<button type="button" data-talk="${k}"><b>${esc(t.title || t.name)}</b><small>${esc(t.place)}</small><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
     ${(a.crew || []).length ? `<h3>${esc(a.crew_title || 'Команда и спутники')}</h3>${a.crew_note ? `<p>${esc(a.crew_note)}</p>` : ''}
       ${a.crew.map(g => `<h4>${esc(g.group)}</h4><div class="people crew">${g.people.map(([k, role]) => {
         const pr = st.people?.[k], nm = pr?.name || met[k]?.name || k;
         return `<button type="button" class="${pr ? 'has' : ''}" data-key="${esc(k)}">${pr?.portrait ? `<img class="ph" src="${esc(commonsImg(pr.portrait, 120))}" alt="" loading="lazy">` : `<span class="ph">${esc(nm.split(' ').pop()[0] || '?')}</span>`}<b>${esc(nm)}</b><small>${esc([role, pr?.years].filter(Boolean).join(' · '))}</small></button>`;
       }).join('')}</div>`).join('')}` : ''}
-    ${(a.thoughts || []).length ? `<h3>Мысли в дороге</h3><p>Что говорили люди, встреченные по пути, — не знаменитости, а попутчики, хозяева, ученики.</p>
+    ${(a.thoughts || []).length ? `<h3>Мысли в дороге</h3><p>${esc(a.thoughts_lead || 'Что говорили люди, встреченные по пути, — не знаменитости, а попутчики, хозяева, ученики.')}</p>
       ${a.thoughts.map(x => `<blockquote class="thought">«${esc(dash(x.quote))}»<cite>${esc([x.who, x.place, x.para].filter(Boolean).join(' · '))}</cite>${x.comment ? `<span>${esc(x.comment)}</span>` : ''}</blockquote>`).join('')}` : ''}
     ${a.status === 'proposal' ? '<p class="sub">Текст страницы — предложение редактору, человеком ещё не проверен.</p>' : ''}
     <details><summary>Источники (${(a.sources || []).length})</summary><ol class="srcs">${(a.sources || []).map(s =>
@@ -1239,6 +1239,7 @@ function showTalk(k, back) {  // one conversation: who, why he came, the exchang
     <h1>${esc(t.title || t.name)}</h1><p class="sub">${esc([t.title ? t.name : '', t.place, t.date_in_text].filter(Boolean).join(' · '))}</p>
     ${t.who ? `<p class="lead">${esc(t.who)}</p>` : ''}${t.why_went ? `<p>${esc(t.why_went)}</p>` : ''}
     <h3>Разговор</h3>${talkBody(t)}
+    ${(t.src || []).length ? `<p class="sub">Источники: ${t.src.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join(' · ')}</p>` : ''}
     <p>${t.stop_i != null ? `<a href="#" data-stop="${+t.stop_i}">Показать место на карте →</a>` : ''}
       ${pk && st.people?.[pk] ? ` · <a href="#" data-person="${esc(pk)}">Страница: ${esc(t.name)} →</a>` : ''}</p>`;
   box.querySelector('.back').onclick = back || showAbout;
