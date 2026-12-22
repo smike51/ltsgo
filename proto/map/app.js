@@ -513,7 +513,7 @@ function renderLeg(k) {  // k = index of the stop the leg arrives at; null = bac
   const wps = (st.j.waypoints || []).map((w, n) => ({...w, k: n})).filter(w => w.after === k - 1);
   if (wps.length) {
     const wy = el('div', {class: 'way'}); wy.append(el('span', {class: 'eyebrow'}, `Точки пути по тексту (${wps.length})`));
-    wps.forEach(w => { const x = el('button', {type: 'button'}); x.append(el('b', {}, wpHead(w)), el('q', {}, w.quote)); x.onclick = () => showWp(w.k, true); wy.append(x); });
+    wps.forEach(w => { const x = el('button', {type: 'button'}); x.append(el('b', {}, wpHead(w)), el('q', {}, w.quote_tr || w.quote)); x.onclick = () => showWp(w.k, true); wy.append(x); });
     box.append(wy);
   }
   const nav = el('div', {class: 'legnav'}), go = (t, f) => { const x = el('button', {type: 'button'}, t); x.onclick = f; nav.append(x); };
@@ -537,7 +537,7 @@ function renderStop(i) {
     $('s-jul').textContent = a ? `после: ${fmt(a)}` : 'дата не указана';
     $('s-greg').textContent = '';
   }
-  if (s.date_in_text) $('s-greg').textContent += (($('s-greg').textContent ? ' · ' : '') + `в тексте: «${s.date_in_text}»`);
+  if (s.date_in_text) $('s-greg').textContent += (($('s-greg').textContent ? ' · ' : '') + s.date_in_text_tr ? `в тексте: «${s.date_in_text_tr}» (${s.date_in_text}; перевод наш)` : `в тексте: «${s.date_in_text}»`);
 
   const [lbl, cls] = STATUS[s.status] || [s.status || '—', 'c-unk'];
   $('s-status').textContent = lbl; $('s-status').className = 'chip ' + cls;
@@ -555,7 +555,8 @@ function renderStop(i) {
   }
 
   const q = $('s-quotes'); q.replaceChildren();
-  s.quotes.forEach(t => q.append(el('blockquote', {}, t)));
+  if (s.passages) s.passages.forEach(x => q.append(passageEl(x)));
+  else s.quotes.forEach(t => q.append(el('blockquote', {}, t)));
 
   const pp = $('s-people'); pp.replaceChildren();
   $('s-people-box').hidden = !s.people.length;
@@ -566,7 +567,7 @@ function renderStop(i) {
     b.append(ph, el('b', {}, pr?.name || x.name),
              el('small', {}, pr ? [pr.years, 'своя страница'].filter(Boolean).join(' · ') : 'страница ещё не собрана'));
     if (x.quote) {  // why this person is here: the sentence of the book that mentions them at this stop
-      const q = el('q', {}); markName(q, dash(x.quote), x.surface);
+      const q = el('q', {}); if (x.quote_tr) q.textContent = x.quote_tr; else markName(q, dash(x.quote), x.surface);
       b.append(q, el('cite', {}, x.para || ''));
     }
     b.onclick = () => showPerson(x);
@@ -628,7 +629,7 @@ function renderStop(i) {
     wy.append(el('span', {class: 'eyebrow'}, `В пути — по тексту (${next.length})`));
     next.forEach(w => {
       const b = el('button', {type: 'button'});
-      b.append(el('b', {}, wpHead(w)), el('q', {}, w.quote));
+      b.append(el('b', {}, wpHead(w)), el('q', {}, w.quote_tr || w.quote));
       b.onclick = () => showWp(w.k, true);
       wy.append(b);
     });
@@ -701,6 +702,50 @@ function markName(node, text, surface) {  // the quote with the name as written 
   node.append(text.slice(0, k), el('b', {}, surface), text.slice(k + surface.length));
 }
 
+/* ---------- a book in its original language: the translation, the original, a voice reading it ---------- */
+const voice = {el: null, btn: null, node: null, a: null, raf: 0};
+const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+function voiceStop() {
+  cancelAnimationFrame(voice.raf); voice.el?.pause();
+  if (voice.btn) { voice.btn.textContent = voice.btn.dataset.t; voice.btn.setAttribute('aria-pressed', 'false'); }
+  voice.node?.querySelectorAll('.on').forEach(x => x.classList.remove('on'));
+  voice.btn = voice.node = voice.a = null;
+}
+function voicePlay(a, btn, node) {
+  const same = voice.btn === btn; voiceStop(); if (same) return;
+  voice.el ??= new Audio(); const au = voice.el, fail = () => { if (voice.btn === btn) { voiceStop(); btn.textContent = 'Запись не открылась — попробовать ещё раз'; } };
+  Object.assign(voice, {btn, node, a}); btn.textContent = 'Загрузка записи…'; btn.setAttribute('aria-pressed', 'true');
+  const det = node.querySelector('details'); if (det) det.open = true;
+  const lines = [...node.querySelectorAll('.orig i')], tr = [...node.querySelectorAll('.tr-t i')], twin = tr.length === lines.length;
+  let at = -1;
+  const follow = () => {
+    if (voice.btn !== btn) return;
+    if (!node.isConnected || au.currentTime >= a.to - .05 || au.ended) return voiceStop();
+    if (!au.paused && !au.seeking && au.readyState > 2) btn.textContent = `■ Остановить · ${mmss(Math.max(0, a.to - au.currentTime))}`;
+    const k = a.v.findLastIndex(x => x <= au.currentTime + .1);
+    if (k !== at) { lines[at]?.classList.remove('on'); tr[at]?.classList.remove('on'); at = k; lines[k]?.classList.add('on'); if (twin) tr[k]?.classList.add('on'); }
+    voice.raf = requestAnimationFrame(follow);
+  };
+  const go = () => { if (voice.btn !== btn) return; au.currentTime = a.from; au.play().then(follow, fail); };
+  au.onerror = fail;
+  au.ontimeupdate = () => { if (voice.btn === btn && au.currentTime >= a.to) voiceStop(); };  // a hidden tab draws no frames
+  if (au.src === a.src && au.readyState > 0) go(); else { au.onloadedmetadata = go; au.src = a.src; au.load(); }
+}
+function passageEl(x, surface) {  // x: {title, para, orig, tr, by, lang, audio}; verses stay verses, the translation comes first
+  const d = el('div', {class: 'psg'}), verses = (cls, t, lang) => { const b = el('blockquote', {class: cls, lang}); t.split('\n').forEach(l => b.append(el('i', {}, l), '\n')); return b; };
+  if (x.title) d.append(el('h4', {}, x.title));
+  d.append(verses('tr-t', x.tr, 'ru'), el('cite', {}, [x.para, x.by].filter(Boolean).join(' · ')));
+  if (x.audio) {
+    const t = `▶ Слушать на древнегреческом · ${mmss(x.audio.to - x.audio.from)}`, b = el('button', {type: 'button', class: 'listen', 'aria-pressed': 'false'}, t);
+    b.dataset.t = t; b.onclick = () => voicePlay(x.audio, b, d); d.append(b);
+  }
+  const det = el('details'), o = verses('orig', x.orig, x.lang);
+  det.append(el('summary', {}, 'Оригинал'), o);
+  if (x.audio) { const c = el('cite', {}, `Читает ${x.audio.by}${x.audio.accent ? `, ${x.audio.accent}` : ''} · `); c.append(el('a', {href: x.audio.page, target: '_blank', rel: 'noopener'}, x.audio.source), ' · общественное достояние'); det.append(c); }
+  d.append(det); return d;
+}
+const personPassage = x => ({para: x.para, orig: x.quote, tr: x.quote_tr, by: x.quote_by, lang: x.quote_lang, audio: x.audio});
+
 /* ---------- stage: person page, engraving, stop map — opens where the map is ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 const commonsImg = (u, w) => /commons\.wikimedia\.org\/wiki\/File:/.test(u || '')
@@ -772,7 +817,7 @@ function personExtras(box, key, p) {  // what else we hold on this person: every
   const evs = evList().filter(e => e.people.some(same));
   if (evs.length) { box.append(el('h3', {}, 'События эпохи')); const l = el('div', {class: 'scenes docs'}); evs.forEach(e => l.append(evButton(e))); box.append(l); }
   const ms = [];
-  st.j.stops.forEach((s, i) => s.people.filter(y => same(y.key) && y.quote).forEach(y => ms.push({i, stop: s.name, text: y.quote, para: y.para, surface: y.surface})));
+  st.j.stops.forEach((s, i) => s.people.filter(y => same(y.key) && y.quote).forEach(y => ms.push({i, stop: s.name, text: y.quote, para: y.para, surface: y.surface, x: y})));
   const seen = new Set(ms.map(m => m.para));
   (p?.mentions || []).filter(m => m.text && !seen.has(m.para)).forEach(m => ms.push({stop: m.about || '', text: m.text, para: m.para}));
   if (ms.length) {
@@ -781,6 +826,7 @@ function personExtras(box, key, p) {  // what else we hold on this person: every
       const d = el('div', {class: 'ep men'}), q = el('blockquote');
       if (m.i != null) { const b = el('button', {type: 'button', class: 'where'}, `${m.stop} →`); b.onclick = () => { closeStage(); setT(m.i, false); }; d.append(b); }
       else if (m.stop) d.append(el('span', {class: 'where'}, m.stop));
+      if (m.x?.quote_tr) { d.append(passageEl(personPassage(m.x))); box.append(d); return; }
       markName(q, dash(m.text), m.surface); q.append(el('cite', {}, m.para || '')); d.append(q); box.append(d);
     });
   }
@@ -791,7 +837,7 @@ async function showPerson(x) {
   if (st.people?.[x.key]) x = {...x, key: st.people[x.key].key};
   if (!st.people?.[x.key]) {  // no own page yet: say so, link to Wikipedia (never Wikidata)
     box.innerHTML = `<h1>${esc(x.name)}</h1><p class="sub">${x.stop ? `Упоминается в книге, впервые — ${esc(x.stop)}` : "Участник этой стоянки по тексту книги"}</p>
-      ${x.quote ? `<blockquote>${esc(dash(x.quote))}<cite>${esc(x.para || '')}</cite></blockquote>` : ''}
+      ${x.quote && !x.quote_tr ? `<blockquote>${esc(dash(x.quote))}<cite>${esc(x.para || '')}</cite></blockquote>` : ''}
       <p>Своя страница об этом человеке ещё не собрана.</p>
       ${wiki ? `<p><a href="${esc(wiki)}" target="_blank" rel="noopener">Статья в Википедии</a></p>` : ''}`;
     personTalks(box, x.key); personExtras(box, x.key, null);
@@ -809,7 +855,7 @@ async function showPerson(x) {
   const eps = (p.episodes || []).map(e => `<div class="ep"><span class="where">${esc([e.stop, e.date].filter(Boolean).join(' · '))}</span>
       <h4>${esc(e.title)}</h4>${paras(e.text).join('')}
       ${e.quote ? `<blockquote>«${esc(dash(e.quote))}»<cite>${esc(e.para || e.from || '')}${e.checked === false ? ' · <span class="warn">цитата не найдена в тексте</span>' : e.checked === null ? ' · <span class="warn">по источнику, с текстом не сверено</span>' : ''}${e.doc && !e.para ? ` · <a href="#" data-doc="${esc(e.doc)}">открыть документ</a>` : ''}</cite></blockquote>` : ''}</div>`).join('')
-    || (p.book_quotes || []).map(q => `<div class="ep"><span class="where">${esc(q.why || '')}</span>
+    || (p.book_quotes || []).map((q, k) => q.tr ? `<div class="ep" data-psg="${k}"></div>` : `<div class="ep"><span class="where">${esc(q.why || '')}</span>
       <blockquote>«${esc(dash(q.text))}»<cite>${esc(q.para || '')}</cite></blockquote></div>`).join('');
   const bio = (p.bio || []).map(b => `<h4>${esc(b.title)}${b.years ? ` <cite>${esc(b.years)}</cite>` : ''}</h4>${withRefs(b.text, b.src)}`).join('')
     || list(p.life, r => `<li><b>${esc(r.years || '')}</b> ${esc(r.text)}${refs(r.src)}</li>`);
@@ -832,6 +878,7 @@ async function showPerson(x) {
     <details><summary>Источники (${(p.sources || []).length})</summary><ol class="srcs">${(p.sources || []).map(s =>
       `<li id="src-${+s.n}" value="${+s.n}">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)} <cite>${esc(s.lang || '')}</cite></li>`).join('')}</ol></details>`;
   box.querySelectorAll('a[data-doc]').forEach(a => { a.onclick = ev => { ev.preventDefault(); showDoc(a.dataset.doc); }; });
+  box.querySelectorAll('[data-psg]').forEach(d => { const q = p.book_quotes[+d.dataset.psg]; d.append(passageEl({...q, orig: q.text, title: q.why})); });
   const tail = el('div'); personExtras(tail, x.key, p);
   box.querySelector('details').before(...tail.childNodes);
   const tk = el('div'); personTalks(tk, x.key);  // the conversation goes high, right after who he was to the traveller
@@ -873,7 +920,7 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
   box.innerHTML = `<div class="hero">
       ${hm ? `<figure><img src="${esc(hm.src)}" alt="${esc(hm.title || s.name)}"><figcaption>${esc([hm.title, hm.author, hm.year].filter(Boolean).join(' · '))}</figcaption></figure>` : '<span></span>'}
       <div><h1>${esc(s.name_then || s.name)}${year ? ` в ${esc(year)} году` : ''}</h1>
-        <p class="sub">${esc([s.name_then && s.name_then !== s.name ? `сегодня ${s.name}` : '', s.date_in_text ? `в книге: ${s.date_in_text}` : ''].filter(Boolean).join(' · '))}</p>
+        <p class="sub">${esc([s.name_then && s.name_then !== s.name ? `сегодня ${s.name}` : '', s.date_in_text ? `в книге: ${s.date_in_text_tr || s.date_in_text}` : ''].filter(Boolean).join(' · '))}</p>
         ${p?.lead || c?.summary_ru ? `<p class="lead">${esc(p?.lead || c.summary_ru)}</p>` : ''}
         ${nums.length ? `<dl>${nums.map(([v, k, raw]) => `<dt>${esc(k)}</dt><dd>${raw ? v : esc(v)}</dd>`).join('')}</dl>` : ''}</div></div>
     ${p?.why_here ? `<h3>Зачем путешественник здесь</h3>${paras(p.why_here.text).join('')}${p.why_here.quote ? `<blockquote>«${esc(dash(p.why_here.quote).replace(/^«|»$/g, ''))}»<cite>${esc(p.why_here.para || '')}</cite></blockquote>` : ''}` : ''}
@@ -886,7 +933,7 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
     ${!p && c ? `<p class="sub">Подробная страница этого места ещё собирается; ниже — короткая карточка и всё, что у нас есть.</p>` : ''}
     ${(p?.timeline || []).length ? `<h3>Годы вокруг визита</h3><ul class="tl">${p.timeline.map(x => `<li><b>${esc(x.date)}</b> ${esc(x.text)}${refs(x.src)}</li>`).join('')}</ul>` : ''}
     ${s.media.length ? `<h3>Изображения (${s.media.length})</h3><div class="gal">${s.media.map((m, k) => `<figure data-k="${k}"><img src="${esc(m.src)}" alt="${esc(m.title || '')}" loading="lazy"><figcaption><i>${esc(m.title || '')}</i> ${esc([m.author, m.year].filter(Boolean).join(', '))}</figcaption></figure>`).join('')}</div>` : ''}
-    ${(s.quotes || []).length ? `<h3>Что написал путешественник</h3>${s.quotes.slice(0, 6).map(q => `<blockquote>«${esc(dash(q))}»</blockquote>`).join('')}` : ''}
+    ${s.passages ? '<h3>В книге</h3><div class="psgs"></div>' : (s.quotes || []).length ? `<h3>Что написал путешественник</h3>${s.quotes.slice(0, 6).map(q => `<blockquote>«${esc(dash(q))}»</blockquote>`).join('')}` : ''}
     ${talks.length ? `<h3>Разговор здесь</h3><div class="scenes docs talks">${talks.map(([t, k]) => `<button type="button" data-talk="${k}"><b>${esc(t.title || t.name)}</b><q>${esc(dash(t.best_line?.quote || ''))}</q></button>`).join('')}</div>` : ''}
     ${ppl.length ? `<h3>Кто здесь</h3><div class="people crew">${ppl.map(x => { const pr = st.people?.[x.key]; return `<button type="button" class="${pr ? 'has' : ''}" data-key="${esc(x.key)}">${pr?.portrait ? `<img class="ph" src="${esc(commonsImg(pr.portrait, 120))}" alt="" loading="lazy">` : `<span class="ph">${esc((x.name || '?').split(' ').pop()[0] || '?')}</span>`}<b>${esc(x.name)}</b></button>`; }).join('')}</div>` : ''}
     ${p?.today ? `<h3>Сегодня</h3>${withRefs(p.today.text, p.today.src)}` : ''}
@@ -895,6 +942,7 @@ async function showPlace(i) {  // the full page of a place in the year of the vi
     <p class="sub">Собрано по открытым источникам, у каждого факта — источник и цитата; редактор ещё не утвердил.</p>
     <details><summary>Источники (${facts.length})</summary><ol class="srcs">${facts.map(f =>
       `<li id="src-${+f.n}" value="${+f.n}">${esc(f.text_ru)} ${f.source_url ? `<a href="${esc(f.source_url)}" target="_blank" rel="noopener" title="${esc(f.quote || '')}">${esc(f.source_title || 'источник')}</a>` : `<cite title="${esc(f.quote || '')}">${esc(f.source_title || 'текст книги')}</cite>`}</li>`).join('')}</ol></details>`;
+  (s.passages || []).forEach(x => box.querySelector('.psgs').append(passageEl(x)));
   box.querySelectorAll('.gal figure').forEach(f => { f.onclick = () => showImage(i, +f.dataset.k); });
   box.querySelector('.hero img')?.addEventListener('click', () => showImage(i, hk < 0 ? 0 : hk));
   box.querySelectorAll('button[data-talk]').forEach(b => { b.onclick = () => showTalk(+b.dataset.talk, () => showPlace(i)); });
@@ -1223,7 +1271,8 @@ function wpHead(w) {
 let wpPopup = null;
 function showWp(k, fly) {
   const w = st.j.waypoints[k], d = el('div', {class: 'wp-pop'});
-  d.append(el('b', {}, wpHead(w)), el('q', {}, w.quote));
+  d.append(el('b', {}, wpHead(w)), el('q', {}, w.quote_tr || w.quote));
+  if (w.quote_tr) d.append(el('small', {}, `${w.quote} · перевод наш`));
   if (w.interp) d.append(el('small', {}, (w.interp === 'lon' ? 'Долгота' : 'Широта') + ' в тексте не названа — точка поставлена между соседними.'));
   if (w.note) d.append(el('small', {}, w.note));
   if (w.people?.length) d.append(el('small', {}, 'Упомянуты здесь: ' + w.people.map(x => x.name).join(', ')));
@@ -1273,7 +1322,7 @@ function legEvents(k) {  // k = index of the stop the leg arrives at
     if (w.after !== k - 1) return;
     let best = 0, bd = 1e9;  // nearest vertex of the leg gives the place of a text point on it
     seg.coords.forEach((c, m) => { const d = (c[0] - w.lon) ** 2 + (c[1] - w.lat) ** 2; if (d < bd) { bd = d; best = m; } });
-    out.push({f: seg.cum[best] / (seg.km || 1), title: wpHead(w), text: w.quote, para: `глава ${w.passage}`, wp: n});
+    out.push({f: seg.cum[best] / (seg.km || 1), title: wpHead(w), text: w.quote_tr || w.quote, para: `глава ${w.passage}`, wp: n});
   });
   // passages of one kind on the same leg (two about the same hurricane) make one event with several passages
   // a term or theme with a box (verst post: Russian roads; photos of the Oberland) fits only the legs ending inside it
@@ -1421,7 +1470,7 @@ function showArrive(j, e) {  // a card over the map, as tall as its text, unfold
   let text = 0;
   if (stay) {
     const s = st.j.stops[j], c = s.city, hm = s.media.find(m => m.era !== 'now') || s.media[0];
-    box.append(el('span', {class: 'eyebrow'}, ['Остановка', s.date_in_text].filter(Boolean).join(' · ')));
+    box.append(el('span', {class: 'eyebrow'}, ['Остановка', s.date_in_text_tr || s.date_in_text].filter(Boolean).join(' · ')));
     box.append(el('h3', {}, s.name_then || s.name));
     if (s.name_then && s.name_then !== s.name) box.append(el('small', {class: 'now'}, `сегодня ${s.name}`));
     if (hm) { const g = el('img', {src: hm.src, alt: hm.title || ''}); g.onerror = () => g.remove(); g.onclick = () => { closeArrive(); showPlace(j); }; box.append(g, el('small', {class: 'cap'}, [hm.title, hm.year].filter(Boolean).join(', '))); }

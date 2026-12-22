@@ -1,0 +1,12 @@
+{
+ "_note": "Parallel translation of the book (tools/parallel.py): the same verse numbers in both texts. shift: from this verse of the original on, the translation runs so many lines behind (book 1 has 444 Greek and 440 Russian verses). names: how a person is called in the translation, to find the right lines around a mention.",
+ "file": "passages.ru.jsonl",
+ "lang": "grc", "lang_ru": "древнегреческий", "lang_tr": "ru",
+ "by": "пер. В. А. Жуковского",
+ "shift": {"1": [[63, 0], [68, -1], [78, -2], [120, -3], [180, -4]]},
+ "names": {
+  "odysseus": "Одисс|Лаэртид", "penelope": "Пенелоп", "telemachus": "Телемах", "athena": "Афин|Паллад", "poseidon": "Посейдон|Посидон|колебател",
+  "polyphemus": "Полифем|[Цц]иклоп", "circe": "Цирце", "calypso": "Калипс", "nausicaa": "Навсика", "alcinous": "Алкино", "eumaeus": "Евме",
+  "aeolus": "Эол", "tiresias": "Тирес", "laertes": "Лаэрт", "hermes": "Эрми|Гермес|Ермий", "arete": "Арет"
+ }
+}

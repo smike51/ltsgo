@@ -171,6 +171,7 @@ def route(jkey, j, stops, nb, mentions, ents, land, roads=None, rivers=None):
         s.pop("_k"), s.pop("_wps")
         s["people"] = s["people"][:8]
     return [{"after": w["after"], "lat": w["lat"], "lon": w["lon"], "interp": w.get("interp"), "quote": w["quote"],
+             **({"quote_tr": w["quote_tr"]} if w.get("quote_tr") else {}),
              "date": w.get("date"), "date_precision": w.get("date_precision"), "winds": w.get("winds") or [],
              "note": w.get("note"), "status": w.get("status"), "passage": w["passage_seq"],
              "people": w["people"][:6]} for w in wps]
@@ -241,6 +242,9 @@ def main():
                 "status": s.get("status"), "note": s.get("note"),
                 "passage": pf, "heading": ps.get("heading") or ps.get("part"),
                 "quotes": [q["text"] for q in (own or pq)[:2]],
+                # a book in its original language: whole passages, the original and the translation (tools/parallel.py)
+                **({"passages": [q["parallel"] for q in own if q.get("parallel")]} if any(q.get("parallel") for q in own) else {}),
+                **({"date_in_text_tr": s["date_in_text_tr"]} if s.get("date_in_text_tr") else {}),
                 "_off": rl.find_offset(nb.get(pf, ""), s.get("date_in_text")),
                 "media": media.get(e.get("wikidata"), [])[:4],
                 "preservation": e.get("preservation"), "now": now.get(s["place_key"], [])[:3],

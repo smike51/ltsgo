@@ -232,6 +232,11 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
   греческий оригинал (Murray 1919, Perseus), § = песнь.стих; параллельно Жуковский `passages.ru.jsonl` (стих в стих). 20 стоянок по
   античной традиции (`approx`, «вероятно»), путь морем, 11 страниц героев. Что движку не подходит (порядок рассказа ≠ порядок пути,
   нет дат до н. э., города 1850 г., один язык текста) — `research/odyssey-check.md`. Сборка одной книги: `build_proto_data.py --only <journey>`.
+  **22.12 (app.js v79):** книга на чужом языке — `texts/<book>/parallel.json` + `tools/parallel.py`: перевод с тем же § везде, где цитата,
+  оригинал под «Оригинал» (`passageEl`); отрывки стоянок и героев — `kb/staging/homer-odyssey/passages.hand.json`. Голос на древнегреческом —
+  LibriVox (Элени Кемикци, PD, новогреческое произношение), поток с archive.org, начало каждого стиха — `tools/audio/` (выравнивание без моделей)
+  -> `texts/<book>/audio/times/<песнь>.json`. Картины — отбор руками `tools/odyssey_pictures.py` -> `city-media/odyssey-paintings.jsonl` (62)
+  и `portraits.json` (11). Порядок: `odyssey_stage.py` -> `odyssey_pictures.py` -> `odyssey_people.py` -> `build_people.py` -> `build_proto_data.py --only`.
 - **Лендинг (10.12, на сайте):** основной язык русский (текст в разметке, `<html lang="ru">`), английский — перевод `T.en` в `landing.js`,
   кнопка EN; на английском Карамзин не назван.
   Страница Гончарова — профиль `goncharov` (портрет — его кадр из группового снимка Левицкого 1856, PD, копия `data/people/img/goncharov.jpg`).
@@ -285,6 +290,9 @@ description: LTSGO is a literary travel guide (travel book -> fact knowledge bas
 - Не делать `taskkill /IM py.exe`: это убивает dev-серверы и скрипты агентов.
 - Карта читает `#journey/N` только при загрузке страницы: для перехода по ссылке нужна перезагрузка.
 - Anjer разрушен Кракатау в 1883 — в «Сегодня» писать это, а не «современный город».
+- Поиск Викисклада (`generator=search`) под нагрузкой отвечает пустым списком с `cirrussearch-too-busy-error`: пустой ответ — не «нет картин».
+  Надёжнее `titles=`, `list=allimages&aiprefix=`, `categorymembers`; `iiextmetadatafilter` ускоряет ответ. Гравюры ко всей «Одиссее» —
+  `Category:Les Travaux d'Ulysse (1633)`.
 - Консоль Windows cp1252: JSON с русским печатать в файл, не в stdout; heredoc съедает обратные слэши — писать через Write.
 - Шрифт карты не знает CJK: названия только латиницей/кириллицей.
 - Лендинг идёт под `travel.dobiggle.app` (по коммиту 2fb4fa5), хотя проект называется LTSGO и домен `ltsgo.ru` — решить с владельцем, куда его вешать.

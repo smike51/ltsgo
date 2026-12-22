@@ -4,7 +4,7 @@
   "name": "Алкиной",
   "lead": "Царь феаков на Схерии, при дворе которого Одиссей рассказывает о своих скитаниях.",
   "years": "",
-  "portrait": null,
+  "portrait": "https://commons.wikimedia.org/wiki/File:Hayez_-_Ulisse_alla_corte_di_Alcinoo,_1814-15_ca.,_0064.jpg",
   "alias_keys": []
  },
  {
@@ -12,7 +12,7 @@
   "name": "Афина",
   "lead": "Богиня мудрости, покровительница Одиссея и Телемаха.",
   "years": "",
-  "portrait": null,
+  "portrait": "https://commons.wikimedia.org/wiki/File:Klimt_-_Pallas_Athene.jpeg",
   "alias_keys": []
  },
  {
@@ -124,7 +124,7 @@
   "name": "Калипсо",
   "lead": "Нимфа, дочь Атланта, семь лет державшая Одиссея на острове Огигия.",
   "years": "",
-  "portrait": null,
+  "portrait": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_008.jpg",
   "alias_keys": []
  },
  {
@@ -140,7 +140,7 @@
   "name": "Цирцея (Кирка)",
   "lead": "Волшебница с острова Ээя, превратившая спутников Одиссея в свиней; Одиссей прожил у неё год.",
   "years": "",
-  "portrait": null,
+  "portrait": "https://commons.wikimedia.org/wiki/File:Circe_Offering_the_Cup_to_Odysseus.jpg",
   "alias_keys": []
  },
  {
@@ -172,7 +172,7 @@
   "name": "Евмей",
   "lead": "Свинопас Одиссея, верный слуга; первым принимает вернувшегося хозяина, не узнав его.",
   "years": "",
-  "portrait": null,
+  "portrait": "https://commons.wikimedia.org/wiki/File:Jan_Styka_-_Eumajos,_naczelny_pasterz.jpg",
   "alias_keys": []
  },
  {
@@ -558,7 +558,7 @@
   "name": "Навсикая",
   "lead": "Царевна феаков, дочь Алкиноя; находит Одиссея на берегу после кораблекрушения.",
   "years": "",
-  "portrait": null,
+  "portrait": "https://commons.wikimedia.org/wiki/File:Odysseus_and_Nausicaa.jpg",
   "alias_keys": []
  },
  {
@@ -590,7 +590,7 @@
   "name": "Одиссей",
   "lead": "Царь Итаки, сын Лаэрта, герой Троянской войны; десять лет добирается домой и возвращается один, потеряв все корабли и спутников.",
   "years": "",
-  "portrait": null,
+  "portrait": "https://commons.wikimedia.org/wiki/File:Odysseus_sehnt_sich_nach_Ithaka_(Tischbein).jpg",
   "alias_keys": []
  },
  {
@@ -606,7 +606,7 @@
   "name": "Пенелопа",
   "lead": "Жена Одиссея, двадцать лет ждущая его на Итаке и обманывающая женихов.",
   "years": "",
-  "portrait": null,
+  "portrait": "https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Penelope.jpg",
   "alias_keys": []
  },
  {
@@ -646,7 +646,7 @@
   "name": "Полифем",
   "lead": "Циклоп, сын Посейдона, которого Одиссей ослепил, назвавшись «Никто».",
   "years": "",
-  "portrait": null,
+  "portrait": "https://commons.wikimedia.org/wiki/File:Guido_Reni_-_Polyphemus_-_Google_Art_Project.jpg",
   "alias_keys": []
  },
  {
@@ -654,7 +654,7 @@
   "name": "Посейдон",
   "lead": "Бог моря, отец Полифема; из-за ослеплённого сына гонит Одиссея по морям.",
   "years": "",
-  "portrait": null,
+  "portrait": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Neptune_Creating_the_Horse_(1645).jpg",
   "alias_keys": []
  },
  {
@@ -760,7 +760,7 @@
   "name": "Телемах",
   "lead": "Сын Одиссея и Пенелопы; в песнях 1–4 сам отправляется в Пилос и Спарту искать вести об отце.",
   "years": "",
-  "portrait": null,
+  "portrait": "https://commons.wikimedia.org/wiki/File:The_Sorrow_of_Telemachus_MET_DP169392.jpg",
   "alias_keys": []
  },
  {

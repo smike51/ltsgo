@@ -1,0 +1,135 @@
+{
+ "_note": "LibriVox recordings of the Odyssey read in ancient Greek, one item per book (tools/audio/)",
+ "by": "Ἑλένη Κεμικτσή",
+ "by_ru": "Элени Кемикци",
+ "source": "LibriVox",
+ "accent_ru": "новогреческое произношение",
+ "accent_note": "measured, not stated by the reader: in book 9 η, υ, ει, οι sound the same as ι, αι as ε, ω as ο (tools/audio/align_verses.py model)",
+ "licence": "Public domain (LibriVox)",
+ "books": {
+  "1": {
+   "id": "odyssey01_1711_librivox",
+   "file": "odyssey01_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey01_1711_librivox"
+  },
+  "2": {
+   "id": "odyssey02_1801_librivox",
+   "file": "odyssey02_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey02_1801_librivox"
+  },
+  "3": {
+   "id": "odyssey03_1802_librivox",
+   "file": "odyssey03_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey03_1802_librivox"
+  },
+  "4": {
+   "id": "odyssey04_1804_librivox",
+   "file": "odyssey04_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey04_1804_librivox",
+   "files": [
+    "odyssey04_01_homer_64kb.mp3",
+    "odyssey04_02_homer_64kb.mp3"
+   ]
+  },
+  "5": {
+   "id": "odyssey05_1805_librivox",
+   "file": "odyssey05_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey05_1805_librivox"
+  },
+  "6": {
+   "id": "odyssey06_1806_librivox",
+   "file": "odyssey06_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey06_1806_librivox"
+  },
+  "7": {
+   "id": "odyssey07_1807_librivox",
+   "file": "odyssey07_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey07_1807_librivox"
+  },
+  "8": {
+   "id": "odyssey08_1808_librivox",
+   "file": "odyssey08_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey08_1808_librivox"
+  },
+  "9": {
+   "id": "odyssey09_1809_librivox",
+   "file": "odyssey09_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey09_1809_librivox"
+  },
+  "10": {
+   "id": "odyssey10_1810_librivox",
+   "file": "odyssey10_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey10_1810_librivox"
+  },
+  "11": {
+   "id": "odyssey11_1811_librivox",
+   "file": "odyssey11_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey11_1811_librivox"
+  },
+  "12": {
+   "id": "odyssey12_1812_librivox",
+   "file": "odyssey12_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey12_1812_librivox"
+  },
+  "13": {
+   "id": "odyssey13_1901_librivox",
+   "file": "odyssey13_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey13_1901_librivox"
+  },
+  "14": {
+   "id": "odyssey14_1901_librivox",
+   "file": "odyssey14_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey14_1901_librivox"
+  },
+  "15": {
+   "id": "odyssey15_1902_librivox",
+   "file": "odyssey15_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey15_1902_librivox"
+  },
+  "16": {
+   "id": "odyssey16_1903_librivox",
+   "file": "odyssey16_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey16_1903_librivox"
+  },
+  "17": {
+   "id": "odyssey17_1904_librivox",
+   "file": "odyssey17_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey17_1904_librivox"
+  },
+  "18": {
+   "id": "odyssey18_1905_librivox",
+   "file": "odyssey18_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey18_1905_librivox"
+  },
+  "19": {
+   "id": "odyssey19_1905_librivox",
+   "file": "odyssey19_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey19_1905_librivox"
+  },
+  "20": {
+   "id": "odyssey20_1906_librivox",
+   "file": "odyssey20_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey20_1906_librivox"
+  },
+  "21": {
+   "id": "odyssey21_1908_librivox",
+   "file": "odyssey21_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey21_1908_librivox"
+  },
+  "22": {
+   "id": "odyssey22_1908_librivox",
+   "file": "odyssey22_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey22_1908_librivox"
+  },
+  "23": {
+   "id": "odyssey23_1909_librivox",
+   "file": "odyssey23_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey23_1909_librivox"
+  },
+  "24": {
+   "id": "odyssey24_1910_librivox",
+   "file": "odyssey24_01_homer_64kb.mp3",
+   "page": "https://archive.org/details/odyssey24_1910_librivox"
+  }
+ }
+}

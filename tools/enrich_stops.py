@@ -6,7 +6,7 @@
 #      crawl/TASK-city-card.md); a card is taken only if every fact has a source and a quote;
 #   3. stop.media - research/media-<short>.jsonl plus crawl/out/city-media/*.jsonl (licence, author, source required).
 # Usage: python -I -X utf8 tools/enrich_stops.py
-import glob, json, os, re, urllib.parse
+import glob, json, os, re, sys, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOURNEYS = {"karamzin-1789": ("karamzin-letters", "karamzin"), "goncharov-1852": ("goncharov-pallada", "goncharov"),
@@ -131,6 +131,9 @@ def enrich(root=ROOT, only=None):
             if k not in best or (cap and not best[k][0]):
                 best[k] = (cap, L)
         nq = 0
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import parallel  # a book in its original language: the person's lines come with the translation
+        par = parallel.load(book)
         for i, s in enumerate(D["stops"]):
             keep = []
             for p in s["people"]:
@@ -144,6 +147,12 @@ def enrich(root=ROOT, only=None):
                     if q:
                         p["quote"], p["para"], p["surface"] = q, f"§ {L['passage_seq']}.{n}", L["surface"]
                         nq += 1
+                        if par:
+                            x = par.around(L["passage_seq"], n, p["key"])
+                            if not x["named"]:
+                                print("  the translation does not name", p["key"], x["para"])
+                            p["quote"], p["para"] = x["orig"], x["para"]
+                            p.update({"quote_tr": x["tr"], "quote_by": x["by"], "quote_lang": x["lang"]}, **({"audio": x["audio"]} if "audio" in x else {}))
                 keep.append(p)
             s["people"] = keep
 
@@ -181,6 +190,8 @@ def enrich(root=ROOT, only=None):
                 seen[q] = seen.get(q, 0) + 1
         nfix = 0
         for s in D["stops"]:
+            if s.get("passages"):
+                continue
             qs = s.get("quotes") or []
             words = [w for n in (s.get("name"), s.get("name_then")) if n for w in re.findall(r"[А-Яа-яЁёA-Za-z'-]{3,}", n)
                      if w.lower() not in ("река", "остров", "острова", "станция", "слобода", "залив", "бухта", "мыс", "рейд", "порт", "гавань", "город", "замок")]
@@ -214,7 +225,6 @@ def enrich(root=ROOT, only=None):
             parts = [{"tr": p["tr"], "until": [keys[p["to"]]["lon"], keys[p["to"]]["lat"]]} for p in LP.get(s["key"], []) if p.get("to") in keys]
             if parts and s.get("leg"):
                 s["leg_parts"] = parts
-        import sys
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import fix_legs  # roads in full detail, boats on rivers and lakes, the book's leg_fix.json
         fix_legs.apply(D, book)

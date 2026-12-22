@@ -1,0 +1,68 @@
+{
+ "odysseus": {
+  "url": "https://commons.wikimedia.org/wiki/File:Odysseus_sehnt_sich_nach_Ithaka_(Tischbein).jpg",
+  "author": "Иоганн Генрих Вильгельм Тишбейн, XVIII–XIX вв.",
+  "license": "Public domain",
+  "source": "Wikimedia Commons"
+ },
+ "penelope": {
+  "url": "https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Penelope.jpg",
+  "author": "Данте Габриэль Россетти, 1869",
+  "license": "Public domain",
+  "source": "Wikimedia Commons"
+ },
+ "athena": {
+  "url": "https://commons.wikimedia.org/wiki/File:Klimt_-_Pallas_Athene.jpeg",
+  "author": "Густав Климт, 1898",
+  "license": "Public domain",
+  "source": "Wikimedia Commons"
+ },
+ "polyphemus": {
+  "url": "https://commons.wikimedia.org/wiki/File:Guido_Reni_-_Polyphemus_-_Google_Art_Project.jpg",
+  "author": "Гвидо Рени, 1639–1640",
+  "license": "Public domain",
+  "source": "Wikimedia Commons"
+ },
+ "circe": {
+  "url": "https://commons.wikimedia.org/wiki/File:Circe_Offering_the_Cup_to_Odysseus.jpg",
+  "author": "Джон Уильям Уотерхаус, 1891",
+  "license": "Public domain",
+  "source": "Wikimedia Commons"
+ },
+ "telemachus": {
+  "url": "https://commons.wikimedia.org/wiki/File:The_Sorrow_of_Telemachus_MET_DP169392.jpg",
+  "author": "Ангелика Кауфман, 1783",
+  "license": "CC0",
+  "source": "Wikimedia Commons"
+ },
+ "poseidon": {
+  "url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Neptune_Creating_the_Horse_(1645).jpg",
+  "author": "Якоб Йорданс, 1645",
+  "license": "Public domain",
+  "source": "Wikimedia Commons"
+ },
+ "eumaeus": {
+  "url": "https://commons.wikimedia.org/wiki/File:Jan_Styka_-_Eumajos,_naczelny_pasterz.jpg",
+  "author": "Ян Стыка, до 1925",
+  "license": "Public domain",
+  "source": "Wikimedia Commons"
+ },
+ "calypso": {
+  "url": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_008.jpg",
+  "author": "Арнольд Бёклин, 1882",
+  "license": "Public domain",
+  "source": "Wikimedia Commons"
+ },
+ "nausicaa": {
+  "url": "https://commons.wikimedia.org/wiki/File:Odysseus_and_Nausicaa.jpg",
+  "author": "Питер Ластман, 1619",
+  "license": "Public domain",
+  "source": "Wikimedia Commons"
+ },
+ "alcinous": {
+  "url": "https://commons.wikimedia.org/wiki/File:Hayez_-_Ulisse_alla_corte_di_Alcinoo,_1814-15_ca.,_0064.jpg",
+  "author": "Франческо Айец, 1814–1815",
+  "license": "Public domain",
+  "source": "Wikimedia Commons"
+ }
+}
