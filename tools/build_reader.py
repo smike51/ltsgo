@@ -32,7 +32,7 @@ SRC = {  # what the reader is told about the text (from texts/<book>/SOURCE.md)
                    'https://ru.wikisource.org/wiki/Книга_о_разнообразии_мира_(Поло;_Минаев)'],
     'clavijo-samarkand': ['Перевод под редакцией И. И. Срезневского, СПб., 1881 (Сборник Отделения русского языка и словесности, т. 28, № 1), в современной орфографии; текст распознан со скана. Испанский текст — оттуда же, по изданию 1782 года, распознан со скана и не вычитан.',
                           'https://commons.wikimedia.org/wiki/File:Сборник_ОРЯиС-28-1881-Toronto.pdf'],
-    'nikitin-khozhenie': ['Древнерусский текст Троицкого списка (по Викитеке); деление на 8 частей — наше, в рукописи глав нет. Примечания издания не берём.',
+    'nikitin-khozhenie': ['Наш перевод на современный русский (2026, редактор не проверял); оригинал — древнерусский текст Троицкого списка по Викитеке. Деление на 8 частей — наше, в рукописи глав нет.',
                           'https://ru.wikisource.org/wiki/Хождение_за_три_моря_Афанасия_Никитина'],
     'homer-odyssey': ['Перевод В. А. Жуковского; оригинал — издание A. T. Murray, 1919 (Perseus Digital Library). Номера — стихи оригинала.',
                       'https://www.perseus.tufts.edu/'],
@@ -76,6 +76,13 @@ for J in index:
     rp = os.path.join(root, 'texts', folder, 'original', 'reader.json')
     OC = json.load(open(rp, encoding='utf-8')) if os.path.exists(rp) else None
     OT = {x['seq']: [' '.join(t.split()) for t in x['body'].split('\n\n')] for x in load(os.path.join(root, 'texts', folder, 'original', OC['file']))} if OC else {}
+    # our translation as the main text, the original under it (texts/<book>/parallel.json "reader": "tr" - Nikitin)
+    pj = os.path.join(root, 'texts', folder, 'parallel.json')
+    PJ = json.load(open(pj, encoding='utf-8')) if os.path.exists(pj) and not poem else None
+    if PJ and PJ.get('reader') == 'tr':
+        OC = {'lang': PJ['lang'], 'by': PJ['by']}
+        OT = {x['seq']: [' '.join(t.split()) for t in x['body'].split('\n\n')] for x in P}
+        P = load(os.path.join(root, 'texts', folder, PJ['file']))
     TEXT = {x['seq']: [' '.join(t.split()) for t in x['body'].split('\n\n')] for x in P}
     # stops by §: where the map quotes this place
     j = json.load(open(os.path.join(root, 'proto', 'map', 'data', jk + '.json'), encoding='utf-8'))

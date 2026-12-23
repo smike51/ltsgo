@@ -1,0 +1,301 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "tabriz",
+ "year": 1474,
+ "lead": "Тебриз в эти годы — столица Узун-Хасана, правителя туркмен Ак-Коюнлу, подчинившего большую часть Ирана. Сюда ехали послы из Венеции, а Никитин отсюда отправился в ставку государя.",
+ "ident": {
+  "text": "«Тервиз» — Тебриз: город стоит в перечне между Султанией и ставкой Асанбега, то есть Узун-Хасана, чьей столицей он был. Сама ставка — походный лагерь, и где он стоял во время визита Никитина, неизвестно.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Столица Белого барана",
+   "text": "До 1468 года Тебриз был столицей туркмен Кара-Коюнлу, «Чёрного барана». Узун-Хасан из соперничающего союза Ак-Коюнлу разбил их правителя Джаханшаха в 1467 году и перенёс сюда свою столицу из Амида. Под его властью оказались западный и центральный Иран, Фарс, Керман и Ирак. Никитин называет его Асанбегом.",
+   "src": [
+    1,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Что стояло в городе",
+   "text": "Незадолго до Никитина, в 1465 году, достроили Голубую мечеть. Узун-Хасан ставил в столице свою большую мечеть с двумя минаретами и начал дворец Хешт-Бехешт, «Восемь раев», который достроил уже его сын. Русская Википедия оценивает население города в XV веке в двести тысяч человек.",
+   "src": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Война и послы",
+   "text": "Венеция искала в Узун-Хасане союзника против османов. В 1473 году к нему отправили Джозафата Барбаро, а в августе 1474 года до Тебриза добрался другой венецианец, Амброджо Контарини. Союз не спас: в 1473 году Мехмед II разбил Узун-Хасана при Отлукбели. Государство устояло, но расширяться перестало.",
+   "src": [
+    10,
+    11,
+    13,
+    17
+   ]
+  },
+  {
+   "title": "Что увидел Никитин",
+   "text": "Из Тебриза Никитин поехал в «орду» — походную ставку Асанбега — и провёл там десять дней, потому что дороги никуда не было. Он пишет о сорока тысячах войска, посланных на турок, о взятых Севасте и Токате и пожжённых сёлах. Разорение Токата войсками Узун-Хасана известно и помимо Никитина.",
+   "src": [
+    14,
+    15
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Население в XV веке",
+   "value": "200 000 человек (оценка)",
+   "src": [
+    9
+   ]
+  },
+  {
+   "label": "Стоянка в ставке",
+   "value": "10 дней",
+   "src": [
+    15
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1465",
+   "text": "Достроена Голубая мечеть",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "1467",
+   "text": "Узун-Хасан разбивает Джаханшаха",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1472",
+   "text": "Узун-Хасан вторгается в Анатолию",
+   "src": [
+    12
+   ]
+  },
+  {
+   "date": "11 августа 1473",
+   "text": "Поражение при Отлукбели",
+   "src": [
+    13
+   ]
+  },
+  {
+   "date": "август 1474",
+   "text": "Контарини приезжает в Тебриз",
+   "src": [
+    11
+   ]
+  },
+  {
+   "date": "январь 1478",
+   "text": "Узун-Хасан умирает близ Тебриза",
+   "src": [
+    16
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Узун-Хасан перенёс столицу из Амида в Тебриз",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "transformed the Aq Qoyunlu from a regional principality into an empire, with its capital transferred from Amid to Tabriz."
+  },
+  {
+   "n": 2,
+   "text_ru": "Ставку Асан-бега Срезневский называет станом близ Тебриза",
+   "source_url": "https://archive.org/details/01003573423",
+   "source_title": "Срезневский. Хожение за три моря Афанасия Никитина, 1857",
+   "quote": "Тарвизъ (Тавризъ), въ близ- лежавшій станъ Асанъ-бега"
+  },
+  {
+   "n": 3,
+   "text_ru": "Узун-Хасан разбил Кара-Коюнлу в 1467 году",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "Hasan destroyed the Qara Qoyunlu at the Battle of Muş on November 10, 1467, killing their ruler Jahan Shah"
+  },
+  {
+   "n": 4,
+   "text_ru": "До 1468 года Тебриз был столицей Кара-Коюнлу",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Wikipedia: Tabriz",
+   "quote": "From 1375 to 1468, Tabriz was the capital of Qara Qoyunlu state in Azerbaijan"
+  },
+  {
+   "n": 5,
+   "text_ru": "Под властью Узун-Хасана оказались Иран, Фарс, Керман и Ирак",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "These victories brought western and central Iran, Fars, Kerman and Arab Iraq under his rule"
+  },
+  {
+   "n": 6,
+   "text_ru": "Голубая мечеть достроена в октябре 1465 года",
+   "source_url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Tabriz",
+   "source_title": "Wikipedia: Blue Mosque, Tabriz",
+   "quote": "The mosque itself was completed in October 1465."
+  },
+  {
+   "n": 7,
+   "text_ru": "Узун-Хасан построил в столице большую мечеть с двумя минаретами",
+   "source_url": "https://en.wikipedia.org/wiki/Aq_Qoyunlu",
+   "source_title": "Wikipedia: Aq Qoyunlu",
+   "quote": "Uzun Hassan also created the Uzun Hasan Mosque in his capital of Tabriz, a large and splendid mosque with two minarets"
+  },
+  {
+   "n": 8,
+   "text_ru": "Дворец Хешт-Бехешт начат Узун-Хасаном и достроен сыном",
+   "source_url": "https://en.wikipedia.org/wiki/Aq_Qoyunlu",
+   "source_title": "Wikipedia: Aq Qoyunlu",
+   "quote": "a palace started by Uzun Hasan and completed by his son Yaqub Beg."
+  },
+  {
+   "n": 9,
+   "text_ru": "В XV веке в городе было 200 000 жителей",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B1%D1%80%D0%B8%D0%B7",
+   "source_title": "Википедия: Тебриз",
+   "quote": "В XV веке население города составляло 200 000 человек."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1473 году Венеция отправила к Узун-Хасану Барбаро",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "In 1473, Giosafat Barbaro was selected as another Venetian ambassador to Persia"
+  },
+  {
+   "n": 11,
+   "text_ru": "Контарини прибыл в Тебриз в августе 1474 года",
+   "source_url": "https://en.wikipedia.org/wiki/Ambrogio_Contarini",
+   "source_title": "Wikipedia: Ambrogio Contarini",
+   "quote": "He reached Tabriz in August 1474."
+  },
+  {
+   "n": 12,
+   "text_ru": "В 1472 году Узун-Хасан вторгся в Анатолию и мамлюкскую Сирию",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "Allied with the Venetian Republic against the Ottomans, he invaded Anatolia and Mamluk Syria in 1472"
+  },
+  {
+   "n": 13,
+   "text_ru": "При Отлукбели в 1473 году Мехмед II разбил Узун-Хасана; расширение прекратилось",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "was decisively defeated by Mehmed II at Otlukbeli on August 11, 1473, a reverse that Woods regards as having ended Aq Qoyunlu expansion"
+  },
+  {
+   "n": 14,
+   "text_ru": "Войско Узун-Хасана разоряло Токат",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "advanced as far as Akşehir, pillaging and destroying Tokat"
+  },
+  {
+   "n": 15,
+   "text_ru": "Никитин провёл в ставке десять дней",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "There  I  spent  ten  days,  as  there  was  no  road  further  on."
+  },
+  {
+   "n": 16,
+   "text_ru": "Узун-Хасан умер близ Тебриза в январе 1478 года",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "He died near Tabriz in January 1478."
+  },
+  {
+   "n": 17,
+   "text_ru": "Поражение не уничтожило Ак-Коюнлу",
+   "source_url": "https://en.wikipedia.org/wiki/Aq_Qoyunlu",
+   "source_title": "Wikipedia: Aq Qoyunlu",
+   "quote": "though this did not destroy the Aq Qoyunlu."
+  },
+  {
+   "n": 101,
+   "text_ru": "При Ак-Коюнлу Тебриз был перевалочным пунктом на Шёлковом пути",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B1%D1%80%D0%B8%D0%B7",
+   "source_title": "Википедия: Тебриз",
+   "quote": "При Ак-Коюнлу Тебриз имел важное экономическое значение, он был перевалочным пунктом на Великом шёлковом пути."
+  },
+  {
+   "n": 102,
+   "text_ru": "Город не раз разрушали землетрясения",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Wikipedia: Tabriz",
+   "quote": "The local area is earthquake-prone and during its history, the city has been devastated and rebuilt several times."
+  },
+  {
+   "n": 103,
+   "text_ru": "Крупнейший город северо-западного Ирана",
+   "source_url": "https://en.wikipedia.org/wiki/Tabriz",
+   "source_title": "Wikipedia: Tabriz",
+   "quote": "Tabriz is the largest economic hub and metropolitan area in northwest Iran."
+  },
+  {
+   "n": 104,
+   "text_ru": "Тебризский базар — памятник Всемирного наследия",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B1%D1%80%D0%B8%D0%B7",
+   "source_title": "Википедия: Тебриз",
+   "quote": "старинный Тебризский базар — памятник Всемирного наследия ЮНЕСКО."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B1%D1%80%D0%B8%D0%B7",
+ "status": "proposal",
+ "why": "Где стояла ставка в дни Никитина, неизвестно. Поход на Токат статья об Узун-Хасане связывает с 1471–1472 годами, а визит Никитина по Лурье — 1474 год: расхождение нужно проверить человеку. | Лицо места: Что пути не было из-за войны — наше толкование слов «ано пути нет никуды».",
+ "famous": {
+  "text": "Тебриз был перевалочным пунктом на Великом шёлковом пути и столицей государства Ак-Коюнлу. Его Голубую мечеть и дворцовые мастерские знают историки искусства.",
+  "src": [
+   101,
+   6
+  ]
+ },
+ "danger": {
+  "text": "Шла война с османами: в 1473 году войско Узун-Хасана было разбито. Местность к тому же сейсмическая, город не раз разрушался и отстраивался заново.",
+  "src": [
+   13,
+   102
+  ]
+ },
+ "interest": {
+  "text": "Город жил большой торговлей. Из заметных построек — Голубая мечеть и новый дворец государя.",
+  "src": [
+   101,
+   6,
+   8
+  ]
+ },
+ "today": {
+  "text": "Крупнейший город северо-западного Ирана; его старый базар — в списке Всемирного наследия.",
+  "src": [
+   103,
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Никитин пришёл из Султании и отправился дальше в ставку Асанбега: дальше пути из-за войны не было.",
+  "para": "§ 8.9",
+  "quote": "а ис Тервиза поидох в оръду Асанбегъ. В орде же бых 10 дни, ано пути нет никуды."
+ },
+ "tagline": "Столица Узун-Хасана, куда ехали венецианские послы"
+}

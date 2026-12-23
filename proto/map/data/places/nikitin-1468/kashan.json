@@ -1,0 +1,217 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "kashan",
+ "year": 1469,
+ "lead": "Кашан — город на краю пустыни Деште-Кевир, где Никитин прожил целый месяц, а пять лет спустя остановился ещё на пять дней. Иран только что сменил хозяев: вместо туркменов Чёрного барана и тимуридов здесь правит Узун Хасан из Белого барана.",
+ "ident": {
+  "text": "Никитинская Кашень — это Кашан: имя почти не изменилось, а порядок дороги «Рей — Кашень — Наин — Езд» ведёт вдоль западного края пустыни. Так читают и Мейджор, и Срезневский. На обратном пути те же города идут в обратном порядке, и между Спаганью (Исфаханом) и Кумом снова стоит Кашин.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Власть и народ",
+   "text": "В первой половине XV века Кашану покровительствовал Улугбек, внук Тимура. Потом город перешёл к туркменам Кара-Коюнлу, а после них — к Ак-Коюнлу. Перелом случился незадолго до приезда Никитина: в 1467 году Узун Хасан разбил правителя Кара-Коюнлу Джеханшаха, и к нему отошли центр и запад Ирана. Купец из Твери попал, стало быть, в страну с новой властью, чья столица была в Тебризе.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Город у пустыни",
+   "text": "Кашан лежит между горами Каркас и пустыней Деште-Кевир: растительности мало, лето очень жаркое и сухое. Это чувствовал и Никитин: в другом месте книги он ставит Кашин в один ряд с Ширазом и Ездом — там жарко, но хотя бы бывает ветер. Город считается одним из старейших в Иране, а рядом лежит холм Сиалк, где люди жили уже в шестом тысячелетии до нашей эры.",
+   "src": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Мечети и ремёсла",
+   "text": "Незадолго до его прихода, в 1463 году, перестроили мечеть Мейдан, старую мечеть 1224 года, так что Никитин мог видеть её обновлённой. Стояли уже и минарет XI века, и мавзолеи. Кашан в средние века был крупным гончарным городом: здесь выработали фриттовую массу, материал, похожий на фарфор. Что именно покупал или продавал здесь тверской купец за целый месяц, книга не говорит.",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "1463",
+   "text": "Перестроена мечеть Мейдан.",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "1467",
+   "text": "Узун Хасан побеждает Джеханшаха из Кара-Коюнлу.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Мейджор: от Орея до Кашана, где Никитин оставался месяц.",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "to Kashan, where I remained one month."
+  },
+  {
+   "n": 2,
+   "text_ru": "Мейджор: на обратном пути из Исфахана в Кашан, где он пробыл пять дней, а дальше через Кум.",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "from Ispahan to Kashan, where I stopped five days"
+  },
+  {
+   "n": 3,
+   "text_ru": "Во времена Тимуридов Кашану покровительствовал Улугбек, внук Тимура.",
+   "source_url": "https://en.wikipedia.org/wiki/Kashan",
+   "source_title": "Kashan — Wikipedia",
+   "quote": "During the Timurid era, Kashan was patronized by Ulugh Beg, grandson of Timur."
+  },
+  {
+   "n": 4,
+   "text_ru": "Затем Кашан переходил к Кара-Коюнлу, а потом к Ак-Коюнлу.",
+   "source_url": "https://en.wikipedia.org/wiki/Kashan",
+   "source_title": "Kashan — Wikipedia",
+   "quote": "Thereafter, Kashan successively came under the rule of the Qara Qoyunlu, and then the Aq Qoyunlu."
+  },
+  {
+   "n": 5,
+   "text_ru": "Узун Хасан в 1467 году уничтожил державу Кара-Коюнлу, а двумя годами позже захватил и казнил тимурида Абу Саида; так под его власть перешли запад и центр Ирана, Фарс и Керман, а столицей стал Тебриз.",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Uzun Hasan — Wikipedia",
+   "quote": "These victories brought western and central Iran, Fars, Kerman and Arab Iraq under his rule"
+  },
+  {
+   "n": 6,
+   "text_ru": "Кашан лежит к северу от гор Каркас и к западу от пустыни Деште-Кевир, растительности мало.",
+   "source_url": "https://en.wikipedia.org/wiki/Kashan",
+   "source_title": "Kashan — Wikipedia",
+   "quote": "north of the Karkas Mountains and west of Dasht-e Kavir desert, where it is poor in terms of vegetation"
+  },
+  {
+   "n": 7,
+   "text_ru": "Климат — жаркий пустынный, лето очень жаркое и сухое.",
+   "source_url": "https://en.wikipedia.org/wiki/Kashan",
+   "source_title": "Kashan — Wikipedia",
+   "quote": "very hot and dry summers"
+  },
+  {
+   "n": 8,
+   "text_ru": "Холм Сиалк относится примерно к шестому тысячелетию до нашей эры.",
+   "source_url": "https://en.wikipedia.org/wiki/Kashan",
+   "source_title": "Kashan — Wikipedia",
+   "quote": "The Tepe Sialk, linked to the Zayandeh River Culture, dates back to around the 6th millennium BC."
+  },
+  {
+   "n": 9,
+   "text_ru": "Мечеть Мейдан построена в 1224 году и перестроена в 1463-м.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%88%D0%B0%D0%BD_(%D0%98%D1%80%D0%B0%D0%BD)",
+   "source_title": "Кашан (Иран) — Википедия",
+   "quote": "мечеть Мейдан (1224, перестроена в 1463), минарет Зейноддин (1073)"
+  },
+  {
+   "n": 10,
+   "text_ru": "Кашан считался крупным гончарным центром.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%88%D0%B0%D0%BD_(%D0%98%D1%80%D0%B0%D0%BD)",
+   "source_title": "Кашан (Иран) — Википедия",
+   "quote": "Считался крупным гончарным центром."
+  },
+  {
+   "n": 11,
+   "text_ru": "В Кашане разработали фриттовую массу — материал, схожий с фарфором.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%88%D0%B0%D0%BD_(%D0%98%D1%80%D0%B0%D0%BD)",
+   "source_title": "Кашан (Иран) — Википедия",
+   "quote": "В Кашане был разработан новый материал, схожий с фарфором — фриттовая масса."
+  },
+  {
+   "n": 101,
+   "text_ru": "Кашан — один из старейших непрерывно обитаемых городов мира.",
+   "source_url": "https://en.wikipedia.org/wiki/Kashan",
+   "source_title": "Kashan — Wikipedia",
+   "quote": "is one of the oldest continuously inhabited cities in the world."
+  },
+  {
+   "n": 102,
+   "text_ru": "Кашан известен коврами, шёлком и другими тканями.",
+   "source_url": "https://en.wikipedia.org/wiki/Kashan",
+   "source_title": "Kashan — Wikipedia",
+   "quote": "Kashan is known for the manufacture of carpets, silk and other textiles."
+  },
+  {
+   "n": 103,
+   "text_ru": "Кашан заметно горячее других городов Иранского нагорья из-за меньшей высоты.",
+   "source_url": "https://en.wikipedia.org/wiki/Kashan",
+   "source_title": "Kashan — Wikipedia",
+   "quote": "Kashan is significantly warmer than other cities in the Iranian Plateau due to its lower elevation."
+  },
+  {
+   "n": 104,
+   "text_ru": "Мечеть Мейдан перестроена в 1463 году.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%88%D0%B0%D0%BD_(%D0%98%D1%80%D0%B0%D0%BD)",
+   "source_title": "Кашан (Иран) — Википедия",
+   "quote": "мечеть Мейдан (1224, перестроена в 1463)"
+  },
+  {
+   "n": 105,
+   "text_ru": "На окраине — археологическая зона Сиалк с развалинами зиккурата.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%88%D0%B0%D0%BD_(%D0%98%D1%80%D0%B0%D0%BD)",
+   "source_title": "Кашан (Иран) — Википедия",
+   "quote": "На окраине города находится археологическая зона Сиалк"
+  },
+  {
+   "n": 106,
+   "text_ru": "По переписи 2016 года — 304 487 жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/Kashan",
+   "source_title": "Kashan — Wikipedia",
+   "quote": "The 2016 census measured the population of the city as 304,487 people"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%88%D0%B0%D0%BD_(%D0%98%D1%80%D0%B0%D0%BD)",
+ "status": "proposal",
+ "why": "Расцвет кашанской керамики источник не датирует. О торговле города в XV веке данных нет. Год перехода к Кара- и Ак-Коюнлу не назван. | Лицо места: Ковры и шёлк — по нынешнему времени.",
+ "famous": {
+  "text": "Кашан известен керамикой, а сегодня — коврами и шёлком. Это один из старейших городов Ирана, непрерывно заселённых людьми.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Главный противник здесь — жара: город лежит ниже других городов нагорья и заметно горячее их, лето сухое и палящее.",
+  "src": [
+   103
+  ]
+ },
+ "interest": {
+  "text": "Путник мог смотреть на обновлённую в 1463 году мечеть Мейдан и на древний холм Сиалк на окраине.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "today": {
+  "text": "Кашан — центр уезда в провинции Исфахан, более 300 тысяч жителей по переписи 2016 года; здесь делают ковры и шёлковые ткани.",
+  "src": [
+   102,
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Никитин прожил здесь месяц по пути на юг и ещё пять дней на обратной дороге в 1474 году (§ 8.9). Дело своё он не называет: в книге только срок.",
+  "para": "§ 3.2",
+  "quote": "А из Дрея к Кашени, и тутъ есми был месяць, а из Кашени к Наину"
+ },
+ "tagline": "Старинный город мастеров на краю великой пустыни"
+}

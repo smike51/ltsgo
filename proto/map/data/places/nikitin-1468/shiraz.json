@@ -1,0 +1,224 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "shiraz",
+ "year": 1474,
+ "lead": "Город садов и поэтов, главный город Фарса, только что перешедший к новым хозяевам — туркменам Ак-Коюнлу. Никитин по дороге домой прожил здесь неделю.",
+ "ident": {
+  "text": "«Ширяз» — это Шираз: имя читается без труда, а город лежит на пути из Лара к Йезду и Исфахану.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Новые хозяева",
+   "text": "Незадолго до Никитина власть в западном и центральном Иране сменилась. Узун Хасан разбил соперников из Кара-Коюнлу в 1467 году, а через два года — тимурида Абу Саида, и Фарс достался ему. Никитин и сам это записал: Узун Асанбег сел на Ширязе. Наместником в Фарсе был сын государя Халиль.",
+   "src": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Двор и мастерские",
+   "text": "Туркменские государи покровительствовали персидской словесности. Рукописи с миниатюрами попроще придворных, так называемого туркменского торгового стиля, делали чаще всего именно в Ширазе. За городом числилась и слава родины поэтов Саади и Хафиза.",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Торговый город",
+   "text": "Шираз издавна был рынком всей провинции Фарс: сюда везли виноград, лён, шерсть, хлопок и розовую воду, здесь продавали свой товар ковроделы и художники. Это описание относится к более ранним векам, но торговым центром края город оставался больше тысячи лет.",
+   "src": [
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Город, уцелевший дважды",
+   "text": "Шираз не разорили ни монголы, ни Тамерлан: оба раза его правители вовремя покорились. В XIV веке в нём жило около шестидесяти тысяч человек.",
+   "src": [
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Сколько Никитин прожил в Ширазе",
+   "value": "7 дней",
+   "src": [
+    1
+   ]
+  },
+  {
+   "label": "Жителей в XIV веке",
+   "value": "60 000",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1382",
+   "text": "Шираз покоряется Тамерлану и остаётся цел.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "date": "1467–1469",
+   "text": "Узун Хасан берёт Фарс.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "date": "1474",
+   "text": "Никитин неделю живёт в Ширазе (год по Лурье).",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Никитин: из Лара двенадцать дней до Шираза, там семь дней (английский перевод).",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "in twelve days from Lar to Shiraz, stopped there seven days"
+  },
+  {
+   "n": 2,
+   "text_ru": "В 1467 году Узун Хасан уничтожил Кара-Коюнлу, а через два года взял в плен тимурида Абу Саида.",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "Hasan destroyed the Qara Qoyunlu at the Battle of Muş on November 10, 1467"
+  },
+  {
+   "n": 3,
+   "text_ru": "Эти победы отдали ему западный и центральный Иран, Фарс, Керман и Арабский Ирак.",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "These victories brought western and central Iran, Fars, Kerman and Arab Iraq under his rule"
+  },
+  {
+   "n": 4,
+   "text_ru": "Халиль был наместником Фарса от Ак-Коюнлу.",
+   "source_url": "https://en.wikipedia.org/wiki/Aq_Qoyunlu",
+   "source_title": "Wikipedia: Aq Qoyunlu",
+   "quote": "Even Sultan Khalil, as Aq Qoyunlu Governor of Fars"
+  },
+  {
+   "n": 5,
+   "text_ru": "Ак-Коюнлу покровительствовали персидской литературе.",
+   "source_url": "https://en.wikipedia.org/wiki/Aq_Qoyunlu",
+   "source_title": "Wikipedia: Aq Qoyunlu",
+   "quote": "The Aq Qoyunlu patronized Persian belles-lettres"
+  },
+  {
+   "n": 6,
+   "text_ru": "Рукописи туркменского торгового стиля часто делали в Ширазе.",
+   "source_url": "https://en.wikipedia.org/wiki/Aq_Qoyunlu",
+   "source_title": "Wikipedia: Aq Qoyunlu",
+   "quote": "belonging to the Turkoman Commercial style, and often centered around the city of Shiraz."
+  },
+  {
+   "n": 7,
+   "text_ru": "Из Шираза родом поэты Хафиз и Саади.",
+   "source_url": "https://en.wikipedia.org/wiki/Shiraz",
+   "source_title": "Wikipedia: Shiraz",
+   "quote": "Two famous poets of Iran, Hafez and Saadi, are from Shiraz"
+  },
+  {
+   "n": 8,
+   "text_ru": "Шираз был рынком сельских товаров Фарса и местом сбыта ковроделов и художников.",
+   "source_url": "https://en.wikipedia.org/wiki/Shiraz",
+   "source_title": "Wikipedia: Shiraz",
+   "quote": "The city largely consumed the agricultural products of the province, including grapes, linen, wool, cotton, collyrium, rose, violet and palm-blossom water. It was also a market for rug weavers"
+  },
+  {
+   "n": 9,
+   "text_ru": "Шираз больше тысячи лет — региональный торговый центр.",
+   "source_url": "https://en.wikipedia.org/wiki/Shiraz",
+   "source_title": "Wikipedia: Shiraz",
+   "quote": "has been a regional trade center for over a thousand years."
+  },
+  {
+   "n": 10,
+   "text_ru": "Тамерлан в 1382 году пощадил город: местный государь согласился подчиниться.",
+   "source_url": "https://en.wikipedia.org/wiki/Shiraz",
+   "source_title": "Wikipedia: Shiraz",
+   "quote": "Shiraz was again spared by Tamerlane, when in 1382 the local monarch, Shah Shoja agreed to submit to the invader."
+  },
+  {
+   "n": 11,
+   "text_ru": "В XIV веке в Ширазе было 60 000 жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/Shiraz",
+   "source_title": "Wikipedia: Shiraz",
+   "quote": "In the 14th century, Shiraz had 60,000 inhabitants."
+  },
+  {
+   "n": 101,
+   "text_ru": "Географы называли Шираз домом знания.",
+   "source_url": "https://en.wikipedia.org/wiki/Shiraz",
+   "source_title": "Wikipedia: Shiraz",
+   "quote": "For this reason the city was named by classical geographers Dar al-'Elm, the House of Knowledge."
+  },
+  {
+   "n": 102,
+   "text_ru": "Вскоре после 1473 года сын Узун Хасана Угурлу Мухаммед восстал и захватил Шираз.",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "Shortly afterwards, Hasan's son Ughurlu Muhammad rose in rebellion, seizing the city of Shiraz."
+  },
+  {
+   "n": 103,
+   "text_ru": "По переписи 2016 года в Ширазе жило 1 565 572 человека.",
+   "source_url": "https://en.wikipedia.org/wiki/Shiraz",
+   "source_title": "Wikipedia: Shiraz",
+   "quote": "As of the 2016 national census, the population of the city was 1,565,572 people"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B8%D1%80%D0%B0%D0%B7",
+ "status": "proposal",
+ "why": "Описание рынка относится к X веку (эпоха Буидов), не к 1470-м. Жизнь города именно в 1470-х описана слабо. | Лицо места: Точная дата мятежа Угурлу Мухаммеда в файле не названа; захватил ли он город до или после прохода Никитина, неизвестно.",
+ "famous": {
+  "text": "Шираз называли домом знания, а персидские поэты Саади и Хафиз сделали его имя известным далеко за пределами Фарса.",
+  "src": [
+   101,
+   7
+  ]
+ },
+ "danger": {
+  "text": "Власть была молодой и воинственной: Узун Хасан воевал на западе с османами, а вскоре после 1473 года его сын Угурлу Мухаммед поднял мятеж и захватил Шираз.",
+  "src": [
+   102
+  ]
+ },
+ "interest": {
+  "text": "Книги с миниатюрами, ковры, товары садов и полей Фарса.",
+  "src": [
+   6,
+   8
+  ]
+ },
+ "today": {
+  "text": "Шираз — столица провинции Фарс и один из крупнейших городов Ирана; по переписи 2016 года в нём жило около 1,57 миллиона человек.",
+  "src": [
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Никитин шёл домой из Ормуза через Лар и задержался здесь на неделю. Ещё в Индии он записал, что Узун Асанбег сел на Ширязе, а в Ширязе бывает зной, да ветер.",
+  "para": "§ 7.9",
+  "quote": "а Узуосанбекъ на Ширязе селъ, и земля ся не скрепила"
+ },
+ "tagline": "Город Хафиза и Саади, где книги писали и расписывали на продажу"
+}

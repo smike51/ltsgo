@@ -1,0 +1,202 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "abarkuh",
+ "year": 1474,
+ "lead": "Небольшой город на краю пустыни, где сходились дороги из Шираза, Исфахана и Йезда. Здесь, если отождествление верно, Никитин провёл десять дней.",
+ "ident": {
+  "text": "Никитин пишет название двояко — «Верг» и «Велерг»: пятнадцать дней пути из Шираза, затем девять до Йезда. Мы вслед за распространённым мнением ставим Аберкух между Ширазом и Йездом, но это отождествление спорное: Срезневский прямо оставил вопрос открытым, а Мейджор передаёт имя как Vergh без объяснений.",
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "title": "Перекрёсток",
+   "text": "Ещё в X веке в Аберкухе сходились дороги из Шираза, Исфахана и Йезда. Тогдашние авторы описывают людный город с цитаделью и домами из сырцового кирпича. Своего хлеба ему не хватало, зато он вывозил хлопчатобумажные ткани.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "При монголах и после",
+   "text": "Большинство сохранившихся средневековых построек относится ко времени Ильханидов, среди них пятничная мечеть с четырьмя айванами. В 1340 году Мустоуфи называл город маленьким, но благополучным, с полями зерна и хлопка на подземных каналах-кяризах.",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Монетный двор",
+   "text": "Аберкух чеканил монету и при Тимуридах, и при Ак-Коюнлу. Значит, при Никитине это был не забытый угол, а город, где власть имела свой монетный двор.",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Стоянка Никитина",
+   "value": "10 дней",
+   "src": [
+    1
+   ]
+  },
+  {
+   "label": "Высота над морем",
+   "value": "1510 м",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "X век",
+   "text": "Аберкух — узел дорог из Шираза, Исфахана и Йезда.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "1340",
+   "text": "Мустоуфи описывает город маленьким, но благополучным.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "1474",
+   "text": "Никитин стоит здесь десять дней (год по Лурье).",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Из Шираза пятнадцать дней до Верга, там десять дней (английский перевод).",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "in fifteen days from Shiraz to Vergh, stopped there ten days"
+  },
+  {
+   "n": 2,
+   "text_ru": "Из Велерга девять дней до Йезда (английский перевод).",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "in nine days from Vclergh to Yezd"
+  },
+  {
+   "n": 3,
+   "text_ru": "Срезневский: что это за местность, пусть разыщут другие.",
+   "source_url": "https://archive.org/details/01003573423",
+   "source_title": "Срезневский. Хожение за три моря Афанасия Никитина, 1857",
+   "quote": "что это за мѣстность, предоставляю разъискать другимъ."
+  },
+  {
+   "n": 4,
+   "text_ru": "В X веке здесь сходились дороги из Шираза, Исфахана и Йезда.",
+   "source_url": "https://en.wikipedia.org/wiki/Abarkuh",
+   "source_title": "Wikipedia: Abarkuh",
+   "quote": "In the 10th century CE, Abarquh was the spot where the roads from Shiraz, Isfahan, and Yazd converged."
+  },
+  {
+   "n": 5,
+   "text_ru": "Аберкух X века — людный город с цитаделью.",
+   "source_url": "https://en.wikipedia.org/wiki/Abarkuh",
+   "source_title": "Wikipedia: Abarkuh",
+   "quote": "describe Abarquh as a prosperous and populous town, fortified with a citadel."
+  },
+  {
+   "n": 6,
+   "text_ru": "Город ввозил продовольствие и вывозил хлопковые ткани.",
+   "source_url": "https://en.wikipedia.org/wiki/Abarkuh",
+   "source_title": "Wikipedia: Abarkuh",
+   "quote": "Abarquh imported large quantities of food from elsewhere. It exported cotton cloth."
+  },
+  {
+   "n": 7,
+   "text_ru": "Большинство средневековых построек — ильханидского времени, в том числе пятничная мечеть.",
+   "source_url": "https://en.wikipedia.org/wiki/Abarkuh",
+   "source_title": "Wikipedia: Abarkuh",
+   "quote": "Most surviving medieval structures in Abarquh today are from the Ilkhanid period, including the Friday mosque with its four ayvans."
+  },
+  {
+   "n": 8,
+   "text_ru": "Мустоуфи в 1340 году: город мал, но благополучен, поля орошаются кяризами и каналами.",
+   "source_url": "https://en.wikipedia.org/wiki/Abarkuh",
+   "source_title": "Wikipedia: Abarkuh",
+   "quote": "Writing in 1340, Hamdallah Mustawfi describes Abarquh as small but prosperous, with grain and cotton grown here in fields irrigated by both qanats and surface channels."
+  },
+  {
+   "n": 9,
+   "text_ru": "Монеты Аберкуха времён Тимуридов и Ак-Коюнлу сохранились.",
+   "source_url": "https://en.wikipedia.org/wiki/Abarkuh",
+   "source_title": "Wikipedia: Abarkuh",
+   "quote": "coins minted here under them, the Injuids, the Mozaffarids, the Timurids, and the Aq Qoyunlu all survive."
+  },
+  {
+   "n": 10,
+   "text_ru": "Город лежит на высоте 1510 метров.",
+   "source_url": "https://en.wikipedia.org/wiki/Abarkuh",
+   "source_title": "Wikipedia: Abarkuh",
+   "quote": "Abarkuh is at an altitude of 1510 metres"
+  },
+  {
+   "n": 101,
+   "text_ru": "В Аберкухе растёт древний кипарис Сарв-е Абаркух.",
+   "source_url": "https://en.wikipedia.org/wiki/Abarkuh",
+   "source_title": "Wikipedia: Abarkuh",
+   "quote": "An ancient living cypress tree, the Sarv-e Abarkuh, is located here."
+  },
+  {
+   "n": 102,
+   "text_ru": "Аберкух — столица уезда и округа в провинции Йезд.",
+   "source_url": "https://en.wikipedia.org/wiki/Abarkuh",
+   "source_title": "Wikipedia: Abarkuh",
+   "quote": "is a city in the Central District of Abarkuh County, Yazd province, Iran"
+  },
+  {
+   "n": 103,
+   "text_ru": "Население в 2016 году — 27 524.",
+   "source_url": "https://en.wikipedia.org/wiki/Abarkuh",
+   "source_title": "Wikipedia: Abarkuh",
+   "quote": "The 2016 census measured the population of the city as 27,524 people"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Abarkuh",
+ "status": "proposal",
+ "why": "Отождествление Верг/Велерг = Аберкух не подтверждено ни одним из изданий 1857 года; источника «общего мнения» в файлах нет. О 1470-х только монеты. | Лицо места: Срезневский читал «Езди» как Иездихаст; это расхождение с нашей картой.",
+ "famous": {
+  "text": "Город известен древним живым кипарисом, который растёт здесь и сейчас, и средневековыми мечетями и гробницами.",
+  "src": [
+   101,
+   7
+  ]
+ },
+ "interest": {
+  "text": "Город стоял среди безлесной сухой земли и жил тканями и привозным хлебом.",
+  "src": [
+   6
+  ]
+ },
+ "today": {
+  "text": "Аберкух — центр одноимённой области в провинции Йезд; в 2016 году в нём жило 27 524 человека.",
+  "src": [
+   102,
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Никитин провёл здесь десять дней на пути из Шираза в Йезд, если его «Велерг» — это Аберкух.",
+  "para": "§ 8.9",
+  "quote": "А из Вергу поидох къ Езди 9 дни"
+ },
+ "tagline": "Старинный кипарис, мечеть Ильханидов и узел пустынных дорог"
+}

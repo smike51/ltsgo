@@ -1,0 +1,139 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "pali",
+ "year": 1471,
+ "lead": "Короткая остановка на сухом пути от моря вглубь Индии: восемь дней из Чаула до подножия гор. Само место в книге только названо.",
+ "ident": {
+  "text": "«Пали» — селение у подножия Западных Гат, которые Никитин зовёт «индейскыя горы». Имя совпадает с нынешним посёлком Пали в округе Райгад, но точное место остаётся спорным; издатель английского перевода сам поставил после названия вопросительный знак.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Дорога в горы",
+   "text": "Из Чаула караван идёт посуху и за восемь дней добирается до Пали, к горам. Дальше — ещё десять дней до Умри и несколько дней до Джуннара. Такими дорогами товар с побережья поднимался на Деканское плоскогорье: на одной из них стоял Джуннар, а крепость над ним стерегла спуск к порту Кальяну.",
+   "src": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Место",
+   "text": "Посёлок лежит примерно на двухстах метрах высоты. Рядом есть крепости на скалах, Сарасгад и Судхагад, а местный храм Ганеши, Баллалешвар, входит в круг восьми почитаемых святилищ Махараштры. Были ли они такими в дни Никитина, источники не говорят; сам он об этом молчит.",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "От Чаула",
+   "value": "8 дней",
+   "src": [
+    1
+   ]
+  },
+  {
+   "label": "Высота посёлка сегодня",
+   "value": "207 м",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1471",
+   "text": "Караван Никитина идёт через Пали в горы (по Лурье)",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Из Чаула в Пали восемь дней, к горам",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "went  by  land  in  eight  days  to  Pilee(?), to  the  Indian  mountains"
+  },
+  {
+   "n": 2,
+   "text_ru": "Срезневский: путь через горы Гат к Пали, Умри и Джуннару",
+   "source_url": "https://archive.org/details/01003573423",
+   "source_title": "Срезневский. Хожение за три моря Афанасия Никитина, 1857",
+   "quote": "горыГатскія  доПали,  Умри  и  далѣе  къ  Чюнейру."
+  },
+  {
+   "n": 3,
+   "text_ru": "Джуннар на дороге из портов Конкана вглубь Декана",
+   "source_url": "https://en.wikipedia.org/wiki/Junnar",
+   "source_title": "Википедия: Junnar",
+   "quote": "The town is on the trade route that links the ports of western India, particularly Konkan, with the interior of the Deccan Plateau."
+  },
+  {
+   "n": 4,
+   "text_ru": "Крепость Шивнери стерегла старую торговую дорогу",
+   "source_url": "https://en.wikipedia.org/wiki/Shivneri_Fort",
+   "source_title": "Википедия: Shivneri Fort",
+   "quote": "This fort was mainly used to guard the old trading route from Desh to the port city of Kalyan."
+  },
+  {
+   "n": 5,
+   "text_ru": "Пали на высоте 207 м",
+   "source_url": "https://en.wikipedia.org/wiki/Pali,_Raigad",
+   "source_title": "Википедия: Pali, Raigad",
+   "quote": "It has an average elevation of 207 metres"
+  },
+  {
+   "n": 6,
+   "text_ru": "Крепости Сарасгад и Судхагад",
+   "source_url": "https://en.wikipedia.org/wiki/Pali,_Raigad",
+   "source_title": "Википедия: Pali, Raigad",
+   "quote": "There are two trekking destinations close to Pali."
+  },
+  {
+   "n": 7,
+   "text_ru": "Храм Баллалешвара",
+   "source_url": "https://en.wikipedia.org/wiki/Pali,_Raigad",
+   "source_title": "Википедия: Pali, Raigad",
+   "quote": "Pali is home to Shri Ballaleshwar, one of the eight 'Ashtavinayakas' in Maharashtra."
+  },
+  {
+   "n": 101,
+   "text_ru": "Посёлок в округе Райгад",
+   "source_url": "https://en.wikipedia.org/wiki/Pali,_Raigad",
+   "source_title": "Википедия: Pali, Raigad",
+   "quote": "Pali is a census town in Raigad District in the Indian state of Maharashtra."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Pali,_Raigad",
+ "status": "proposal",
+ "why": "Отождествление спорно; о Пали XV века источников нет. Крепость Шивнери — о другой дороге (на Кальян), взята как пример горных путей. | Лицо места: Связь паломнической славы с XV веком не подтверждена.",
+ "famous": {
+  "text": "Место известно как пристанище паломников: здесь храм Ганеши Баллалешвар.",
+  "src": [
+   7
+  ]
+ },
+ "today": {
+  "text": "Сегодня это небольшой посёлок в округе Райгад, штат Махараштра.",
+  "src": [
+   101
+  ]
+ },
+ "why_here": {
+  "text": "Пали — веха на подъёме в Декан: здесь Никитин меряет дорогу днями. Что он тут видел, книга не говорит.",
+  "para": "§ 4.3",
+  "quote": "А ис Чювиля сухом пошли есмя до Пали 8 дни, до индейскыя горы"
+ },
+ "tagline": "Первый ночлег у подножия гор по дороге из Чаула"
+}

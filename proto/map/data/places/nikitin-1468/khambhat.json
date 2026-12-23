@@ -1,0 +1,187 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "khambhat",
+ "year": 1471,
+ "lead": "Большой порт Гуджарата в глубине залива с огромными приливами. Никитин проходит мимо по пути в Чаул и отмечает главное для купца: здесь родятся краска и лак.",
+ "ident": {
+  "text": "«Конбаат» — Камбей, ныне Кхамбхат: имя узнаётся сразу, и стоит он в списке гаваней между Гуджаратом и Чаулом. Точки «Дега» и «Кузрят» перед ним на карте отождествлены хуже.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Порт залива",
+   "text": "Камбей стоит на низкой равнине в вершине залива, названного по нему. Приливы здесь меняют уровень моря на много метров. Город славился торговлей ещё со времён арабских путешественников X века и Марко Поло, а около 1440 года венецианец Никколо Конти насчитал у его стен двенадцать миль окружности. Позже залив занесло наносами, и морская торговля ушла в Сурат.",
+   "src": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Товар",
+   "text": "Никитин в отдельной записи о пристанях называет Камбей гаванью всего Индийского моря и местом, где делают всякий товар, и отмечает синюю краску и лак. Индиго отсюда вывозили ещё при Марко Поло. В XIV–XV веках камбейские мраморные надгробия для мусульман расходились по берегам Индийского океана.",
+   "src": [
+    6,
+    7,
+    8
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Окружность стен около 1440 года по Конти",
+   "value": "12 миль",
+   "src": [
+    4
+   ]
+  },
+  {
+   "label": "Колебание уровня моря",
+   "value": "до 30 футов (около 9 м)",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "915",
+   "text": "Масуди называет порт весьма успешным",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "около 1440",
+   "text": "Город посещает Никколо Конти",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Никитин: Гуджарат и Камбей, где растёт индиго",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "Kanbat  (Cambay),  where  the  indigo  grows"
+  },
+  {
+   "n": 2,
+   "text_ru": "Камбей в вершине залива, приливы до 30 футов",
+   "source_url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "source_title": "Википедия: Khambhāt",
+   "quote": "noted for the extreme rise and fall of its tides, which can vary as much as thirty feet"
+  },
+  {
+   "n": 3,
+   "text_ru": "Масуди в 915 году: очень успешный порт",
+   "source_url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "source_title": "Википедия: Khambhāt",
+   "quote": "The Arab traveler al-Mas'udi visited the city in 915 AD, describing it as a very successful port"
+  },
+  {
+   "n": 4,
+   "text_ru": "Конти около 1440: стены двенадцать миль",
+   "source_url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "source_title": "Википедия: Khambhāt",
+   "quote": "mentions that the walls of the city were twelve miles in circumference."
+  },
+  {
+   "n": 5,
+   "text_ru": "Гавань занесло, торговля ушла в Сурат",
+   "source_url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "source_title": "Википедия: Khambhāt",
+   "quote": "its harbour gradually silted up, and the maritime trade moved to Surat."
+  },
+  {
+   "n": 6,
+   "text_ru": "Никитин: порт всего моря, производят всякий товар",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "a  port  of  the  whole  Indian  sea,  and camtay. a  manufacturing  place  for  every  sort  of  goods"
+  },
+  {
+   "n": 7,
+   "text_ru": "Индиго и тонкие ткани при Марко Поло",
+   "source_url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "source_title": "Википедия: Khambhāt",
+   "quote": "Indigo and fine buckram were particular products of the region"
+  },
+  {
+   "n": 8,
+   "text_ru": "Мраморные надгробия XIV–XV веков",
+   "source_url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "source_title": "Википедия: Khambhāt",
+   "quote": "Khambhāt was well known for Muslim gravestones carved in marble which were exported"
+  },
+  {
+   "n": 101,
+   "text_ru": "Шёлк, набойки, золотные ткани",
+   "source_url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "source_title": "Википедия: Khambhāt",
+   "quote": "celebrated for its manufactures of silk, chintz and gold stuffs."
+  },
+  {
+   "n": 102,
+   "text_ru": "Изделия из агата и сердолика",
+   "source_url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "source_title": "Википедия: Khambhāt",
+   "quote": "The City was celebrated for its manufacture of agate and carnelian ornaments"
+  },
+  {
+   "n": 103,
+   "text_ru": "Мелкий фарватер опасен для судов",
+   "source_url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "source_title": "Википедия: Khambhāt",
+   "quote": "in a channel usually so shallow that it is a serious danger to shipping."
+  },
+  {
+   "n": 104,
+   "text_ru": "Ныне известен агатом и змеями",
+   "source_url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+   "source_title": "Википедия: Khambhāt",
+   "quote": "Khambat is known for its halvasan sweet, sutarfeni, akik stone and kites (patang)"
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Khambh%C4%81t",
+ "status": "proposal",
+ "why": "Был ли Никитин на берегу в Камбее, из книги не ясно: это перечень пути. О правителях Гуджарата в эти годы в пачке источников нет. | Лицо места: Сведения об агате и фарватере взяты из общей истории города без точной даты.",
+ "famous": {
+  "text": "Камбей давно славился торговлей: шёлк, набойки, золотные ткани, позже — камни, агат и сердолик.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Залив здесь коварен: приливы огромны, а фарватер обычно мелок.",
+  "src": [
+   103
+  ]
+ },
+ "interest": {
+  "text": "Никитина занимает товар: краска и лак.",
+  "src": [
+   1,
+   6
+  ]
+ },
+ "today": {
+  "text": "Сегодня Кхамбхат — город в Гуджарате, известный агатовыми изделиями и воздушными змеями.",
+  "src": [
+   104
+  ]
+ },
+ "why_here": {
+  "text": "Камбей — звено на морской дороге от Маската к Чаулу. Купец успевает заметить, что здесь производят краску и лак.",
+  "para": "§ 4.1",
+  "quote": "а от Кузрята Конбаату. А тут ся родит краска да лекъ"
+ },
+ "tagline": "Гуджаратский порт краски, лака и тканей"
+}

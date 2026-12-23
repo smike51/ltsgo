@@ -1,0 +1,302 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "kaffa",
+ "year": 1474,
+ "lead": "Главный город генуэзцев на Чёрном море, огромный торговый порт с крепостью. Здесь Никитин закончил свои записки; он застал Кафу за полгода с небольшим до османского штурма.",
+ "ident": {
+  "text": "Кафа — нынешняя Феодосия: Никитин пишет название прямо, и генуэзская колония под этим именем хорошо известна. Мейджор так же называет Кафу Феодосией.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город и власть",
+   "text": "Генуэзцы в конце XIII века купили место у Золотой Орды и вырастили здесь главный порт и центр своих черноморских колоний. По русской оценке, ко второй половине XV века в городе жило семьдесят тысяч человек. Торговали здесь итальянцы, армяне, греки, поляки, русские, персы. В 1462 году Кафа приняла покровительство польского короля Казимира IV.",
+   "src": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Торг и неволя",
+   "text": "Здесь кончалась одна из ветвей Шёлкового пути. Здесь же был один из самых больших невольничьих рынков Европы. Крымские ханы поставляли пленников, захваченных в набегах. Летом 1474 года татарский царевич пригнал из набега на Литву больше пятнадцати тысяч человек, которых продали турецким купцам в соседней Каламите.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Накануне конца",
+   "text": "После падения Константинополя и Трапезунда положение города стало безнадёжным. В 1473 году умер ханский наместник, и начался спор о преемнике. В 1474 году Кафа, по-видимому, была на грани мятежа. 19 мая 1475 года из Константинополя вышел флот Гедик Ахмед-паши, и город вместе со всеми генуэзскими владениями перешёл к османам.",
+   "src": [
+    8,
+    9,
+    10,
+    11,
+    15
+   ]
+  },
+  {
+   "title": "Что увидел Никитин",
+   "text": "Он приплыл за девять дней до Филиппова заговенья, то есть в начале ноября. На этом записки кончаются: о самом городе ни слова, только молитва. Летописец, получивший рукопись в 1475 году, слышал, что Никитин умер, не дойдя до Смоленска. Тетради привезли в Москву купцы.",
+   "src": [
+    12,
+    13,
+    16
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Жителей во второй половине XV века",
+   "value": "около 70 000 (оценка)",
+   "src": [
+    3
+   ]
+  },
+  {
+   "label": "Пленных из набега 1474 года",
+   "value": "более 15 000",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "конец XIII века",
+   "text": "Генуэзцы покупают место у Золотой Орды",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "1347",
+   "text": "Через Кафу, как считают, чума попала в Европу",
+   "src": [
+    14
+   ]
+  },
+  {
+   "date": "1462",
+   "text": "Покровительство Казимира IV",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "1474",
+   "text": "Никитин приходит в Кафу",
+   "src": [
+    12
+   ]
+  },
+  {
+   "date": "1475",
+   "text": "Кафу берут османы",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Мейджор: Кафа — нынешняя Феодосия",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "port  of  KafFa,  the  present  Theo-"
+  },
+  {
+   "n": 2,
+   "text_ru": "Генуэзцы купили город у Золотой Орды в конце XIII века",
+   "source_url": "https://en.wikipedia.org/wiki/Feodosia",
+   "source_title": "Wikipedia: Feodosia",
+   "quote": "In the late 13th century, traders from the Republic of Genoa arrived and purchased the city from the ruling Golden Horde."
+  },
+  {
+   "n": 3,
+   "text_ru": "Население достигло 70 тысяч ко второй половине XV века",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+   "source_title": "Википедия: Феодосия",
+   "quote": "Ко второй половине XV века население города достигло 70 тысяч человек"
+  },
+  {
+   "n": 4,
+   "text_ru": "Среди купцов были итальянцы, поляки, армяне, русские",
+   "source_url": "https://en.wikipedia.org/wiki/Feodosia",
+   "source_title": "Wikipedia: Feodosia",
+   "quote": "Among visiting merchants in Kaffa at the time were Italians, Poles, Vlachs, Lithuanians, Greeks, Armenians, Persians and Russians."
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1462 году Кафа приняла покровительство Казимира IV",
+   "source_url": "https://en.wikipedia.org/wiki/Feodosia",
+   "source_title": "Wikipedia: Feodosia",
+   "quote": "In 1462, Kaffa placed itself under the protectorate of King Casimir IV of Poland."
+  },
+  {
+   "n": 6,
+   "text_ru": "Один из крупнейших невольничьих рынков и конец шёлкового пути",
+   "source_url": "https://en.wikipedia.org/wiki/Feodosia",
+   "source_title": "Wikipedia: Feodosia",
+   "quote": "It came to house one of Europe's biggest slave markets of the Black Sea slave trade, and served as a terminus for the Silk Road."
+  },
+  {
+   "n": 7,
+   "text_ru": "Летом 1474 года из набега на Литву привели более 15 000 пленных",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%80%D0%BE",
+   "source_title": "Википедия: Феодоро",
+   "quote": "привёл более 15 000 пленных, которых продали турецким купцам «… в порту Каламита»"
+  },
+  {
+   "n": 8,
+   "text_ru": "После падения Константинополя и Трапезунда положение стало безнадёжным",
+   "source_url": "https://en.wikipedia.org/wiki/Feodosia",
+   "source_title": "Wikipedia: Feodosia",
+   "quote": "Following the fall of Constantinople, Amasra, and lastly Trebizond, the position of Caffa had become untenable"
+  },
+  {
+   "n": 9,
+   "text_ru": "В 1473 году умер наместник хана",
+   "source_url": "https://en.wikipedia.org/wiki/Feodosia",
+   "source_title": "Wikipedia: Feodosia",
+   "quote": "In 1473, the tudun (or governor) of the Crimean Khanate died and a fight developed over the appointment of his successor."
+  },
+  {
+   "n": 10,
+   "text_ru": "В 1474 году Кафа была на грани мятежа",
+   "source_url": "https://en.wikipedia.org/wiki/Principality_of_Theodoro",
+   "source_title": "Wikipedia: Principality of Theodoro",
+   "quote": "During 1474, the people of Caffa appeared to have been on the verge of rebellion"
+  },
+  {
+   "n": 11,
+   "text_ru": "В 1475 году Кафу взял Гедик Ахмед-паша",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+   "source_title": "Википедия: Феодосия",
+   "quote": "В 1475 году Каффа вместе со всеми генуэзскими владениями была завоёвана османскими войсками, во главе которых стоял полководец Гедик Ахмед-паша."
+  },
+  {
+   "n": 12,
+   "text_ru": "Прибытие за девять дней до Филиппова поста",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "I  reached  Caffa,  nine  days before  the  fast  of  St.  Philip."
+  },
+  {
+   "n": 13,
+   "text_ru": "Летописец: по слухам, умер, не дойдя до Смоленска",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "was  reported  that  he  (Nikitin)  had  died  before  he reached  Smolensk."
+  },
+  {
+   "n": 14,
+   "text_ru": "Считается, что чума пришла в Европу через Кафу",
+   "source_url": "https://en.wikipedia.org/wiki/Feodosia",
+   "source_title": "Wikipedia: Feodosia",
+   "quote": "It is believed that the devastating pandemic of the Black Death entered Europe for the first time via Kaffa in 1347."
+  },
+  {
+   "n": 15,
+   "text_ru": "Флот вышел из Константинополя 19 мая 1475 года",
+   "source_url": "https://en.wikipedia.org/wiki/Feodosia",
+   "source_title": "Wikipedia: Feodosia",
+   "quote": "which left Constantinople 19 May 1475."
+  },
+  {
+   "n": 16,
+   "text_ru": "Записки в 1475 году привезли в Москву купцы",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "had  been  brought  in  the  same  year  by some  merchants  to  Moscow"
+  },
+  {
+   "n": 101,
+   "text_ru": "Кафа — главный торговый центр между Восточной Европой, Азией и Западом",
+   "source_url": "https://en.wikipedia.org/wiki/Genoese_colonies",
+   "source_title": "Wikipedia: Genoese colonies",
+   "quote": "Caffa, the major trading center between Mongol-ruled Eastern Europe and Central Asia and Western Europe."
+  },
+  {
+   "n": 102,
+   "text_ru": "В городе действовал филиал банка святого Георгия",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+   "source_title": "Википедия: Феодосия",
+   "quote": "в городе действовали филиал банка св. Георгия и театр."
+  },
+  {
+   "n": 103,
+   "text_ru": "Город называли «Морской Арменией»",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+   "source_title": "Википедия: Феодосия",
+   "quote": "генуэзцы в своих текстах называли Каффу «Морской Арменией»."
+  },
+  {
+   "n": 104,
+   "text_ru": "Крепостные башни и стены XIV—XV веков",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+   "source_title": "Википедия: Феодосия",
+   "quote": "Башни и стены крепости, въездные ворота цитадели и мост — памятники архитектуры XIV—XV веков"
+  },
+  {
+   "n": 105,
+   "text_ru": "Кафа переименована в Феодосию",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+   "source_title": "Википедия: Феодосия",
+   "quote": "Кафа (в 1804 году) была переименована в Феодосию"
+  },
+  {
+   "n": 106,
+   "text_ru": "Памятник Никитину у стен цитадели",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+   "source_title": "Википедия: Феодосия",
+   "quote": "находится недалеко от стен генуэзской цитадели."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F",
+ "status": "proposal",
+ "why": "Число жителей — оценка русской статьи. Пленных 1474 года продавали в Каламите, не в самой Кафе.",
+ "famous": {
+  "text": "Кафу называли главным торговым узлом между Восточной Европой, Азией и Западом. Здесь был филиал банка святого Георгия. Армян жило так много, что генуэзцы звали город «Морской Арменией».",
+  "src": [
+   101,
+   102,
+   103
+  ]
+ },
+ "danger": {
+  "text": "Город стоял на работорговле, в 1474 году был на грани мятежа, а через год его взяли османы.",
+  "src": [
+   6,
+   10,
+   11
+  ]
+ },
+ "interest": {
+  "text": "Приезжий видел крепость с башнями и гавань, где сходились купцы многих народов.",
+  "src": [
+   4,
+   104
+  ]
+ },
+ "today": {
+  "text": "Ныне это Феодосия; от генуэзцев остались башни, стены, ворота цитадели и мост, а недалеко от них стоит памятник Никитину.",
+  "src": [
+   104,
+   105,
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Это конец морского пути и записок. Домой Никитин не дошёл: по вести летописца, умер до Смоленска.",
+  "para": "§ 8.14",
+  "quote": "Божиею милостию приидох в Кафу за 9 дни до Филипова заговениа"
+ },
+ "tagline": "Генуэзская твердыня и главный торг Чёрного моря"
+}

@@ -1,0 +1,192 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "isfahan",
+ "year": 1474,
+ "lead": "Большой город в середине Ирана, уже пришедший в себя после погрома Тамерлана и подвластный Узун Хасану. Никитин прожил здесь шесть дней.",
+ "ident": {
+  "text": "«Спагань» — Исфахан: так звучит старое персидское имя города, и Срезневский замечал, что по-русски тогда писали и «Спаганъ», и «Аспшанъ».",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Тяжёлая память",
+   "text": "В 1387 году Исфахан сдался Тамерлану, а затем восстал против его сборщиков дани. Расплатой стала резня: называют семьдесят тысяч убитых, а очевидец насчитал больше двадцати восьми башен из голов, примерно по полторы тысячи в каждой. С тех пор прошло меньше века.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Время Узун Хасана",
+   "text": "Город вошёл в державу Ак-Коюнлу. Узун Хасан обновил южный айван соборной мечети, одел его кобальтовыми изразцами и оставил посвятительную надпись со своим именем. Расцвет Исфахана как столицы впереди: он придёт только при Сефевидах.",
+   "src": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Что за город",
+   "text": "Исфахан стоит там, где пересекаются две главные дороги Ирана — с севера на юг и с востока на запад. Соборная мечеть — сердце старой части города. Никитин о нём не записал ничего, кроме того, что пробыл здесь шесть дней.",
+   "src": [
+    9,
+    10,
+    11
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Стоянка Никитина",
+   "value": "6 дней",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1387",
+   "text": "Тамерлан берёт Исфахан; восстание и резня.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "date": "1469",
+   "text": "Победы Узун Хасана отдают ему центральный Иран.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1474",
+   "text": "Никитин в Исфахане шесть дней (год по Лурье).",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Из Йезда пять дней до Исфахана.",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "in five days from Yezd to Ispahan"
+  },
+  {
+   "n": 2,
+   "text_ru": "Срезневский: Исфахан известен на Руси как Спаганъ или Аспшанъ.",
+   "source_url": "https://archive.org/details/01003573423",
+   "source_title": "Срезневский. Хожение за три моря Афанасия Никитина, 1857",
+   "quote": "Спаганъ или Аспшанъ"
+  },
+  {
+   "n": 3,
+   "text_ru": "В 1387 году Исфахан сдался Тамерлану и восстал против поборов.",
+   "source_url": "https://en.wikipedia.org/wiki/Isfahan",
+   "source_title": "Wikipedia: Isfahan",
+   "quote": "In 1387, Isfahan surrendered to the warlord Timur."
+  },
+  {
+   "n": 4,
+   "text_ru": "Тамерлан приказал перебить жителей: называют 70 000.",
+   "source_url": "https://en.wikipedia.org/wiki/Isfahan",
+   "source_title": "Wikipedia: Isfahan",
+   "quote": "his soldiers reportedly killing 70,000 citizens."
+  },
+  {
+   "n": 5,
+   "text_ru": "Очевидец насчитал больше 28 башен, в каждой около 1500 голов.",
+   "source_url": "https://en.wikipedia.org/wiki/Isfahan",
+   "source_title": "Wikipedia: Isfahan",
+   "quote": "An eyewitness counted more than 28 towers, each constructed of about 1,500 heads."
+  },
+  {
+   "n": 6,
+   "text_ru": "Узун Хасан обновил южный айван соборной мечети Исфахана и оставил там надпись.",
+   "source_url": "https://en.wikipedia.org/wiki/Aq_Qoyunlu",
+   "source_title": "Wikipedia: Aq Qoyunlu",
+   "quote": "He renovated and decorated the South iwan of the courtyard of the Jameh Mosque of Isfahan, where he left a central dedicatory inscription in his name."
+  },
+  {
+   "n": 7,
+   "text_ru": "Победы Узун Хасана отдали ему западный и центральный Иран.",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Wikipedia: Uzun Hasan",
+   "quote": "These victories brought western and central Iran"
+  },
+  {
+   "n": 8,
+   "text_ru": "Расцвет Исфахана начался при Сефевидах, с 1598 года.",
+   "source_url": "https://en.wikipedia.org/wiki/Isfahan",
+   "source_title": "Wikipedia: Isfahan",
+   "quote": "The city's golden age began in 1598 when the Safavid ruler Abbas the Great"
+  },
+  {
+   "n": 9,
+   "text_ru": "Исфахан стоит на пересечении дорог север — юг и восток — запад.",
+   "source_url": "https://en.wikipedia.org/wiki/Isfahan",
+   "source_title": "Wikipedia: Isfahan",
+   "quote": "Isfahan is located at the intersection of the two principal routes that traverse Iran, north–south and east–west."
+  },
+  {
+   "n": 10,
+   "text_ru": "Старая часть города сосредоточена вокруг соборной мечети.",
+   "source_url": "https://en.wikipedia.org/wiki/Isfahan",
+   "source_title": "Wikipedia: Isfahan",
+   "quote": "The city centre consists of an older section centered around the Jameh Mosque"
+  },
+  {
+   "n": 11,
+   "text_ru": "В Исфахане шесть дней (английский перевод).",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "to Ispahan, stopped there six days"
+  },
+  {
+   "n": 101,
+   "text_ru": "Пятничная мечеть и площадь Имама — памятники всемирного наследия.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%84%D0%B0%D1%85%D0%B0%D0%BD",
+   "source_title": "Википедия: Исфахан",
+   "quote": "Особенно знамениты площадь Имама и пятничная мечеть — памятники Всемирного наследия."
+  },
+  {
+   "n": 102,
+   "text_ru": "Исфахан — третий по населению город Ирана.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%84%D0%B0%D1%85%D0%B0%D0%BD",
+   "source_title": "Википедия: Исфахан",
+   "quote": "третий по величине город Ирана (после Тегерана и Мешхеда)"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%84%D0%B0%D1%85%D0%B0%D0%BD",
+ "status": "proposal",
+ "why": "О самом городе 1470-х почти нет сведений, кроме мечети. Венецианец Контарини бывал при дворе Узун Хасана в эти годы, но его описания Исфахана в файлах нет. | Лицо места: Опасности и торговля в 1474 году по источникам не установлены.",
+ "famous": {
+  "text": "Соборная мечеть Исфахана — всемирное наследие; при Узун Хасане один из её айванов покрыли кобальтовыми изразцами.",
+  "src": [
+   101,
+   6
+  ]
+ },
+ "today": {
+  "text": "Исфахан — один из трёх крупнейших городов Ирана, знаменитый площадью и пятничной мечетью.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "why_here": {
+  "text": "Никитин шёл из Йезда и задержался здесь на шесть дней, дальше путь лежал на Кашан.",
+  "para": "§ 8.9",
+  "quote": "А изь Езди поидох къ Спагани 5 дни, а въ Спагани 6 дни."
+ },
+ "tagline": "Мечеть с изразцами Узун Хасана и память о башнях из голов"
+}

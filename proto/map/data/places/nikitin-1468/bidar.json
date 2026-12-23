@@ -1,0 +1,309 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "bidar",
+ "year": 1471,
+ "lead": "Столица Бахманидского султаната на плоскогорье: дворец за семью воротами, конский торг, двадцатилетний султан и всесильные бояре-чужеземцы. Никитин проводит здесь долгие месяцы и продаёт наконец своего жеребца.",
+ "ident": {
+  "text": "«Бедерь» — Бидар в Карнатаке: имя совпадает, и город в те годы был столицей султаната, что вполне отвечает словам Никитина о «столе Гундустану бесерменскому». Отождествление не спорят.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город",
+   "text": "Бидар стал столицей в 1429 году; султан Ахмад-шах перестроил старую крепость, поднял мечети, дворцы, сады. Под городом тянулись подземные водоводы: на каменистой почве колодцы копать трудно. Никитин видит большой город, где людей очень много, а дворец — весь в резьбе и золоте.",
+   "src": [
+    3,
+    4,
+    5,
+    2,
+    20
+   ]
+  },
+  {
+   "title": "Власть и народ",
+   "text": "На троне — Мухаммад-шах III, ему около двадцати лет; правят бояре. С 1466 года делами ведает Махмуд Гаван, переселенец из Персии. Знать расколота на местных, деканцев, и пришлых «чужестранцев», к которым принадлежал и сам Гаван. Это и есть «хоросанцы» Никитина.",
+   "src": [
+    6,
+    7,
+    8,
+    9,
+    21
+   ]
+  },
+  {
+   "title": "Торговля",
+   "text": "Здесь торгуют конями, тканями, камкой, шёлком, людьми; для Руси, пишет купец, товара нет. Рядом, за двенадцать ковов, раз в год собирается ярмарка у шейха Аладина, куда приводят коней на продажу. Сам Гаван когда-то был купцом и привёл коней на продажу в порт Дабул.",
+   "src": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "title": "Что увидел Никитин",
+   "text": "Ночью город стережёт тысяча всадников с огнями; по улицам ползают змеи в две сажени. Купец знакомится с индусами, открывает им, что он христианин Офонасий, а по-мусульмански хозя Юсуф Хоросани, — и они перестают таиться от него. Их «черные злодеи» — мнение купца, а не факт.",
+   "src": [
+    13,
+    14
+   ]
+  },
+  {
+   "title": "Крепость знания",
+   "text": "В 1472 году в Бидаре достроено медресе Гавана — самое внушительное здание бахманидского времени, с библиотекой из тысяч рукописей.",
+   "src": [
+    15,
+    16
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Возраст султана по книге",
+   "value": "20 лет",
+   "src": [
+    6
+   ]
+  },
+  {
+   "label": "Жеребец продан за",
+   "value": "68 футунов",
+   "src": [
+    18
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1429",
+   "text": "Столица переносится в Бидар",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1463",
+   "text": "Мухаммад-шах III становится султаном",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "1472",
+   "text": "Достроено медресе Гавана",
+   "src": [
+    15
+   ]
+  },
+  {
+   "date": "1481",
+   "text": "Гавана казнят по приказу султана",
+   "src": [
+    19
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Бидар — столица с 1429 года",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%85%D0%BC%D0%B0%D0%BD%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%B0%D1%82",
+   "source_title": "Википедия: Бахманийский султанат",
+   "quote": "В 1429 году столица была перенесена в Бидар."
+  },
+  {
+   "n": 2,
+   "text_ru": "Никитин: в Бедери стол бесерменского Гундустана",
+   "source_url": "https://archive.org/details/01003573423",
+   "source_title": "Срезневский. Хожение за три моря Афанасия Никитина, 1857",
+   "quote": "Бедерь  столица  бусурманскаго  Гундустана"
+  },
+  {
+   "n": 3,
+   "text_ru": "Ахмад-шах перестроил крепость, поднял медресе и дворцы",
+   "source_url": "https://en.wikipedia.org/wiki/Bidar",
+   "source_title": "Википедия: Bidar",
+   "quote": "Bidar was made the capital city of Bahmani Kingdom. The old fort was rebuilt and madrasas, mosques, palaces, and gardens were raised."
+  },
+  {
+   "n": 4,
+   "text_ru": "Подземные водоводы XV века",
+   "source_url": "https://en.wikipedia.org/wiki/Bidar",
+   "source_title": "Википедия: Bidar",
+   "quote": "The Bidar Karez, built in the 15th century, is more than 3 km long with 21 air vents."
+  },
+  {
+   "n": 5,
+   "text_ru": "Дворец весь в резьбе и золоте",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "everything  in  it  is  carved  or  gilded"
+  },
+  {
+   "n": 6,
+   "text_ru": "Султан двадцати лет, правят бояре",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "is  a  little  man,  twenty  years  old"
+  },
+  {
+   "n": 7,
+   "text_ru": "Мухаммад-шах III, султан 1463–1482",
+   "source_url": "https://en.wikipedia.org/wiki/Muhammad_Shah_III_Lashkari",
+   "source_title": "Википедия: Muhammad Shah III Lashkari",
+   "quote": "was the sultan of the Bahmani Sultanate from 1463 to 1482."
+  },
+  {
+   "n": 8,
+   "text_ru": "Гаван с 1466 года фактический правитель",
+   "source_url": "https://en.wikipedia.org/wiki/Mahmud_Gawan",
+   "source_title": "Википедия: Mahmud Gawan",
+   "quote": "de facto ruler as prime minister from 1466 until his death in 1481."
+  },
+  {
+   "n": 9,
+   "text_ru": "Раздор между деканцами и чужестранцами",
+   "source_url": "https://en.wikipedia.org/wiki/Bahmani_Kingdom",
+   "source_title": "Википедия: Bahmani Kingdom",
+   "quote": "Mahmud Gawan was caught in a struggle between a rivalry between two groups of nobles, the Dakhanis and the Afaqis."
+  },
+  {
+   "n": 10,
+   "text_ru": "Конский торг, ткани, чёрные люди",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "In  Beder  there  is  a  trade  in  horses,  goods,  stuffs,  silks,"
+  },
+  {
+   "n": 11,
+   "text_ru": "Ярмарка с двадцатью тысячами коней",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "As  many  as  20,000 horses  are  brought  there  for  sale  from  Beder"
+  },
+  {
+   "n": 12,
+   "text_ru": "Гаван приехал в Дабул продавать коней",
+   "source_url": "https://en.wikipedia.org/wiki/Mahmud_Gawan",
+   "source_title": "Википедия: Mahmud Gawan",
+   "quote": "he came to the port of Dabhol, hoping to sell horses to the Bahmani Sultanate"
+  },
+  {
+   "n": 13,
+   "text_ru": "Ночная стража в тысячу человек",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "Throughout  the  night  the  town  of  Beder  is  guarded"
+  },
+  {
+   "n": 14,
+   "text_ru": "Никитин открывается индусам под двумя именами",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "made  acquaintance  with  many Hindoos,  told  them  what  was  my  faith"
+  },
+  {
+   "n": 15,
+   "text_ru": "Медресе достроено в 1472",
+   "source_url": "https://en.wikipedia.org/wiki/Mahmud_Gawan",
+   "source_title": "Википедия: Mahmud Gawan",
+   "quote": "The complex stands at the centre of Bidar's old town, and was completed in 1472."
+  },
+  {
+   "n": 16,
+   "text_ru": "Медресе — самое внушительное здание, библиотека",
+   "source_url": "https://en.wikipedia.org/wiki/Bidar",
+   "source_title": "Википедия: Bidar",
+   "quote": "had a library of around 3,000 valuable manuscripts"
+  },
+  {
+   "n": 18,
+   "text_ru": "Продал жеребца за 68 футунов",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "I  sold  my  stallion  at  Beder,  and  got  by  him  60  and  8 footoons"
+  },
+  {
+   "n": 19,
+   "text_ru": "Гавана казнили 5 апреля 1481",
+   "source_url": "https://en.wikipedia.org/wiki/Mahmud_Gawan",
+   "source_title": "Википедия: Mahmud Gawan",
+   "quote": "Mahmud was executed on 5 April 1481 on Sultan Muhammad III"
+  },
+  {
+   "n": 20,
+   "text_ru": "Почва каменистая, колодцы бурить трудно",
+   "source_url": "https://en.wikipedia.org/wiki/Bidar",
+   "source_title": "Википедия: Bidar",
+   "quote": "This was necessary in a city where the soil was rocky and drilling wells was difficult."
+  },
+  {
+   "n": 21,
+   "text_ru": "Гаван — персидский государственный деятель, переселенец",
+   "source_url": "https://en.wikipedia.org/wiki/Mahmud_Gawan",
+   "source_title": "Википедия: Mahmud Gawan",
+   "quote": "was a Persian statesman who served as the chief minister"
+  },
+  {
+   "n": 101,
+   "text_ru": "Никитин: люди злодеи, отравы",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "And  all  are  black  and  wicked"
+  },
+  {
+   "n": 102,
+   "text_ru": "Змеи по улицам",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "Snakes  crawl  about  in  the  streets  of  Beder"
+  },
+  {
+   "n": 103,
+   "text_ru": "Город в Карнатаке, центр округа",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%B4%D0%B0%D1%80",
+   "source_title": "Википедия: Бидар",
+   "quote": "Бидар — город в индийском штате Карнатака. Административный центр округа Бидар."
+  }
+ ],
+ "wiki_url": "https://en.wikipedia.org/wiki/Bidar",
+ "status": "proposal",
+ "why": "Числа войск — слухи купца. Год 1471 для визитов — по Лурье. Площадь медресе и состав товаров ярмарки по источникам не проверялись. | Лицо места: Опасности названы по самой книге, других источников о них нет.",
+ "famous": {
+  "text": "Бидар был столицей Бахманидов с 1429 года. Здесь стоят крепость, дворцы и знаменитое медресе Гавана.",
+  "src": [
+   1,
+   3,
+   15
+  ]
+ },
+ "danger": {
+  "text": "Купец жалуется на воров, отраву и чародейство, а на улицах видит огромных змей. Это слова приезжего, и проверить их нечем.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "interest": {
+  "text": "Конский торг, шелка и камки; неподалёку — годовая ярмарка на двадцать тысяч коней.",
+  "src": [
+   10,
+   11
+  ]
+ },
+ "today": {
+  "text": "Сегодня это город в Карнатаке, административный центр округа.",
+  "src": [
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Бидар — цель долгого пути с конём: купец кормил его год и продал на Рождество. Здесь он сближается с индусами и уговаривается идти в Парват.",
+  "para": "§ 5.12",
+  "quote": "А яз жеребца своего продал в Бедери."
+ },
+ "tagline": "Столица Декана, конский торг и медресе Махмуда Гавана"
+}

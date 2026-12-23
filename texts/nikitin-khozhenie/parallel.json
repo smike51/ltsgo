@@ -1,0 +1,11 @@
+{
+ "_note": "Our translation in parallel with the Old Russian text (tools/parallel.py, tools/nikitin_translation.py): the same § in both.",
+ "file": "passages.ru.jsonl",
+ "lang": "orv",
+ "lang_ru": "древнерусский",
+ "lang_tr": "ru",
+ "by": "наш перевод (LTSGO, 2026; не проверен редактором)",
+ "reader": "tr",
+ "shift": {},
+ "names": {}
+}

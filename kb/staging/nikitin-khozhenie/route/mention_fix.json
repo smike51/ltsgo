@@ -1,0 +1,203 @@
+{
+ "_about": "People per stop for Nikitin, set by hand and applied by tools/enrich_stops.py: \"surface\" stands word for word in the part passage_seq. The key without a number takes the first visit.",
+ "afanasy-nikitin": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Афонасья Микитина сына",
+    "stop": "tver"
+   },
+   {
+    "passage_seq": 5,
+    "surface": "а имя ми Офонасей",
+    "stop": "bidar"
+   },
+   {
+    "passage_seq": 8,
+    "surface": "рабище Афонасей",
+    "stop": "dabhol"
+   }
+  ]
+ },
+ "vasily-papin": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 2,
+    "surface": "Василей Папин проехал",
+    "stop": "nizhny-novgorod"
+   },
+   {
+    "passage_seq": 2,
+    "surface": "Василей поздорову пришел",
+    "stop": "derbent"
+   }
+  ]
+ },
+ "hasan-bek": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 2,
+    "surface": "посла татарскаго ширваншина Асанбега",
+    "stop": "nizhny-novgorod"
+   },
+   {
+    "passage_seq": 2,
+    "surface": "посол ширваншин Асанбегъ",
+    "stop": "buzan"
+   },
+   {
+    "passage_seq": 2,
+    "surface": "Асанбег печаловался",
+    "stop": "derbent"
+   }
+  ]
+ },
+ "mikhail-tverskoy": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "Михаила Борисовича",
+    "stop": "tver"
+   }
+  ]
+ },
+ "gennady-tver": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "владыкы Генадия",
+    "stop": "tver"
+   }
+  ]
+ },
+ "ivan-iii": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 2,
+    "surface": "от великого князя Ивана",
+    "stop": "nizhny-novgorod"
+   }
+  ]
+ },
+ "vasily-mamyrev": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 1,
+    "surface": "к Мамыреву Василию",
+    "stop": "tver"
+   }
+  ]
+ },
+ "kasim-astrakhan": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 2,
+    "surface": "Кайсым салтан",
+    "stop": "buzan"
+   },
+   {
+    "passage_seq": 2,
+    "surface": "царь нас видел",
+    "stop": "astrakhan"
+   }
+  ]
+ },
+ "farrukh-yasar": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 2,
+    "surface": "ширваншибегу",
+    "stop": "derbent"
+   },
+   {
+    "passage_seq": 2,
+    "surface": "к ширъванше",
+    "stop": "shamakhi"
+   }
+  ]
+ },
+ "alil-bek": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 2,
+    "surface": "Алильбегу",
+    "stop": "derbent"
+   }
+  ]
+ },
+ "bulat-bek": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 2,
+    "surface": "Булату-бегу",
+    "stop": "derbent"
+   }
+  ]
+ },
+ "asad-khan": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 4,
+    "surface": "Асатхан Чюнерскыа",
+    "stop": "junnar"
+   },
+   {
+    "passage_seq": 4,
+    "surface": "ханъ у меня взял жеребца",
+    "stop": "junnar"
+   }
+  ]
+ },
+ "muhammad-khorasani": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 4,
+    "surface": "хозяйочи Махмет хоросанецъ",
+    "stop": "junnar"
+   }
+  ]
+ },
+ "mahmud-gawan": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 5,
+    "surface": "хоросанець меликтучар боярин",
+    "stop": "bidar"
+   }
+  ]
+ },
+ "muhammad-shah-iii": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 5,
+    "surface": "А салтан невелик",
+    "stop": "bidar"
+   }
+  ]
+ },
+ "uzun-hasan": {
+  "why": "По книге: человек назван у этой стоянки.",
+  "add": [
+   {
+    "passage_seq": 8,
+    "surface": "в оръду Асанбегъ",
+    "stop": "tabriz"
+   }
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "saveh",
+ "year": 1474,
+ "lead": "Старый город на дороге из Кума в Султанию, с мечетями сельджукских времён. Никитин прошёл его, не задерживаясь в записи.",
+ "ident": {
+  "text": "«Сава» — нынешний Саве: имя совпадает, и город лежит между Кумом и Султанией.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город с минаретом",
+   "text": "В Саве стояла соборная мечеть с минаретом, построенная при сельджуках, и Красная мечеть того же времени. Их Никитин мог видеть.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Две разрухи",
+   "text": "Город сильно разрушили монголы в XIII веке, при Ильханидах его восстановили, а потом снова разграбили войска Тимуридов. Считают, что до первого нашествия здесь была одна из крупнейших библиотек Западной Азии. Новый подъём пришёл при Сефевидах.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "XIII век",
+   "text": "Монголы разрушают Саве, Ильханиды восстанавливают.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "конец XIV века",
+   "text": "Тимуриды снова грабят город.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Маршрут: Кум, Сава, Султания.",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "by Koom, Sava, Sultania"
+  },
+  {
+   "n": 2,
+   "text_ru": "Соборная мечеть Саве построена сельджуками в XI веке, с минаретом.",
+   "source_url": "https://en.wikipedia.org/wiki/Saveh",
+   "source_title": "Wikipedia: Saveh",
+   "quote": "Jameh Mosque of Saveh, built by the Seljuks in the 11th century"
+  },
+  {
+   "n": 3,
+   "text_ru": "Красная мечеть относится к сельджукскому времени.",
+   "source_url": "https://en.wikipedia.org/wiki/Saveh",
+   "source_title": "Wikipedia: Saveh",
+   "quote": "Red Mosque of Saveh, also known as Enqelab Mosque. Dating to the Seljuk era"
+  },
+  {
+   "n": 4,
+   "text_ru": "Монголы в XIII веке сильно разрушили город, при Ильханидах его восстановили.",
+   "source_url": "https://en.wikipedia.org/wiki/Saveh",
+   "source_title": "Wikipedia: Saveh",
+   "quote": "It was severely damaged by the Mongol invasion in the 13th century; it was restored during the Ilkhanate."
+  },
+  {
+   "n": 5,
+   "text_ru": "Тимуриды снова разграбили Саве, а вырос он при Сефевидах.",
+   "source_url": "https://en.wikipedia.org/wiki/Saveh",
+   "source_title": "Wikipedia: Saveh",
+   "quote": "Saveh was again sacked by the Timurids but later grew during the Safavids era."
+  },
+  {
+   "n": 6,
+   "text_ru": "По преданию, здесь была одна из крупнейших библиотек Западной Азии.",
+   "source_url": "https://en.wikipedia.org/wiki/Saveh",
+   "source_title": "Wikipedia: Saveh",
+   "quote": "Saveh is said to have possessed one of the greatest libraries in West Asia, until its destruction by the Mongols"
+  },
+  {
+   "n": 101,
+   "text_ru": "Саве лежит примерно в 120 км к юго-западу от Тегерана, в провинции Маркази.",
+   "source_url": "https://en.wikipedia.org/wiki/Saveh",
+   "source_title": "Wikipedia: Saveh",
+   "quote": "It is about 120 km southwest of Tehran."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B2%D0%B5_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+ "status": "proposal",
+ "why": "О Саве 1470-х сведений нет; мечети перестраивались, их вид при Никитине не известен. | Лицо места: Интерес и опасности в 1474 году по источникам не установлены.",
+ "famous": {
+  "text": "Саве помнят мечетями XI века и преданием о великой библиотеке, погибшей от монголов.",
+  "src": [
+   2,
+   6
+  ]
+ },
+ "today": {
+  "text": "Саве — город в провинции Маркази, примерно в 120 км к юго-западу от Тегерана.",
+  "src": [
+   101
+  ]
+ },
+ "why_here": {
+  "text": "Саве — короткая отметка в пути: из Кума сюда, отсюда в Султанию.",
+  "para": "§ 8.9",
+  "quote": "А из Сава поидох к Султанью"
+ },
+ "tagline": "Сельджукские мечети и пропавшая библиотека"
+}

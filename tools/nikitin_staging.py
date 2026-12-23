@@ -14,6 +14,9 @@ import time
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import parallel
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOOK, JKEY = "nikitin-khozhenie", "nikitin-1468"
 ST = os.path.join(ROOT, "kb", "staging")
@@ -79,6 +82,7 @@ def sentence(body, q):
 
 def main():
     spec = json.load(open(SPEC, encoding="utf-8"))["stops"]
+    par = parallel.load(BOOK)
     R = {r["seq"]: r["body"] for r in rd(os.path.join(ROOT, "texts", BOOK, "passages.jsonl"))}
     bad = []
     for s in spec:
@@ -133,8 +137,12 @@ def main():
                 "transport_in": s.get("transport"), "passage_from": s["seq"], "passage_to": s["seq"], "kind": s["kind"],
                 "status": "book_only", "note": s.get("ident"), "approx_place": bool(s.get("approx_place"))}, ensure_ascii=False) + "\n")
             q = sentence(R[s["seq"]], s["ru_q"])
-            fq.write(json.dumps({"passage_seq": s["seq"], "text": q, "stop_ref": s["key"], "entity_keys": [s["key"]],
-                                 "tags": ["route"], "quote_ok": True}, ensure_ascii=False) + "\n")
+            row = {"passage_seq": s["seq"], "text": q, "stop_ref": s["key"], "entity_keys": [s["key"]], "tags": ["route"], "quote_ok": True, "stop_seq": n}
+            if par:  # our translation: the whole paragraph of the anchor, the Old Russian under «Оригинал»
+                k = next(m for m, x in enumerate(R[s["seq"]].split("\n\n"), 1) if norm(s["ru_q"]) in norm(x))
+                x = par.passage(s["seq"], k, k)
+                row.update({"text": x["tr"], "lang": "ru", "parallel": {"title": s["ru"], **x}})
+            fq.write(json.dumps(row, ensure_ascii=False) + "\n")
     for t in ("mentions", "facts", "entity_links", "sources"):
         p = os.path.join(out, t + ".jsonl")
         if not os.path.exists(p):

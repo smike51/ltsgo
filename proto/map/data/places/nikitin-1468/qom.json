@@ -1,0 +1,122 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "qom",
+ "year": 1474,
+ "lead": "Город вокруг гробницы Фатимы, сестры восьмого имама, — шиитская святыня на пути из Кашана в Саве. Никитин лишь назвал его по дороге.",
+ "ident": {
+  "text": "«Кум» Никитина — это город Кум: имя совпадает, и стоит он между Кашаном и Савой, как в записи.",
+  "src": [
+   1
+  ]
+ },
+ "sections": [
+  {
+   "title": "Святыня",
+   "text": "Кум вырос вокруг гробницы Фатимы, дочери седьмого и сестры восьмого имама, умершей здесь в 816–817 годах по пути в Хорасан. Её усыпальница постепенно стала большим святилищем. Великим шиитским центром город сделается позже, при Сефевидах.",
+   "src": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "После Тамерлана",
+   "text": "В конце XIV века Тамерлан разграбил город и перебил жителей. Никитин проходил здесь меньше чем через век; каким он увидел Кум, не записано.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "numbers": [],
+ "timeline": [
+  {
+   "date": "816–817",
+   "text": "В Куме умирает Фатима, сестра имама Резы.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "конец XIV века",
+   "text": "Тамерлан разоряет Кум.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Из Кашана Никитин идёт через Кум и Саву.",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "from Kashan I went by Koom, Sava"
+  },
+  {
+   "n": 2,
+   "text_ru": "Кум — священный город шиитов со святилищем Фатимы Масуме.",
+   "source_url": "https://en.wikipedia.org/wiki/Qom",
+   "source_title": "Wikipedia: Qom",
+   "quote": "Qom is a holy city in Shia Islam, as it is the site of the Fatima Masumeh Shrine"
+  },
+  {
+   "n": 3,
+   "text_ru": "Фатима умерла в Куме в 201/816–17 году по пути за братом в Хорасан.",
+   "source_url": "https://en.wikipedia.org/wiki/Qom",
+   "source_title": "Wikipedia: Qom",
+   "quote": "Fātimah bint Mūsā died while following her brother to Khorasan"
+  },
+  {
+   "n": 4,
+   "text_ru": "Кум получил сильный толчок к развитию при Сефевидах.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BC_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+   "source_title": "Википедия: Кум (город)",
+   "quote": "Сильный импульс в своём развитии Кум получил во времена Сефевидов."
+  },
+  {
+   "n": 5,
+   "text_ru": "В конце XIV века Тамерлан разграбил город и перебил жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/Qom",
+   "source_title": "Wikipedia: Qom",
+   "quote": "In the late 14th century, the city was plundered by Tamerlane and the inhabitants were massacred."
+  },
+  {
+   "n": 6,
+   "text_ru": "Место захоронения Фатимы превратилось в большое святилище.",
+   "source_url": "https://en.wikipedia.org/wiki/Qom",
+   "source_title": "Wikipedia: Qom",
+   "quote": "The place of her entombment developed from 869–70 into a building"
+  },
+  {
+   "n": 101,
+   "text_ru": "Ежегодно Кум посещают около 20 миллионов паломников.",
+   "source_url": "https://en.wikipedia.org/wiki/Qom",
+   "source_title": "Wikipedia: Qom",
+   "quote": "with around 20 million pilgrims visiting every year."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BC_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+ "status": "proposal",
+ "why": "О Куме 1470-х годов сведений в файлах нет. | Лицо места: Интерес и опасности в 1474 году по источникам не установлены.",
+ "famous": {
+  "text": "Кум — священный город шиитов: здесь покоится Фатима, сестра имама Резы.",
+  "src": [
+   2,
+   3
+  ]
+ },
+ "today": {
+  "text": "Кум — крупный город и центр шиитского богословия, куда приезжают миллионы паломников.",
+  "src": [
+   101
+  ]
+ },
+ "why_here": {
+  "text": "Кум стоит в перечне городов на пути из Кашана в Саву; Никитин здесь не задерживался или не записал этого.",
+  "para": "§ 8.9",
+  "quote": "А ис Кашина поидох к Куму, а ис Кума поидох в Саву."
+ },
+ "tagline": "Гробница Фатимы и паломничество шиитов"
+}

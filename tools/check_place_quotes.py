@@ -3,7 +3,8 @@
   py -3 -I -X utf8 tools/check_place_quotes.py <folder of wiki_texts.py> <file.jsonl> [...]
 
 Facts: Wikipedia - the file of that article in the folder; gutenberg.org/ebooks/10636 and 12410 - Yule-Cordier in texts/marco-polo/raw.
-archive.org/details/b31354932 - Le Strange in texts/clavijo-samarkand/raw.
+archive.org/details/b31354932 - Le Strange in texts/clavijo-samarkand/raw;
+archive.org/details/indiainfifteenth00majo and 01003573423 - Major and Sreznevsky (Nikitin) in texts/nikitin-khozhenie/raw.
 Book quotes (why_here.quote, quote): the paragraph `§ chapter.paragraph` of texts/<book>/passages.jsonl. Numbers in `src` must exist.
 Prints one line per problem; exit code 1 if there are any.
 """
@@ -21,6 +22,9 @@ for f in glob.glob(os.path.join(lib, "*.txt")):
 yule = {n: norm(open(os.path.join(ROOT, "texts", "marco-polo", "raw", f"yule-{n}.txt"), encoding="utf-8", errors="replace").read()) for n in ("10636", "12410")}
 _ls = os.path.join(ROOT, "texts", "clavijo-samarkand", "raw", "lestrange-1928-ocr.txt")  # Le Strange's Clavijo: archive.org/details/b31354932
 strange = norm(open(_ls, encoding="utf-8", errors="replace").read()) if os.path.exists(_ls) else None
+_nk = os.path.join(ROOT, "texts", "nikitin-khozhenie", "raw")  # Nikitin: Major 1857 (archive.org indiainfifteenth00majo), Sreznevsky 1857 (archive.org 01003573423)
+ARCH = {i: norm(open(os.path.join(_nk, f), encoding="utf-8", errors="replace").read()) for i, f in
+        (("indiainfifteenth00majo", "major-1857-ocr.txt"), ("01003573423", "sreznevsky-1857-ocr.txt")) if os.path.exists(os.path.join(_nk, f))}
 books, bad = {}, 0
 
 
@@ -54,7 +58,7 @@ for f in files:
         for y in x.get("facts", []):
             u = y.get("source_url", "")
             m = re.search(r"gutenberg\.org/ebooks/(\d+)", u)
-            text = yule.get(m[1]) if m else strange if "b31354932" in u else wiki.get(page(u))
+            text = yule.get(m[1]) if m else strange if "b31354932" in u else next((v for k, v in ARCH.items() if k in u), None) or wiki.get(page(u))
             if text is None: say(who, f"fact {y['n']}: no local text for {u}")
             elif not inside(y.get("quote"), text): say(who, f"fact {y['n']}: quote not in {u}: {y.get('quote', '')[:70]}")
         blocks = [x.get(k) for k in ("famous", "danger", "interest", "today", "ident")] + x.get("sections", []) + x.get("numbers", []) + x.get("timeline", []) + ([{"src": x["src"]}] if x.get("src") else [])

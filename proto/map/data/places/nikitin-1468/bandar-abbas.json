@@ -1,0 +1,166 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "bandar-abbas",
+ "year": 1471,
+ "lead": "Здесь Никитин впервые видит Индийское море. Бендер — пристань на материке напротив острова Ормуза: отсюда четыре мили водой до одного из самых богатых рынков тогдашнего мира.",
+ "ident": {
+  "text": "Никитин называет место Бендерем и поясняет: тут пристань ормузская, а до Гурмыза морем четыре мили. «Бендер» по-персидски — гавань; позже город звали Гамруном, а нынешнее имя он получил при шахе Аббасе. Мейджор и Срезневский отождествляют Бендер с Бендер-Аббасом. Путь этот был обычным: в 1442 году посол Абд ар-Раззак тоже вышел к морю в Бендер-Ормузе и оттуда на судне переправился в город Ормуз.",
+  "src": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "sections": [
+  {
+   "title": "Пристань и корабли",
+   "text": "Берега пролива с обеих сторон держало королевство Ормуз, столица которого с начала XIV века стояла на острове. С материка туда перевозили людей и грузы. Абд ар-Раззак писал, что судно для переправы ему дал сам правитель Ормуза. Индийские торговые суда Никитин называет тавами, и на такой таве с конями он потом уйдёт за море.",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Куда ведёт эта пристань",
+   "text": "Остров напротив был перевалочным местом всей торговли между Ираном и Индией. Абд ар-Раззак в 1442 году называл его гаванью, которой нет равных на земле, и перечислял купцов из Египта, Сирии, Китая, Бенгалии, Аравии. Китайские моряки ещё раньше, в начале XV века, отмечали, что и простой народ там живёт в достатке. Всё это лежало от Бендера в нескольких милях.",
+   "src": [
+    8,
+    9,
+    10
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "От пристани до Гурмыза по Никитину",
+   "value": "4 мили морем",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "timeline": [],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Мейджор: из Лара в Бендер (Bunder-Abbas).",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "from Lar to Bender (Bunder- Abbas)"
+  },
+  {
+   "n": 2,
+   "text_ru": "Персы называли город Гамрун; нынешнее имя соединяет слово «бандар», гавань, с именем Аббаса I (правил 1588–1629).",
+   "source_url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "source_title": "Bandar Abbas — Wikipedia",
+   "quote": "Its current name derives from that of Abbas the Great (r. 1588–1629) paired with bandar – \"port\""
+  },
+  {
+   "n": 3,
+   "text_ru": "Срезневский: Никитин впервые увидел Индийское море близ Бендер-Аббаса.",
+   "source_url": "https://archive.org/details/01003573423",
+   "source_title": "Срезневский. Хожение за три моря Афанасия Никитина, 1857",
+   "quote": "увидѣлъ Индійское море въ первый разъ близь Бендеръ-аббаси"
+  },
+  {
+   "n": 4,
+   "text_ru": "Абд ар-Раззак (1442) вышел к берегу в Бендер-Ормузе, где правитель Ормуза дал ему судно.",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "shore of the Sea of Oman, and at Bender-Ormuz."
+  },
+  {
+   "n": 5,
+   "text_ru": "В 1301 году жители Старого Ормуза переселились на соседний остров Джарун.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Hormuz",
+   "source_title": "Kingdom of Hormuz — Wikipedia",
+   "quote": "in 1301, the inhabitants, led by the king Baha ud-Din Ayaz and his wife Bibi Maryam, moved to the neighbouring island of Jerun."
+  },
+  {
+   "n": 6,
+   "text_ru": "Королевство Ормуз контролировало оба берега Персидского залива и значительную часть побережья Аравийского моря.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Hormuz",
+   "source_title": "Kingdom of Hormuz — Wikipedia",
+   "quote": "controlling both sides of the Persian Gulf and much of the coastal area of the Arabian Sea"
+  },
+  {
+   "n": 7,
+   "text_ru": "Мейджор: коней Никитин погрузил в таву и переплыл Индийское море.",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "I shipped my horses in a tava"
+  },
+  {
+   "n": 8,
+   "text_ru": "Абд ар-Раззак: Ормуз — гавань посреди моря, не имеющая равных.",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "and which has not its equal on the surface of the globe."
+  },
+  {
+   "n": 9,
+   "text_ru": "Абд ар-Раззак: в Ормуз сходятся купцы из Египта, Сирии, Анатолии, Азербайджана и многих других стран.",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "all make their way to this port"
+  },
+  {
+   "n": 10,
+   "text_ru": "Фэй Синь, спутник Чжэн Хэ, отмечал, что низшие сословия Ормуза богаты.",
+   "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Hormuz",
+   "source_title": "Kingdom of Hormuz — Wikipedia",
+   "quote": "\"the lower classes are wealthy\""
+  },
+  {
+   "n": 101,
+   "text_ru": "Шах Аббас превратил город в крупный порт; в XVII веке он был главным портом Персии.",
+   "source_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BD%D0%B4%D0%B5%D1%80-%D0%90%D0%B1%D0%B1%D0%B0%D1%81",
+   "source_title": "Бендер-Аббас — Википедия",
+   "quote": "В течение XVII века он был главным портом Персии"
+  },
+  {
+   "n": 102,
+   "text_ru": "Абд ар-Раззак: в Ормуз сходятся купцы семи климатов.",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "The merchants of seven climates"
+  },
+  {
+   "n": 103,
+   "text_ru": "По переписи 2016 года — 526 648 жителей.",
+   "source_url": "https://en.wikipedia.org/wiki/Bandar_Abbas",
+   "source_title": "Bandar Abbas — Wikipedia",
+   "quote": "The 2016 census measured the population of the city to be 526,648 people"
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BD%D0%B4%D0%B5%D1%80-%D0%90%D0%B1%D0%B1%D0%B0%D1%81",
+ "status": "proposal",
+ "why": "Абд ар-Раззак и китайские свидетельства — 1442 год и начало XV века, то есть за 30–60 лет до Никитина. Прямых сведений о самой пристани в 1471 году нет; в источнике 1442 года названа Бендер-Ормуз, а не именно нынешний Бендер-Аббас. | Лицо места: Сведения о торговле Ормуза — 1442 год.",
+ "famous": {
+  "text": "Место знаменито тем, что стоит у Ормузского пролива, напротив острова Ормуз. При Аббасе I, в XVII веке, сюда переместилась торговля острова, и город стал главным портом Персии.",
+  "src": [
+   101
+  ]
+ },
+ "interest": {
+  "text": "Отсюда переправлялись на остров, где сходились купцы и товары со всего Востока.",
+  "src": [
+   102
+  ]
+ },
+ "today": {
+  "text": "Бендер-Аббас — столица провинции Хормозган, крупный порт с населением около полумиллиона.",
+  "src": [
+   103
+  ]
+ },
+ "why_here": {
+  "text": "Никитин приходит из Лара к пристани, впервые видит Индийское море и переправляется в Гурмыз.",
+  "para": "§ 3.2",
+  "quote": "а изъ Лара к Бендерю, и тутъ есть пристанище Гурмызьское."
+ },
+ "tagline": "Материковая пристань перед островом Ормуз"
+}

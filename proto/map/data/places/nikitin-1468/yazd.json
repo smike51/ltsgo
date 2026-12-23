@@ -1,0 +1,233 @@
+{
+ "book": "nikitin-khozhenie",
+ "journey": "nikitin-1468",
+ "key": "yazd",
+ "year": 1469,
+ "lead": "Езд — город ткачей шёлка среди пустыни, где Никитин прожил месяц, а на обратном пути ещё восемь дней. Войны чаще обходили его стороной, и в XV веке он строился: новые мечети, базар и караван-сараи.",
+ "ident": {
+  "text": "Езд, Ездея книги — это Йезд: имя сохранилось почти без изменений, а дорога идёт сюда из Наина и уходит дальше к Керману. Мейджор и Срезневский читают так же. Возвратный путь подтверждает это с другой стороны: от Езда до Спагани, то есть Исфахана, Никитин считает пять дней.",
+  "src": [
+   1,
+   2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Город в пустыне",
+   "text": "Йезд стоит так далеко от больших дорог войны, что крупные разорения его по большей части миновали. Живёт он водой из подземных каналов-кяризов и водохранилищ, а от жары спасается ветровыми башнями. Мусульманским город стал не сразу: после арабского завоевания зороастрийцы долго сохраняли здесь свою веру, платя подать.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Шёлк и торговля",
+   "text": "Ещё в XIII веке Марко Поло застал здесь оживлённую торговлю и особую шёлковую ткань, «ясди», которую купцы развозили по многим странам. Никитин о товарах не пишет, но месяц в таком городе для купца — срок немалый. Русские знали ездские ткани: Срезневский приводит пример, где упомянуты два косяка «тафты ездинской».",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Стройки XV века",
+   "text": "Тимуридский наместник Амир Чахмак выстроил площадь с мечетью; мечеть освятили в 1438 году, и тогда же у площади поставили базар и караван-сарай. В 1457 году от имени правителя Кара-Коюнлу Джеханшаха обновили восточный портал старой соборной мечети, чьи минареты — самые высокие в Иране. Так что Никитин видел эти постройки почти новыми. К его приезду Джеханшах уже погиб, и хозяином центральных областей стал Узун Хасан.",
+   "src": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Стоянка в первый раз",
+   "value": "месяц",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1438",
+   "text": "Освящена мечеть Амир-Чахмак, у площади строят базар и караван-сарай.",
+   "src": [
+    8,
+    9
+   ]
+  },
+  {
+   "date": "1457",
+   "text": "От имени Джеханшаха обновляют портал соборной мечети.",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "n": 1,
+   "text_ru": "Мейджор: из Езда за пять дней в Исфахан.",
+   "source_url": "https://archive.org/details/indiainfifteenth00majo",
+   "source_title": "Major. India in the Fifteenth Century, 1857",
+   "quote": "in five days from Yezd to Ispahan"
+  },
+  {
+   "n": 2,
+   "text_ru": "Срезневский передаёт маршрут: из Кашана на юго-восток в Ездъ, где Никитин оставался месяц.",
+   "source_url": "https://archive.org/details/01003573423",
+   "source_title": "Срезневский. Хожение за три моря Афанасия Никитина, 1857",
+   "quote": "гдѣ также оставался мѣсяцъ"
+  },
+  {
+   "n": 3,
+   "text_ru": "Благодаря удалённости в пустыне Йезд по большей части избежал крупных войн.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "Due to its secluded desert setting and challenging access, Yazd was mostly spared from major conflicts and the devastation and havoc of warfare."
+  },
+  {
+   "n": 4,
+   "text_ru": "Город известен ветровыми башнями, водохранилищами и кяризами.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "ab anbars (cisterns), qanats (underground channels)"
+  },
+  {
+   "n": 5,
+   "text_ru": "Плата подати позволила Йезду оставаться зороастрийским и после завоевания; ислам взял верх постепенно.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "Yazd was allowed to remain Zoroastrian even after its conquest, and Islam only gradually became the dominant religion"
+  },
+  {
+   "n": 6,
+   "text_ru": "Марко Поло (1272): в Йезде ткут много шёлковой ткани «ясди», которую купцы развозят по разным странам.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "They weave there quantities of a certain silk tissue known as Yasdi, which merchants carry into many quarters to dispose of."
+  },
+  {
+   "n": 7,
+   "text_ru": "Срезневский приводит оборот «два косяка тафты ездинской».",
+   "source_url": "https://archive.org/details/01003573423",
+   "source_title": "Срезневский. Хожение за три моря Афанасия Никитина, 1857",
+   "quote": "«Два косяка тэфты Ездинскія"
+  },
+  {
+   "n": 8,
+   "text_ru": "Мечеть Амир-Чахмак основана между 1418 и 1438 годами; в год освящения наместник Ханбар Джаханшахи построил базар и караван-сарай у площади.",
+   "source_url": "https://en.wikipedia.org/wiki/Amir_Chakhmaq_Complex",
+   "source_title": "Amir Chakhmaq Complex — Wikipedia",
+   "quote": "The same year the mosque was inaugurated, Haj Qanbar Jahanshahi, who was the subsequent governor, constructed a bazaar and caravanserai at the sides of the square"
+  },
+  {
+   "n": 9,
+   "text_ru": "Мечеть Амир-Чахмак окончена в 1438 году, при Тимуридах.",
+   "source_url": "https://en.wikipedia.org/wiki/Amir_Chakhmaq_Complex",
+   "source_title": "Amir Chakhmaq Complex — Wikipedia",
+   "quote": "was completed in 1438, during the Timurid era."
+  },
+  {
+   "n": 10,
+   "text_ru": "Джеханшах в 1457 году отремонтировал восточный входной айван соборной мечети Йезда.",
+   "source_url": "https://en.wikipedia.org/wiki/Qara_Qoyunlu",
+   "source_title": "Qara Qoyunlu — Wikipedia",
+   "quote": "Jahanshah is also known for renovation work on the Eastern entrance iwan of the Jameh Mosque of Yazd in 1457."
+  },
+  {
+   "n": 11,
+   "text_ru": "Минареты соборной мечети Йезда — самые высокие в стране.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "Its minarets are the highest in the country."
+  },
+  {
+   "n": 12,
+   "text_ru": "Узун Хасан в 1467 году уничтожил державу Кара-Коюнлу, а двумя годами позже захватил и казнил тимурида Абу Саида; так под его власть перешли запад и центр Ирана, Фарс и Керман, а столицей стал Тебриз.",
+   "source_url": "https://en.wikipedia.org/wiki/Uzun_Hasan",
+   "source_title": "Uzun Hasan — Wikipedia",
+   "quote": "These victories brought western and central Iran, Fars, Kerman and Arab Iraq under his rule"
+  },
+  {
+   "n": 101,
+   "text_ru": "Йезд прозван городом ветроуловителей, известен зороастрийскими храмами огня и шёлковым ткачеством.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "It is nicknamed the \"City of Windcatchers\""
+  },
+  {
+   "n": 102,
+   "text_ru": "С 2017 года исторический Йезд — объект всемирного наследия.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "Since 2017, the historical city of Yazd is recognized as a World Heritage Site by UNESCO."
+  },
+  {
+   "n": 103,
+   "text_ru": "Удалённость в пустыне по большей части уберегла город от войн.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "Yazd was mostly spared from major conflicts"
+  },
+  {
+   "n": 104,
+   "text_ru": "Соборная мечеть с самыми высокими минаретами в стране.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "Its minarets are the highest in the country."
+  },
+  {
+   "n": 105,
+   "text_ru": "Мечеть Амир-Чахмак построена тимуридским наместником и окончена в 1438 году.",
+   "source_url": "https://en.wikipedia.org/wiki/Amir_Chakhmaq_Complex",
+   "source_title": "Amir Chakhmaq Complex — Wikipedia",
+   "quote": "was completed in 1438, during the Timurid era."
+  },
+  {
+   "n": 106,
+   "text_ru": "Йезд сегодня — один из ведущих текстильных центров Ирана.",
+   "source_url": "https://en.wikipedia.org/wiki/Yazd",
+   "source_title": "Yazd — Wikipedia",
+   "quote": "Yazd is today one of Iran's leading textile industrial centers."
+  }
+ ],
+ "wiki_url": "https://ru.wikipedia.org/wiki/%D0%99%D0%B5%D0%B7%D0%B4",
+ "status": "proposal",
+ "why": "Нет прямого свидетельства о торговле Йезда именно в 1460–1470-х: шёлк — по Марко Поло (1272). Переход Йезда к Ак-Коюнлу выведен из общей фразы о центральном Иране. Пример про тафту у Срезневского не датирован.",
+ "famous": {
+  "text": "Йезд прозвали городом ветровых башен. Он славится зороастрийскими храмами огня, подземными водоводами и шёлковым ткачеством. В 2017 году старый город включён в список всемирного наследия.",
+  "src": [
+   101,
+   102
+  ]
+ },
+ "danger": {
+  "text": "Опасность здесь — пустыня вокруг; Никитин же жалуется на жару: в Езде, Ширазе и Кашине «варно», хотя бывает ветер. Войны, напротив, город по большей части обходили.",
+  "src": [
+   103
+  ]
+ },
+ "interest": {
+  "text": "Здесь торговали шёлком; посмотреть было на что — соборную мечеть с высокими минаретами и новую мечеть Амир-Чахмак на площади.",
+  "src": [
+   104,
+   105
+  ]
+ },
+ "today": {
+  "text": "Йезд — столица провинции, один из главных центров ткачества Ирана.",
+  "src": [
+   106
+  ]
+ },
+ "why_here": {
+  "text": "Никитин прожил в Езде месяц по дороге к морю и восемь дней на обратном пути в 1474 году (§ 8.9). Чем занимался, не пишет.",
+  "para": "§ 3.2",
+  "quote": "а из Наина ко Ездеи, и тутъ жилъ есми месяць"
+ },
+ "tagline": "Город шёлка, кяризов и ветровых башен посреди пустыни"
+}

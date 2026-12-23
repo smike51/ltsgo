@@ -1,0 +1,646 @@
+{
+ "en:Tver": [
+  "en-Tver.txt",
+  "Тверь"
+ ],
+ "en:Kalyazin": [
+  "en-Kalyazin.txt",
+  "Калязин"
+ ],
+ "en:Uglich": [
+  "en-Uglich.txt",
+  "Углич"
+ ],
+ "en:Kostroma": [
+  "en-Kostroma.txt",
+  "Кострома"
+ ],
+ "en:Nizhny Novgorod": [
+  "en-Nizhny_Novgorod.txt",
+  "Нижний Новгород"
+ ],
+ "en:Kazan": [
+  "en-Kazan.txt",
+  "Казань"
+ ],
+ "en:Sarai (city)": [
+  "en-Sarai_(city).txt",
+  "Старый Сарай"
+ ],
+ "en:Buzan (river)": [
+  "en-Buzan_(river).txt",
+  "Бузан"
+ ],
+ "en:Astrakhan": [
+  "en-Astrakhan.txt",
+  "Астрахань"
+ ],
+ "en:Astrakhan Khanate": [
+  "en-Astrakhan_Khanate.txt",
+  "Астраханское ханство"
+ ],
+ "en:Volga Delta": [
+  "en-Volga_Delta.txt",
+  "Дельта Волги"
+ ],
+ "en:Tarki": [
+  "en-Tarki.txt",
+  "Тарки"
+ ],
+ "en:Derbent": [
+  "en-Derbent.txt",
+  "Дербент"
+ ],
+ "en:Shamakhi": [
+  "en-Shamakhi.txt",
+  "Шемахы"
+ ],
+ "en:Baku": [
+  "en-Baku.txt",
+  "Баку"
+ ],
+ "en:Sari, Iran": [
+  "en-Sari,_Iran.txt",
+  "Сари (город)"
+ ],
+ "en:Amol": [
+  "en-Amol.txt",
+  "Амоль"
+ ],
+ "en:Damavand (city)": [
+  "en-Damavand,_Iran.txt",
+  "Демавенд (город)"
+ ],
+ "en:Ray, Iran": [
+  "en-Ray,_Iran.txt",
+  "Рей (город)"
+ ],
+ "en:Kashan": [
+  "en-Kashan.txt",
+  "Кашан (Иран)"
+ ],
+ "en:Nain, Iran": [
+  "en-Nain,_Iran.txt",
+  "Наин"
+ ],
+ "en:Yazd": [
+  "en-Yazd.txt",
+  "Йезд"
+ ],
+ "en:Sirjan": [
+  "en-Sirjan.txt",
+  "Сирджан"
+ ],
+ "en:Tarom": [
+  "en-TAROM.txt",
+  "TAROM"
+ ],
+ "en:Lar, Iran": [
+  "en-Lar,_Iran.txt",
+  "Лар (Иран)"
+ ],
+ "en:Bandar Abbas": [
+  "en-Bandar_Abbas.txt",
+  "Бендер-Аббас"
+ ],
+ "en:Hormuz Island": [
+  "en-Hormuz_Island.txt",
+  "Ормуз (остров)"
+ ],
+ "en:Muscat": [
+  "en-Muscat.txt",
+  "Маскат"
+ ],
+ "en:Khambhat": [
+  "en-Khambhāt.txt",
+  "Камбат"
+ ],
+ "en:Chaul": [
+  "en-Chaul.txt",
+  "Чаул"
+ ],
+ "en:Pali, Raigad": [
+  "en-Pali,_Raigad.txt",
+  null
+ ],
+ "en:Junnar": [
+  "en-Junnar.txt",
+  "Джуннар"
+ ],
+ "en:Bidar": [
+  "en-Bidar.txt",
+  "Бидар"
+ ],
+ "en:Srisailam": [
+  "en-Srisailam.txt",
+  "Шрисайлам"
+ ],
+ "en:Kalaburagi": [
+  "en-Kalaburagi.txt",
+  "Гулбарга"
+ ],
+ "en:Kollur Mine": [
+  "en-Kollur_Mine.txt",
+  null
+ ],
+ "en:Golconda": [
+  "en-Golconda.txt",
+  "Голконда (крепость)"
+ ],
+ "en:Aland, Karnataka": [
+  "en-Aland,_Karnataka.txt",
+  "Аланд (Карнатака)"
+ ],
+ "en:Dabhol": [
+  "en-Dabhol.txt",
+  "Дабхол"
+ ],
+ "en:Shiraz": [
+  "en-Shiraz.txt",
+  "Шираз"
+ ],
+ "en:Abarkuh": [
+  "en-Abarkuh.txt",
+  "Эберку"
+ ],
+ "en:Isfahan": [
+  "en-Isfahan.txt",
+  "Исфахан"
+ ],
+ "en:Qom": [
+  "en-Qom.txt",
+  "Кум (город)"
+ ],
+ "en:Saveh": [
+  "en-Saveh.txt",
+  "Саве (город)"
+ ],
+ "en:Soltaniyeh": [
+  "en-Soltaniyeh.txt",
+  "Сольтание"
+ ],
+ "en:Tabriz": [
+  "en-Tabriz.txt",
+  "Тебриз"
+ ],
+ "en:Erzincan": [
+  "en-Erzincan.txt",
+  "Эрзинджан"
+ ],
+ "en:Trabzon": [
+  "en-Trabzon.txt",
+  "Трабзон"
+ ],
+ "en:Akçaabat": [
+  "en-Akçaabat.txt",
+  null
+ ],
+ "en:Balaklava": [
+  "en-Balaklava.txt",
+  "Балаклава"
+ ],
+ "en:Gurzuf": [
+  "en-Gurzuf.txt",
+  "Гурзуф"
+ ],
+ "en:Feodosia": [
+  "en-Feodosia.txt",
+  "Феодосия"
+ ],
+ "en:Caffa": [
+  "en-Feodosia.txt",
+  "Феодосия"
+ ],
+ "en:Genoese colonies": [
+  "en-Genoese_colonies.txt",
+  "Генуэзские колонии"
+ ],
+ "en:Cape Guardafui": [
+  "en-Cape_Guardafui.txt",
+  "Гвардафуй"
+ ],
+ "en:Adal Sultanate": [
+  "en-Adal_Sultanate.txt",
+  "Султанат Адаль"
+ ],
+ "en:Afanasy Nikitin": [
+  "en-Afanasy_Nikitin.txt",
+  "Афанасий Никитин"
+ ],
+ "en:Journey Beyond Three Seas": [
+  "en-A_Journey_Beyond_the_Three_Seas.txt",
+  "Хожение за три моря"
+ ],
+ "en:Bahmani Sultanate": [
+  "en-Bahmani_Kingdom.txt",
+  "Бахманийский султанат"
+ ],
+ "en:Mahmud Gawan": [
+  "en-Mahmud_Gawan.txt",
+  "Махмуд Гаван"
+ ],
+ "en:Muhammad Shah III Lashkari": [
+  "en-Muhammad_Shah_III_Lashkari.txt",
+  "Мухаммад-шах III Лашкари"
+ ],
+ "en:Vijayanagara Empire": [
+  "en-Vijayanagara_Empire.txt",
+  "Виджаянагарская империя"
+ ],
+ "en:Aq Qoyunlu": [
+  "en-Aq_Qoyunlu.txt",
+  "Ак-Коюнлу"
+ ],
+ "en:Uzun Hasan": [
+  "en-Uzun_Hasan.txt",
+  "Узун Хасан"
+ ],
+ "en:Kara Koyunlu": [
+  "en-Qara_Qoyunlu.txt",
+  "Кара-Коюнлу"
+ ],
+ "en:Timurid Empire": [
+  "en-Timurid_Empire.txt",
+  "Империя Тимуридов"
+ ],
+ "en:Shirvanshah": [
+  "en-Shirvanshahs.txt",
+  "Государство Ширваншахов"
+ ],
+ "en:Farrukh Yassar": [
+  "en-Farrukh_Yasar.txt",
+  "Фаррух Йасар I"
+ ],
+ "en:Kaitag Utsmiate": [
+  "en-Kaitag_Utsmiate.txt",
+  "Кайтагское уцмийство"
+ ],
+ "en:Golden Horde": [
+  "en-Golden_Horde.txt",
+  "Золотая Орда"
+ ],
+ "en:Kazan Khanate": [
+  "en-Khanate_of_Kazan.txt",
+  "Казанское ханство"
+ ],
+ "en:Great Horde": [
+  "en-Great_Horde.txt",
+  "Большая Орда"
+ ],
+ "en:Principality of Tver": [
+  "en-Principality_of_Tver.txt",
+  "Великое княжество Тверское"
+ ],
+ "en:Mikhail III of Tver": [
+  "en-Mikhail_III_of_Tver.txt",
+  "Михаил Борисович"
+ ],
+ "en:Ivan III of Russia": [
+  "en-Ivan_III_of_Russia.txt",
+  "Иван III Васильевич"
+ ],
+ "en:Kingdom of Ormus": [
+  "en-Kingdom_of_Hormuz.txt",
+  "Ормуз"
+ ],
+ "en:Dhow": [
+  "en-Dhow.txt",
+  "Дау (судно)"
+ ],
+ "en:Indian Ocean trade": [
+  "en-Indian_Ocean_trade.txt",
+  null
+ ],
+ "en:Empire of Trebizond": [
+  "en-Empire_of_Trebizond.txt",
+  "Трапезундская империя"
+ ],
+ "en:Ottoman–Venetian War (1463–1479)": [
+  "en-Ottoman–Venetian_War_(1463–1479).txt",
+  "Турецко-венецианская война (1463—1479)"
+ ],
+ "en:Mallikarjuna Jyotirlinga": [
+  "en-Mallikarjuna_Temple,_Srisailam.txt",
+  null
+ ],
+ "en:Shivneri Fort": [
+  "en-Shivneri_Fort.txt",
+  null
+ ],
+ "en:Deccan sultanates": [
+  "en-Deccan_sultanates.txt",
+  "Деканские султанаты"
+ ],
+ "ru:Сарай-Бату": [
+  "ru-Старый_Сарай.txt",
+  null
+ ],
+ "ru:Хаджи-Тархан": [
+  "ru-Хаджи-Тархан.txt",
+  null
+ ],
+ "ru:Хожение за три моря": [
+  "ru-Хожение_за_три_моря.txt",
+  null
+ ],
+ "ru:Кайтагское уцмийство": [
+  "ru-Кайтагское_уцмийство.txt",
+  null
+ ],
+ "ru:Тверь": [
+  "ru-Тверь.txt",
+  null
+ ],
+ "ru:Калязин": [
+  "ru-Калязин.txt",
+  null
+ ],
+ "ru:Углич": [
+  "ru-Углич.txt",
+  null
+ ],
+ "ru:Кострома": [
+  "ru-Кострома.txt",
+  null
+ ],
+ "ru:Нижний Новгород": [
+  "ru-Нижний_Новгород.txt",
+  null
+ ],
+ "ru:Казань": [
+  "ru-Казань.txt",
+  null
+ ],
+ "ru:Старый Сарай": [
+  "ru-Старый_Сарай.txt",
+  null
+ ],
+ "ru:Бузан": [
+  "ru-Бузан.txt",
+  null
+ ],
+ "ru:Астрахань": [
+  "ru-Астрахань.txt",
+  null
+ ],
+ "ru:Астраханское ханство": [
+  "ru-Астраханское_ханство.txt",
+  null
+ ],
+ "ru:Дельта Волги": [
+  "ru-Дельта_Волги.txt",
+  null
+ ],
+ "ru:Тарки": [
+  "ru-Тарки.txt",
+  null
+ ],
+ "ru:Дербент": [
+  "ru-Дербент.txt",
+  null
+ ],
+ "ru:Шемахы": [
+  "ru-Шемахы.txt",
+  null
+ ],
+ "ru:Баку": [
+  "ru-Баку.txt",
+  null
+ ],
+ "ru:Сари (город)": [
+  "ru-Сари_(город).txt",
+  null
+ ],
+ "ru:Амоль": [
+  "ru-Амоль.txt",
+  null
+ ],
+ "ru:Демавенд (город)": [
+  "ru-Демавенд_(город).txt",
+  null
+ ],
+ "ru:Рей (город)": [
+  "ru-Рей_(город).txt",
+  null
+ ],
+ "ru:Кашан (Иран)": [
+  "ru-Кашан_(Иран).txt",
+  null
+ ],
+ "ru:Наин": [
+  "ru-Наин.txt",
+  null
+ ],
+ "ru:Йезд": [
+  "ru-Йезд.txt",
+  null
+ ],
+ "ru:Сирджан": [
+  "ru-Сирджан.txt",
+  null
+ ],
+ "ru:TAROM": [
+  "ru-TAROM.txt",
+  null
+ ],
+ "ru:Лар (Иран)": [
+  "ru-Лар_(Иран).txt",
+  null
+ ],
+ "ru:Бендер-Аббас": [
+  "ru-Бендер-Аббас.txt",
+  null
+ ],
+ "ru:Ормуз (остров)": [
+  "ru-Ормуз_(остров).txt",
+  null
+ ],
+ "ru:Маскат": [
+  "ru-Маскат.txt",
+  null
+ ],
+ "ru:Камбат": [
+  "ru-Камбат.txt",
+  null
+ ],
+ "ru:Чаул": [
+  "ru-Чаул.txt",
+  null
+ ],
+ "ru:Джуннар": [
+  "ru-Джуннар.txt",
+  null
+ ],
+ "ru:Бидар": [
+  "ru-Бидар.txt",
+  null
+ ],
+ "ru:Шрисайлам": [
+  "ru-Шрисайлам.txt",
+  null
+ ],
+ "ru:Гулбарга": [
+  "ru-Гулбарга.txt",
+  null
+ ],
+ "ru:Голконда (крепость)": [
+  "ru-Голконда_(крепость).txt",
+  null
+ ],
+ "ru:Аланд (Карнатака)": [
+  "ru-Аланд_(Карнатака).txt",
+  null
+ ],
+ "ru:Дабхол": [
+  "ru-Дабхол.txt",
+  null
+ ],
+ "ru:Шираз": [
+  "ru-Шираз.txt",
+  null
+ ],
+ "ru:Эберку": [
+  "ru-Эберку.txt",
+  null
+ ],
+ "ru:Исфахан": [
+  "ru-Исфахан.txt",
+  null
+ ],
+ "ru:Кум (город)": [
+  "ru-Кум_(город).txt",
+  null
+ ],
+ "ru:Саве (город)": [
+  "ru-Саве_(город).txt",
+  null
+ ],
+ "ru:Сольтание": [
+  "ru-Сольтание.txt",
+  null
+ ],
+ "ru:Тебриз": [
+  "ru-Тебриз.txt",
+  null
+ ],
+ "ru:Эрзинджан": [
+  "ru-Эрзинджан.txt",
+  null
+ ],
+ "ru:Трабзон": [
+  "ru-Трабзон.txt",
+  null
+ ],
+ "ru:Балаклава": [
+  "ru-Балаклава.txt",
+  null
+ ],
+ "ru:Гурзуф": [
+  "ru-Гурзуф.txt",
+  null
+ ],
+ "ru:Феодосия": [
+  "ru-Феодосия.txt",
+  null
+ ],
+ "ru:Генуэзские колонии": [
+  "ru-Генуэзские_колонии.txt",
+  null
+ ],
+ "ru:Гвардафуй": [
+  "ru-Гвардафуй.txt",
+  null
+ ],
+ "ru:Султанат Адаль": [
+  "ru-Султанат_Адаль.txt",
+  null
+ ],
+ "ru:Афанасий Никитин": [
+  "ru-Афанасий_Никитин.txt",
+  null
+ ],
+ "ru:Бахманийский султанат": [
+  "ru-Бахманийский_султанат.txt",
+  null
+ ],
+ "ru:Махмуд Гаван": [
+  "ru-Махмуд_Гаван.txt",
+  null
+ ],
+ "ru:Мухаммад-шах III Лашкари": [
+  "ru-Мухаммад-шах_III_Лашкари.txt",
+  null
+ ],
+ "ru:Виджаянагарская империя": [
+  "ru-Виджаянагарская_империя.txt",
+  null
+ ],
+ "ru:Ак-Коюнлу": [
+  "ru-Ак-Коюнлу.txt",
+  null
+ ],
+ "ru:Узун Хасан": [
+  "ru-Узун_Хасан.txt",
+  null
+ ],
+ "ru:Кара-Коюнлу": [
+  "ru-Кара-Коюнлу.txt",
+  null
+ ],
+ "ru:Империя Тимуридов": [
+  "ru-Империя_Тимуридов.txt",
+  null
+ ],
+ "ru:Государство Ширваншахов": [
+  "ru-Государство_Ширваншахов.txt",
+  null
+ ],
+ "ru:Фаррух Йасар I": [
+  "ru-Фаррух_Йасар_I.txt",
+  null
+ ],
+ "ru:Золотая Орда": [
+  "ru-Золотая_Орда.txt",
+  null
+ ],
+ "ru:Казанское ханство": [
+  "ru-Казанское_ханство.txt",
+  null
+ ],
+ "ru:Большая Орда": [
+  "ru-Большая_Орда.txt",
+  null
+ ],
+ "ru:Великое княжество Тверское": [
+  "ru-Великое_княжество_Тверское.txt",
+  null
+ ],
+ "ru:Михаил Борисович": [
+  "ru-Михаил_Борисович.txt",
+  null
+ ],
+ "ru:Иван III Васильевич": [
+  "ru-Иван_III_Васильевич.txt",
+  null
+ ],
+ "ru:Ормуз": [
+  "ru-Ормуз_(остров).txt",
+  null
+ ],
+ "ru:Дау (судно)": [
+  "ru-Дау_(судно).txt",
+  null
+ ],
+ "ru:Трапезундская империя": [
+  "ru-Трапезундская_империя.txt",
+  null
+ ],
+ "ru:Турецко-венецианская война (1463—1479)": [
+  "ru-Турецко-венецианская_война_(1463—1479).txt",
+  null
+ ],
+ "ru:Деканские султанаты": [
+  "ru-Деканские_султанаты.txt",
+  null
+ ]
+}
